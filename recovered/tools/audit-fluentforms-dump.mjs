@@ -11,6 +11,12 @@ if (!file) {
 
 const raw = fs.readFileSync(file);
 const sql = file.endsWith(".gz") ? zlib.gunzipSync(raw).toString("utf8") : raw.toString("utf8");
+const formsTableMatch = sql.match(/CREATE TABLE `([^`]*fluentform_forms)`/);
+if (!formsTableMatch) {
+  console.error("Fluent Forms tables not found");
+  process.exit(1);
+}
+const tablePrefix = formsTableMatch[1].slice(0, -"fluentform_forms".length);
 
 function parseRows(table) {
   const prefix = `INSERT INTO \`${table}\` VALUES `;
@@ -63,13 +69,13 @@ function parseRows(table) {
   return rows;
 }
 
-const forms = parseRows("abr_fluentform_forms").map((row) => ({
+const forms = parseRows(`${tablePrefix}fluentform_forms`).map((row) => ({
   id: Number(row[0]),
   title: row[1],
   status: row[2],
 }));
 
-const notificationRows = parseRows("abr_fluentform_form_meta").filter((row) => row[2] === "notifications");
+const notificationRows = parseRows(`${tablePrefix}fluentform_form_meta`).filter((row) => row[2] === "notifications");
 const notifications = notificationRows.map((row) => {
   let value;
   try {
@@ -86,7 +92,7 @@ const notifications = notificationRows.map((row) => {
   };
 });
 
-const submissions = parseRows("abr_fluentform_submissions").map((row) => ({
+const submissions = parseRows(`${tablePrefix}fluentform_submissions`).map((row) => ({
   formId: Number(row[1]),
   createdAt: row[19],
 }));
