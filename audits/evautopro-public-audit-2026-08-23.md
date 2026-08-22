@@ -1,0 +1,40 @@
+# EV Auto Pro 公开站与本地修复审计
+
+日期：2026-08-23（Asia/Shanghai）。业务分类：继续运营。范围：匿名只读 GET/HEAD/OPTIONS、公开 HTML/robots/sitemap/llms、Cloudflare 只读配置、本地源码/构建/产品测试。不提交真实表单、不发通知、不部署 preview 或生产。
+
+## 已通过
+
+- 主站 HTTPS 正常，公开响应含 HSTS、CSP、Permissions-Policy、X-Frame-Options、X-Content-Type-Options 与 Referrer-Policy。
+- `robots.txt` 为真正文本文件并指向有效的 `sitemap-index.xml`。
+- 首页具备 description、canonical、Open Graph、JSON-LD；GA4 `G-KNFGG3VVS3` 已安装，并实现默认拒绝的 Consent Mode 与同意横幅。
+- 首页、联系、报价、车型、品牌与文章页面均有真实表单代码，统一提交到 `/api/inquiry`。
+- Cloudflare Pages 已有独立生产 KV `evautopro-inquiries` 与预览 KV `evautopro-inquiries-preview`。
+- 当前工作区包含完整 Astro 源码；安全构建生成 104 个页面（含 404）。
+
+## 发现的 8 个问题
+
+1. **P0｜询盘尚未做 preview E2E**：没有在独立预览中证明表单能完成 KV 落库、稳定 Lead ID、重复提交去重、飞书/Base/邮件通知与失败闭锁；按规则禁止用生产表单试验。
+2. **P0｜生产通知配置证据不完整**：Pages 只确认到 `INQUIRIES` KV 和 1 个加密变量，尚未证明 `FEISHU_WEBHOOK`、Base 应用字段和 `RESEND_API_KEY` 的完整配置及权限。
+3. **P1｜生产 GET `/api/inquiry` 错误回退**：匿名 GET 当前返回 200 首页 HTML和首页 canonical，而 OPTIONS 已证明 Function 路由存在。搜索/监控会把 API 地址当首页，错误方法也不会明确失败。
+4. **P1｜生产缺少 `llms.txt`**：`/llms.txt` 当前返回 200 首页 HTML，不是机器可读文本。
+5. **P1｜生产没有专用 404**：缺少 `404.html` 时 Cloudflare Pages 对未知静态路径回退首页，造成 soft 404。
+6. **P1｜防垃圾仍弱**：Function 只有 honeypot、基础联系方式检查和邮箱 MX 检查；尚无 Turnstile、按 IP/时间窗限流或异常频率告警。
+7. **P1｜Pages 未连接 Git**：完整源码虽已找回并有本地提交，但 Cloudflare 项目仍是 No Git；回滚依赖部署历史与当前电脑，交接风险仍在。
+8. **P2｜商业事实需证据化**：站内公开使用“Authorized”“AEO”“5000+ vehicles”“60+ markets”等强声明；应把对应证书、统计口径和最近核验日期记录到资产库，避免 SEO/GEO 放大未经复核的主张。
+
+## 已在本地完成、尚未部署的 3 项修复
+
+- 非 POST 方法现在返回 JSON 405，不再落回首页；本地 Function 产品测试覆盖 9 个场景。
+- 新增真正的 noindex `404.html`，避免未知静态路径回退首页。
+- 新增机器可读 `llms.txt`，明确实体、主页面和动态商业信息的核验边界。
+
+本地完整验证：104 页构建通过；Function 9 项 + 静态输出 2 项，共 11/11 测试通过；安全部署脚本语法通过，默认只构建且不会修改 Cloudflare。
+
+## 下一步
+
+1. 只读确认 preview 环境变量/绑定名称和通知渠道，不展示秘密值。
+2. 获得 preview 部署确认后，把当前构建发到隔离分支；使用预览 KV 与自有测试数据做 E2E。
+3. 验证 404、`llms.txt`、GET 405、表单落库、通知、GA4 事件、同意模式、重复提交和失败回滚。
+4. 补 Turnstile/限流预案，并将商业声明的证据引用写入资产库。
+5. 只有预览验收与生产部署确认齐备后才更新生产。
+

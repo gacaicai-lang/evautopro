@@ -286,3 +286,20 @@ export async function onRequestOptions() {
     },
   });
 }
+
+export async function onRequestGet() {
+  return new Response(JSON.stringify({ error: 'Method Not Allowed' }), {
+    status: 405,
+    headers: {
+      'content-type': 'application/json',
+      'cache-control': 'no-store',
+      'allow': 'POST, OPTIONS',
+      'access-control-allow-origin': 'https://evautopro.com',
+    },
+  });
+}
+
+export const onRequestHead = onRequestGet;
+export const onRequestPut = onRequestGet;
+export const onRequestPatch = onRequestGet;
+export const onRequestDelete = onRequestGet;

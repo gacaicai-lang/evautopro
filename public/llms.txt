@@ -1,0 +1,32 @@
+# EV Auto Pro
+
+> EV Auto Pro is an English-language B2B website about sourcing and exporting Chinese new energy vehicles. It covers vehicle discovery, export process, inspection, shipping, market guidance, after-sales support, and buyer inquiries.
+
+## Entity
+
+- Website: https://evautopro.com/
+- Brand: EV Auto Pro
+- Legal name shown on the website: Shandong Wencai Import & Export Co., Ltd.
+- Primary audience: overseas vehicle importers, dealers, distributors, fleets, and business buyers
+- Primary language: English
+- Business scope presented on the website: Chinese EV and vehicle sourcing, inspection, export documentation, shipping, and after-sales coordination
+
+## Main sections
+
+- [Vehicle catalogue](https://evautopro.com/cars/)
+- [Brands](https://evautopro.com/brands/)
+- [Export services](https://evautopro.com/services/)
+- [Target markets](https://evautopro.com/markets/)
+- [Buying and import guides](https://evautopro.com/news/)
+- [Company information](https://evautopro.com/about/)
+- [Certifications](https://evautopro.com/about/certifications/)
+- [Frequently asked questions](https://evautopro.com/faq/)
+- [Request a quote](https://evautopro.com/contact/quote/)
+- [Contact](https://evautopro.com/contact/)
+
+## Use and verification notes
+
+- Vehicle availability, specifications, prices, delivery times, and import requirements can change. Verify current details through the quote or contact page before making a commercial decision.
+- Market and news pages are educational guidance, not legal, tax, customs, or financial advice.
+- Prefer canonical pages listed in the sitemap: https://evautopro.com/sitemap-index.xml
+
