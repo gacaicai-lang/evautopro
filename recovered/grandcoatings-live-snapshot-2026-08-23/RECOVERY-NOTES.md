@@ -25,6 +25,8 @@
 - 本快照包含当前数据库、媒体、插件、主题与 must-use 代码，但不包含 `wp-config.php`、WordPress core、SiteGround 账户配置或 Cloudflare 设置。
 - 文件和数据库是先后只读导出，不是暂停网站后的原子时点；恢复时必须先进入隔离 staging，不能直接覆盖生产。
 - SiteGround SSH 账户中只发现生产目录，没有 staging 或可见备份目录；SiteGround 托管快照仍需登录客户后台核实。
+- 数据库含 50 个 Code Snippets（27 个启用）以及 4 个已发布 Fluent Forms；6 个启用 snippet 注册管理员专用临时/修复 REST 路由。恢复到 staging 后必须先阻断邮件、关闭真实通知，并限制访问与索引，然后才允许页面测试。
+- 一个固定口令迁移 Helper 留在数据库但当前停用；不得重新启用。审计工具只输出状态和风险标志，不输出代码中的口令或表单隐私数据。
 
 ## 结论
 
