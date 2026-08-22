@@ -533,6 +533,7 @@ const ICONS: Record<string, string> = {
                 if (res.ok) {
                   homeStatus.classList.add('text-green-600');
                   homeStatus.textContent = '✓ ' + (json.message ?? 'Thank you! Our team will reply within 24 hours.');
+                  window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'home-inquiry-form' } }));
                   homeForm.reset();
                 } else {
                   homeStatus.classList.add('text-red-600');

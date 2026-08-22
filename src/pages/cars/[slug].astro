@@ -1099,7 +1099,10 @@ const waLink = (text: string) => `https://wa.me/8615964467914?text=${encodeURICo
         brochureStatus.textContent = 'Sending…';
       }
       try {
-        await fetch('/api/inquiry', { method: 'POST', body: new FormData(brochureForm) });
+        const response = await fetch('/api/inquiry', { method: 'POST', body: new FormData(brochureForm) });
+        if (response.ok) {
+          window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'brochure-form' } }));
+        }
       } catch { /* still unlock — never dead-end a buyer */ }
       stepForm?.classList.add('hidden');
       stepDone?.classList.remove('hidden');
@@ -1146,6 +1149,7 @@ const waLink = (text: string) => `https://wa.me/8615964467914?text=${encodeURICo
         if (res.ok) {
           carStatus.classList.add('text-green-600');
           carStatus.textContent = '✓ ' + (json.message ?? 'Thank you! Our team will reply within 24 hours.');
+          window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'car-inquiry-form' } }));
           carForm.reset();
         } else {
           carStatus.classList.add('text-red-600');

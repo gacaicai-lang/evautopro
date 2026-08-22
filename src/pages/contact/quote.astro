@@ -136,6 +136,7 @@ import WhatsAppField from '../../components/WhatsAppField.astro';
       if (resp.ok) {
         status.classList.add('text-green-600');
         status.textContent = '✓ ' + (data.message ?? 'Thank you! Our team will reply within 24 hours.');
+        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'quote-form' } }));
         form.reset();
       } else {
         status.classList.add('text-red-600');

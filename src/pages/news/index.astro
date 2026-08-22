@@ -203,6 +203,7 @@ const tabs = [
       if (r.ok) {
         st.classList.add('text-green-600');
         st.textContent = '✓ ' + (d.message ?? 'Thank you!');
+        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'news-quote' } }));
         f.reset();
       } else {
         st.classList.add('text-red-600');

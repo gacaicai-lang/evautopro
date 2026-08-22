@@ -393,6 +393,7 @@ const teamFunctions = [
       if (r.ok) {
         st.classList.add('text-green-600');
         st.textContent = '✓ ' + (d.message ?? 'Thank you!');
+        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'about-quote' } }));
         f.reset();
       } else {
         st.classList.add('text-red-600');
