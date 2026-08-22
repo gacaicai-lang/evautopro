@@ -44,3 +44,12 @@ src/pages/cars/*.bak-*
 # codex / launch logs
 nohup.out
 *.nohup
+
+# recovery archives and extracted databases may contain users, hashes, or secrets
+recovered/**/*.wpress
+recovered/**/core*/
+recovered/**/live-db*.sql*
+recovered/**/live-wp-content*/
+recovered/*-live-snapshot-*/wp-content/
+recovered/*-live-snapshot-*/DATA-SHA256SUMS
+repairs/eventdecorhub-playground/vendor*/
