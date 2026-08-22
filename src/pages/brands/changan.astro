@@ -699,10 +699,10 @@ const faqs = [
       const data = await response.json();
 
       status.classList.remove('text-ink-500');
-      if (response.ok) {
+      if (response.ok && data.ok === true && data.lead_id) {
         status.classList.add('text-green-600');
         status.textContent = data.message ?? 'Thank you. Our team will reply within 24 hours.';
-        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'changan-inquiry-form' } }));
+        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'changan-inquiry-form', leadId: data.lead_id } }));
         form.reset();
       } else {
         status.classList.add('text-red-600');

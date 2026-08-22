@@ -133,10 +133,10 @@ import WhatsAppField from '../../components/WhatsAppField.astro';
     try {
       const resp = await fetch('/api/inquiry', { method: 'POST', body: fd });
       const data = await resp.json();
-      if (resp.ok) {
+      if (resp.ok && data.ok === true && data.lead_id) {
         status.classList.add('text-green-600');
         status.textContent = '✓ ' + (data.message ?? 'Thank you! Our team will reply within 24 hours.');
-        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'quote-form' } }));
+        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'quote-form', leadId: data.lead_id } }));
         form.reset();
       } else {
         status.classList.add('text-red-600');

@@ -219,10 +219,10 @@ const founder = {
     try {
       const r = await fetch('/api/inquiry', { method: 'POST', body: new FormData(f) });
       const d = await r.json();
-      if (r.ok) {
+      if (r.ok && d.ok === true && d.lead_id) {
         st.classList.add('text-green-600');
         st.textContent = '✓ ' + (d.message ?? 'Thank you! Cai will reply within 24 hours.');
-        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'contact-form' } }));
+        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'contact-form', leadId: d.lead_id } }));
         f.reset();
       } else {
         st.classList.add('text-red-600');

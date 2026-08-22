@@ -1100,8 +1100,9 @@ const waLink = (text: string) => `https://wa.me/8615964467914?text=${encodeURICo
       }
       try {
         const response = await fetch('/api/inquiry', { method: 'POST', body: new FormData(brochureForm) });
-        if (response.ok) {
-          window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'brochure-form' } }));
+        const data = await response.json();
+        if (response.ok && data.ok === true && data.lead_id) {
+          window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'brochure-form', leadId: data.lead_id, leadType: 'brochure' } }));
         }
       } catch { /* still unlock — never dead-end a buyer */ }
       stepForm?.classList.add('hidden');
@@ -1146,10 +1147,10 @@ const waLink = (text: string) => `https://wa.me/8615964467914?text=${encodeURICo
       try {
         const res = await fetch('/api/inquiry', { method: 'POST', body: new FormData(carForm) });
         const json = await res.json();
-        if (res.ok) {
+        if (res.ok && json.ok === true && json.lead_id) {
           carStatus.classList.add('text-green-600');
           carStatus.textContent = '✓ ' + (json.message ?? 'Thank you! Our team will reply within 24 hours.');
-          window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'car-inquiry-form' } }));
+          window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'car-inquiry-form', leadId: json.lead_id } }));
           carForm.reset();
         } else {
           carStatus.classList.add('text-red-600');

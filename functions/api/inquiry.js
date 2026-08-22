@@ -32,6 +32,17 @@ function escapeLarkMd(str) {
 // would otherwise stall the whole Function on every single submission.
 const TIMEOUT_MS = 5000;
 
+function clean(value, max = 500) {
+  return String(value ?? '').trim().slice(0, max);
+}
+
+async function checkedFetch(url, options, channel) {
+  const response = await fetch(url, options);
+  const text = await response.text();
+  if (!response.ok) throw new Error(`${channel} HTTP ${response.status}: ${text.slice(0, 200)}`);
+  return text ? JSON.parse(text) : {};
+}
+
 async function checkEmailDomain(email) {
   const domain = String(email || '').split('@')[1];
   if (!domain) return { checked: false, valid: false, domain: null };
@@ -85,61 +96,95 @@ export async function onRequestPost(context) {
   const emailCheck = hasEmail ? await checkEmailDomain(data.email) : { checked: false, valid: false, domain: null };
   const emailLooksFake = hasEmail && emailCheck.checked && !emailCheck.valid;
 
-  // Enrich with meta
+  const requestedId = clean(data.submission_id, 64);
+  const leadId = /^[0-9a-f]{8}-[0-9a-f-]{27,36}$/i.test(requestedId) ? requestedId : crypto.randomUUID();
+  const destinationCountry = clean(data.destination_country || data.target_market || data.country, 100);
+  const visitorIpCountry = clean(request.headers.get('cf-ipcountry') || 'unknown', 10);
+  const modelInterested = clean(data.model_interested || data.brand || data.car_brand, 200);
+
+  // Enrich with normalized lead and attribution data. Form selections and
+  // Cloudflare's IP-derived country intentionally use separate fields.
   const enriched = {
     ...data,
+    lead_id: leadId,
     ts: new Date().toISOString(),
     ip: request.headers.get('cf-connecting-ip') || 'unknown',
-    country: request.headers.get('cf-ipcountry') || 'unknown',
+    destination_country: destinationCountry,
+    visitor_ip_country: visitorIpCountry,
+    model_interested: modelInterested,
     ua: request.headers.get('user-agent') || 'unknown',
     referer: request.headers.get('referer') || '',
     email_domain_has_mx: emailCheck.checked ? emailCheck.valid : null,
   };
+
+  if (env.INQUIRIES?.get) {
+    const existing = await env.INQUIRIES.get(`inquiry:${leadId}`);
+    let existingLead = null;
+    try { existingLead = existing ? JSON.parse(existing) : null; } catch (_) {}
+    if (existingLead?.delivery_status === 'saved') {
+      return new Response(JSON.stringify({ ok: true, lead_id: leadId, duplicate: true, message: 'Thank you! Our team will reply within 24 hours.' }), {
+        status: 200,
+        headers: { 'content-type': 'application/json', 'access-control-allow-origin': 'https://evautopro.com' },
+      });
+    }
+  }
 
   // Four independent notification/storage channels. None of their outcomes
   // depend on each other, so they run concurrently via Promise.allSettled
   // instead of sequential awaits — one slow/hung dependency no longer stalls
   // every other channel or the visitor's own response.
   const channels = [];
+  const runChannel = (name, durable, task) => {
+    channels.push((async () => {
+      try {
+        await task();
+        return { name, durable, ok: true };
+      } catch (error) {
+        console.error(JSON.stringify({ event: 'inquiry_channel_failed', lead_id: leadId, channel: name, error: String(error) }));
+        return { name, durable, ok: false };
+      }
+    })());
+  };
 
   // ---- 0. KV backup (INQUIRIES binding) — every lead is stored even when
   //         no notification channel is configured yet ----
   if (env.INQUIRIES) {
-    channels.push((async () => {
-      const key = `inquiry:${enriched.ts}:${crypto.randomUUID().slice(0, 8)}`;
-      await env.INQUIRIES.put(key, JSON.stringify(enriched));
-    })().catch((e) => console.error('KV backup failed:', e)));
+    runChannel('kv', true, async () => {
+      await env.INQUIRIES.put(`inquiry:${leadId}`, JSON.stringify({ ...enriched, delivery_status: 'received' }));
+    });
   }
 
   // ---- 1. 推飞书机器人（cc-notify 等价） ----
   if (env.FEISHU_WEBHOOK) {
-    channels.push(fetch(env.FEISHU_WEBHOOK, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      signal: AbortSignal.timeout(TIMEOUT_MS),
-      body: JSON.stringify({
+    runChannel('feishu_webhook', false, async () => {
+      const result = await checkedFetch(env.FEISHU_WEBHOOK, {
+        method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(TIMEOUT_MS), body: JSON.stringify({
         msg_type: 'interactive',
         card: {
           header: { template: 'red', title: { tag: 'plain_text', content: '🚗 新询盘 evautopro.com' } },
           elements: [
             { tag: 'div', text: { tag: 'lark_md', content:
-              `**${escapeLarkMd(data.name) || '匿名'}** · ${escapeLarkMd(data.company) || '-'} · ${escapeLarkMd(enriched.country)}\n` +
+              `**Lead ID**: ${escapeLarkMd(leadId)}\n` +
+              `**${escapeLarkMd(data.name) || '匿名'}** · ${escapeLarkMd(data.company) || '-'} · ${escapeLarkMd(destinationCountry || visitorIpCountry)}\n` +
               `**Email**: ${escapeLarkMd(data.email)}\n` +
               `**WhatsApp**: ${escapeLarkMd(data.whatsapp) || '-'}\n` +
-              `**Model**: ${escapeLarkMd(data.model_interested) || '-'}\n` +
+              `**Model**: ${escapeLarkMd(modelInterested) || '-'}\n` +
               `**Qty**: ${escapeLarkMd(data.quantity) || '-'}\n` +
-              `**Market**: ${escapeLarkMd(data.target_market) || '-'}\n\n` +
+              `**Market**: ${escapeLarkMd(destinationCountry) || '-'}\n` +
+              `**Source**: ${escapeLarkMd(data.last_touch_source || data.first_touch_source) || '-'}\n\n` +
               `**Message**:\n${escapeLarkMd(data.message) || '-'}` } },
           ],
         },
-      }),
-    }).catch((e) => console.error('Feishu notify failed:', e)));
+      }) }, 'Feishu webhook');
+      if (result.code !== undefined && result.code !== 0) throw new Error(`Feishu webhook code ${result.code}`);
+      if (result.StatusCode !== undefined && result.StatusCode !== 0) throw new Error(`Feishu webhook status ${result.StatusCode}: ${result.StatusMessage || ''}`);
+    });
   }
 
   // ---- 2. 写飞书 Base 询盘表（可选） ----
   if (env.FEISHU_BASE_TOKEN && env.FEISHU_TABLE_ID) {
-    channels.push((async () => {
-      const tokenResp = await fetch('https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal', {
+    runChannel('feishu_base', true, async () => {
+      const tokenResult = await checkedFetch('https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         signal: AbortSignal.timeout(TIMEOUT_MS),
@@ -147,40 +192,43 @@ export async function onRequestPost(context) {
           app_id: env.FEISHU_APP_ID,
           app_secret: env.FEISHU_APP_SECRET,
         }),
-      });
-      const { tenant_access_token } = await tokenResp.json();
+      }, 'Feishu token');
+      if (tokenResult.code !== 0 || !tokenResult.tenant_access_token) throw new Error(`Feishu token code ${tokenResult.code}`);
 
-      await fetch(`https://open.feishu.cn/open-apis/bitable/v1/apps/${env.FEISHU_BASE_TOKEN}/tables/${env.FEISHU_TABLE_ID}/records`, {
+      const baseResult = await checkedFetch(`https://open.feishu.cn/open-apis/bitable/v1/apps/${env.FEISHU_BASE_TOKEN}/tables/${env.FEISHU_TABLE_ID}/records`, {
         method: 'POST',
         headers: {
-          'authorization': `Bearer ${tenant_access_token}`,
+          'authorization': `Bearer ${tokenResult.tenant_access_token}`,
           'content-type': 'application/json',
         },
         signal: AbortSignal.timeout(TIMEOUT_MS),
         body: JSON.stringify({
           fields: {
+            '询盘ID': leadId,
             '姓名': data.name || '',
             '公司': data.company || '',
             '邮箱': data.email,
             'WhatsApp': data.whatsapp || '',
-            '国家': enriched.country,
-            '关注车型': data.model_interested || '',
+            '国家': destinationCountry || visitorIpCountry,
+            '关注车型': modelInterested,
             '数量': Number(data.quantity) || 0,
-            '目标市场': data.target_market || '',
+            '目标市场': destinationCountry,
             '留言': data.message || '',
             '时间': Date.now(),
             'IP': enriched.ip,
             '来源页': enriched.referer,
+            '来源渠道': clean(data.last_touch_source || data.first_touch_source, 100),
           },
         }),
-      });
-    })().catch((e) => console.error('Feishu base write failed:', e)));
+      }, 'Feishu Base');
+      if (baseResult.code !== 0) throw new Error(`Feishu Base code ${baseResult.code}`);
+    });
   }
 
   // ---- 3. 邮件通知（用 Resend，可选） ----
   if (env.RESEND_API_KEY) {
-    channels.push((async () => {
-      const resendResp = await fetch('https://api.resend.com/emails', {
+    runChannel('email', false, async () => {
+      await checkedFetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: {
           'authorization': `Bearer ${env.RESEND_API_KEY}`,
@@ -191,25 +239,38 @@ export async function onRequestPost(context) {
           from: 'EV Auto Pro <onboarding@resend.dev>',
           to: ['gacaicai@gmail.com'],
           ...(hasEmail ? { reply_to: data.email } : {}),
-          subject: `${emailLooksFake ? '⚠️ [邮箱可能无效] ' : ''}🚗 新询盘 · ${data.name || ''} from ${enriched.country}`,
+          subject: `${emailLooksFake ? '⚠️ [邮箱可能无效] ' : ''}🚗 新询盘 · ${data.name || ''} from ${destinationCountry || visitorIpCountry}`,
           html:
             (emailLooksFake
               ? `<p style="color:#b91c1c;font-weight:bold;">⚠️ ${escapeHtml(data.email)} 的域名 "${escapeHtml(emailCheck.domain)}" 查不到MX记录，这个邮箱大概率是假的/打错的，回信前先跟WhatsApp核实一下</p>`
               : '') +
             Object.entries(data).map(([k, v]) => `<p><b>${escapeHtml(k)}</b>: ${escapeHtml(v)}</p>`).join('') +
-            `<hr/><p style="color:#6b7280;font-size:12px;">来源页: ${escapeHtml(enriched.referer) || '(direct / no referrer)'}<br/>` +
-            `国家(IP定位): ${escapeHtml(enriched.country)}<br/>IP: ${escapeHtml(enriched.ip)}<br/>时间: ${escapeHtml(enriched.ts)}</p>`,
+            `<hr/><p style="color:#6b7280;font-size:12px;">Lead ID: ${escapeHtml(leadId)}<br/>来源页: ${escapeHtml(enriched.referer) || '(direct / no referrer)'}<br/>` +
+            `目标国家: ${escapeHtml(destinationCountry)}<br/>国家(IP定位): ${escapeHtml(visitorIpCountry)}<br/>IP: ${escapeHtml(enriched.ip)}<br/>时间: ${escapeHtml(enriched.ts)}</p>`,
         }),
-      });
-      if (!resendResp.ok) {
-        console.error('Resend rejected the email:', resendResp.status, await resendResp.text());
-      }
-    })().catch((e) => console.error('Email failed:', e)));
+      }, 'Resend');
+    });
   }
 
-  await Promise.allSettled(channels);
+  const results = await Promise.all(channels);
+  const durableSaved = results.some((result) => result.ok && result.durable);
+  if (env.INQUIRIES && results.some((result) => result.name === 'kv' && result.ok)) {
+    try {
+      await env.INQUIRIES.put(`inquiry:${leadId}`, JSON.stringify({ ...enriched, delivery_status: durableSaved ? 'saved' : 'failed', channel_results: results }));
+    } catch (error) {
+      console.error(JSON.stringify({ event: 'inquiry_status_update_failed', lead_id: leadId, error: String(error) }));
+    }
+  }
+  console.log(JSON.stringify({ event: 'inquiry_processed', lead_id: leadId, durable_saved: durableSaved, channels: results }));
 
-  return new Response(JSON.stringify({ ok: true, message: 'Thank you! Our team will reply within 24 hours.' }), {
+  if (!durableSaved) {
+    return new Response(JSON.stringify({ ok: false, error: 'We could not safely save your inquiry. Please retry or contact us on WhatsApp.' }), {
+      status: 503,
+      headers: { 'content-type': 'application/json', 'access-control-allow-origin': 'https://evautopro.com' },
+    });
+  }
+
+  return new Response(JSON.stringify({ ok: true, lead_id: leadId, message: 'Thank you! Our team will reply within 24 hours.' }), {
     status: 200,
     headers: { 'content-type': 'application/json', 'access-control-allow-origin': 'https://evautopro.com' },
   });
