@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "mode": "public-get-only",
+  "origin": "https://seajoysourcing.com",
+  "capturedAt": "2026-08-23T00:41:10.772Z",
+  "noFormsSubmitted": true,
+  "content": {
+    "pages": 31,
+    "businessPages": 28,
+    "internalSnsPages": 3,
+    "navigation": 1
+  },
+  "rfq": {
+    "homeForms": 0,
+    "contactForms": 0,
+    "quoteForms": 0,
+    "quoteControls": 0,
+    "hasFileInput": false,
+    "hasConsent": false,
+    "hasAntiSpam": false
+  },
+  "quality": {
+    "homeH1": 2,
+    "contactH1": 2,
+    "quoteH1": 2,
+    "internalHttpReferences": 8
+  },
+  "indexing": {
+    "homeNoindex": true,
+    "contactNoindex": true,
+    "quoteNoindex": true,
+    "notFoundNoindex": true,
+    "notFoundStatus": 404,
+    "sitemapStatus": 200,
+    "pageSitemapStatus": 200,
+    "llmsStatus": 404,
+    "sitemapLocs": 32,
+    "insecureSitemapLocs": 1,
+    "snsSitemapLocs": 3
+  },
+  "internalSns": {
+    "statuses": [200, 200, 200],
+    "noindex": [true, true, true]
+  },
+  "discoverability": {
+    "tracking": false,
+    "jsonLd": true
+  },
+  "securityHeaders": {
+    "hsts": false,
+    "nosniff": false,
+    "referrerPolicy": false,
+    "permissionsPolicy": true
+  },
+  "responses": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/",
+      "bytes": 92738,
+      "sha256": "be1f320854695900cb4ac4706d0db827ee967ed56bd4f71040d8f286faf2b6ed",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/contact/",
+      "bytes": 91222,
+      "sha256": "efafac458b67e0760b639f02d51cd412f26bb633a70ccbe92a9fcbf8356396b6",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/contact/get-a-quote/",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/contact/get-a-quote/",
+      "bytes": 95072,
+      "sha256": "6d7274fd9c199c1d6191dde32a69cd2ad8175f3dc29d7a5b0fee6070119279cf",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/__release-gate-not-found-20260823/",
+      "status": 404,
+      "finalUrl": "https://seajoysourcing.com/__release-gate-not-found-20260823/",
+      "bytes": 78940,
+      "sha256": "6b1e2b55a8d1a464d08b058a0f1267a3c31aecbd38c8e016ffe7a99741fe20b2",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/robots.txt",
+      "bytes": 175,
+      "sha256": "387c253b28c14e53f726e1a4ed9d2008978cd916807e16e26e7ef0982629e039",
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/sitemap_index.xml",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/sitemap_index.xml",
+      "bytes": 407,
+      "sha256": "68526e4e217bb67879571714464b624d710ef73b476a7b258a5a9555a8048a30",
+      "contentType": "text/xml; charset=UTF-8"
+    },
+    {
+      "path": "/page-sitemap.xml",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/page-sitemap.xml",
+      "bytes": 4436,
+      "sha256": "baa1fdf559c4fc4a1a7b160e017cde35a3e94fca9c690eb0b816309753b73db4",
+      "contentType": "text/xml; charset=UTF-8"
+    },
+    {
+      "path": "/llms.txt",
+      "status": 404,
+      "finalUrl": "https://seajoysourcing.com/llms.txt",
+      "bytes": 78940,
+      "sha256": "6b1e2b55a8d1a464d08b058a0f1267a3c31aecbd38c8e016ffe7a99741fe20b2",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/pages?per_page=100",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/wp-json/wp/v2/pages?per_page=100",
+      "bytes": 386113,
+      "sha256": "5e432c622868d2bf4ccf6dacbf23ccd73d2898bdeac98bb921567a5f136ed0c0",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/navigation?per_page=100",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/wp-json/wp/v2/navigation?per_page=100",
+      "bytes": 8394,
+      "sha256": "0e03982b5fbfd9b961fdc6767ae85b0c7bb94e514c3faefb279d640c10292fd4",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "path": "/sns-platform/",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/sns-platform/",
+      "bytes": 87583,
+      "sha256": "e848ae71e7acc007e605806e3f3b8b4a5d6337f55c4178b1c21a866772bdc837",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/sns-platform-privacy-policy/",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/sns-platform-privacy-policy/",
+      "bytes": 88357,
+      "sha256": "91cae228ed8ae5fe19c45b387c6a5e99fcac8d39b0d29e2a2ecc9b7e6eeb6052",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/sns-platform-terms-of-service/",
+      "status": 200,
+      "finalUrl": "https://seajoysourcing.com/sns-platform-terms-of-service/",
+      "bytes": 88057,
+      "sha256": "314eeeae653ef22818347a80488e2b10a1baa847e8957a0bd80cb5bbe67967dc",
+      "contentType": "text/html; charset=UTF-8"
+    }
+  ]
+}

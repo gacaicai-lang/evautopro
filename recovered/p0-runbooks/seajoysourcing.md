@@ -17,6 +17,7 @@
 - 首页、联系页和报价页均有 2 个近似 H1；llms.txt 404、未发现追踪，robots/sitemap index 和 8 个内链仍有 HTTP。
 - 三个 SNS Platform 内部应用页面进入公开 sitemap；全站解除 noindex 前必须迁移或显式排除。
 - 公开声明包含 15 年、500+ 工厂、EAC、24 小时回复及多个案例降本/缺陷率/订单量数字，必须先建立证据台账。
+- `repairs/seajoysourcing-release-gate/` 已固化 32 项失败闭锁发布条件（20 自动+12 人工），可允许 3 个 SNS 页迁出导致总页数降低，但不允许 28 个业务页减少。当前生产基线预期失败。
 
 ## staging 验收门槛
 
@@ -29,3 +30,4 @@
 7. 将三个 SNS Platform 页面迁出业务站，或显式 noindex 并排除 sitemap。
 8. 发布真实 llms.txt，安装单一追踪方案并验证表单漏斗事件。
 9. 全站质量验收通过、回滚就绪并取得发布确认后，才解除生产 `noindex`。
+10. 在隔离候选站运行 `probe.mjs`，再用独立证据表执行 `release-gate.mjs`；32 项全通过才能进入生产授权。

@@ -34,6 +34,13 @@
 - sitemap index 与 31 URL 页面 sitemap 可访问；随机不存在路径正确返回 404。
 - Yoast title、description、canonical、WebSite 和 Breadcrumb schema 已存在；15 年口径未发现 16 年冲突。
 
+## 已准备的发布闸（未部署）
+
+- `repairs/seajoysourcing-release-gate/` 已将 10 个审计问题拆成 32 个当前发布阻断：20 项候选站自动检查和 12 项人工证明。
+- 2026-08-23 纯 GET 基线再次确认 28 个业务页、3 个内部 SNS 页与 1 条导航；首页/联系/报价页均为 0 表单，报价页 0 控件。探针未提交表单。
+- 自动门槛要求：隔离 origin、业务页不少于 28、真实 RFQ 及附件/同意/反垃圾、唯一 H1、纯 HTTPS、正确索引/404/sitemap/llms、SNS 页排除、追踪、JSON-LD 和安全头。
+- 人工证明包括隔离 staging、外发捕获、旧 Fluent 数据隔离、虚拟落库/通知、附件安全、反垃圾/限流、失败闭锁、声明证据、隐私、恢复和授权。本地 5/5 通过，生产解决仍为 0。
+
 ## 证据位置
 
 - 公开基线：`recovered/seajoysourcing-public-baseline-2026-08-23/`

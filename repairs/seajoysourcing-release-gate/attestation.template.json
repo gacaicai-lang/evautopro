@@ -1,0 +1,15 @@
+{
+  "isolatedStagingVerified": false,
+  "mailAndWebhookSinkVerified": false,
+  "legacyFluentDataIsolated": false,
+  "virtualRfqPersistenceVerified": false,
+  "virtualNotificationVerified": false,
+  "attachmentSecurityVerified": false,
+  "antiSpamAndRateLimitVerified": false,
+  "failureClosureVerified": false,
+  "claimsEvidenceReviewed": false,
+  "privacyAndConsentReviewed": false,
+  "rollbackRestoreVerified": false,
+  "productionAuthorizationRecorded": false,
+  "notes": "Set true only after recording separate evidence. Never add credentials, recipients or lead data."
+}
