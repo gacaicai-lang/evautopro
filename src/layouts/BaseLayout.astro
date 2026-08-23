@@ -63,7 +63,16 @@ const orgSchema = JSON.stringify({
         ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
       });
       gtag('js', new Date());
-      gtag('config', 'G-KNFGG3VVS3');
+      var analyticsPageLocation = window.location.origin + window.location.pathname;
+      var analyticsPageReferrer = '';
+      try {
+        var analyticsReferrerUrl = document.referrer ? new URL(document.referrer) : null;
+        analyticsPageReferrer = analyticsReferrerUrl ? analyticsReferrerUrl.origin + analyticsReferrerUrl.pathname : '';
+      } catch (_) {}
+      gtag('config', 'G-KNFGG3VVS3', {
+        page_location: analyticsPageLocation,
+        page_referrer: analyticsPageReferrer
+      });
 
       // Keep non-PII first/last-touch attribution in first-party storage and
       // attach it to every inquiry form just before submission.
@@ -140,7 +149,6 @@ const orgSchema = JSON.stringify({
         if (!detail.leadId) return;
         gtag('event', 'generate_lead', {
           form_id: detail.formId || 'unknown',
-          lead_id: detail.leadId,
           lead_type: detail.leadType || 'inquiry',
           page_path: window.location.pathname
         });
@@ -151,7 +159,7 @@ const orgSchema = JSON.stringify({
         if (!link) return;
         var href = link.getAttribute('href') || '';
         if (href.indexOf('wa.me/') !== -1 || href.indexOf('api.whatsapp.com/') !== -1) {
-          gtag('event', 'whatsapp_click', { page_path: window.location.pathname, link_text: (link.textContent || '').trim().slice(0, 80) });
+          gtag('event', 'whatsapp_click', { page_path: window.location.pathname });
         } else if (href.indexOf('mailto:') === 0) {
           gtag('event', 'email_click', { page_path: window.location.pathname });
         } else if (href.indexOf('/contact/quote') === 0 || href.indexOf('#inquiry-form') === 0) {

@@ -1,0 +1,48 @@
+{
+  "scope": "continue-operating-only",
+  "sites": [
+    "auroquartz.com",
+    "caimind.com",
+    "evautopro.com",
+    "giplastic.com",
+    "grandcoatings.com",
+    "seajoycandle.com",
+    "seajoysourcing.com",
+    "verdascapes.com",
+    "vestajewelry.com"
+  ],
+  "consentDefault": "denied",
+  "pageLocationPolicy": "origin-and-path-only",
+  "allowedEventParameters": [
+    "page_path",
+    "form_id",
+    "form_type",
+    "lead_type",
+    "cta_id",
+    "cta_location",
+    "link_type",
+    "file_name",
+    "error_code"
+  ],
+  "forbiddenEventParameters": [
+    "name",
+    "email",
+    "phone",
+    "whatsapp",
+    "message",
+    "inquiry",
+    "lead_id",
+    "submission_id",
+    "referrer",
+    "gclid",
+    "fbclid",
+    "msclkid"
+  ],
+  "rules": [
+    "Do not load non-essential analytics before consent is granted.",
+    "Never send form values, contact details, inquiry text, lead IDs, click IDs or full query strings to analytics.",
+    "A lead conversion fires only after durable storage returns success.",
+    "Preview and production use separately identifiable data streams or explicit environment dimensions.",
+    "Analytics evidence does not replace form persistence or notification evidence."
+  ]
+}

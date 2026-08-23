@@ -33,6 +33,8 @@
 
 preview 隔离候选现要求 `DEPLOYMENT_ENV=preview`：即使误继承 `FEISHU_WEBHOOK`、Base 或 Resend 变量，也不会执行 MX 查询或任何飞书/Base/邮件外发，只允许写入专用预览 KV，并诚实返回通知待处理 `202`。另有 `DISABLE_EXTERNAL_NOTIFICATIONS=true` 作为生产通知紧急总开关。两项都只是本地候选，尚未写入 Cloudflare 环境或部署。
 
+GA4 本地候选另增加统一分析隐私合同：默认 consent 为 denied；页面地址和 referrer 只保留 origin+path；`generate_lead` 不再发送 `lead_id`，所有事件参数必须命中非 PII 白名单，姓名、邮箱、电话、WhatsApp、询盘正文、提交 ID、广告点击 ID 和完整查询串均被合同禁止。2/2 静态合同通过，但仍需在隔离 preview 用浏览器网络面板和 DebugView 验证，不能把源码检查当成生产已生效。
+
 ## 下一步
 
 1. 只读确认 preview 环境变量/绑定名称和通知渠道，不展示秘密值。
