@@ -1,0 +1,1738 @@
+{
+  "origin": "https://verdascapes.com",
+  "auditedAt": "2026-08-23T00:08:33.746Z",
+  "scope": "Anonymous public GET crawl only; no forms submitted and no production state changed.",
+  "discoveredPaths": 54,
+  "crawledPages": 54,
+  "errors": [],
+  "statusCounts": {
+    "200": 53,
+    "404": 1
+  },
+  "formPages": [
+    {
+      "path": "/",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/index.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/products2.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/palm-trees.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-trees.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/custom-trees.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-plants.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/green-walls.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/artificial-turf.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/rockery.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/green-sculpture.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/landscaping.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/about.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/contact.html",
+      "forms": 0,
+      "inputs": 7
+    },
+    {
+      "path": "/blossom-cherry-pink.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-cherry-white.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-wisteria.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-peach.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-ginkgo.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-red-maple.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-autumn-maple.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-willow.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/blossom-pine.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-monstera.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-dracaena.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-banana.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-agave.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-cactus.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-cactus-cluster.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-banana-leaf.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-mixed.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/potted-sago.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/turf-lawn.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/turf-reed.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/turf-bamboo.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/rockery-fern-landscape.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/rockery-boulder.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/rockery-planter-rock.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/rockery-feature.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/rockery-accent.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/rockery-pool.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/topiary-deer.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/topiary-elephant.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/topiary-giraffe.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/topiary-peacock.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/topiary-boxwood-ball.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/topiary-cone.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/land-indoor.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/land-outdoor.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/land-tropical.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/land-themed.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/land-resort.html",
+      "forms": 0,
+      "inputs": 1
+    },
+    {
+      "path": "/land-rainforest.html",
+      "forms": 0,
+      "inputs": 1
+    }
+  ],
+  "missingMetadata": {
+    "description": [
+      "/contact.html"
+    ],
+    "canonical": [
+      "/contact.html"
+    ],
+    "h1": [],
+    "jsonLd": [
+      "/",
+      "/index.html",
+      "/products2.html",
+      "/palm-trees.html",
+      "/blossom-trees.html",
+      "/custom-trees.html",
+      "/potted-plants.html",
+      "/green-walls.html",
+      "/artificial-turf.html",
+      "/rockery.html",
+      "/green-sculpture.html",
+      "/landscaping.html",
+      "/about.html",
+      "/contact.html",
+      "/blossom-cherry-pink.html",
+      "/blossom-cherry-white.html",
+      "/blossom-wisteria.html",
+      "/blossom-peach.html",
+      "/blossom-ginkgo.html",
+      "/blossom-red-maple.html",
+      "/blossom-autumn-maple.html",
+      "/blossom-willow.html",
+      "/blossom-pine.html",
+      "/potted-monstera.html",
+      "/potted-dracaena.html",
+      "/potted-banana.html",
+      "/potted-agave.html",
+      "/potted-cactus.html",
+      "/potted-cactus-cluster.html",
+      "/potted-banana-leaf.html",
+      "/potted-mixed.html",
+      "/potted-sago.html",
+      "/turf-lawn.html",
+      "/turf-reed.html",
+      "/turf-bamboo.html",
+      "/rockery-fern-landscape.html",
+      "/rockery-boulder.html",
+      "/rockery-planter-rock.html",
+      "/rockery-feature.html",
+      "/rockery-accent.html",
+      "/rockery-pool.html",
+      "/topiary-deer.html",
+      "/topiary-elephant.html",
+      "/topiary-giraffe.html",
+      "/topiary-peacock.html",
+      "/topiary-boxwood-ball.html",
+      "/topiary-cone.html",
+      "/land-indoor.html",
+      "/land-outdoor.html",
+      "/land-tropical.html",
+      "/land-themed.html",
+      "/land-resort.html",
+      "/land-rainforest.html"
+    ]
+  },
+  "tracking": false,
+  "special": {
+    "robots": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 42941,
+      "finalPath": "/robots.txt",
+      "sameBodyAsHome": false,
+      "looksLikeHtml": true
+    },
+    "sitemap": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 42941,
+      "finalPath": "/sitemap.xml",
+      "sameBodyAsHome": false,
+      "looksLikeHtml": true
+    },
+    "llms": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 42941,
+      "finalPath": "/llms.txt",
+      "sameBodyAsHome": false,
+      "looksLikeHtml": true
+    },
+    "missingPath": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 42941,
+      "finalPath": "/__missing-audit-1787443713054",
+      "sameBodyAsHome": false,
+      "looksLikeHtml": true
+    }
+  },
+  "securityHeaders": {
+    "strictTransportSecurity": false,
+    "contentSecurityPolicy": false,
+    "contentTypeOptions": "nosniff",
+    "referrerPolicy": "strict-origin-when-cross-origin",
+    "frameOptions": false,
+    "permissionsPolicy": false
+  },
+  "pages": [
+    {
+      "path": "/",
+      "finalPath": "/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 42941,
+      "sha256": "c44162498ff8c800563521c19df006645d365e4b59e5e957bc15e9fa964885bd",
+      "title": "VerdaScapes | Commercial Artificial Greenery & Outdoor Faux Plants",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 14,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/index.html",
+      "finalPath": "/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 42941,
+      "sha256": "2944c14728d450d893937d31486a199073ebacea7d4ea713e410bea2f5ef0648",
+      "title": "VerdaScapes | Commercial Artificial Greenery & Outdoor Faux Plants",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 14,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/products2.html",
+      "finalPath": "/products2",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 43169,
+      "sha256": "2c4694f626ee126bfb71c128bf2d6819e3116038adf9b95536ee82a43d9864da",
+      "title": "All Products | 9 Categories of Commercial Artificial Landscapes | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/products2.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 13,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/palm-trees.html",
+      "finalPath": "/palm-trees",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 45911,
+      "sha256": "3d2dfe04d5729935878a80d9032c5d5de4e9f74ec560ad56ab9e1f7e70b9834c",
+      "title": "Artificial Palm Trees | Commercial Faux Palms up to 8m | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/palm-trees.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 13,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-trees.html",
+      "finalPath": "/blossom-trees",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 20647,
+      "sha256": "e0bfd4372d0c01713ab93e828c5a2a140bac7d29bf3b257b962d25885dcfb315",
+      "title": "Artificial Blossom & Specialty Trees | Cherry, Wisteria, Maple | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-trees.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 22,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/custom-trees.html",
+      "finalPath": "/custom-trees",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 38331,
+      "sha256": "59590a8a792901d9770fba298ec5a34e50c40cea3c0f5014a9e39a6ead50bb69",
+      "title": "Custom Landscape Trees & Topiary | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/custom-trees.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 14,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-plants.html",
+      "finalPath": "/potted-plants",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 17402,
+      "sha256": "8716470bac220fb912ff9531d7900e22e34a27dbfb34b57f20e8c1b9204a7cf3",
+      "title": "Artificial Potted Plants | Commercial Faux Foliage | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-plants.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 22,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/green-walls.html",
+      "finalPath": "/green-walls",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 38977,
+      "sha256": "bedd9fc072f2b42157f3118197a3bcfa83bf44ddf6e58f25aee343b1d536e16e",
+      "title": "Green Walls & Vertical Gardens | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/green-walls.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 14,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/artificial-turf.html",
+      "finalPath": "/artificial-turf",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13595,
+      "sha256": "08f206fe1b4989dbff76abd6fa7d63dabb28efa57b95d48f99761fa58478e6f8",
+      "title": "Artificial Turf & Grass Panels | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/artificial-turf.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 16,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/rockery.html",
+      "finalPath": "/rockery",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 15369,
+      "sha256": "6412df214bc5cdf1020f8c33e6a0b09cd954f8322671b9e0322c4f3402f6e058",
+      "title": "Artificial Rockery & Faux Rock | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/rockery.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 19,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/green-sculpture.html",
+      "finalPath": "/green-sculpture",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 17295,
+      "sha256": "021d874b1ef50528bfb27a94d26c541fa3bad3213338fc246310a325eba70dbd",
+      "title": "Artificial Green Sculpture & Topiary | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/green-sculpture.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 19,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/landscaping.html",
+      "finalPath": "/landscaping",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 15389,
+      "sha256": "baa3dd474f33469c2eeb20e3f9e75cf863486c7ae8a910b0a92cd703a062aa3a",
+      "title": "Artificial Landscaping & Plantscapes | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/landscaping.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 19,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/about.html",
+      "finalPath": "/about",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 37727,
+      "sha256": "7d34bc31439460631595be6bdb25f9969816a35829effa8142be48d121fd2254",
+      "title": "About VerdaScapes | Commercial-Grade Artificial Landscape Manufacturer",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/about.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 14,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/contact.html",
+      "finalPath": "/contact",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 20411,
+      "sha256": "a23cdaa629d71ed1c275bdb281b2c6a8be17ab379a00e508a24462b322b4dc5d",
+      "title": "Contact VerdaScapes | Request a Free Landscape Design",
+      "metaDescription": false,
+      "metaRobots": "",
+      "canonical": "",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 7,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 14,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/cdn-cgi/l/email-protection",
+      "finalPath": "/cdn-cgi/l/email-protection",
+      "status": 404,
+      "contentType": "text/html",
+      "bytes": 4719,
+      "sha256": "c8dcb4b855f0a05f64dc1f4c8033e32ebe6b4433a3c85f39a9974b8f5a3a42ba",
+      "title": "Email Protection | Cloudflare",
+      "metaDescription": false,
+      "metaRobots": "noindex, nofollow",
+      "canonical": "",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 0,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 0,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-cherry-pink.html",
+      "finalPath": "/blossom-cherry-pink",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14477,
+      "sha256": "d896bb49a624187f3a5ab83159a9f43e21564cb27cdd99eb1f36876e4908c0fb",
+      "title": "Pink Cherry Blossom Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-cherry-pink.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-cherry-white.html",
+      "finalPath": "/blossom-cherry-white",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14355,
+      "sha256": "40460b9116db27150399b96cdfeea259bacfa202e9ad11d76c6e5e8127f349d1",
+      "title": "White Cherry Blossom Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-cherry-white.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-wisteria.html",
+      "finalPath": "/blossom-wisteria",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14348,
+      "sha256": "c2ad063f3b12f3444c5dd3109344ea9e5efb266a7e47b93510a20a2a29507496",
+      "title": "Wisteria Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-wisteria.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-peach.html",
+      "finalPath": "/blossom-peach",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14273,
+      "sha256": "7eecea80aefd098223ff33f403b5672015c3c3a60b365695496982eff3788ade",
+      "title": "Peach Blossom Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-peach.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-ginkgo.html",
+      "finalPath": "/blossom-ginkgo",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14272,
+      "sha256": "c6c7d95cf96cb5b4687934568a9465c9c6944c0fd5a539aecee712f7483a0a4b",
+      "title": "Golden Ginkgo Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-ginkgo.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-red-maple.html",
+      "finalPath": "/blossom-red-maple",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14235,
+      "sha256": "3255dbfa2b2fdef771e7d86a950cc13217711251fa6a91eb8a5ed2a9dfd018ae",
+      "title": "Red Maple Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-red-maple.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-autumn-maple.html",
+      "finalPath": "/blossom-autumn-maple",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14243,
+      "sha256": "16125cc24e1fb3fda4f5d05a34ecefcefd297301ffbcabe5bc52e2401b5882b2",
+      "title": "Autumn Maple Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-autumn-maple.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-willow.html",
+      "finalPath": "/blossom-willow",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14280,
+      "sha256": "1c2da3de3d0d092cead40127de84e381dba585d0fa4df0dcd3e0633b58d736f7",
+      "title": "Weeping Willow Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-willow.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/blossom-pine.html",
+      "finalPath": "/blossom-pine",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 14241,
+      "sha256": "b07b6b1cac25c1a31c708191c893861e476526eb41016005d0f9ca185191f289",
+      "title": "Pine / Cypress Tree | Commercial Artificial Blossom Tree | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/blossom-pine.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-monstera.html",
+      "finalPath": "/potted-monstera",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13674,
+      "sha256": "ac0aa6760e6b0c92d2582903f14412bb25d2e02493b5690a434f6c20c545e36d",
+      "title": "Monstera | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-monstera.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-dracaena.html",
+      "finalPath": "/potted-dracaena",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13670,
+      "sha256": "59e80cf1a54f2699652a75b6609540cae472e5801bca668f4744744777cc15d5",
+      "title": "Dracaena | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-dracaena.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-banana.html",
+      "finalPath": "/potted-banana",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13668,
+      "sha256": "84e38dafbad3b0b07cb56dc3490457e0db3ba2dd62688e637740eee6ccbd5183",
+      "title": "Banana Plant | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-banana.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-agave.html",
+      "finalPath": "/potted-agave",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13649,
+      "sha256": "8d400bbf28ad6d0bc27f2799a9b3b36ec2c9b8185f488820d2ed9a466c7dbcac",
+      "title": "Agave | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-agave.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-cactus.html",
+      "finalPath": "/potted-cactus",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13686,
+      "sha256": "b49e0b9beaba4f7956008a0560aeb1783b02c3d67a46fa1ea4e31838a856cbb2",
+      "title": "Column Cactus | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-cactus.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-cactus-cluster.html",
+      "finalPath": "/potted-cactus-cluster",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13698,
+      "sha256": "c78ad32ce85a7cd37bcdf74beabc6f64d43ecb0bbccf67da621d8d75b5620f6b",
+      "title": "Cactus Cluster | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-cactus-cluster.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-banana-leaf.html",
+      "finalPath": "/potted-banana-leaf",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13720,
+      "sha256": "90e2146137d76d3401a9d65848694121a04db593d540970a3cfc5e326f038b8d",
+      "title": "Banana Leaf Plant | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-banana-leaf.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-mixed.html",
+      "finalPath": "/potted-mixed",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13738,
+      "sha256": "2bc6c71e5bae89122b90467aca32747c83804fa40be64177edc9a50941e63828",
+      "title": "Mixed Tropical Planter | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-mixed.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/potted-sago.html",
+      "finalPath": "/potted-sago",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13653,
+      "sha256": "6841c4b86b321ff79448d40dda56b5635ff3a538699bcd1c158b60f708ae4de0",
+      "title": "Sago / Cycad | Commercial Artificial Potted Plants | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/potted-sago.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/turf-lawn.html",
+      "finalPath": "/turf-lawn",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13298,
+      "sha256": "b58025fb93fc2a1d3af869a1d170272124f33e197e7bb52374922eb33f9faf12",
+      "title": "Lawn Turf Roll | Commercial Artificial Turf & Grass | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/turf-lawn.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 16,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/turf-reed.html",
+      "finalPath": "/turf-reed",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13242,
+      "sha256": "d3a737245c5cc14285fb87063c65839b3d838b2fc90c669a3089c04ca12d941f",
+      "title": "Reed Grass | Commercial Artificial Turf & Grass | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/turf-reed.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 16,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/turf-bamboo.html",
+      "finalPath": "/turf-bamboo",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13252,
+      "sha256": "c231b6e64583bac5e0f8a54e8596e507a82d92c06da78d4711856bda0fa0f342",
+      "title": "Bamboo Screening | Commercial Artificial Turf & Grass | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/turf-bamboo.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 16,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/rockery-fern-landscape.html",
+      "finalPath": "/rockery-fern-landscape",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13756,
+      "sha256": "fa84ed6ce929a3f69d844c6ef499456b4b945148905940218c6a68fe1d1b500b",
+      "title": "Rock & Fern Landscape | Commercial Artificial Rockery & Faux Rock | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/rockery-fern-landscape.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/rockery-boulder.html",
+      "finalPath": "/rockery-boulder",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13722,
+      "sha256": "9d2980df5cd9818aec957cb89eb5908ca8eb9f50ba1ae5ef30024a1a8239d49f",
+      "title": "Faux Boulder | Commercial Artificial Rockery & Faux Rock | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/rockery-boulder.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/rockery-planter-rock.html",
+      "finalPath": "/rockery-planter-rock",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13685,
+      "sha256": "9b0e1c82b2098eed610d6a05dbae7a0c47835bf31553fc6b107e4cfa03af0eea",
+      "title": "Planter Rock | Commercial Artificial Rockery & Faux Rock | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/rockery-planter-rock.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/rockery-feature.html",
+      "finalPath": "/rockery-feature",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13700,
+      "sha256": "22236afd4952fa9f551b066b29395fc36f7f06df09382b9730d750df41eb22cf",
+      "title": "Feature Rockwork | Commercial Artificial Rockery & Faux Rock | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/rockery-feature.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/rockery-accent.html",
+      "finalPath": "/rockery-accent",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13699,
+      "sha256": "0d3810bcd559d81d3c57e05806abaa9d935aadb2034b9030709558e2536efbcf",
+      "title": "Garden Accent Rock | Commercial Artificial Rockery & Faux Rock | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/rockery-accent.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/rockery-pool.html",
+      "finalPath": "/rockery-pool",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13688,
+      "sha256": "31ccfbf1f21c67109af4b0bdae3d6583d1659e3fce681f6a6197faa418deec69",
+      "title": "Pool Rockwork | Commercial Artificial Rockery & Faux Rock | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/rockery-pool.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/topiary-deer.html",
+      "finalPath": "/topiary-deer",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13755,
+      "sha256": "4f3ba72b0a8abbfb1ba5c87a5ab738e821c439ddd6907d486317301166b2abd5",
+      "title": "Deer Topiary | Commercial Artificial Green Sculpture | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/topiary-deer.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/topiary-elephant.html",
+      "finalPath": "/topiary-elephant",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13736,
+      "sha256": "f0ae49589a722923a000d0d3e7cc8e10a1629b631822c642c04143759ff38dbe",
+      "title": "Elephant Topiary | Commercial Artificial Green Sculpture | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/topiary-elephant.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/topiary-giraffe.html",
+      "finalPath": "/topiary-giraffe",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13730,
+      "sha256": "ffafc5b0dd99a7167378962a1c4d390778118acdd27fd772d822e039e7016541",
+      "title": "Giraffe Topiary | Commercial Artificial Green Sculpture | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/topiary-giraffe.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/topiary-peacock.html",
+      "finalPath": "/topiary-peacock",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13728,
+      "sha256": "d0d1ef9b74fa49a3988ec9e2a91e966776762a02f15758906bc26d86d1b27a63",
+      "title": "Peacock Topiary | Commercial Artificial Green Sculpture | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/topiary-peacock.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/topiary-boxwood-ball.html",
+      "finalPath": "/topiary-boxwood-ball",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13749,
+      "sha256": "b2b199cc615a43d09e226b65b0b4231347e3dd99cc0947d56cb5b3810902c9ef",
+      "title": "Boxwood Ball | Commercial Artificial Green Sculpture | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/topiary-boxwood-ball.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/topiary-cone.html",
+      "finalPath": "/topiary-cone",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13779,
+      "sha256": "199a1936d10a79b2b5bc933135b6bb1773a6006b3ba7103ce1374a9363069a0d",
+      "title": "Cone & Spiral Topiary | Commercial Artificial Green Sculpture | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/topiary-cone.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/land-indoor.html",
+      "finalPath": "/land-indoor",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13764,
+      "sha256": "c7dd873f841af48480f2ed0f00c823c1a0bdf9cf6978a0b7804a3440e37bd23c",
+      "title": "Indoor Plantscape | Commercial Artificial Artificial Landscaping | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/land-indoor.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/land-outdoor.html",
+      "finalPath": "/land-outdoor",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13755,
+      "sha256": "d5af87d721305709346e0ea1cbd5ea53ba5e5619c135389fa1104a143cd4a42b",
+      "title": "Outdoor Plantscape | Commercial Artificial Artificial Landscaping | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/land-outdoor.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/land-tropical.html",
+      "finalPath": "/land-tropical",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13743,
+      "sha256": "2323d0db607229a4e4519a9afb1ada1adb21839cda975949541356de2a125ad0",
+      "title": "Tropical Cluster | Commercial Artificial Artificial Landscaping | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/land-tropical.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/land-themed.html",
+      "finalPath": "/land-themed",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13730,
+      "sha256": "d3ca65f733a90b5a635988967cecbcdb9860f0d5754a150ce7b1637f2c831579",
+      "title": "Themed Landscape | Commercial Artificial Artificial Landscaping | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/land-themed.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/land-resort.html",
+      "finalPath": "/land-resort",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13707,
+      "sha256": "d91753c4745ddafcc894f014d3cd6d15a047673c689bfff49f7d98534044424d",
+      "title": "Resort Scene | Commercial Artificial Artificial Landscaping | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/land-resort.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    },
+    {
+      "path": "/land-rainforest.html",
+      "finalPath": "/land-rainforest",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 13745,
+      "sha256": "e3111fa01ca8570badbebe52c2dcd750b1458be569f5399f84d4bb11922340eb",
+      "title": "Rainforest Scene | Commercial Artificial Artificial Landscaping | VerdaScapes",
+      "metaDescription": true,
+      "metaRobots": "",
+      "canonical": "https://verdascapes.com/land-rainforest.html",
+      "h1": 1,
+      "forms": 0,
+      "inputs": 1,
+      "mailtoLinks": 0,
+      "telLinks": 0,
+      "jsonLd": 0,
+      "internalLinks": 17,
+      "tracking": {
+        "ga": false,
+        "gtm": false,
+        "clarity": false,
+        "plausible": false
+      }
+    }
+  ]
+}
