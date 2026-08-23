@@ -26,3 +26,14 @@
 - A random nonexistent path also returns the homepage with status 200, confirming a general soft-404 fallback.
 
 This snapshot does not include Astro source files, Cloudflare Pages settings, deployment history, Functions source, or secrets. Recover the original project or a complete Pages deployment export before treating any directory as a production rollback source.
+
+## Integrated isolated candidate
+
+- `SOURCE-MANIFEST.sha256` now covers all 131 captured production files; every hash verifies.
+- `repairs/vestajewelry-rfq-preview/` reconstructs all 78 pages and 50 assets into ignored local output and integrates all 223 form instances with explicit intent and required privacy consent.
+- Current form families are 66 RFQ, 79 catalogue, and 78 newsletter instances. The candidate backend rejects missing/unknown intent and queues only the stored submission ID.
+- The preview neutralizes unconfirmed WhatsApp, obfuscated email, SeaJoy email, and phone identity instead of inventing a Vesta destination.
+- A real text `llms.txt`, real 404, Pages preview noindex headers, security headers, and source/build manifests are included.
+- All 20 tests pass using synthetic buyers and in-memory KV/R2/Queue substitutes. No Cloudflare binding, notification consumer, external recipient, form submission, preview deployment, or production change was used.
+
+The candidate is not a production rollback source. Original Astro source, Pages configuration/history, dedicated preview resources, a confirmed Vesta sales identity, notification consumer, retention policy, rate control/Turnstile, and a protected preview deployment remain required.
