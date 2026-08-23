@@ -1,0 +1,9 @@
+{
+  "isolatedStagingVerified": false,
+  "mailAndWebhookSinkVerified": false,
+  "virtualFormDeliveryVerified": false,
+  "rollbackRestoreVerified": false,
+  "privacyAndConsentReviewed": false,
+  "productionAuthorizationRecorded": false,
+  "notes": "Set a field true only after recording evidence outside this file. Never add credentials, recipients or lead data."
+}

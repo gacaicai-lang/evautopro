@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "mode": "public-get-only",
+  "origin": "https://seajoycandle.com",
+  "capturedAt": "2026-08-23T00:36:11.532Z",
+  "noFormsSubmitted": true,
+  "content": {
+    "pages": 10,
+    "products": 31,
+    "posts": 7,
+    "navigation": 1
+  },
+  "conversion": {
+    "homeForms": 5,
+    "contactForms": 6
+  },
+  "quality": {
+    "homeH1": 2,
+    "contactH1": 2,
+    "loremIpsum": 4,
+    "wrongBrand": 4,
+    "internalHttpReferences": 71
+  },
+  "indexing": {
+    "homeNoindex": true,
+    "contactNoindex": true,
+    "notFoundNoindex": true,
+    "sitemapStatus": 404,
+    "llmsStatus": 404,
+    "notFoundStatus": 404
+  },
+  "discoverability": {
+    "tracking": false,
+    "jsonLd": false
+  },
+  "securityHeaders": {
+    "hsts": false,
+    "nosniff": false,
+    "referrerPolicy": false,
+    "permissionsPolicy": false
+  },
+  "responses": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalUrl": "https://seajoycandle.com/",
+      "bytes": 162982,
+      "sha256": "876842593856448b8babf4c827755151d3fdabd7be1da891ef98b9c3ccb6fcf7",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "finalUrl": "https://seajoycandle.com/contact/",
+      "bytes": 118489,
+      "sha256": "4efb10987185cabd6c234b3d62c6934e59f77b1de9566bd44271f9d7934cbcfa",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/__release-gate-not-found-20260823/",
+      "status": 404,
+      "finalUrl": "https://seajoycandle.com/__release-gate-not-found-20260823/",
+      "bytes": 99835,
+      "sha256": "126b7cf03da1e26141df8fadca2f5f3569a31588aa52875e3e011e4d6c5204dd",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "finalUrl": "https://seajoycandle.com/robots.txt",
+      "bytes": 67,
+      "sha256": "9311bab30d8b5d05f5fa5563a251b8c96b8470873bb77c62d3d17c146d7acab7",
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/wp-sitemap.xml",
+      "status": 404,
+      "finalUrl": "https://seajoycandle.com/wp-sitemap.xml",
+      "bytes": 99467,
+      "sha256": "2f874867be283b3bf57a589efe2265dc0cbe97a5bee8d69050f455f1441c2292",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/llms.txt",
+      "status": 404,
+      "finalUrl": "https://seajoycandle.com/llms.txt",
+      "bytes": 99784,
+      "sha256": "b54759ed79d1eb1743cf23c7885e82750348206ee054495d0277e938dabdeefc",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/pages?per_page=100",
+      "status": 200,
+      "finalUrl": "https://seajoycandle.com/wp-json/wp/v2/pages?per_page=100",
+      "bytes": 107763,
+      "sha256": "aec5f5baa10137639f2bf882fd27c8be9b99316e04a85a4c60f06a2aa256dfed",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/product?per_page=100",
+      "status": 200,
+      "finalUrl": "https://seajoycandle.com/wp-json/wp/v2/product?per_page=100",
+      "bytes": 49364,
+      "sha256": "31f001fe99b64f390a36cac5471c7c32e82451255063356d81135c437c7a7d96",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/posts?per_page=100",
+      "status": 200,
+      "finalUrl": "https://seajoycandle.com/wp-json/wp/v2/posts?per_page=100",
+      "bytes": 69775,
+      "sha256": "c602742b2991b9f03157e6fb493362d06368b2961421317bd1b6309d361a6a27",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/navigation?per_page=100",
+      "status": 200,
+      "finalUrl": "https://seajoycandle.com/wp-json/wp/v2/navigation?per_page=100",
+      "bytes": 2594,
+      "sha256": "bf2470b80873985051fe45597e868a7f58b4fe186ce07f07d44238c34521e427",
+      "contentType": "application/json; charset=UTF-8"
+    }
+  ]
+}

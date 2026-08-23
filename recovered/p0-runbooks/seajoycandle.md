@@ -21,6 +21,7 @@
 - 已固化 10 页面、31 产品、7 文章和 1 条导航，共 49 条公开 WordPress 内容。
 - 已验证 2025-11-12 `.wpress` 本地/服务器哈希一致并完成离线解析：24,436 条、124 MB SQL、47 表、1,709 uploads，是完整恢复候选。
 - 候选内 SiteURL/HomeURL 仍为 HTTP，含 WordPress 用户/口令哈希与 Fluent Forms 历史数据；只能在屏蔽索引和外部通知的隔离环境中恢复。
+- `repairs/seajoycandle-release-gate/` 已固化 24 项发布阻断，包含内容不减、单一 RFQ、唯一 H1、HTTPS、索引/404、sitemap/llms、追踪、JSON-LD、安全头及 6 项人工证明。当前生产基线预期失败；不得修改基线或虚假勾选证明来绕过。
 
 ## staging 验收门槛
 
@@ -31,3 +32,4 @@
 5. 删除 Lorem Ipsum 和不用的 popup/隐藏表单，修复 `Seedy Candle` 错误品牌；抽查所有产品、政策、联系信息、移动端和速度。
 6. 增加真实 llms.txt 与经验证的 Organization/WebSite/Product/Breadcrumb/FAQ schema；逐项验证安全响应头。
 7. 完成以上项目并取得发布确认后，才在生产解除 `noindex` 并提交 GSC。
+8. 在隔离候选站运行 `probe.mjs`，用独立证据表执行 `release-gate.mjs`；24 项全部通过才能进入生产授权。
