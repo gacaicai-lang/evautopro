@@ -38,4 +38,17 @@ The historical source path is `/Users/linlin/sites/auroquartz.com` on the old co
 npm test
 ```
 
+When the old-computer project or a Pages deployment export is recovered, build
+it into a separate directory and run the portfolio source gate with an absolute
+path:
+
+```bash
+node ../../scripts/check-static-source-output.mjs auroquartz.com /absolute/path/to/candidate-output
+```
+
+The gate requires all 17 reviewed real routes plus valid robots, sitemap,
+llms.txt and noindex 404 surfaces. The captured `/case-studies` home-page
+fallback is deliberately excluded. Passing this gate still does not authorize
+preview or production deployment.
+
 The generated `dist/` directory is intentionally ignored. Any future preview deployment must use a non-production branch/project, remain noindexed, have outbound actions disabled, and be protected from public use until a human checks the exact deployment target and rollback plan.

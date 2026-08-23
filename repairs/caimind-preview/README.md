@@ -36,4 +36,16 @@ It:
 npm test
 ```
 
+When original source or a complete Pages deployment export is recovered, build
+it separately and validate its output with an absolute path:
+
+```bash
+node ../../scripts/check-static-source-output.mjs caimind.com /absolute/path/to/candidate-output
+```
+
+The portfolio gate requires all 43 reviewed routes plus valid robots, sitemap,
+llms.txt and noindex 404 surfaces. A passing candidate remains unauthorized for
+preview or production until the separate backup, isolation and approval gates
+are satisfied.
+
 Any future preview must be a protected, non-production, noindex target. Production promotion requires the original source or a complete deployment artifact, a verified rollback path, human confirmation of business facts and contact destinations, and explicit approval.

@@ -1,0 +1,20 @@
+{
+  "auroquartz.com": {
+    "businessUse": "继续运营",
+    "snapshotPages": "recovered/auroquartz-production-2026-08-23/pages",
+    "expectedPages": 17,
+    "exclude": ["case-studies/index.html"]
+  },
+  "caimind.com": {
+    "businessUse": "继续运营",
+    "snapshotPages": "recovered/caimind-production-2026-08-23/pages",
+    "expectedPages": 43,
+    "exclude": []
+  },
+  "vestajewelry.com": {
+    "businessUse": "继续运营",
+    "snapshotPages": "recovered/vestajewelry-production-2026-08-23/pages",
+    "expectedPages": 78,
+    "exclude": []
+  }
+}
