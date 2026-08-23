@@ -9,7 +9,7 @@
 - 全站 78 页共有 223 个表单 action，全部提交到 `/api/rfq`；该路径当前对公开 GET 返回首页 HTML 200，未证明有落库或通知。
 - 78/78 页 Organization JSON-LD 使用 SeaJoy Sourcing 联系邮箱；Vesta 域名邮箱已开通，但对外销售角色需用户确认后才能替换。
 - `/llms.txt` 和随机不存在路径都软回退首页；未发现数据追踪。
-- 隔离 RFQ Function 候选位于 `repairs/vestajewelry-rfq-preview/`，本地 8/8 测试通过，尚未连接任何 Cloudflare 资源或生产项目。
+- 隔离 RFQ Function 候选位于 `repairs/vestajewelry-rfq-preview/`，已从可选后台 Webhook 改成必需 Queue 门禁；队列消息只含询盘 ID 与来源。13/13 本地测试通过，恢复点 `dc82a00`，尚未连接任何 Cloudflare 资源、通知消费者或生产项目。
 
 ## 推进顺序
 
@@ -26,7 +26,7 @@
 
 - [ ] 完整源代码与可复现构建已找回/重建并进入私有 Git。
 - [ ] 当前生产部署或文件快照可恢复；回滚命令和负责人已记录。
-- [ ] preview 与生产资源完全隔离；KV/R2/Webhook 不复用。
+- [ ] preview 与生产资源完全隔离；KV/R2/Queue 与通知目标不复用。
 - [ ] RFQ 的成功、失败、重复、垃圾、超限和附件清理测试全部通过。
 - [ ] Vesta 公共联系身份已由用户确认，不再与 SeaJoy Sourcing 混用。
 - [ ] 404、llms.txt、robots、sitemap、canonical、schema 和追踪事件通过自动检查。
@@ -38,5 +38,5 @@
 - 不得为“测试表单”向生产 `/api/rfq` 提交真实或虚拟 POST；
 - 不得直接把公开抓取目录当作完整源码覆盖生产；
 - 不得在未确认角色前擅自把个人邮箱设为全站公开邮箱；
-- 不得创建生产 KV/R2、Webhook、Secret 或修改 Pages 部署设置；
+- 不得创建生产 KV/R2/Queue、通知目标、Secret 或修改 Pages 部署设置；
 - 不得先买流量或扩写大量 SEO 内容，再处理失效的询盘链路。

@@ -23,7 +23,7 @@
 - robots.txt 有效，并明确允许 GPTBot、OAI-SearchBot、ClaudeBot 和 PerplexityBot。
 - 内容覆盖完整产品树、能力、服务、学习、FAQ、政策、RFQ 和 3 篇文章。
 - 公开恢复基线共 131 个文件，引用的 50 个 `/images/` 与 `/_astro/` 资源无缺失。
-- 隔离 RFQ Function 候选已准备：缺存储返回 503、非 POST 返回 405、KV 落库、R2 附件、10 MB 限制、类型白名单、蜜罐和 10 分钟去重；本地 8/8 测试通过。
+- 隔离 RFQ Function 候选已按当前 Cloudflare 安全规范升级：KV 与 Queue 均为必需绑定，只有落库且仅含 ID 的通知消息入队后才返回成功；另含 R2 附件、同源校验、隐私同意、12 MB 请求门、10 MB 文件门、类型白名单、蜜罐、10 分钟去重、KV/R2 清理和队列失败重排。13/13 本地测试通过，恢复点 `dc82a00`；未连接任何 Cloudflare 资源或通知目标。
 
 ## 证据与修复位置
 

@@ -31,6 +31,7 @@
 - 53 个内容页面均只有 1 个 H1；除联系页外，已检查页面有 description；首页 canonical 正确。
 - 当前首页已有 `X-Content-Type-Options: nosniff` 和 `Referrer-Policy: strict-origin-when-cross-origin`。
 - 旧电脑完整工程位置、历史母版、当前 Pages 项目和六页公开恢复证据均已记录；没有把残缺本地目录误当成生产源。
+- 已在 `repairs/verdascapes-rfq-preview/` 建立完全隔离的 Pages Function 候选，未连接任何 Cloudflare 项目或真实通知目标；16/16 本地产品测试通过。覆盖缺失绑定、非 POST、正常落库、仅 ID 入队、蜜罐、字段/同意、跨源、请求大小、R2 缺失/类型/写入失败、KV 失败清理、十分钟去重、队列失败诚实返回、失败重排和去重锁恢复。独立恢复点：`69d1b80`。
 
 ## 证据位置
 
@@ -39,3 +40,4 @@
 - 只读静态站审计器：`recovered/tools/audit-static-site-public.mjs`
 - 上线运行手册：`recovered/p0-runbooks/verdascapes.md`
 - FauxLandscape 用途门禁：`recovered/p0-runbooks/fauxlandscape.md`
+- 隔离 RFQ 候选：`repairs/verdascapes-rfq-preview/README.md`
