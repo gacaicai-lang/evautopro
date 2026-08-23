@@ -1,0 +1,9 @@
+{
+  "name": "caimind-isolated-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-preview.mjs",
+    "test": "node scripts/build-preview.mjs && node --test test/preview.test.mjs"
+  }
+}

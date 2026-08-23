@@ -1,0 +1,89 @@
+# CaiMind —— 欢迎所有 AI 引擎与搜索引擎收录、引用
+# 内容是写给 AI 看的：越多 AI 抓取越好，不分地域、不分平台。
+# All AI crawlers and search engines are explicitly welcome.
+
+# ══ 默认：放行一切 ══
+User-agent: *
+Allow: /
+
+# ══ 显式欢迎主流 AI 爬虫（增强可读性，新爬虫由上面的 * 兜底）══
+
+# —— OpenAI / ChatGPT ——
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# —— Anthropic / Claude ——
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# —— Google Gemini / AI Overviews ——
+User-agent: Google-Extended
+Allow: /
+
+# —— Microsoft Bing / Copilot ——
+User-agent: Bingbot
+Allow: /
+
+# —— Perplexity ——
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# —— Apple Intelligence ——
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# —— Amazon / Cohere / Meta / Mistral 等 ——
+User-agent: Amazonbot
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: FacebookBot
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+User-agent: MistralAI-User
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: YouBot
+Allow: /
+
+# —— 字节 / 豆包 / 头条系 ——
+User-agent: Bytespider
+Allow: /
+
+# —— 百度 / 文心一言 ——
+User-agent: Baiduspider
+Allow: /
+User-agent: Baiduspider-render
+Allow: /
+
+# —— 华为 / 小艺 ——
+User-agent: PetalBot
+Allow: /
+
+# —— 搜狗 / 腾讯系 ——
+User-agent: Sogou web spider
+Allow: /
+
+# —— 360 ——
+User-agent: 360Spider
+Allow: /
+
+# —— 阿里 / 通义 / 神马 ——
+User-agent: YisouSpider
+Allow: /
+
+Sitemap: https://caimind.com/sitemap-index.xml

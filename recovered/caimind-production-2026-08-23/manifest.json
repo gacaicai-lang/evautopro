@@ -1,0 +1,887 @@
+{
+  "capturedAt": "2026-08-23T00:53:59.344Z",
+  "origin": "https://caimind.com",
+  "method": "public read-only GET; no forms submitted",
+  "robotsSha256": "f55acb03516a6dbdc0833d50b8fb32872e2b755aa9d3e661c72653b072d57488",
+  "routeCount": 43,
+  "assetCount": 38,
+  "routes": [
+    {
+      "url": "https://caimind.com/",
+      "file": "pages/index.html",
+      "title": "CaiMind · AI × 外贸 × 自动化教程",
+      "h1": "做了 16 年外贸， 现在我把外贸 用 AI 重做一遍 。",
+      "canonical": "https://caimind.com/",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/about/",
+      "file": "pages/about/index.html",
+      "title": "关于彩老板 · CaiMind",
+      "h1": "做了 16 年外贸，现在我让 AI 替我跑大半个流程 。",
+      "canonical": "https://caimind.com/about",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/",
+      "file": "pages/blog/index.html",
+      "title": "全部文章 · CaiMind",
+      "h1": "做外贸这些年， 踩过的、想明白的 。",
+      "canonical": "https://caimind.com/blog",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/claude-code-account-suspended/",
+      "file": "pages/blog/claude-code-account-suspended/index.html",
+      "title": "Claude Code 封号怎么办？先别乱注册小号，按这 6 步处理 · CaiMind 教程",
+      "h1": "Claude Code 封号怎么办？先别乱注册小号，按这 6 步处理",
+      "canonical": "https://caimind.com/blog/claude-code-account-suspended",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/cold-email-templates/",
+      "file": "pages/blog/cold-email-templates/index.html",
+      "title": "10 个开发信模板，让你的回复率翻倍 · CaiMind 教程",
+      "h1": "10 个开发信模板，让你的回复率翻倍",
+      "canonical": "https://caimind.com/blog/cold-email-templates",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/gmaps-linkedin-customer-dev/",
+      "file": "pages/blog/gmaps-linkedin-customer-dev/index.html",
+      "title": "手把手：用 Google Maps + LinkedIn 免费搞定精准客户（无平台外贸开发终极打法｜附模板） · CaiMind 教程",
+      "h1": "手把手：用 Google Maps + LinkedIn 免费搞定精准客户（无平台外贸开发终极打法｜附模板）",
+      "canonical": "https://caimind.com/blog/gmaps-linkedin-customer-dev",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/immersive-translate-mobile/",
+      "file": "pages/blog/immersive-translate-mobile/index.html",
+      "title": "手机安装沉浸式翻译，刷 Facebook / X / YouTube 全程看中文 · CaiMind 教程",
+      "h1": "手机安装沉浸式翻译，刷 Facebook / X / YouTube 全程看中文",
+      "canonical": "https://caimind.com/blog/immersive-translate-mobile",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/jms-justmysocks-setup/",
+      "file": "pages/blog/jms-justmysocks-setup/index.html",
+      "title": "JMS（JustMySocks）注册购买与电脑设置全流程（外贸人连海外工具用） · CaiMind 教程",
+      "h1": "JMS（JustMySocks）注册购买与电脑设置全流程（外贸人连海外工具用）",
+      "canonical": "https://caimind.com/blog/jms-justmysocks-setup",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/register-gmail-desktop/",
+      "file": "pages/blog/register-gmail-desktop/index.html",
+      "title": "电脑版注册 Gmail 全流程（2026 实测：为什么会卡在二维码） · CaiMind 教程",
+      "h1": "电脑版注册 Gmail 全流程（2026 实测：为什么会卡在二维码）",
+      "canonical": "https://caimind.com/blog/register-gmail-desktop",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/register-gmail-mobile/",
+      "file": "pages/blog/register-gmail-mobile/index.html",
+      "title": "保姆级！手机注册 Gmail 全流程（亲测截图，中国手机号能用） · CaiMind 教程",
+      "h1": "保姆级！手机注册 Gmail 全流程（亲测截图，中国手机号能用）",
+      "canonical": "https://caimind.com/blog/register-gmail-mobile",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/whatsapp-ghostpairing-scam/",
+      "file": "pages/blog/whatsapp-ghostpairing-scam/index.html",
+      "title": "我的 WhatsApp 差点被 幽灵 接管：一场连账号登出都不会提醒你的钓鱼骗局 · CaiMind 教程",
+      "h1": "我的 WhatsApp 差点被 幽灵 接管：一场连账号登出都不会提醒你的钓鱼骗局",
+      "canonical": "https://caimind.com/blog/whatsapp-ghostpairing-scam",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/blog/whatsapp-verification-code-scam/",
+      "file": "pages/blog/whatsapp-verification-code-scam/index.html",
+      "title": "WhatsApp 验证码千万别转发：一步能让骗子偷走你的账号和正在谈的订单 · CaiMind 教程",
+      "h1": "WhatsApp 验证码千万别转发：一步能让骗子偷走你的账号和正在谈的订单",
+      "canonical": "https://caimind.com/blog/whatsapp-verification-code-scam",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/cat/ai/",
+      "file": "pages/cat/ai/index.html",
+      "title": "AI 工具 · CaiMind",
+      "h1": "AI 工具",
+      "canonical": "https://caimind.com/cat/ai",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/cat/jianzhan/",
+      "file": "pages/cat/jianzhan/index.html",
+      "title": "建站 · CaiMind",
+      "h1": "建站",
+      "canonical": "https://caimind.com/cat/jianzhan",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/cat/shazhupan/",
+      "file": "pages/cat/shazhupan/index.html",
+      "title": "杀猪盘 · CaiMind",
+      "h1": "杀猪盘",
+      "canonical": "https://caimind.com/cat/shazhupan",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/cat/social/",
+      "file": "pages/cat/social/index.html",
+      "title": "海外社媒 · CaiMind",
+      "h1": "海外社媒",
+      "canonical": "https://caimind.com/cat/social",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/cat/waimao/",
+      "file": "pages/cat/waimao/index.html",
+      "title": "外贸 · CaiMind",
+      "h1": "外贸",
+      "canonical": "https://caimind.com/cat/waimao",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/cat/xinlixue/",
+      "file": "pages/cat/xinlixue/index.html",
+      "title": "心理学 · CaiMind",
+      "h1": "心理学",
+      "canonical": "https://caimind.com/cat/xinlixue",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/search/",
+      "file": "pages/search/index.html",
+      "title": "搜索 · CaiMind",
+      "h1": "搜全站教程、工具、术语",
+      "canonical": "https://caimind.com/search",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/series/",
+      "file": "pages/series/index.html",
+      "title": "系列指南 · CaiMind",
+      "h1": "不是零散文章，是 一套套照着做就行 的指南。",
+      "canonical": "https://caimind.com/series",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/series/customer-dev/",
+      "file": "pages/series/customer-dev/index.html",
+      "title": "零成本客户开发 · 系列指南 · CaiMind",
+      "h1": "零成本客户开发",
+      "canonical": "https://caimind.com/series/customer-dev",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/series/identity/",
+      "file": "pages/series/identity/index.html",
+      "title": "国际化身份准备 · 系列指南 · CaiMind",
+      "h1": "国际化身份准备",
+      "canonical": "https://caimind.com/series/identity",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/solutions/",
+      "file": "pages/solutions/index.html",
+      "title": "自动化方案 · CaiMind",
+      "h1": "外贸里那些重复、机械、谁来都一样的活， 交给一套 会自己跑的系统 。",
+      "canonical": "https://caimind.com/solutions",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E5%A4%96%E8%B4%B8/",
+      "file": "pages/tag/外贸/index.html",
+      "title": "#外贸 · CaiMind",
+      "h1": "#外贸",
+      "canonical": "https://caimind.com/tag/外贸",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E5%A4%96%E8%B4%B8%E5%B7%A5%E5%85%B7/",
+      "file": "pages/tag/外贸工具/index.html",
+      "title": "#外贸工具 · CaiMind",
+      "h1": "#外贸工具",
+      "canonical": "https://caimind.com/tag/外贸工具",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E5%AE%A2%E6%88%B7%E5%BC%80%E5%8F%91/",
+      "file": "pages/tag/客户开发/index.html",
+      "title": "#客户开发 · CaiMind",
+      "h1": "#客户开发",
+      "canonical": "https://caimind.com/tag/客户开发",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%BF%BB%E8%AF%91/",
+      "file": "pages/tag/沉浸式翻译/index.html",
+      "title": "#沉浸式翻译 · CaiMind",
+      "h1": "#沉浸式翻译",
+      "canonical": "https://caimind.com/tag/沉浸式翻译",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91/",
+      "file": "pages/tag/科学上网/index.html",
+      "title": "#科学上网 · CaiMind",
+      "h1": "#科学上网",
+      "canonical": "https://caimind.com/tag/科学上网",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E8%B4%A6%E5%8F%B7%E5%AE%89%E5%85%A8/",
+      "file": "pages/tag/账号安全/index.html",
+      "title": "#账号安全 · CaiMind",
+      "h1": "#账号安全",
+      "canonical": "https://caimind.com/tag/账号安全",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E9%82%AE%E7%AE%B1/",
+      "file": "pages/tag/邮箱/index.html",
+      "title": "#邮箱 · CaiMind",
+      "h1": "#邮箱",
+      "canonical": "https://caimind.com/tag/邮箱",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/%E9%92%93%E9%B1%BC%E8%AF%88%E9%AA%97/",
+      "file": "pages/tag/钓鱼诈骗/index.html",
+      "title": "#钓鱼诈骗 · CaiMind",
+      "h1": "#钓鱼诈骗",
+      "canonical": "https://caimind.com/tag/钓鱼诈骗",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/ai-%E5%B7%A5%E5%85%B7/",
+      "file": "pages/tag/ai-工具/index.html",
+      "title": "#AI 工具 · CaiMind",
+      "h1": "#AI 工具",
+      "canonical": "https://caimind.com/tag/ai-工具",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/claude-code/",
+      "file": "pages/tag/claude-code/index.html",
+      "title": "#Claude Code · CaiMind",
+      "h1": "#Claude Code",
+      "canonical": "https://caimind.com/tag/claude-code",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/claude/",
+      "file": "pages/tag/claude/index.html",
+      "title": "#Claude · CaiMind",
+      "h1": "#Claude",
+      "canonical": "https://caimind.com/tag/claude",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/codex/",
+      "file": "pages/tag/codex/index.html",
+      "title": "#Codex · CaiMind",
+      "h1": "#Codex",
+      "canonical": "https://caimind.com/tag/codex",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/cold-email/",
+      "file": "pages/tag/cold-email/index.html",
+      "title": "#cold email · CaiMind",
+      "h1": "#cold email",
+      "canonical": "https://caimind.com/tag/cold-email",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/ghostpairing/",
+      "file": "pages/tag/ghostpairing/index.html",
+      "title": "#GhostPairing · CaiMind",
+      "h1": "#GhostPairing",
+      "canonical": "https://caimind.com/tag/ghostpairing",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/gmail/",
+      "file": "pages/tag/gmail/index.html",
+      "title": "#Gmail · CaiMind",
+      "h1": "#Gmail",
+      "canonical": "https://caimind.com/tag/gmail",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/google-maps/",
+      "file": "pages/tag/google-maps/index.html",
+      "title": "#Google Maps · CaiMind",
+      "h1": "#Google Maps",
+      "canonical": "https://caimind.com/tag/google-maps",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/jms/",
+      "file": "pages/tag/jms/index.html",
+      "title": "#JMS · CaiMind",
+      "h1": "#JMS",
+      "canonical": "https://caimind.com/tag/jms",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/linkedin/",
+      "file": "pages/tag/linkedin/index.html",
+      "title": "#LinkedIn · CaiMind",
+      "h1": "#LinkedIn",
+      "canonical": "https://caimind.com/tag/linkedin",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/safari/",
+      "file": "pages/tag/safari/index.html",
+      "title": "#Safari · CaiMind",
+      "h1": "#Safari",
+      "canonical": "https://caimind.com/tag/safari",
+      "forms": 0
+    },
+    {
+      "url": "https://caimind.com/tag/whatsapp/",
+      "file": "pages/tag/whatsapp/index.html",
+      "title": "#WhatsApp · CaiMind",
+      "h1": "#WhatsApp",
+      "canonical": "https://caimind.com/tag/whatsapp",
+      "forms": 0
+    }
+  ],
+  "files": {
+    "assets/_astro/_slug_.B8NNyKv7.css": {
+      "url": "https://caimind.com/_astro/_slug_.B8NNyKv7.css",
+      "bytes": 10414,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "ccc1d0dda9fbbad8f4a9cbc725ca9cd365577aa610b835e8f9f254f9859c6665"
+    },
+    "assets/_astro/about.CG6bN0YI.css": {
+      "url": "https://caimind.com/_astro/about.CG6bN0YI.css",
+      "bytes": 4577,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "f0691267146606affa7d8a23c58038c0a834f0df6638e6ba6d916a0e3c557557"
+    },
+    "assets/_astro/Base.CjBr20d5.css": {
+      "url": "https://caimind.com/_astro/Base.CjBr20d5.css",
+      "bytes": 8485,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "5bba17fa9c55c1c51f96d501ae03841b135bad854c6f11c311d6c221a3336300"
+    },
+    "assets/_astro/index.CGBcwlFT.css": {
+      "url": "https://caimind.com/_astro/index.CGBcwlFT.css",
+      "bytes": 9014,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "f41515e23d5c1e2cc5da79248504c2d1ba0078828ebb5571228c0b6e21a9b336"
+    },
+    "assets/_astro/solutions.BNYflL64.css": {
+      "url": "https://caimind.com/_astro/solutions.BNYflL64.css",
+      "bytes": 7110,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "4a27255643f680fc6a788d0d2d4a3dd46ea206ad3d1651645628e88917db21de"
+    },
+    "assets/favicon.svg": {
+      "url": "https://caimind.com/favicon.svg",
+      "bytes": 252,
+      "contentType": "image/svg+xml",
+      "sha256": "33f1d52433fdc0881c4711c9e3767cc791e769f0b604c51beeba0d5e8a681c13"
+    },
+    "assets/img/gmail-tutorial/desktop-qr-block.png": {
+      "url": "https://caimind.com/img/gmail-tutorial/desktop-qr-block.png",
+      "bytes": 143118,
+      "contentType": "image/png",
+      "sha256": "d0d2e6029c244908eb19db0dbff21cb76d0ca77b4b64beb5a0988c257b815991"
+    },
+    "assets/img/gmail-tutorial/real-1-download.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-1-download.jpg",
+      "bytes": 79924,
+      "contentType": "image/jpeg",
+      "sha256": "6ffdc20add313f5d42bfefafd38a1b1416d8e233a46a4cca91c0a903c26f02c1"
+    },
+    "assets/img/gmail-tutorial/real-1b-addaccount.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-1b-addaccount.jpg",
+      "bytes": 46713,
+      "contentType": "image/jpeg",
+      "sha256": "1918c1440e5d1ceefa15aeb9b9088ae72d253f16481a4fc54e11a47c8cfa01b8"
+    },
+    "assets/img/gmail-tutorial/real-2-name.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-2-name.jpg",
+      "bytes": 50186,
+      "contentType": "image/jpeg",
+      "sha256": "44bd84b03a00bfbb3cfc9110956c84e57cd1a601f4a5e93eb5238c411364ede5"
+    },
+    "assets/img/gmail-tutorial/real-2b-birthday.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-2b-birthday.jpg",
+      "bytes": 49851,
+      "contentType": "image/jpeg",
+      "sha256": "7c8e6d760256df6f7536f4133f795d75270f7ce011f8ec08911312ad3c877ea9"
+    },
+    "assets/img/gmail-tutorial/real-3-username.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-3-username.jpg",
+      "bytes": 68658,
+      "contentType": "image/jpeg",
+      "sha256": "26dcf45bc03b96265c83c520497d4a514e34d241e331b46d7772480fd2b02453"
+    },
+    "assets/img/gmail-tutorial/real-4-phone86.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-4-phone86.jpg",
+      "bytes": 57498,
+      "contentType": "image/jpeg",
+      "sha256": "378aaf58769159108fbe3c8e40aed32fdedb5d3023a4dfe60561529474f037cf"
+    },
+    "assets/img/gmail-tutorial/real-5-code.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-5-code.jpg",
+      "bytes": 52095,
+      "contentType": "image/jpeg",
+      "sha256": "ea25315283a7b16eb90dbc0923c75793be21efd0de42bd93ab280d09613fcd1f"
+    },
+    "assets/img/gmail-tutorial/real-6-inbox.jpg": {
+      "url": "https://caimind.com/img/gmail-tutorial/real-6-inbox.jpg",
+      "bytes": 58804,
+      "contentType": "image/jpeg",
+      "sha256": "0b9f29b52d45d0fe765b4d61c3e39c27510e58cd47a942150c806b4884155339"
+    },
+    "assets/img/gmail-tutorial/step1-signup-page.png": {
+      "url": "https://caimind.com/img/gmail-tutorial/step1-signup-page.png",
+      "bytes": 45933,
+      "contentType": "image/png",
+      "sha256": "a306c47a0b6eb2ca1cf15ed8d22eb28528f5d47ad02ac45ed13895cda42b3976"
+    },
+    "assets/img/gmail-tutorial/step2-username.png": {
+      "url": "https://caimind.com/img/gmail-tutorial/step2-username.png",
+      "bytes": 51413,
+      "contentType": "image/png",
+      "sha256": "b9d626512d252148ae85ffd82a79ef7d0409b893efe47fc3fdf7bf025cf22558"
+    },
+    "assets/img/gmail-tutorial/step3-password.png": {
+      "url": "https://caimind.com/img/gmail-tutorial/step3-password.png",
+      "bytes": 47680,
+      "contentType": "image/png",
+      "sha256": "491a13bfce100db28fbd4851adf45cf71df580202e66747c79f276c5154d2958"
+    },
+    "assets/img/gmaps-linkedin/img-02.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-02.png",
+      "bytes": 168540,
+      "contentType": "image/png",
+      "sha256": "062bd92a53d98825e114a6b78f90504948d5adead02648920f932b04d7086cbe"
+    },
+    "assets/img/gmaps-linkedin/img-03.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-03.png",
+      "bytes": 489103,
+      "contentType": "image/png",
+      "sha256": "5f968ae54d4698fdfb394231164f26edfebc95def28bd89f8a0d60c0eeadbdae"
+    },
+    "assets/img/gmaps-linkedin/img-05.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-05.png",
+      "bytes": 163593,
+      "contentType": "image/png",
+      "sha256": "dab30c62b3ddc9d201de1251af5017462af4ba93accce99500aa29aad87db754"
+    },
+    "assets/img/gmaps-linkedin/img-06.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-06.png",
+      "bytes": 50857,
+      "contentType": "image/png",
+      "sha256": "a707cc4a7a4c4542d0775cf8690b19e1718f3269223576b85067917002f01470"
+    },
+    "assets/img/gmaps-linkedin/img-08.jpg": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-08.jpg",
+      "bytes": 88224,
+      "contentType": "image/jpeg",
+      "sha256": "5ccff0d9b5c939b7d2a9c8c1a78fac15cf33662d3c981d40b3a5505a602e810e"
+    },
+    "assets/img/gmaps-linkedin/img-09.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-09.png",
+      "bytes": 321815,
+      "contentType": "image/png",
+      "sha256": "4b7cf91a93d7770d228b80025ace661ccb01ce47fcca4034d427ac55bc85f18b"
+    },
+    "assets/img/gmaps-linkedin/img-10.jpg": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-10.jpg",
+      "bytes": 34450,
+      "contentType": "image/jpeg",
+      "sha256": "33f8e5d30b4be81c7e567a66d2a17923bdf33f6cfdf03dc650254238834f41ec"
+    },
+    "assets/img/gmaps-linkedin/img-11.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-11.png",
+      "bytes": 95470,
+      "contentType": "image/png",
+      "sha256": "e59a56f0e71861a302d2af925ed67db9f561af788b887ff9c40c83c4092a25de"
+    },
+    "assets/img/gmaps-linkedin/img-12.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-12.png",
+      "bytes": 164901,
+      "contentType": "image/png",
+      "sha256": "ab3b97bd7d4695cef03ed7c731933268e9e68a093a66d294fc682eb160983eb1"
+    },
+    "assets/img/gmaps-linkedin/img-13.png": {
+      "url": "https://caimind.com/img/gmaps-linkedin/img-13.png",
+      "bytes": 147150,
+      "contentType": "image/png",
+      "sha256": "69dafc2679ce881e78dd3ab58fce1a56f7af999b29ea558fa5adc6c62eb093d4"
+    },
+    "assets/img/hero-bg.webp": {
+      "url": "https://caimind.com/img/hero-bg.webp",
+      "bytes": 233628,
+      "contentType": "image/webp",
+      "sha256": "cf3ea443ebc24ee5ea3f35568a0f6f814ff06223be5eaba915359661756a422a"
+    },
+    "assets/img/jms-tutorial/01-register-cn.webp": {
+      "url": "https://caimind.com/img/jms-tutorial/01-register-cn.webp",
+      "bytes": 48758,
+      "contentType": "image/webp",
+      "sha256": "c3f7eba2879937da45013f575d40ee8177c2c8a7b7e1d78db52bd8e7c03f3aea"
+    },
+    "assets/img/jms-tutorial/02-plans-cn.webp": {
+      "url": "https://caimind.com/img/jms-tutorial/02-plans-cn.webp",
+      "bytes": 49114,
+      "contentType": "image/webp",
+      "sha256": "5da9dc6f721ad55365718411ea435fcf14836bf3f34c9e8b479d3e08d4e5f71b"
+    },
+    "assets/img/jms-tutorial/03-annual-cn.webp": {
+      "url": "https://caimind.com/img/jms-tutorial/03-annual-cn.webp",
+      "bytes": 33854,
+      "contentType": "image/webp",
+      "sha256": "6ea8a7c5a03b531c7e0b6bead5da8cc4c020e8365d68c48b537d0e777247ae32"
+    },
+    "assets/img/jms-tutorial/04-coupon-cn.webp": {
+      "url": "https://caimind.com/img/jms-tutorial/04-coupon-cn.webp",
+      "bytes": 38526,
+      "contentType": "image/webp",
+      "sha256": "9929ce95de144c93f881d1cb23202d5c2a65320afd7a8f65aa8417b8392a4ea8"
+    },
+    "assets/img/whatsapp-ghostpairing/01-mass-senders.webp": {
+      "url": "https://caimind.com/img/whatsapp-ghostpairing/01-mass-senders.webp",
+      "bytes": 99952,
+      "contentType": "image/webp",
+      "sha256": "6542797c9e3edd1d4c05dd5e9349941f84c7ef298759d54f0e033d6bc76cda25"
+    },
+    "assets/img/whatsapp-ghostpairing/02-fake-alert.webp": {
+      "url": "https://caimind.com/img/whatsapp-ghostpairing/02-fake-alert.webp",
+      "bytes": 58394,
+      "contentType": "image/webp",
+      "sha256": "10847542e9b1185cec62e02c0358c18e6c2b3932d7203e152f9659f3dfef361e"
+    },
+    "assets/img/whatsapp-ghostpairing/03-fake-guide-and-code.webp": {
+      "url": "https://caimind.com/img/whatsapp-ghostpairing/03-fake-guide-and-code.webp",
+      "bytes": 99674,
+      "contentType": "image/webp",
+      "sha256": "9e67543a25e20cb242acfceb9c4da564e2af5ed5c775b9d125847a0942b6af5a"
+    },
+    "assets/img/whatsapp-ghostpairing/04-fake-success.webp": {
+      "url": "https://caimind.com/img/whatsapp-ghostpairing/04-fake-success.webp",
+      "bytes": 109444,
+      "contentType": "image/webp",
+      "sha256": "14365c6cbdebf424ceaadba29179e85eea4b7bbe5f234d9497c52d2ad7b1b811"
+    },
+    "assets/rss.xml": {
+      "url": "https://caimind.com/rss.xml",
+      "bytes": 7222,
+      "contentType": "application/xml",
+      "sha256": "9e3fab30d5e8de7f833a3975a324166a8a7ebe38f3cb0993e8bbc9c71e4ac524"
+    },
+    "diagnostics/random-missing.html": {
+      "url": "https://caimind.com/__caimind_missing_route_audit_20260823__/",
+      "bytes": 26120,
+      "contentType": "text/html; charset=utf-8",
+      "status": 200,
+      "sha256": "0d295f265b93651e906eada553236877e4a03747599d3ba966d8f85233544bb0"
+    },
+    "diagnostics/sitemap.xml.html": {
+      "url": "https://caimind.com/sitemap.xml",
+      "bytes": 26120,
+      "contentType": "text/html; charset=utf-8",
+      "status": 200,
+      "sha256": "0d295f265b93651e906eada553236877e4a03747599d3ba966d8f85233544bb0"
+    },
+    "diagnostics/system.html": {
+      "url": "https://caimind.com/system/",
+      "bytes": 26120,
+      "contentType": "text/html; charset=utf-8",
+      "status": 200,
+      "sha256": "0d295f265b93651e906eada553236877e4a03747599d3ba966d8f85233544bb0"
+    },
+    "pages/about/index.html": {
+      "url": "https://caimind.com/about/",
+      "bytes": 18681,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "5dad99850dda7eec974fcb10d7d0383ef97a3e6172bf95b04afc0e4ff62df437"
+    },
+    "pages/blog/claude-code-account-suspended/index.html": {
+      "url": "https://caimind.com/blog/claude-code-account-suspended/",
+      "bytes": 53301,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "18a2cd72494c7102a10a549e1ae184639217114890f97e91d5616a471c357135"
+    },
+    "pages/blog/cold-email-templates/index.html": {
+      "url": "https://caimind.com/blog/cold-email-templates/",
+      "bytes": 27635,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "dd49a92a8abe4b6c8f854c8d86feaa66eb83d44551b0af0683775adeaf9e0bf1"
+    },
+    "pages/blog/gmaps-linkedin-customer-dev/index.html": {
+      "url": "https://caimind.com/blog/gmaps-linkedin-customer-dev/",
+      "bytes": 45281,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "ddd5005c130dc14dfcda790b5f96597d632118c2cc4dfa06f23e2599dc7d8dd0"
+    },
+    "pages/blog/immersive-translate-mobile/index.html": {
+      "url": "https://caimind.com/blog/immersive-translate-mobile/",
+      "bytes": 30376,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "eceaa687416cb648c80f80aa1bb464166021f0d45ba728488a441c1fd5c318aa"
+    },
+    "pages/blog/index.html": {
+      "url": "https://caimind.com/blog/",
+      "bytes": 27916,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "ebfad73033de5044120982b4193503088a004d32cb002aa6660e32e588e5eb65"
+    },
+    "pages/blog/jms-justmysocks-setup/index.html": {
+      "url": "https://caimind.com/blog/jms-justmysocks-setup/",
+      "bytes": 38241,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "34727f42d3cd4d37e99054e14266d5a9cdbf33bf0e5e2fa9da73d8e9c20d0a6e"
+    },
+    "pages/blog/register-gmail-desktop/index.html": {
+      "url": "https://caimind.com/blog/register-gmail-desktop/",
+      "bytes": 34793,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "ebdb1dd3d686fe1a8bac4efab458d51de0c6057c8ed76e7b7f063583618299af"
+    },
+    "pages/blog/register-gmail-mobile/index.html": {
+      "url": "https://caimind.com/blog/register-gmail-mobile/",
+      "bytes": 39748,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "f60e3e9355c33d00fc544499259d66607107260115f45331a75f2ecb13c029b2"
+    },
+    "pages/blog/whatsapp-ghostpairing-scam/index.html": {
+      "url": "https://caimind.com/blog/whatsapp-ghostpairing-scam/",
+      "bytes": 44930,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "0ad7984d0a94f993bfd6443db52f9e451d9c46d92097083781fb3c4b9e2ac9eb"
+    },
+    "pages/blog/whatsapp-verification-code-scam/index.html": {
+      "url": "https://caimind.com/blog/whatsapp-verification-code-scam/",
+      "bytes": 37988,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "15003dfd41281fc66c6b0f5009a63e785c5fda6d51af9033e9776d621470dd16"
+    },
+    "pages/cat/ai/index.html": {
+      "url": "https://caimind.com/cat/ai/",
+      "bytes": 17377,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "384c9270ce6ace71b0c8a3c3b8aa588b356c8544ae57a422a4f8f8c958e05de2"
+    },
+    "pages/cat/jianzhan/index.html": {
+      "url": "https://caimind.com/cat/jianzhan/",
+      "bytes": 12588,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "f1a86dc428ffd6b13370f84f4e93ce67c92b6763e118035410f5ac1e7cf6f4f6"
+    },
+    "pages/cat/shazhupan/index.html": {
+      "url": "https://caimind.com/cat/shazhupan/",
+      "bytes": 15140,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "d5640543aa6d5fc53db9f79a0e0a03613ffc19050dc6b4d38cfc7b35eb2879b6"
+    },
+    "pages/cat/social/index.html": {
+      "url": "https://caimind.com/cat/social/",
+      "bytes": 12600,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "6891559a5e0d39f90bc0a90690466d126d1b657fd7add1f1ba918843f6890878"
+    },
+    "pages/cat/waimao/index.html": {
+      "url": "https://caimind.com/cat/waimao/",
+      "bytes": 14737,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "809865bf537959518d424f5e3d9a093fe5a63fa92034e0cdafe93c9950692f76"
+    },
+    "pages/cat/xinlixue/index.html": {
+      "url": "https://caimind.com/cat/xinlixue/",
+      "bytes": 12486,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "7eb3163d74c61749de1345a611148e4b0fab884234b197e66aa26c8878b81efa"
+    },
+    "pages/index.html": {
+      "url": "https://caimind.com/",
+      "bytes": 26120,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "0d295f265b93651e906eada553236877e4a03747599d3ba966d8f85233544bb0"
+    },
+    "pages/search/index.html": {
+      "url": "https://caimind.com/search/",
+      "bytes": 14496,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "018758fa58b1a39b1bd7ec29a57baf14fbc1d88d0d5e8ce97bc10ec4088e6e18"
+    },
+    "pages/series/customer-dev/index.html": {
+      "url": "https://caimind.com/series/customer-dev/",
+      "bytes": 16437,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "5248558a0ead6ab3fb444453e8d3e2ae818c24794264d5768a874b18e92475b6"
+    },
+    "pages/series/identity/index.html": {
+      "url": "https://caimind.com/series/identity/",
+      "bytes": 17368,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "07c165065b6ff8f4aeb46c310f9c369c081e167efbc5e690c8e7a7326f69e7f9"
+    },
+    "pages/series/index.html": {
+      "url": "https://caimind.com/series/",
+      "bytes": 14029,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "7405fea9df86cb8eb719cfbd84298d2cb3037dc450136c522112d2df37e7510d"
+    },
+    "pages/solutions/index.html": {
+      "url": "https://caimind.com/solutions/",
+      "bytes": 24593,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "7b38b0c364ae809ca799c63c42c939aab2cb8be3f13af9d418b270b69a17e897"
+    },
+    "pages/tag/ai-工具/index.html": {
+      "url": "https://caimind.com/tag/ai-%E5%B7%A5%E5%85%B7/",
+      "bytes": 12393,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "ea78a73561b131de1cecc84b3b98ce04137abe0818adca495120f171467eb309"
+    },
+    "pages/tag/claude-code/index.html": {
+      "url": "https://caimind.com/tag/claude-code/",
+      "bytes": 12427,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "0a3c64d5f71f6ee3a686bbe22ac074e62101803dbfa0dc49ff25ff88112e214c"
+    },
+    "pages/tag/claude/index.html": {
+      "url": "https://caimind.com/tag/claude/",
+      "bytes": 12342,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "6c70a6632bad8f07ee8a41378256a9550ae072db0ca95ea4f58a82e592e45563"
+    },
+    "pages/tag/codex/index.html": {
+      "url": "https://caimind.com/tag/codex/",
+      "bytes": 11285,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "c90b574c36954d4b2064bd6c5001397f30d7b11922ebd501c5b85a3130463abd"
+    },
+    "pages/tag/cold-email/index.html": {
+      "url": "https://caimind.com/tag/cold-email/",
+      "bytes": 12235,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "f2e988c364f3ed88e3239e8092f96e534c8a15399646dbc0811150c2d4b461c1"
+    },
+    "pages/tag/ghostpairing/index.html": {
+      "url": "https://caimind.com/tag/ghostpairing/",
+      "bytes": 12641,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "78e72e9689fe6c612158bce20845d6242a19342fcb94383450bdf205abd800a7"
+    },
+    "pages/tag/gmail/index.html": {
+      "url": "https://caimind.com/tag/gmail/",
+      "bytes": 13141,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "12e7055d377d9b071303febb3eb52d01e497aaf027cdb1b058f3151e74d6eea6"
+    },
+    "pages/tag/google-maps/index.html": {
+      "url": "https://caimind.com/tag/google-maps/",
+      "bytes": 12544,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "7ff64fb87b6613756fe2e124e5a0f75083d5de126c36526af116fcdd4747649c"
+    },
+    "pages/tag/jms/index.html": {
+      "url": "https://caimind.com/tag/jms/",
+      "bytes": 12223,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "75c2e24f596f75bea8fa336af91d36c26206d8489affd20d89996f17119e258b"
+    },
+    "pages/tag/linkedin/index.html": {
+      "url": "https://caimind.com/tag/linkedin/",
+      "bytes": 12493,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "842ffb10692092f82f9d2d4c40c44d141663a7a617cb71491b3abc926fb5d7c2"
+    },
+    "pages/tag/safari/index.html": {
+      "url": "https://caimind.com/tag/safari/",
+      "bytes": 12186,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "77bd0dbed0e600bde8547111363da94b3f57e47df4d266e39e81f857e41d9be9"
+    },
+    "pages/tag/whatsapp/index.html": {
+      "url": "https://caimind.com/tag/whatsapp/",
+      "bytes": 14974,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "3eca142e2d4e63ca25ca5ae8236c090aa59a2f0df66d67029541c392e4a144e2"
+    },
+    "pages/tag/外贸/index.html": {
+      "url": "https://caimind.com/tag/%E5%A4%96%E8%B4%B8/",
+      "bytes": 12167,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "a34999d08919e81bef268216901cc6bb49931d98e02fe6313ff2ec3136b7bf01"
+    },
+    "pages/tag/外贸工具/index.html": {
+      "url": "https://caimind.com/tag/%E5%A4%96%E8%B4%B8%E5%B7%A5%E5%85%B7/",
+      "bytes": 16400,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "f8be99fe90507698684f345b50ddc54fba27f1b22292aa3a8260ad8bc13ca535"
+    },
+    "pages/tag/客户开发/index.html": {
+      "url": "https://caimind.com/tag/%E5%AE%A2%E6%88%B7%E5%BC%80%E5%8F%91/",
+      "bytes": 13466,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "23a247bdf6259c13e1a6cfbf598f3b7aa785afc91b80b28c92f236044e27ff13"
+    },
+    "pages/tag/沉浸式翻译/index.html": {
+      "url": "https://caimind.com/tag/%E6%B2%89%E6%B5%B8%E5%BC%8F%E7%BF%BB%E8%AF%91/",
+      "bytes": 12339,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "c77430a479294fdd306be4d02e28354b2bdc4fd5b33ae48532c890504e50c147"
+    },
+    "pages/tag/科学上网/index.html": {
+      "url": "https://caimind.com/tag/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91/",
+      "bytes": 12376,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "e32d699893baefaaf5705c7db485ba0c7435da384e16146a5d7d14164f6272c2"
+    },
+    "pages/tag/账号安全/index.html": {
+      "url": "https://caimind.com/tag/%E8%B4%A6%E5%8F%B7%E5%AE%89%E5%85%A8/",
+      "bytes": 14925,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "75722d9bede53447aedba38bc9d840b6f4abcf1af0eb48a5a4881fe55e4bc228"
+    },
+    "pages/tag/邮箱/index.html": {
+      "url": "https://caimind.com/tag/%E9%82%AE%E7%AE%B1/",
+      "bytes": 13158,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "20dad1122151be89bc2295b406feb5921822d6de0659b49fe9fc4885e45a538f"
+    },
+    "pages/tag/钓鱼诈骗/index.html": {
+      "url": "https://caimind.com/tag/%E9%92%93%E9%B1%BC%E8%AF%88%E9%AA%97/",
+      "bytes": 12641,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "657c3217c2057b1008b969f8b5d8e04b7e79fa448ead1bc10b5315bb0925fa16"
+    },
+    "public/llms.txt": {
+      "url": "https://caimind.com/llms.txt",
+      "bytes": 2195,
+      "contentType": "text/plain; charset=utf-8",
+      "sha256": "109ae17e14768bb0aff521e501ac7b438043bacc94f9bc7db0e4c8272784bd9e"
+    },
+    "public/robots.txt": {
+      "url": "https://caimind.com/robots.txt",
+      "bytes": 1790,
+      "contentType": "text/plain; charset=utf-8",
+      "sha256": "f55acb03516a6dbdc0833d50b8fb32872e2b755aa9d3e661c72653b072d57488"
+    },
+    "public/sitemap-0.xml": {
+      "url": "https://caimind.com/sitemap-0.xml",
+      "bytes": 3024,
+      "contentType": "application/xml",
+      "sha256": "83c927b9257978075f4695fb4deb068b76d707fa5a675492b21461b0069d1cf2"
+    },
+    "public/sitemap-index.xml": {
+      "url": "https://caimind.com/sitemap-index.xml",
+      "bytes": 182,
+      "contentType": "application/xml",
+      "sha256": "24d61a486a6e77360170debd1aa3948a89190b34e140078df8a4db4b2f582e18"
+    }
+  }
+}
