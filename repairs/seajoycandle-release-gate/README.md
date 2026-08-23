@@ -34,3 +34,19 @@ The current production baseline is expected to fail. Do not change the template
 attestation to true without evidence, and never put recipients, test leads,
 passwords or tokens in these files. Passing this gate still does not deploy or
 authorize a production change.
+
+## First-minute staging isolation
+
+Before importing the production database into an access-controlled, separate
+staging origin, install `mu-plugins/sjc-staging-safety.php` and define both:
+
+```php
+define( 'WP_ENVIRONMENT_TYPE', 'staging' );
+define( 'SJC_STAGING_SAFETY_ENABLED', true );
+```
+
+The candidate is inert unless both signals are present. When active it fails
+mail, blocks WordPress HTTP API traffic, disables Cron/automatic updates/file
+modification and forces private noindex responses. It does not cover raw cURL,
+direct PHP `mail()`, host cron or static files; staging must separately prove
+those paths are contained before production data is imported.
