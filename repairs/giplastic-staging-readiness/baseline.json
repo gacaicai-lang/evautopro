@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "mode": "public-get-only",
+  "origin": "https://giplastic.com",
+  "capturedAt": "2026-08-23T00:31:22.847Z",
+  "noFormsSubmitted": true,
+  "counts": {
+    "pages": 11,
+    "products": 8,
+    "posts": 3,
+    "contactForms": 3,
+    "elementorContactForms": 3
+  },
+  "technology": {
+    "generators": [
+      "WordPress 5.9.16",
+      "WooCommerce 6.5.1"
+    ],
+    "phpHeader": "PHP/7.4.33",
+    "platformHeader": "hostinger",
+    "panelHeader": "hpanel",
+    "serverHeader": "hcdn"
+  },
+  "tracking": {
+    "ga4": false,
+    "gtm": false,
+    "clarity": false
+  },
+  "metadata": {
+    "description": false,
+    "openGraph": false,
+    "twitterCard": false,
+    "jsonLd": false
+  },
+  "responses": [
+    {
+      "path": "/",
+      "status": 200,
+      "finalUrl": "https://giplastic.com/",
+      "bytes": 133523,
+      "sha256": "29662230f92bd128854ba9517724acecc69d82ceee4fca37aa26f02f655fb6a3",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "finalUrl": "https://giplastic.com/contact/",
+      "bytes": 101929,
+      "sha256": "c8d061c55cfe2818545c155f891720a34e2fcd731b7daeb8ace3afba5247ae7d",
+      "contentType": "text/html; charset=UTF-8"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "finalUrl": "https://giplastic.com/robots.txt",
+      "bytes": 114,
+      "sha256": "b5aba7ff2299e4431d5f6f8fec806fac1bd1566b278c879583992860bc469708",
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/wp-sitemap.xml",
+      "status": 200,
+      "finalUrl": "https://giplastic.com/wp-sitemap.xml",
+      "bytes": 879,
+      "sha256": "642154ce87b1f1db2387259213c61a07967b619c92ff1d96b5116f3cf314fae0",
+      "contentType": "application/xml; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/pages?per_page=100",
+      "status": 200,
+      "finalUrl": "https://giplastic.com/wp-json/wp/v2/pages?per_page=100",
+      "bytes": 360898,
+      "sha256": "997079741b27850bba6b24aa9c2bf35a0011adbf1bd2da73e5a3a5a9e1886bb9",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/product?per_page=100",
+      "status": 200,
+      "finalUrl": "https://giplastic.com/wp-json/wp/v2/product?per_page=100",
+      "bytes": 23261,
+      "sha256": "58dbf6c51d428956e401c7611c485a738c5f09c1070e0badced5e220e31f19dc",
+      "contentType": "application/json; charset=UTF-8"
+    },
+    {
+      "path": "/wp-json/wp/v2/posts?per_page=100",
+      "status": 200,
+      "finalUrl": "https://giplastic.com/wp-json/wp/v2/posts?per_page=100",
+      "bytes": 12562,
+      "sha256": "0c1ced515bbc605670a17bedd753752730a9266b0fd4fe2138fbd24b93399760",
+      "contentType": "application/json; charset=UTF-8"
+    }
+  ]
+}
