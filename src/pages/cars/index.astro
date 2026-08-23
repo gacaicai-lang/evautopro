@@ -6,6 +6,7 @@ import { cars as carsData } from '../../data/cars';
 const cars = Object.values(carsData).map(c => ({
   slug:        c.slug,
   brand:       c.brand,
+  brand_slug:  c.brand_slug,
   name:        c.model,
   body:        c.body_type,
   fuel:        c.fuel_type,
@@ -68,7 +69,7 @@ const brands = [...new Set(cars.map(c => c.brand))].sort();
             <h3 class="font-semibold text-sm text-ink-900 mb-3 uppercase tracking-wider">Brand</h3>
             <ul class="space-y-1">
               {brands.map(b => (
-                <li><a href={`/brands/${b.toLowerCase()}/`} class="text-sm text-ink-600 hover:text-brand-500">{b}</a></li>
+                <li><a href={`/brands/${cars.find(c => c.brand === b)?.brand_slug ?? ''}/`} class="text-sm text-ink-600 hover:text-brand-500">{b}</a></li>
               ))}
             </ul>
           </div>

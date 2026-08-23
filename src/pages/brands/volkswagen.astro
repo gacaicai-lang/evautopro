@@ -1,5 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { marketSlugs } from '../../data/markets';
+
+const marketHref = (name: string) => {
+  const slug = name.toLowerCase().replace(/\s+/g, '-');
+  return marketSlugs.includes(slug) ? `/markets/${slug}/` : '/markets/';
+};
 
 // Single brand master template — Volkswagen
 // Reusable for 5 other authorized brands (Deepal/Qiyuan/Geely/VW/Jetour)
@@ -270,7 +276,7 @@ const brandFaqs = [
       </div>
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
         {markets.map(m => (
-          <a href={`/markets/${m.name.toLowerCase()}/`} class="group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-md rounded-xl overflow-hidden transition-all">
+          <a href={marketHref(m.name)} class="group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-md rounded-xl overflow-hidden transition-all">
             <div class="aspect-[4/3] bg-ink-100 overflow-hidden">
               <img src={m.img} alt={m.name} class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
             </div>
