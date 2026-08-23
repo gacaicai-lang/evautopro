@@ -210,6 +210,55 @@ test("returns 200 only when a notification channel succeeds", async (t) => {
   assert.equal(fetchMock.mock.callCount(), 1);
 });
 
+test("preview blocks every external side effect even if production secrets are inherited", async (t) => {
+  const fetchMock = t.mock.method(globalThis, "fetch", async () => {
+    throw new Error("preview must not call an external service");
+  });
+  const kv = new FakeKv();
+  const response = await onRequestPost({
+    request: jsonRequest({
+      email: "buyer@example.com",
+      message: "Synthetic preview inquiry",
+    }),
+    env: {
+      DEPLOYMENT_ENV: "preview",
+      INQUIRIES: kv,
+      FEISHU_WEBHOOK: "https://example.invalid/webhook",
+      FEISHU_BASE_TOKEN: "preview-base",
+      FEISHU_TABLE_ID: "preview-table",
+      FEISHU_APP_ID: "preview-app",
+      FEISHU_APP_SECRET: "must-not-be-used",
+      RESEND_API_KEY: "must-not-be-used",
+      INQUIRY_EMAIL_FROM: "preview@example.invalid",
+      INQUIRY_EMAIL_TO: "preview@example.invalid",
+    },
+  });
+
+  assert.equal(response.status, 202);
+  assert.equal(fetchMock.mock.callCount(), 0);
+  const body = await response.json();
+  assert.equal(body.notification_pending, true);
+  const stored = JSON.parse(kv.values.get(`inquiry:${body.lead_id}`));
+  assert.equal(stored.email_domain_has_mx, null);
+  assert.deepEqual(stored.channel_results, []);
+});
+
+test("explicit production kill switch blocks external notifications", async (t) => {
+  const fetchMock = t.mock.method(globalThis, "fetch", async () => {
+    throw new Error("kill switch must block external services");
+  });
+  const response = await onRequestPost({
+    request: jsonRequest({ whatsapp: "+86 138 0000 0000", message: "Need a quote" }),
+    env: {
+      INQUIRIES: new FakeKv(),
+      DISABLE_EXTERNAL_NOTIFICATIONS: "true",
+      FEISHU_WEBHOOK: "https://example.invalid/webhook",
+    },
+  });
+  assert.equal(response.status, 202);
+  assert.equal(fetchMock.mock.callCount(), 0);
+});
+
 test("preflight allows only the production origin and required methods", async () => {
   const response = await onRequestOptions();
   assert.equal(response.status, 200);

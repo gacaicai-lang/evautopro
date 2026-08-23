@@ -34,6 +34,11 @@ const TIMEOUT_MS = 5000;
 const MAX_BODY_BYTES = 64 * 1024;
 const MAX_MESSAGE_LENGTH = 5000;
 
+function externalSideEffectsBlocked(env) {
+  return String(env.DEPLOYMENT_ENV || '').toLowerCase() === 'preview'
+    || String(env.DISABLE_EXTERNAL_NOTIFICATIONS || '').toLowerCase() === 'true';
+}
+
 function clean(value, max = 500) {
   return String(value ?? '').trim().slice(0, max);
 }
@@ -182,7 +187,13 @@ export async function onRequestPost(context) {
     });
   }
 
-  const emailCheck = hasEmail ? await checkEmailDomain(candidateEmail) : { checked: false, valid: false, domain: null };
+  // Preview must stay useful even if production secrets were inherited by
+  // mistake. In that mode, do not leak even the synthetic email domain to an
+  // external MX lookup and do not invoke any notification provider below.
+  const blockExternalEffects = externalSideEffectsBlocked(env);
+  const emailCheck = hasEmail && !blockExternalEffects
+    ? await checkEmailDomain(candidateEmail)
+    : { checked: false, valid: false, domain: null };
   const emailLooksFake = hasEmail && emailCheck.checked && !emailCheck.valid;
 
   const requestedId = clean(data.submission_id, 64);
@@ -252,7 +263,7 @@ export async function onRequestPost(context) {
   };
 
   // ---- 1. 推飞书机器人（cc-notify 等价） ----
-  if (env.FEISHU_WEBHOOK) {
+  if (env.FEISHU_WEBHOOK && !blockExternalEffects) {
     runChannel('feishu_webhook', false, async () => {
       const result = await checkedFetch(env.FEISHU_WEBHOOK, {
         method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(TIMEOUT_MS), body: JSON.stringify({
@@ -279,7 +290,7 @@ export async function onRequestPost(context) {
   }
 
   // ---- 2. 写飞书 Base 询盘表（可选） ----
-  if (env.FEISHU_BASE_TOKEN && env.FEISHU_TABLE_ID && env.FEISHU_APP_ID && env.FEISHU_APP_SECRET) {
+  if (!blockExternalEffects && env.FEISHU_BASE_TOKEN && env.FEISHU_TABLE_ID && env.FEISHU_APP_ID && env.FEISHU_APP_SECRET) {
     runChannel('feishu_base', true, async () => {
       const tokenResult = await checkedFetch('https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal', {
         method: 'POST',
@@ -322,7 +333,7 @@ export async function onRequestPost(context) {
   }
 
   // ---- 3. 邮件通知（用 Resend，可选） ----
-  if (env.RESEND_API_KEY && env.INQUIRY_EMAIL_FROM && env.INQUIRY_EMAIL_TO) {
+  if (!blockExternalEffects && env.RESEND_API_KEY && env.INQUIRY_EMAIL_FROM && env.INQUIRY_EMAIL_TO) {
     runChannel('email', false, async () => {
       await checkedFetch('https://api.resend.com/emails', {
         method: 'POST',
@@ -346,6 +357,14 @@ export async function onRequestPost(context) {
         }),
       }, 'Resend');
     });
+  }
+
+  if (blockExternalEffects) {
+    console.log(JSON.stringify({
+      event: 'inquiry_external_side_effects_blocked',
+      lead_id: leadId,
+      deployment_env: clean(env.DEPLOYMENT_ENV || 'unspecified', 40),
+    }));
   }
 
   const results = await Promise.all(channels);
