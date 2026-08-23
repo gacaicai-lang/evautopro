@@ -9,12 +9,17 @@
 - [ ] 使用 2026-08-23 本地隔离快照；不得使用错误标记的 GrandCoatings `.wpress` 或 `grandcoatings-test`。
 - [ ] staging 使用独立域名/子域、独立数据库和独立文件目录，不覆盖生产。
 - [ ] 开启访问控制；同时设置 `noindex,nofollow`，阻止 sitemap 和搜索引擎抓取。
+- [ ] 导入数据库前将 `repairs/grandcoatings-staging-safety/mu-plugins/gc-staging-safety.php` 放入 staging，只在 `WP_ENVIRONMENT_TYPE=staging` 且 `GC_STAGING_SAFETY_ENABLED=true` 时启用。
+- [ ] 在真实 staging 跑 `php -l`，并验证门槛关闭时插件完全惰性；不得仅依赖本地 5/5 静态合同测试。
 
-## B. 恢复后的第一分钟
+## B. 恢复前后的第一分钟
 
+- [ ] 在导入数据库前证明安全闸能让 `wp_mail()` 返回失败、外部 `wp_remote_*` 返回 `gc_staging_http_blocked`、WP-Cron 禁用。
+- [ ] 证明页面 meta、`X-Robots-Tag`、virtual robots.txt 和 `blog_public` 四层禁止索引；独立验证 Access/基础认证。
 - [ ] 在任何页面测试前阻断所有外发邮件，接入邮件捕获器或 SMTP sink。
 - [ ] 将 4 个 Fluent Forms 通知关闭或改为虚拟收件箱；不得保留真实收件目标。
 - [ ] 禁用 Webhook、CRM、Slack、营销自动化、支付和定时任务等外部副作用。
+- [ ] 搜索原生 cURL、socket 与 PHP `mail()` 调用；这些不受 WordPress 标准钩子保护，未排除前 staging 不得出网。
 - [ ] 保留历史提交但限制访问；验收记录不得展示姓名、邮箱、IP 或正文。
 - [ ] 确认 staging 的站点地址、上传路径和缓存不会回写生产。
 

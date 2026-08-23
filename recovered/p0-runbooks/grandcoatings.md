@@ -14,12 +14,13 @@
 - SiteGround SSH 账户只发现生产目录，没有 staging 或可见备份目录；托管后台快照仍须在客户后台核实。
 - 数据库脱敏审计发现 50 个 Code Snippets、27 个启用；其中 6 个启用的临时/修复项注册管理员专用 REST 路由。另有一个含固定查询口令和整站迁移写入能力的 Helper，但当前已停用。不得误报为正在执行，也不得重新启用。
 - 公开联系页当前使用 Fluent Forms `form_id=1`，后台标题仍为 `Contact Form Demo`；4 个已发布表单均开启通知并配置收件目标。任何 staging 恢复后的第一步必须阻断外发邮件。
+- 已在 `repairs/grandcoatings-staging-safety/` 准备隔离安全闸候选：双重 staging 开关、邮件/HTTP 失败闭锁、Cron/更新/文件修改冻结与四层 noindex，静态合同测试 5/5 通过。它尚未安装，真实 staging 仍必须补 `php -l` 与行为测试。
 - 完整问题表见 `audits/grandcoatings-public-audit-2026-08-23.md`；隔离环境验收见 `recovered/p0-runbooks/grandcoatings-staging-checklist-2026-08-23.md`。
 
 ## 恢复门槛
 
 1. 登录 SiteGround 客户后台确认托管快照、可回滚日期和恢复入口；当前本地隔离快照作为第二恢复路径。
-2. 建立与生产隔离的 staging，优先导入新固化的当前快照；不得让 staging 被索引或发送真实表单通知。
+2. 建立与生产隔离的 staging，先放入并验收隔离安全闸，再导入新固化的当前快照；不得让 staging 被索引或发送真实表单通知。
 3. 固化当前首页、关键页面、WordPress REST 公开内容和 DNS/Cloudflare 配置证据。
 4. staging 恢复后的第一步阻断外发邮件、关闭 4 个表单的真实通知，再做页面、菜单、表单、SEO、追踪、用户权限、插件/主题版本与恶意代码差异审计。
 5. 只允许把有证据的单项修复提交生产；每项都必须有回滚点、验收清单和用户确认。

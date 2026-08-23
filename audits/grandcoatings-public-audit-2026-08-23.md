@@ -21,6 +21,13 @@
 | GC-09 | P2 | 公开性能、标准和认证声明需要证据/有效期复核 | 首页声明 ISO 12944、NACE、API、IMO、NORSOK、UL、NSF、FDA 等；结构化数据中 CE 项描述明确写着待从原件确认 | 证据不足或过期会带来信任、询盘和合规风险 | 建认证证据台账：原件、主体、产品范围、编号、签发/到期日；未证实项先从公开 schema 移除 |
 | GC-10 | P2 | 首页缺少常见浏览器安全响应头 | 2026-08-23 首页响应未见 HSTS、CSP、X-Content-Type-Options、Referrer-Policy、Permissions-Policy | 降低浏览器侧防护和安全基线完整性 | 在 staging/Cloudflare 逐项加头并验证 Bricks、表单、字体和第三方资源，避免直接套严格 CSP |
 
+## 已准备的隔离安全闸（未安装）
+
+- 在 `repairs/grandcoatings-staging-safety/` 准备了 must-use 插件候选；只有 `WP_ENVIRONMENT_TYPE=staging` 与 `GC_STAGING_SAFETY_ENABLED=true` 同时存在才启用，误拷到生产时默认惰性。
+- 启用后预阻断 `wp_mail()`、WordPress HTTP API 外发、WP-Cron、自动更新与后台文件改动，并从 `blog_public`、meta robots、virtual robots.txt 与 `X-Robots-Tag` 四层强制禁止索引。
+- 本地静态合同测试 5/5 通过，候选中不包含收件人、凭据或外发端点。当前电脑没有 PHP 运行时，因此真实 staging 的 `php -l`、WordPress 加载和行为测试仍是强制门槛。
+- 该闸只覆盖经 WordPress 标准接口的邮件和 HTTP；原生 cURL、PHP `mail()`、主机 Cron 和 Web 服务器层仍需独立核对。生产已解决问题数仍为 0。
+
 ## 已通过项目
 
 - 首页返回 200，标题和单 H1 均为工业防护涂料；未发现珠宝、婚礼或活动装饰串站关键词。
