@@ -80,7 +80,7 @@ async function main() {
 
   await writeFile(join(outputRoot, '404.html'), `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex,nofollow"><title>页面不存在 · CaiMind</title></head><body><main><h1>页面不存在</h1><p>你访问的 CaiMind 页面不存在。</p><p><a href="/">返回首页</a></p></main></body></html>\n`);
   await writeFile(join(outputRoot, '_redirects'), `/system /solutions 301\n/system/ /solutions 301\n/sitemap.xml /sitemap-index.xml 301\n`);
-  await writeFile(join(outputRoot, '_headers'), `https://:project.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n`);
+  await writeFile(join(outputRoot, '_headers'), `https://:project.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex, nofollow\n\n/*\n  X-Robots-Tag: noindex, nofollow\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n`);
   await writeBuildManifest();
   process.stdout.write('Built isolated CaiMind preview with 43 captured routes.\n');
 }

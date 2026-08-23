@@ -17,6 +17,8 @@ The build:
 - creates real `404.html`, `robots.txt`, `sitemap.xml`, and `llms.txt` files;
 - adds canonical, Open Graph, Twitter Card, and minimal `WebSite` JSON-LD metadata;
 - declares preview-host noindex headers and conservative static security headers;
+- applies the noindex header to every host as a fail-safe if the preview output
+  is accidentally attached to a custom domain;
 - disables the legacy `mailto:` inquiry behavior, WhatsApp jumps, and Cloudflare-obfuscated email links so preview tests cannot contact anyone;
 - writes `dist/BUILD-MANIFEST.sha256` for generated-output integrity checks.
 

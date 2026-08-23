@@ -102,7 +102,8 @@ test('preview cannot trigger live contact or affiliate destinations', async () =
 
 test('preview indexing and static security headers are declared', async () => {
   const headers = await readFile(join(dist, '_headers'), 'utf8');
-  assert.equal((headers.match(/X-Robots-Tag: noindex, nofollow/g) ?? []).length, 2);
+  assert.equal((headers.match(/X-Robots-Tag: noindex, nofollow/g) ?? []).length, 3);
+  assert.match(headers, /\/\*\n  X-Robots-Tag: noindex, nofollow/);
   for (const header of ['X-Content-Type-Options: nosniff', 'Referrer-Policy: strict-origin-when-cross-origin', 'X-Frame-Options: SAMEORIGIN', 'Permissions-Policy: camera=(), microphone=(), geolocation=()']) {
     assert.ok(headers.includes(header));
   }

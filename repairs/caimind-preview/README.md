@@ -19,6 +19,8 @@ It:
 - replaces the conflicting 15/16-year claims with the conservative phrase “多年” until the owner confirms one exact figure;
 - disables the current WeChat, `/about#contact`, and affiliate actions in the preview;
 - declares Pages preview noindex headers and baseline static security headers;
+- applies the noindex header to every host as a fail-safe if the preview output
+  is accidentally attached to a custom domain;
 - hashes every generated file.
 
 ## Explicitly unresolved
