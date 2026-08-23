@@ -11,6 +11,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const sites = [
   { domain: "auroquartz.com", workdir: "repairs/auroquartz-preview", commands: [["npm", ["test"]]] },
   { domain: "caimind.com", workdir: "repairs/caimind-preview", commands: [["npm", ["test"]]] },
+  { domain: "caimind.pro", workdir: ".", commands: [["node", ["--test", "repairs/caimind-pro-preview/test/preview.test.mjs"]]] },
   { domain: "evautopro.com", workdir: ".", commands: [["npm", ["test"]]] },
   {
     domain: "giplastic.com",
@@ -40,7 +41,7 @@ function executionQueueFromCockpit() {
   const lines = data.split("\n").filter((line) => line.includes('businessUse:"继续运营"'));
   const domains = lines.map((line) => line.match(/domain:"([^"]+)"/)?.[1]).filter(Boolean).sort();
 
-  assert.equal(lines.length, 9, "cockpit must contain exactly 9 continue-operating sites");
+  assert.equal(lines.length, 10, "cockpit must contain exactly 10 continue-operating sites");
   assert.ok(lines.every((line) => line.includes("productionAuthorized:false")), "every continue-operating site must remain production-unauthorized");
   return domains;
 }

@@ -11,7 +11,7 @@ const cockpit = readFileSync(resolve(root, "website-cockpit/app/data.ts"), "utf8
 const continueLines = cockpit.split("\n").filter((line) => line.includes('businessUse:"继续运营"'));
 const domains = continueLines.map((line) => line.match(/domain:"([^"]+)"/)?.[1]).filter(Boolean).sort();
 
-assert.equal(domains.length, 9, "public smoke scope must match the 9-site continue-operating queue");
+assert.equal(domains.length, 10, "public smoke scope must match the 10-site continue-operating queue");
 assert.ok(continueLines.every((line) => line.includes("productionAuthorized:false")), "public checks cannot run as production authorization");
 
 const timeoutMs = 20_000;

@@ -17,6 +17,7 @@ test("portfolio smoke is read-only and scoped to the continue queue", async () =
   assert.deepEqual(domains, [
     "auroquartz.com",
     "caimind.com",
+    "caimind.pro",
     "evautopro.com",
     "giplastic.com",
     "grandcoatings.com",
@@ -31,7 +32,7 @@ test("portfolio smoke is read-only and scoped to the continue queue", async () =
   assert.match(script, /productionChanges: 0/);
   assert.doesNotMatch(script, /method: ["'](?:POST|PUT|PATCH|DELETE)["']/i);
   assert.doesNotMatch(script, /\.submit\s*\(|CF_API_TOKEN|password|authorization:/i);
-  assert.equal((report.match(/^\| (?:auroquartz|caimind|evautopro|giplastic|grandcoatings|seajoycandle|seajoysourcing|verdascapes|vestajewelry)\.com /gm) ?? []).length, 9);
+  assert.equal((report.match(/^\| (?:auroquartz|caimind|evautopro|giplastic|grandcoatings|seajoycandle|seajoysourcing|verdascapes|vestajewelry)\.(?:com|pro) /gm) ?? []).length, 10);
   assert.match(report, /仅执行公开 `GET`/);
   assert.match(report, /未提交表单/);
 });
