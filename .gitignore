@@ -53,3 +53,8 @@ recovered/**/live-wp-content*/
 recovered/*-live-snapshot-*/wp-content/
 recovered/*-live-snapshot-*/DATA-SHA256SUMS
 repairs/eventdecorhub-playground/vendor*/
+
+# GrandCoatings raw evidence contains fixed admin query tokens or public nonces
+recovered/grandcoatings-live-custom-code-*/mu-plugins/
+recovered/grandcoatings-live-custom-code-*/plugins/
+recovered/grandcoatings-public-baseline-*/public/home.html
