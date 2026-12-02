@@ -1,0 +1,184 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { usedCars, usedCarTitle, type UsedCar } from '../../data/usedCars';
+
+// Sold units (available: false) keep their page so old links don't 404,
+// but show a "sold" banner and point to the sourcing form.
+export function getStaticPaths() {
+  return usedCars.map(car => ({ params: { slug: car.slug }, props: { car } }));
+}
+
+const { car } = Astro.props as { car: UsedCar };
+const title = usedCarTitle(car);
+const site = 'https://evautopro.com';
+const url = `${site}/used-cars/${car.slug}/`;
+
+const specs: [string, string | undefined][] = [
+  ['Model year', String(car.model_year)],
+  ['First registration', car.first_registration],
+  ['Mileage', `${car.mileage_km.toLocaleString()} km`],
+  ['Condition', car.condition],
+  ['Fuel', car.fuel_type],
+  ['Body', car.body_type],
+  ['Drive', car.drive],
+  ['Transmission', car.transmission],
+  ['Seats', car.seats?.toString()],
+  ['Exterior / Interior', [car.exterior_color, car.interior_color].filter(Boolean).join(' / ') || undefined],
+  ['Battery', car.battery_kwh ? `${car.battery_kwh} kWh` : undefined],
+  ['Battery health (SOH)', car.battery_soh_pct ? `${car.battery_soh_pct}%` : undefined],
+  ['Previous owners', car.owners?.toString()],
+  ['Accident history', car.accident_free === undefined ? undefined : car.accident_free ? 'No accident recorded (per inspection)' : 'See condition notes'],
+  ['Car location', car.location],
+];
+const rows = specs.filter(([, v]) => v) as [string, string][];
+
+const quoteHref = `/used-cars/?car=${encodeURIComponent(`${title} (${car.slug})`)}#request`;
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Car',
+  name: title,
+  brand: { '@type': 'Brand', name: car.brand },
+  model: car.model,
+  vehicleModelDate: String(car.model_year),
+  dateVehicleFirstRegistered: car.first_registration,
+  mileageFromOdometer: { '@type': 'QuantitativeValue', value: car.mileage_km, unitCode: 'KMT' },
+  itemCondition: 'https://schema.org/UsedCondition',
+  bodyType: car.body_type,
+  fuelType: car.fuel_type,
+  ...(car.exterior_color ? { color: car.exterior_color } : {}),
+  image: car.images.map(i => new URL(i.src, site).href),
+  url,
+  offers: {
+    '@type': 'Offer',
+    price: car.price_fob_usd,
+    priceCurrency: 'USD',
+    itemCondition: 'https://schema.org/UsedCondition',
+    availability: car.available ? 'https://schema.org/InStock' : 'https://schema.org/SoldOut',
+    seller: { '@id': `${site}/#organization` },
+    url,
+  },
+});
+const breadcrumb = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${site}/` },
+    { '@type': 'ListItem', position: 2, name: 'Used Cars', item: `${site}/used-cars/` },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+});
+---
+
+<BaseLayout
+  title={`Used ${title} for Export — ${car.mileage_km.toLocaleString()} km | EV Auto Pro`}
+  description={`Used ${title}, first registered ${car.first_registration}, ${car.mileage_km.toLocaleString()} km, ${car.condition} condition. $${car.price_fob_usd.toLocaleString()} FOB ${car.price_port}. Inspection before payment.`}
+  ogImage={car.images[0]?.src}
+>
+  <script type="application/ld+json" set:html={schema} />
+  <script type="application/ld+json" set:html={breadcrumb} />
+
+  <section class="py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-xs text-ink-500 mb-4">
+        <a href="/" class="hover:text-brand-500">Home</a><span class="mx-1">·</span>
+        <a href="/used-cars/" class="hover:text-brand-500">Used Cars</a><span class="mx-1">·</span>
+        <span class="text-ink-900 font-medium">{title}</span>
+      </nav>
+
+      {!car.available && (
+        <div class="mb-6 p-4 rounded-lg bg-amber-50 border border-amber-200 text-sm text-amber-900">
+          This unit has been sold. <a href="/used-cars/#request" class="font-semibold underline">Send a sourcing request</a> and we will find a similar car.
+        </div>
+      )}
+
+      <div class="grid lg:grid-cols-[1.4fr_1fr] gap-10">
+        <div>
+          <div class="aspect-[16/10] bg-ink-100 rounded-xl overflow-hidden mb-3">
+            <img id="uc-main" src={car.images[0]?.src} alt={car.images[0]?.alt ?? title} class="w-full h-full object-cover" />
+          </div>
+          {car.images.length > 1 && (
+            <div class="grid grid-cols-5 gap-2">
+              {car.images.map(img => (
+                <button class="uc-thumb aspect-[4/3] rounded-md overflow-hidden border border-ink-200 hover:border-brand-500" data-src={img.src} data-alt={img.alt}>
+                  <img src={img.src} alt={img.alt} class="w-full h-full object-cover" loading="lazy" />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-xs rounded font-semibold">Used</span>
+            <span class="px-2 py-0.5 bg-brand-50 text-brand-700 text-xs rounded">{car.fuel_type}</span>
+            <span class="px-2 py-0.5 bg-ink-100 text-ink-600 text-xs rounded">{car.condition}</span>
+          </div>
+          <h1 class="text-3xl font-bold text-ink-900 mb-2">{title}</h1>
+          <p class="text-sm text-ink-600 mb-5">
+            First registered {car.first_registration} · {car.mileage_km.toLocaleString()} km · located in {car.location}
+          </p>
+
+          <div class="border border-ink-200 rounded-xl p-5 mb-5">
+            <div class="text-xs text-ink-500">Price</div>
+            <div class="text-3xl font-bold text-ink-900">${car.price_fob_usd.toLocaleString()}</div>
+            <div class="text-xs text-ink-500">FOB {car.price_port} · CIF on request · price checked {car.updated}</div>
+            <a href={quoteHref} class="mt-4 block text-center px-6 py-3 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-lg">
+              {car.available ? 'Reserve / Ask about this car' : 'Find me a similar car'}
+            </a>
+            {car.inspection_report && (
+              <a href={car.inspection_report} class="mt-2 block text-center text-sm text-brand-600 underline" target="_blank" rel="noopener">Download inspection report (PDF)</a>
+            )}
+          </div>
+
+          {car.highlights && car.highlights.length > 0 && (
+            <ul class="space-y-1 text-sm text-ink-700 mb-5">
+              {car.highlights.map(h => <li>✓ {h}</li>)}
+            </ul>
+          )}
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10 mt-12">
+        <div>
+          <h2 class="text-xl font-bold text-ink-900 mb-4">Vehicle details</h2>
+          <table class="w-full text-sm">
+            <tbody>
+              {rows.map(([k, v]) => (
+                <tr class="border-b border-ink-100">
+                  <th class="text-left font-medium text-ink-500 py-2 pr-4 w-1/2">{k}</th>
+                  <td class="py-2 text-ink-900">{v}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-ink-900 mb-4">Condition notes</h2>
+          {car.condition_notes.length > 0 ? (
+            <ul class="list-disc pl-5 space-y-1 text-sm text-ink-700">
+              {car.condition_notes.map(n => <li>{n}</li>)}
+            </ul>
+          ) : (
+            <p class="text-sm text-ink-600">Ask us for the full inspection photos and video of this unit.</p>
+          )}
+          <p class="text-xs text-ink-500 mt-4">
+            Before deposit we send the VIN, odometer photo and inspection result. Export de-registration and documents are prepared before shipping.
+          </p>
+          {car.brand_slug && (
+            <p class="text-sm mt-4"><a href={`/brands/${car.brand_slug}/`} class="text-brand-600 underline">More {car.brand} models (new)</a></p>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const main = document.getElementById('uc-main') as HTMLImageElement | null;
+  document.querySelectorAll<HTMLButtonElement>('.uc-thumb').forEach(b => b.addEventListener('click', () => {
+    if (!main) return;
+    main.src = b.dataset.src!;
+    main.alt = b.dataset.alt ?? '';
+  }));
+</script>

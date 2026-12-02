@@ -1,0 +1,277 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WhatsAppField from '../../components/WhatsAppField.astro';
+import { availableUsedCars, usedCarTitle } from '../../data/usedCars';
+
+const cars = availableUsedCars();
+const fuelTypes = [...new Set(cars.map(c => c.fuel_type))].sort();
+const bodyTypes = [...new Set(cars.map(c => c.body_type))].sort();
+
+const steps = [
+  { t: 'Send your criteria', d: 'Brand / model, year range, max mileage, budget, target market and quantity.' },
+  { t: 'Matched units + photos', d: 'We shortlist real units with VIN, first-registration date, odometer photo and walk-around photos or video.' },
+  { t: 'Inspection', d: 'Each unit is inspected before payment: body, engine/motor, gearbox, underbody, and battery health on EV/PHEV.' },
+  { t: 'Deposit & paperwork', d: 'De-registration, export license and customs documents are prepared before the car leaves China.' },
+  { t: 'Shipping', d: 'RoRo, container or truck/rail to Central Asia — same logistics as our new cars.' },
+];
+
+const faqs = [
+  { q: 'Can I buy used cars from China for export?', a: 'Yes. China allows used-car export with an export license per vehicle; the car is de-registered in China first, then shipped with its export documents. We handle sourcing, inspection and paperwork.' },
+  { q: 'How do I know the mileage and condition are real?', a: 'For every unit we send the VIN, first-registration date, an odometer photo and an inspection result before you pay a deposit. You can also appoint your own third-party inspector.' },
+  { q: 'What about battery health on used EVs and PHEVs?', a: 'For electric and plug-in hybrid units we check battery state of health (SOH) and share the reading together with the inspection result.' },
+  { q: 'Is the price FOB or CIF?', a: 'Listed prices are FOB at the stated port. Send your destination port and we quote CIF with freight and insurance.' },
+  { q: 'Do you have the car I want right now?', a: 'Used inventory changes daily. If the model you need is not listed, send a sourcing request — we search the market and reply with real available units.' },
+];
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
+const breadcrumbSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://evautopro.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Used Cars', item: 'https://evautopro.com/used-cars/' },
+  ],
+});
+---
+
+<BaseLayout
+  title="Used Cars from China for Export | EV Auto Pro"
+  description="Buy used Chinese cars and EVs for export: real units with VIN, mileage and inspection before payment. FOB China, shipping to Central Asia, Middle East, Africa and LATAM."
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <script type="application/ld+json" set:html={breadcrumbSchema} />
+
+  <section class="bg-ink-50 border-b border-ink-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-xs text-ink-500 mb-3">
+        <a href="/" class="hover:text-brand-500">Home</a>
+        <span class="mx-1">·</span>
+        <span class="text-ink-900 font-medium">Used Cars</span>
+      </nav>
+      <h1 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-3">Used Cars from China for Export</h1>
+      <p class="text-base text-ink-600 max-w-2xl">
+        Pre-owned Chinese EVs, hybrids and petrol cars, sourced to your criteria. Every unit comes with VIN, first-registration date,
+        odometer photo and an inspection result before you pay — no guessing.
+      </p>
+      <div class="mt-5 flex flex-wrap gap-3">
+        <a href="#request" class="inline-flex items-center px-5 py-2.5 bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold rounded-md">Send a Sourcing Request</a>
+        <a href="/cars/" class="inline-flex items-center px-5 py-2.5 border border-ink-300 hover:border-brand-500 text-ink-800 text-sm font-semibold rounded-md">Looking for new cars?</a>
+      </div>
+    </div>
+  </section>
+
+  {cars.length > 0 && (
+    <section class="py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center gap-2 mb-6">
+          <h2 class="text-xl font-bold text-ink-900 mr-4">Available now ({cars.length})</h2>
+          <button class="uc-filter px-3 py-1 text-xs rounded-full border border-ink-300" data-kind="fuel" data-value="">All</button>
+          {fuelTypes.map(f => <button class="uc-filter px-3 py-1 text-xs rounded-full border border-ink-300" data-kind="fuel" data-value={f}>{f}</button>)}
+          <span class="mx-2 text-ink-300">|</span>
+          {bodyTypes.map(b => <button class="uc-filter px-3 py-1 text-xs rounded-full border border-ink-300" data-kind="body" data-value={b}>{b}</button>)}
+        </div>
+        <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
+          {cars.map(c => (
+            <a href={`/used-cars/${c.slug}/`} data-fuel={c.fuel_type} data-body={c.body_type} class="uc-card group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-lg rounded-xl overflow-hidden transition-all">
+              <div class="aspect-[16/10] bg-ink-100 overflow-hidden">
+                <img src={c.images[0]?.src} alt={c.images[0]?.alt ?? usedCarTitle(c)} class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="p-5">
+                <div class="flex items-center gap-2 mb-2">
+                  <span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-xs rounded font-semibold">Used</span>
+                  <span class="px-2 py-0.5 bg-ink-100 text-ink-600 text-xs rounded">{c.body_type}</span>
+                  <span class="px-2 py-0.5 bg-brand-50 text-brand-700 text-xs rounded">{c.fuel_type}</span>
+                </div>
+                <h3 class="font-semibold text-base text-ink-900 group-hover:text-brand-500 transition-colors mb-2">{usedCarTitle(c)}</h3>
+                <div class="text-xs text-ink-500 mb-3">
+                  Reg. {c.first_registration} · {c.mileage_km.toLocaleString()} km · {c.condition} · {c.location}
+                </div>
+                <div class="flex items-end justify-between">
+                  <div>
+                    <div class="text-lg font-bold text-ink-900">${c.price_fob_usd.toLocaleString()}</div>
+                    <div class="text-xs text-ink-400">FOB {c.price_port}</div>
+                  </div>
+                  <div class="text-xs text-ink-400">Checked {c.updated}</div>
+                </div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold text-ink-900 mb-6">How used-car export from China works</h2>
+      <ol class="grid md:grid-cols-5 gap-4">
+        {steps.map((s, i) => (
+          <li class="border border-ink-200 rounded-xl p-5">
+            <div class="w-8 h-8 rounded-full bg-brand-500 text-white font-bold flex items-center justify-center mb-3">{i + 1}</div>
+            <div class="font-semibold text-ink-900 mb-1">{s.t}</div>
+            <p class="text-sm text-ink-600">{s.d}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section id="request" class="py-12 bg-ink-50 border-y border-ink-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold text-ink-900 mb-2">{cars.length > 0 ? "Don't see the right car? Tell us what you need" : 'Tell us the used car you need'}</h2>
+      <p class="text-sm text-ink-600 mb-6">We reply within 24 hours with real available units, photos and FOB / CIF prices.</p>
+
+      <form id="used-form" class="bg-white border border-ink-200 rounded-2xl p-8 space-y-5" novalidate>
+        <input type="text" name="honeypot" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" />
+        <input type="hidden" name="inquiry_type" value="used_car" />
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Full Name <span class="text-brand-500">*</span></label>
+            <input type="text" name="name" required class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Business Email <span class="text-brand-500">*</span></label>
+            <input type="email" name="email" required class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <WhatsAppField required label="WhatsApp"
+              labelClass="block text-sm font-semibold text-ink-700 mb-1"
+              fieldClass="px-3 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Target Market <span class="text-brand-500">*</span></label>
+            <input type="text" name="target_market" required placeholder="e.g. Kazakhstan, Almaty" class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-ink-700 mb-1">Brand / Model <span class="text-brand-500">*</span></label>
+          <input type="text" name="model_interested" required placeholder="e.g. BYD Song Plus DM-i, Toyota Camry, any 7-seat SUV" class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+        </div>
+
+        <div class="grid sm:grid-cols-4 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Year from</label>
+            <input type="number" name="year_from" min="2010" max="2027" placeholder="2021" class="w-full px-3 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Max km</label>
+            <input type="number" name="max_mileage_km" min="0" step="1000" placeholder="60000" class="w-full px-3 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Budget / unit (USD)</label>
+            <input type="text" name="budget_usd" placeholder="15,000" class="w-full px-3 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Quantity <span class="text-brand-500">*</span></label>
+            <input type="number" name="quantity" min="1" required placeholder="1" class="w-full px-3 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-ink-700 mb-1">Other requirements</label>
+          <textarea name="message" rows="4" placeholder="Steering side, color, fuel type, inspection needs..." class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm"></textarea>
+        </div>
+
+        <label class="flex items-start gap-2 text-xs text-ink-600">
+          <input type="checkbox" name="consent" required class="mt-1" />
+          <span>I agree to be contacted by EV Auto Pro regarding this inquiry. We never share data with third parties.</span>
+        </label>
+
+        <button type="submit" class="w-full px-6 py-3 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-lg transition-colors">
+          Send Sourcing Request
+        </button>
+        <div id="used-status" class="text-sm text-center hidden"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold text-ink-900 mb-6">Used cars from China — FAQ</h2>
+      <div class="space-y-4">
+        {faqs.map(f => (
+          <details class="border border-ink-200 rounded-xl p-5 bg-white">
+            <summary class="font-semibold text-ink-900 cursor-pointer">{f.q}</summary>
+            <p class="text-sm text-ink-600 mt-3">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  // Grid filter (only present when inventory exists)
+  const active: Record<string, string> = { fuel: '', body: '' };
+  const apply = () => {
+    document.querySelectorAll<HTMLElement>('.uc-card').forEach(card => {
+      const show = (!active.fuel || card.dataset.fuel === active.fuel) && (!active.body || card.dataset.body === active.body);
+      card.style.display = show ? '' : 'none';
+    });
+    document.querySelectorAll<HTMLElement>('.uc-filter').forEach(b => {
+      const on = b.dataset.value === ''
+        ? !active.fuel && !active.body
+        : active[b.dataset.kind!] === b.dataset.value;
+      b.classList.toggle('bg-brand-500', on);
+      b.classList.toggle('text-white', on);
+    });
+  };
+  document.querySelectorAll<HTMLElement>('.uc-filter').forEach(b => b.addEventListener('click', () => {
+    const kind = b.dataset.kind!;
+    if (b.dataset.value === '') { active.fuel = ''; active.body = ''; }
+    else active[kind] = active[kind] === b.dataset.value ? '' : b.dataset.value!;
+    apply();
+  }));
+  apply();
+
+  // Sourcing form → same /api/inquiry endpoint as the quote form.
+  // Used-car criteria are also folded into `message` so the Feishu card
+  // (which only shows fixed fields) still shows them.
+  const form = document.getElementById('used-form') as HTMLFormElement | null;
+  const status = document.getElementById('used-status') as HTMLDivElement | null;
+  const params = new URLSearchParams(window.location.search);
+  const pre = params.get('car');
+  const modelInput = form?.elements.namedItem('model_interested') as HTMLInputElement | null;
+  if (pre && modelInput) modelInput.value = pre;
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!status || !form) return;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    status.classList.remove('hidden', 'text-green-600', 'text-red-600');
+    status.classList.add('text-ink-500');
+    status.textContent = 'Sending…';
+    const fd = new FormData(form);
+    const criteria = [
+      '[USED CAR REQUEST]',
+      `Year from: ${fd.get('year_from') || '-'}`,
+      `Max km: ${fd.get('max_mileage_km') || '-'}`,
+      `Budget/unit USD: ${fd.get('budget_usd') || '-'}`,
+    ].join('\n');
+    fd.set('message', `${criteria}\n\n${fd.get('message') || ''}`);
+    try {
+      const resp = await fetch('/api/inquiry', { method: 'POST', body: fd });
+      const data = await resp.json().catch(() => ({}));
+      if (resp.ok) {
+        status.classList.add('text-green-600');
+        status.textContent = '✓ ' + (data.message ?? 'Thank you! We will reply within 24 hours with available units.');
+        form.reset();
+      } else {
+        status.classList.add('text-red-600');
+        status.textContent = data.error ?? 'Something went wrong. Please WhatsApp or email us.';
+      }
+    } catch {
+      status.classList.add('text-red-600');
+      status.textContent = 'Network error. Please WhatsApp or email us.';
+    }
+  });
+</script>
