@@ -22,3 +22,25 @@
 # 2026-12-13 May policy article retired (claims not found in official sources) -> verified 2026-2027 rules article
 /news/2026-china-nev-export-rules-guide/ /news/china-car-export-rules-2026-2027-importers-guide/ 301
 /news/2026-china-nev-export-rules-guide  /news/china-car-export-rules-2026-2027-importers-guide/ 301
+
+# 2026-12-14 Kenya (drives left) pages for models never built in RHD: removed, sent to the model page
+/export/audi-a4l-to-kenya/ /brands/audi/a4l/ 301
+/export/audi-a6l-to-kenya/ /brands/audi/a6l/ 301
+/export/audi-a7l-to-kenya/ /brands/audi/a7l/ 301
+/export/audi-q5l-to-kenya/ /brands/audi/q5l/ 301
+/export/audi-q6l-e-tron-to-kenya/ /brands/audi/q6l-e-tron/ 301
+/export/bmw-3-series-li-to-kenya/ /brands/bmw/3-series-li/ 301
+/export/bmw-5-series-li-to-kenya/ /brands/bmw/5-series-li/ 301
+/export/bmw-i3-to-kenya/ /brands/bmw/i3/ 301
+/export/bmw-ix3-to-kenya/ /brands/bmw/ix3/ 301
+/export/bmw-x1-li-to-kenya/ /brands/bmw/x1-li/ 301
+/export/bmw-x3-li-to-kenya/ /brands/bmw/x3-li/ 301
+/export/hyundai-mufasa-to-kenya/ /brands/hyundai/mufasa/ 301
+/export/volkswagen-passat-pro-to-kenya/ /brands/volkswagen/volkswagen-passat-pro/ 301
+/export/volkswagen-sagitar-to-kenya/ /brands/volkswagen/volkswagen-sagitar/ 301
+/export/volkswagen-teramont-pro-to-kenya/ /brands/volkswagen/volkswagen-teramont-pro/ 301
+/export/volkswagen-tiguan-l-pro-to-kenya/ /brands/volkswagen/volkswagen-tiguan-l-pro/ 301
+/export/voyah-passion-to-kenya/ /brands/voyah/passion/ 301
+/export/xiaomi-su7-to-kenya/ /brands/xiaomi/su7/ 301
+/export/xiaomi-su7-ultra-to-kenya/ /brands/xiaomi/su7-ultra/ 301
+/export/xiaomi-yu7-to-kenya/ /brands/xiaomi/yu7/ 301

@@ -144,7 +144,14 @@ export const exportVehicles: ExportVehicle[] = [...specVehicles, ...stockVehicle
 // A pair is only published when at least one of the country's rate lines applies to the vehicle's
 // powertrain. Ethiopia, for example, publishes BEV lines only (fuel cars are barred), so a petrol
 // model gets no Ethiopia page rather than one that says "no duty published".
+/** Rated markets that drive on the left, so buyers there need a right-hand-drive build.
+ *  Of the countries with rate tables only Kenya; the rest drive on the right (left-hand drive). */
+export const DRIVES_LEFT = new Set(['kenya']);
+
+// 2026-12-14: no page for a model that is never built in right-hand drive into a drive-on-the-left
+// market. The page could only say "does not suit"; the 20 old URLs 301 to the model page.
 const appliesTo = (v: ExportVehicle, c: CountryCost) =>
+  !(DRIVES_LEFT.has(c.slug) && v.rhd === 'none') &&
   (c.lines ?? []).some((l) => !l.only || l.only.some((o) => v.dutyClasses.includes(o as never)));
 
 export const exportPairs: ExportPair[] = exportVehicles.flatMap((vehicle) =>
@@ -153,10 +160,6 @@ export const exportPairs: ExportPair[] = exportVehicles.flatMap((vehicle) =>
 
 export const exportPairPath = (p: ExportPair): string =>
   `/export/${p.vehicle.slug}-to-${p.country.slug}/`;
-
-/** Rated markets that drive on the left, so buyers there need a right-hand-drive build.
- *  Of the countries with rate tables only Kenya; the rest drive on the right (left-hand drive). */
-export const DRIVES_LEFT = new Set(['kenya']);
 
 export const pairsForVehicle = (vehicleSlug: string): ExportPair[] =>
   exportPairs.filter((p) => p.vehicle.slug === vehicleSlug);
