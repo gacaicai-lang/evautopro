@@ -4091,6 +4091,170 @@ Send us the model, quantity and destination and we will confirm feasibility hone
     related: ['import-chinese-cars-to-ghana', 'import-cars-from-china-to-ethiopia-2026-ev-only', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import'],
   },
 
+  'china-car-export-rules-2026-2027-importers-guide': {
+    slug: 'china-car-export-rules-2026-2027-importers-guide',
+    category: 'industry',
+    categoryLabel: 'Industry & Policy',
+    title: "China's Car Export Rules for 2026–2027: What Changed and What It Means for Importers",
+    seoTitle: "China Car Export Rules 2026–2027: Importer's Guide",
+    excerpt: "China has not banned new-car exports from 2027. Three real rules changed the trade: an annual export-licence review that now demands overseas service networks, export licences for pure-electric cars, and a 180-day rule that shuts the zero-mileage used-car channel.",
+    hero: '/images/faq-logistics.webp',
+    date: '2026-12-13 10:00:00',
+    readMin: 8,
+    expertInsight: "There is no 2027 ban on exporting new Chinese cars. What changed is who may export and what they must prove: since 1 January 2026 pure-electric passenger cars need an export licence, cars registered 180 days or less need the manufacturer's after-sales confirmation before they can leave China as used cars, and for 2027 MOFCOM requires licensed exporters to document real overseas service outlets. For an importer, the practical test is simple: buy through a channel that can show the export licence and the after-sales network for your country.",
+    body: `**Short answer:** China has not banned the export of new cars from 2027. You may have heard that rumour. It mixes up three real measures. Each one makes it harder to export cars without the manufacturer behind the deal, and each one changes what you should ask your supplier.
+
+## 1. The 2027 export-licence review: service networks now have to be proven
+
+Every year China's Ministry of Commerce (MOFCOM) reviews which companies may apply for car and motorcycle export licences. The review for 2027 was announced on 29 September 2026 (MOFCOM General Office notice Shang Ban Mao Han [2026] No. 404). The online filing opened on 30 September, and local commerce departments had to finish their first review by 28 October. MOFCOM published the list of qualifying companies for public comment on 17 November 2026.
+
+This is a routine annual cycle, not a ban. The requirements are stricter than before, though:
+
+- **Overseas after-sales outlets must be documented.** Applicants upload the cooperation agreement with each overseas service outlet, the outlet's local business or repair licence, and a statement of its repair capability. That statement needs photos, an equipment register, technician qualifications or training records, and spare-parts logistics records.
+- **There is a minimum number of outlets.** The number depends on the manufacturer's classification. A Class 1 vehicle manufacturer must document at least 50 outlets.
+- **Modified-vehicle producers must prove real production.** This covers ambulances, refrigerated trucks and other special vehicles. Producers must show last year's export record, chassis purchase contracts and invoices, MIIT product-catalogue listing and CCC certification for each model. If a lightly modified passenger car is filed for passenger-car export, the original car manufacturer must sign a shared after-sales service confirmation.
+- **Exporters must sign an overseas compliance commitment.** It covers fair pricing and accurate price declarations on export licences.
+- **Companies that miss the filing lose eligibility.** If a company does not file, or does not fix its materials during the comment period, its 2027 export-licence applications will not be accepted.
+
+The legal basis remains the 2012 notice on regulating car and motorcycle export order (Shang Chan Fa [2012] No. 318). It covers cars in general, including buses and trucks, not only passenger cars.
+
+## 2. Pure-electric passenger cars need an export licence (since 1 January 2026)
+
+On 26 September 2025, MOFCOM, the Ministry of Industry and Information Technology (MIIT), the General Administration of Customs and the State Administration for Market Regulation announced the change. From **1 January 2026**, passenger vehicles fitted **only with electric drive motors** and carrying a VIN go under export-licence management (reference customs code 8703801090). MOFCOM's later notices refer to it as Announcement No. 54 of 2025.
+
+Who may apply, and how, follows the same 2012 rules as other vehicles. The stated aim is to promote the healthy development of new-energy vehicle trade.
+
+The announcement does not mention plug-in hybrids (PHEV) or range-extended models (EREV). If you are buying one of those, ask your supplier to confirm the licence position for your exact model rather than assuming.
+
+## 3. The 180-day rule that ends "zero-mileage used cars" (since 1 January 2026)
+
+On 11 November 2025, MOFCOM, MIIT, the Ministry of Public Security and Customs issued a joint notice on used-car exports. From 1 January 2026, a car registered 180 days or less before the export application needs one document: an **after-sales service confirmation from the vehicle's manufacturer**. It must name the export country, the vehicle and the service outlet, and carry the manufacturer's seal. Without it, no export licence is issued. The notice also requires the brand, model and registration dates on the licence to match the vehicle registration certificate. Exporters are rated against a negative list of dishonest conduct.
+
+This is the rule behind the rumour that "new cars can no longer be exported". New cars can still be exported. What closed is the route that registered brand-new cars in China and shipped them as used cars without the manufacturer's involvement. We explain that channel in our guide to [zero-mileage used cars from China](/news/zero-mileage-used-cars-china-export-rules-2026/).
+
+## What changed for buyers
+
+| Situation | Before 2026 | From 2026–2027 |
+|---|---|---|
+| New pure-electric passenger car | No export licence needed | Export licence required |
+| Car registered 180 days or less, sold as used | Shipped freely as a used car | Needs the manufacturer's after-sales confirmation, or no licence |
+| Exporter's overseas service network | Light documentation | Outlets must be documented with contracts, licences, photos and parts records |
+| Price declaration on the licence | Basic checks | Signed compliance commitment on pricing |
+
+## What to ask your supplier now
+
+1. **Who holds the export licence for this car?** Ask for the company name. Check that it matches the company that invoices you and the bank account you pay.
+2. **Is this a new car or a used car on paper?** If it was registered in China, ask for the registration date. If it is under 180 days, ask for the manufacturer's after-sales confirmation for your country.
+3. **Where is the nearest authorised service outlet in my country?** Under the 2027 rules, a licensed exporter should be able to name it.
+4. **Is this exact model a pure-electric car under licence management?** If it is a PHEV or EREV, ask how it is classified.
+5. **Which documents ship with the car?** Ask for the commercial invoice, packing list, bill of lading, certificate of origin, export licence details and the warranty terms.
+
+Our [seven-point exporter check](/news/how-to-verify-a-chinese-car-exporter-before-you-pay/) explains how to verify the answers before you pay a deposit.
+
+## Why this is good news for importers
+
+These rules raise the cost of grey-market shipping. They make the manufacturer responsible for after-sales support abroad. A car bought through a licensed, authorised channel is more likely to come with warranty support, spare parts and a service outlet you can actually reach. That matters more than a small price gap on the invoice.
+
+EV Auto Pro holds dealer authorisation for Jetour. For any order, ask us for the export-licence and after-sales documents that apply to your model and destination, and we will show them before you pay.
+
+**Official sources:** [MOFCOM notice on 2027 car and motorcycle export-licence filing (Chinese)](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_4a7a0cc4efc84ec493d7cc7bcc26a05d.html) · [2027 qualifying-company list, public comment notice (Chinese)](https://wms.mofcom.gov.cn/zcfb/wmgl/art/2026/art_9823a241bff442cea855b026dafbe04d.html) · [Pure-electric passenger car export licence announcement, reported by Yicai (Chinese)](https://www.yicai.com/news/102845989.html) · [Used-car export notice full text, reported by Yicai (Chinese)](https://www.yicai.com/news/102912721.html)
+
+## Want to import Chinese new-energy vehicles? Contact us
+
+Tell us the model, quantity and destination country. We will reply with a quote, the export documents for your route and the after-sales arrangement for your market.
+
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20want%20to%20import%20Chinese%20new-energy%20vehicles.%20Please%20send%20a%20quote.) or email [info@evautopro.com](mailto:info@evautopro.com), or [send an inquiry](/contact/).`,
+    faqs: [
+      { q: 'Will China ban new car exports from 2027?', a: 'No. MOFCOM has not announced any ban on exporting new cars from 2027. The 2027 measure is the annual export-licence review (notice Shang Ban Mao Han [2026] No. 404). It now requires licensed exporters to document overseas after-sales outlets and sign a pricing compliance commitment.' },
+      { q: 'Do Chinese electric cars need an export licence?', a: 'Yes. Since 1 January 2026, passenger vehicles fitted only with electric drive motors (reference customs code 8703801090) are under export-licence management, under an announcement by MOFCOM, MIIT, Customs and SAMR dated 26 September 2025.' },
+      { q: 'Can I still buy a nearly new used car from China?', a: 'Only with the right paperwork. A car registered 180 days or less before export needs an after-sales service confirmation sealed by its manufacturer, naming your country and a service outlet. Without it, no export licence is issued. Cars registered longer than 180 days can still be exported as used cars through licensed exporters.' },
+      { q: 'Do these rules apply to trucks and buses?', a: 'The 2012 export-order notice and the annual licence review cover cars in general, including buses and trucks. Special vehicles such as ambulances and refrigerated trucks have extra requirements for modified-vehicle producers. The pure-electric licence rule applies to passenger cars.' },
+      { q: 'How do I check that my supplier is allowed to export?', a: 'Ask which company holds the export licence for your car. Check that the same company invoices you and owns the bank account you pay. For a car under 180 days from registration, ask for the manufacturer after-sales confirmation for your country.' },
+    ],
+    related: ['zero-mileage-used-cars-china-export-rules-2026', 'how-to-verify-a-chinese-car-exporter-before-you-pay'],
+  },
+
+  'zero-mileage-used-cars-china-export-rules-2026': {
+    slug: 'zero-mileage-used-cars-china-export-rules-2026',
+    category: 'industry',
+    categoryLabel: 'Industry & Policy',
+    title: "Zero-Mileage 'Used' Cars from China: Why the Channel Is Closing and What to Buy Instead",
+    seoTitle: 'Zero-Mileage Used Cars from China: 2026 Export Rules',
+    excerpt: "Since 1 January 2026, a car registered in China for 180 days or less cannot be exported as a used car without its manufacturer's after-sales confirmation. Here is what the rule says, why China introduced it, and how importers should buy now.",
+    hero: '/images/faq-quality.webp',
+    date: '2026-12-13 10:30:00',
+    readMin: 7,
+    expertInsight: "Zero-mileage used cars were brand-new cars registered in China and exported as used. They were cheaper and quicker to get, but they usually had no factory warranty or service network in the buyer's country. Since 1 January 2026, any car registered 180 days or less needs a manufacturer-sealed after-sales confirmation naming the destination country, or it gets no export licence. For most importers, the better route now is a new car through an authorised, licensed channel, or a genuinely used car past 180 days with full papers.",
+    body: `**Short answer:** Since 1 January 2026, a car registered in China for **180 days or less** gets no export licence as a used car unless its **manufacturer** provides a sealed after-sales service confirmation for the destination country. That rule largely ends the "zero-mileage used car" trade, in which brand-new cars were registered in China and shipped abroad as used. New cars can still be exported through licensed channels.
+
+## What is a "zero-mileage used car"?
+
+It is a car that has been registered in China but has barely been driven. In condition it is a new car; on paper it is a used one. China's Economic Daily describes these cars as registered vehicles with extremely low mileage whose condition is no different from new.
+
+Exporters liked this route because it skipped the manufacturer's export channel. It could put popular models into markets the brand did not yet serve, often at a lower price and with a shorter wait. Chinese coverage of the policy names the motives behind it: clearing dealer stock and older model years, using the price advantages of the used-car export channel, and dealers registering cars early to hit sales targets.
+
+The used-car export trade grew fast. According to the China Automobile Dealers Association (CADA), it started as a pilot in 2019. It shipped about 4,300 cars in 2020 and more than 436,000 in 2024, to over 160 countries and regions.
+
+## What the 2026 rule says
+
+On 11 November 2025, four ministries issued a joint notice to strengthen the management of used-car exports. They were the Ministry of Commerce (MOFCOM), the Ministry of Industry and Information Technology (MIIT), the Ministry of Public Security and the General Administration of Customs. The key points:
+
+- **180-day rule.** From 1 January 2026, for any car whose registration date is 180 days or less before the export application, the exporter must submit an **after-sales service confirmation** issued by the vehicle's manufacturer. It must state the export country, the vehicle details and the service outlet, and carry the manufacturer's official seal. **No confirmation, no export licence.**
+- **Only the manufacturer can issue it.** CADA's reading of the notice is that the confirmation must come from the company listed in MIIT's vehicle-manufacturer catalogue. Other group brands, sales companies, related companies or modification shops cannot issue it.
+- **Paperwork must match.** The brand, model, registration date and transfer-for-export date on the licence must match the vehicle registration certificate. Otherwise, no licence.
+- **Exporters are rated.** Local commerce departments assess exporters against a negative list of dishonest conduct. It includes forged registration certificates or after-sales confirmations, failing warranty and after-sales duties, and repeated licence errors.
+- **Transition.** Cars that had already completed transfer registration for export before the rule took effect may be shipped under the old contracts.
+
+Its stated purpose is to stop new cars being exported in the name of used cars, keep competition orderly, and let used-car exports grow on a sound basis.
+
+## Why the channel was a risk for importers
+
+The low price of a zero-mileage car hid costs that usually showed up after delivery:
+
+- **No local warranty.** The manufacturer had not sold the car into your market, so its overseas dealers had no obligation to honour the warranty.
+- **No service network or parts plan.** Software updates, battery diagnostics and spare parts all depend on the brand supporting your country. For electric cars this matters even more.
+- **Price pressure on your own business.** Cheap grey-market units compete with the authorised dealers who are building the brand in your market. The Economic Daily report notes that this damaged trust in Chinese brands abroad.
+- **Registration surprises.** Your own country may treat the car as used, not new. That affects import eligibility and duty. Check with your customs broker before buying.
+
+## What to buy instead
+
+**Option 1: New cars through an authorised, licensed channel.** This is the default for most dealers and fleets. You get a new-car title, the manufacturer's warranty terms and, under the 2027 export-licence rules, a documented after-sales outlet. Ask your supplier to name that outlet for your country.
+
+**Option 2: Genuinely used cars past 180 days, with full papers.** Used-car exports continue. A car registered more than 180 days before export does not need the manufacturer's confirmation. It still needs a licensed exporter and matching registration documents.
+
+**Option 3: A recently registered car with the manufacturer's confirmation.** This is possible, but only if the manufacturer agrees to support the car in your country. In practice, that is close to buying through the authorised channel anyway.
+
+## Five questions to ask before you pay
+
+1. What is the car's registration date in China, if any? Can I see the registration certificate?
+2. If it is 180 days or less: where is the manufacturer's sealed after-sales confirmation naming my country?
+3. Which company holds the export licence? Is it the same company that invoices me?
+4. Which service outlet in my country will handle warranty and parts?
+5. Will my country register this car as new or as used?
+
+Our [seven-point exporter check](/news/how-to-verify-a-chinese-car-exporter-before-you-pay/) covers how to verify the answers. For the wider rule changes, including export licences for pure-electric cars and the 2027 export-licence review, read [China's car export rules for 2026–2027](/news/china-car-export-rules-2026-2027-importers-guide/).
+
+## How EV Auto Pro supplies
+
+We supply new Chinese vehicles for export. We hold dealer authorisation for Jetour. For every order we share the export and after-sales documents for your model and destination before payment, so you can check them yourself.
+
+**Sources:** [Used-car export notice full text, reported by Yicai (Chinese)](https://www.yicai.com/news/102912721.html) · [CADA policy interpretation (Chinese)](https://www.cada.cn/Trends/info_92_10384.html) · [Economic Daily via People's Daily Online (Chinese)](http://finance.people.com.cn/n1/2025/1204/c1004-40617170.html)
+
+## Want to import Chinese new-energy vehicles? Contact us
+
+Send us the model, quantity and destination. We will quote new vehicles through the proper export channel and confirm the after-sales arrangement for your market.
+
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20want%20to%20import%20new%20Chinese%20new-energy%20vehicles.%20Please%20send%20a%20quote.) or email [info@evautopro.com](mailto:info@evautopro.com), or [send an inquiry](/contact/).`,
+    faqs: [
+      { q: 'What is a zero-mileage used car from China?', a: 'A car that was registered in China but barely driven, so it is new in condition but used on paper. Exporters shipped these as used cars, often without the manufacturer supporting the car in the destination market.' },
+      { q: 'Are zero-mileage used car exports from China banned?', a: 'Not banned outright, but tightly restricted. Since 1 January 2026, a car registered 180 days or less before export needs an after-sales service confirmation sealed by its manufacturer, naming the export country and a service outlet. Without it, no export licence is issued.' },
+      { q: 'Who issues the after-sales service confirmation?', a: 'The vehicle manufacturer listed in MIIT\'s vehicle-manufacturer catalogue. According to CADA\'s interpretation, other group brands, sales companies, related companies or modification shops cannot issue it.' },
+      { q: 'Can I still import used cars from China?', a: 'Yes. Cars registered more than 180 days before export can still be exported as used cars by licensed exporters, with registration details that match the export licence. Check your own country\'s rules on used-vehicle imports first.' },
+      { q: 'What should I buy instead of zero-mileage cars?', a: 'For most dealers and fleets: new cars through an authorised, licensed export channel. You get warranty terms and a documented service outlet in your country, which matter more than a small price difference.' },
+    ],
+    related: ['china-car-export-rules-2026-2027-importers-guide', 'how-to-verify-a-chinese-car-exporter-before-you-pay'],
+  },
+
 };
 
 export const newsSlugs = Object.keys(news);
