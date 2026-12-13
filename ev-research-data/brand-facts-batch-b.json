@@ -1,0 +1,497 @@
+[
+ {
+  "slug": "dongfeng",
+  "brand_en": "Dongfeng",
+  "brand_cn": "东风",
+  "tagline": "One of China's Big Four State Automakers",
+  "founded": "1969",
+  "hq": "Wuhan, Hubei, China",
+  "badges": [
+   "State-owned Big Four",
+   "EV + ICE",
+   "Passenger and commercial"
+  ],
+  "positioning": "Dongfeng Motor is one of China's four largest state-owned automakers, founded in 1969 in Wuhan. It runs an unusually wide portfolio: its own passenger brands including Aeolus, Forthing and Nammi, the premium Voyah brand, a very large commercial-vehicle business, and long-running joint ventures with Nissan and Honda. For an export buyer that breadth is the point — passenger cars, pickups, vans and trucks come from one counterparty.",
+  "export_markets": "Dongfeng runs a genuine official export programme and is among China's larger vehicle exporters. Reported strengths are Russia and Central Asia, the Middle East, Southeast Asia, Latin America and Africa, with assembly operations or announced assembly in several of those regions. Model availability differs sharply by country because the group sells so many different lines, so confirm the exact model, trim and homologation for your market with us first.",
+  "ownership": "Dongfeng Motor Corporation is a central state-owned enterprise administered by China's SASAC. Its listed arm, Dongfeng Motor Group, trades in Hong Kong (Hong Kong Exchange: 489).",
+  "models": [
+   {
+    "name": "Dongfeng Aeolus (Fengshen)",
+    "body": "Compact sedan and SUV",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The mainstream passenger line — conventional, affordable family cars that suit markets not yet ready for full electrification."
+   },
+   {
+    "name": "Dongfeng Nammi 01",
+    "body": "Compact hatchback",
+    "fuel": "BEV",
+    "note": "A small, low-cost electric hatchback from Dongfeng's dedicated EV brand, aimed at urban buyers and small fleets."
+   },
+   {
+    "name": "Dongfeng Box",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "A compact electric city car built for cost — one of the group's more export-friendly EVs where duty and range requirements are modest."
+   },
+   {
+    "name": "Dongfeng Forthing T5 EVO",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A styling-led compact SUV from the Forthing brand, positioned for value-conscious private buyers."
+   },
+   {
+    "name": "Dongfeng Rich 6",
+    "body": "Pickup",
+    "fuel": "Diesel and petrol",
+    "note": "A working double-cab pickup with a long export history, common in Latin America and the Middle East."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🏛️",
+    "title": "Central State-Owned Scale",
+    "desc": "One of China's Big Four automakers, directly administered by SASAC — the kind of counterparty that survives multi-year fleet and government tenders."
+   },
+   {
+    "icon": "🚚",
+    "title": "Cars and Commercial Together",
+    "desc": "Passenger cars, pickups, vans and heavy trucks under one group, so a mixed fleet order does not need to be split across suppliers."
+   },
+   {
+    "icon": "🌍",
+    "title": "Long Export Track Record",
+    "desc": "Dongfeng has been exporting for decades and is established in Russia, Central Asia, the Middle East, Latin America and Africa."
+   },
+   {
+    "icon": "🤝",
+    "title": "JV Engineering Heritage",
+    "desc": "Decades of joint-venture manufacturing with Nissan and Honda in China left real quality-system discipline in the group's own products."
+   }
+  ],
+  "markets": [
+   {
+    "code": "RU",
+    "name": "Russia",
+    "stat": "Major reported export market"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Central Asia presence"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "CL",
+    "name": "Chile",
+    "stat": "Latin America presence"
+   },
+   {
+    "code": "VN",
+    "name": "Vietnam",
+    "stat": "Southeast Asia presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "foton",
+  "brand_en": "Foton",
+  "brand_cn": "福田",
+  "tagline": "China's Commercial Vehicle Volume Leader",
+  "founded": "1996",
+  "hq": "Beijing, China",
+  "badges": [
+   "Commercial vehicle specialist",
+   "Commercial + EV",
+   "Trucks, vans and pickups"
+  ],
+  "positioning": "Foton Motor is China's largest commercial-vehicle maker by volume — light, medium and heavy trucks, vans, buses and pickups — with a fast-growing battery-electric commercial line-up. For export buyers this is a fleet and work-vehicle brand, not a passenger-car brand: the questions that matter are payload, axle configuration, body type and service parts, and those are the questions we quote against.",
+  "export_markets": "Foton is one of the most export-oriented Chinese vehicle makers, reporting sales in more than 100 countries with assembly operations in several of them. Southeast Asia, the Middle East, Africa, Latin America and Russia and Central Asia are the core regions. Because commercial-vehicle homologation, emissions class and body configuration vary so much by country, we confirm spec, axle layout and certification per order rather than quoting a generic model.",
+  "ownership": "Beijing Foton Motor (Shanghai Exchange: 600166) is a listed Chinese commercial-vehicle maker whose largest shareholder is the state-owned Beijing Automotive Group, BAIC. Daimler Truck has been a long-standing joint-venture partner through the Beijing Foton Daimler heavy-truck business.",
+  "models": [
+   {
+    "name": "Foton Tunland G7 / G9",
+    "body": "Pickup",
+    "fuel": "Diesel and petrol",
+    "note": "Double-cab work pickups aimed at the segment Hilux and Ranger own — the group's most export-relevant light vehicle."
+   },
+   {
+    "name": "Foton Aumark",
+    "body": "Light truck",
+    "fuel": "Diesel and BEV",
+    "note": "The volume light truck for urban distribution, available with a battery-electric drivetrain for city-delivery fleets."
+   },
+   {
+    "name": "Foton View",
+    "body": "Van and minibus",
+    "fuel": "Diesel and BEV",
+    "note": "Panel van and passenger-minibus variants used widely for cargo, shuttle and staff-transport duty."
+   },
+   {
+    "name": "Foton Auman",
+    "body": "Heavy truck / tractor unit",
+    "fuel": "Diesel and LNG",
+    "note": "The heavy line, developed with Daimler Truck involvement — long-haul tractors, tippers and mixers."
+   },
+   {
+    "name": "Foton Toano",
+    "body": "Passenger van",
+    "fuel": "Diesel",
+    "note": "A large passenger van for tourism, hotel-shuttle and staff-transport operators."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚛",
+    "title": "China's Top CV Volume",
+    "desc": "The largest Chinese commercial-vehicle maker by volume, which means parts commonality and supply depth that smaller CV brands cannot match."
+   },
+   {
+    "icon": "🌏",
+    "title": "100+ Countries Reported",
+    "desc": "A genuinely global commercial footprint with overseas assembly — this is a brand used to exporting, not learning to."
+   },
+   {
+    "icon": "⚙️",
+    "title": "Daimler Truck Partnership",
+    "desc": "The Beijing Foton Daimler joint venture put German heavy-truck engineering practice into the Auman line."
+   },
+   {
+    "icon": "🔋",
+    "title": "Electric Commercial Ready",
+    "desc": "Battery-electric light trucks and vans are already in series production, useful where cities are restricting diesel delivery vehicles."
+   }
+  ],
+  "markets": [
+   {
+    "code": "PH",
+    "name": "Philippines",
+    "stat": "Strong commercial presence"
+   },
+   {
+    "code": "RU",
+    "name": "Russia",
+    "stat": "Major truck market"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "stat": "Middle East presence"
+   },
+   {
+    "code": "PE",
+    "name": "Peru",
+    "stat": "Latin America presence"
+   },
+   {
+    "code": "ZA",
+    "name": "South Africa",
+    "stat": "Africa presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "saic",
+  "brand_en": "SAIC",
+  "brand_cn": "上汽",
+  "tagline": "China's Largest Automaker and the Owner of MG",
+  "founded": "1955",
+  "hq": "Shanghai, China",
+  "badges": [
+   "China's largest automaker",
+   "EV + ICE",
+   "Owns MG and Maxus"
+  ],
+  "positioning": "SAIC Motor is China's largest automaker by volume and the parent of MG, Maxus, Roewe and Rising Auto, as well as the partner in the country's two biggest passenger-car joint ventures with Volkswagen and General Motors. For export buyers SAIC matters mostly through MG — the revived British marque that has become China's single biggest passenger-vehicle export brand — and through Maxus vans and pickups.",
+  "export_markets": "SAIC is consistently China's number-one vehicle exporter. Europe is the largest destination, driven by MG; Australia and New Zealand, the Middle East, Latin America, Southeast Asia and India through the MG Motor India joint venture are all established, and SAIC operates overseas plants including Thailand and Indonesia. Availability is brand- and model-specific, so tell us whether you need MG, Maxus or another SAIC line and we will confirm from there.",
+  "ownership": "SAIC Motor Corporation (Shanghai Exchange: 600104) is a listed Chinese automaker controlled by the Shanghai municipal state-owned assets commission. It owns the MG and Maxus marques outright.",
+  "models": [
+   {
+    "name": "MG4 EV",
+    "body": "Compact hatchback",
+    "fuel": "BEV",
+    "note": "A rear-wheel-drive electric hatchback that became one of the best-selling Chinese EVs in Europe — the brand's most recognised export model."
+   },
+   {
+    "name": "MG ZS",
+    "body": "Compact SUV",
+    "fuel": "Petrol, hybrid and BEV",
+    "note": "The global volume model. Offered with combustion, hybrid and electric drivetrains, which is why it fits so many different markets."
+   },
+   {
+    "name": "MG HS",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The larger family SUV, positioned against mainstream Japanese and Korean rivals on equipment for the money."
+   },
+   {
+    "name": "Maxus T60 / T90",
+    "body": "Pickup",
+    "fuel": "Diesel and BEV",
+    "note": "Double-cab work pickups, including a battery-electric version — sold as LDV in some markets."
+   },
+   {
+    "name": "Maxus V80 / Deliver 9",
+    "body": "Panel van",
+    "fuel": "Diesel and BEV",
+    "note": "Light commercial vans for distribution fleets, with electric variants already in overseas service."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🥇",
+    "title": "China's #1 Exporter",
+    "desc": "The largest Chinese vehicle exporter year after year — the logistics, homologation and after-sales machinery is fully built out."
+   },
+   {
+    "icon": "🇬🇧",
+    "title": "MG Is a Known Badge",
+    "desc": "In many markets MG is not read as a Chinese brand at all, which removes a real sales objection your customers would otherwise raise."
+   },
+   {
+    "icon": "🏭",
+    "title": "Overseas Plants",
+    "desc": "Manufacturing in Thailand, Indonesia, India and elsewhere means established regional parts supply rather than everything shipping from Shanghai."
+   },
+   {
+    "icon": "🚐",
+    "title": "Cars and LCVs Together",
+    "desc": "MG for passenger volume, Maxus for vans and pickups — a mixed dealer or fleet order can be filled from one group."
+   }
+  ],
+  "markets": [
+   {
+    "code": "GB",
+    "name": "United Kingdom",
+    "stat": "Largest MG market"
+   },
+   {
+    "code": "AU",
+    "name": "Australia",
+    "stat": "Top-selling Chinese brand"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Local manufacturing"
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "stat": "MG Motor India JV"
+   },
+   {
+    "code": "MX",
+    "name": "Mexico",
+    "stat": "Major Latin America market"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "voyah",
+  "brand_en": "Voyah",
+  "brand_cn": "岚图",
+  "tagline": "Dongfeng's Premium New-Energy Brand",
+  "founded": "2018",
+  "hq": "Wuhan, Hubei, China",
+  "badges": [
+   "Dongfeng premium tier",
+   "EV + EREV",
+   "MPV, SUV and sedan"
+  ],
+  "positioning": "Voyah is the premium new-energy brand of state-owned Dongfeng Motor, launched in 2018 and aimed at the upper end of the Chinese market. The range is battery-electric and range-extended across MPVs, SUVs and sedans, and the Dreamer MPV in particular has found a following among executives and chauffeur fleets.",
+  "export_markets": "Voyah runs an official export programme and has been one of the more visible premium Chinese NEV brands abroad. Reported markets include Norway and other parts of Europe, Israel, the Middle East, Central Asia and Southeast Asia. Volumes are modest compared with mass-market Chinese brands and the dealer network is thin in most countries, so confirm current availability, lead time and service arrangements for your market before ordering.",
+  "ownership": "Voyah Automobile is a subsidiary of Dongfeng Motor, a central state-owned enterprise administered by China's SASAC. Dongfeng's listed arm trades in Hong Kong (Hong Kong Exchange: 489).",
+  "models": [
+   {
+    "name": "Voyah Dreamer",
+    "body": "Full-size MPV",
+    "fuel": "BEV and EREV",
+    "note": "The brand's signature model — a premium six- and seven-seat MPV for executive transport, available fully electric or range-extended."
+   },
+   {
+    "name": "Voyah Free",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "The model that launched the brand and the one most often seen in European and Middle Eastern markets."
+   },
+   {
+    "name": "Voyah Courage",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A smaller, more affordable electric SUV that widens the brand below the Free."
+   },
+   {
+    "name": "Voyah Passion",
+    "body": "Mid-size sedan",
+    "fuel": "BEV and EREV",
+    "note": "A premium electric sedan with the option of a range extender for long-distance use."
+   },
+   {
+    "name": "Voyah Taishan",
+    "body": "Full-size SUV",
+    "fuel": "EREV",
+    "note": "The flagship three-row SUV, positioned as the brand's most luxurious model."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚐",
+    "title": "Premium MPV Specialist",
+    "desc": "The Dreamer targets exactly the chauffeur, hotel and corporate-shuttle demand that is hard to fill with electric product in most markets."
+   },
+   {
+    "icon": "🔌",
+    "title": "Range Extender Option",
+    "desc": "Most models offer an EREV drivetrain, which keeps a premium NEV usable where fast charging is still unreliable."
+   },
+   {
+    "icon": "🏛️",
+    "title": "State-Owned Backing",
+    "desc": "Owned by Dongfeng, one of China's Big Four automakers — a stable parent behind a young premium brand."
+   },
+   {
+    "icon": "🇳🇴",
+    "title": "European Beachhead",
+    "desc": "Norway and neighbouring markets have taken Voyah since early on, so the brand has real experience meeting European homologation."
+   }
+  ],
+  "markets": [
+   {
+    "code": "NO",
+    "name": "Norway",
+    "stat": "European entry market"
+   },
+   {
+    "code": "IL",
+    "name": "Israel",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Middle East presence"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Central Asia presence"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Southeast Asia presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "wuling",
+  "brand_en": "Wuling",
+  "brand_cn": "五菱",
+  "tagline": "The People's Car — China's Small EV and Micro-Van Champion",
+  "founded": "2002",
+  "hq": "Liuzhou, Guangxi, China",
+  "badges": [
+   "Hong Guang Mini EV maker",
+   "EV",
+   "Value micro-mobility"
+  ],
+  "positioning": "Wuling is the volume brand of SAIC-GM-Wuling, the joint venture between SAIC, General Motors and Guangxi Automobile. It became globally known with the Hong Guang Mini EV, for a period the best-selling electric car in the world. Its strength is genuinely affordable small EVs, micro-vans and compact MPVs — vehicles priced where mass-market buyers and small businesses actually are.",
+  "export_markets": "Wuling exports both directly and through GM's overseas operations. Indonesia is the flagship market, with a local plant in Cikarang building the Air EV and Almaz; the Air EV has been exported onward to Thailand, Vietnam and other Southeast Asian markets, and Latin America takes Wuling vans and small EVs. Micro-EV homologation varies widely and some markets will not certify the smallest models at all, so confirm yours with us before ordering.",
+  "ownership": "Wuling is a brand of SAIC-GM-Wuling Automobile, a joint venture between SAIC Motor, General Motors and Guangxi Automobile Group, based in Liuzhou, Guangxi.",
+  "models": [
+   {
+    "name": "Wuling Hong Guang Mini EV",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "The car that proved ultra-cheap electric mobility could sell at scale — for a period the world's best-selling EV. Short range by design, very low cost."
+   },
+   {
+    "name": "Wuling Air EV",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "The export-engineered small EV, built in Indonesia as well as China and the model most likely to be certifiable in your market."
+   },
+   {
+    "name": "Wuling Bingo",
+    "body": "Compact hatchback",
+    "fuel": "BEV",
+    "note": "A step up in size and range from the Mini EV, aimed at buyers who need a real everyday car rather than a neighbourhood vehicle."
+   },
+   {
+    "name": "Wuling Hong Guang V / Rongguang",
+    "body": "Micro van",
+    "fuel": "Petrol",
+    "note": "The workhorse micro-van that made the brand — cargo and passenger versions used by small businesses across emerging markets."
+   },
+   {
+    "name": "Wuling Starlight",
+    "body": "Compact sedan",
+    "fuel": "BEV and plug-in hybrid",
+    "note": "A family sedan positioned at value pricing, offered electric and plug-in hybrid."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "💴",
+    "title": "Lowest Entry Price in EV",
+    "desc": "Wuling defines the bottom of the electric market. If your buyers are price-first, no other brand gets you to that number."
+   },
+   {
+    "icon": "🏭",
+    "title": "Indonesian Manufacturing",
+    "desc": "A working ASEAN plant means regional supply, local content and parts channels already exist for Southeast Asian buyers."
+   },
+   {
+    "icon": "🚚",
+    "title": "Micro-Vans for Small Business",
+    "desc": "The Hong Guang V and Rongguang vans serve the market segment that actually generates repeat fleet orders in emerging economies."
+   },
+   {
+    "icon": "🤝",
+    "title": "GM and SAIC Behind It",
+    "desc": "A joint venture of General Motors and China's largest automaker — unusual credibility for a budget brand."
+   }
+  ],
+  "markets": [
+   {
+    "code": "ID",
+    "name": "Indonesia",
+    "stat": "Local plant, flagship market"
+   },
+   {
+    "code": "VN",
+    "name": "Vietnam",
+    "stat": "Air EV market"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "PH",
+    "name": "Philippines",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "PE",
+    "name": "Peru",
+    "stat": "Latin America presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ }
+]

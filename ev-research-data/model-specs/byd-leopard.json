@@ -1,0 +1,359 @@
+[
+ {
+  "brand_slug": "byd-leopard",
+  "slug": "bao-5",
+  "model": "Bao 5",
+  "model_cn": "方程豹豹5",
+  "years": "2023–present",
+  "generation_note": "Exported to Australia and New Zealand as the Denza B5 with a lower 400 kW output. A Long Range version with a 47.8 kWh Blade pack and 210 km CLTC electric range was added in 2025.",
+  "body": "Body-on-frame off-road SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "DMO — 1.5T plus dual motors, 31.8 kWh Blade LFP (China)",
+    "power_kw": 505,
+    "power_ps": 687,
+    "torque_nm": 760,
+    "battery_kwh": 31.8,
+    "range_km": 1200,
+    "range_standard": "CLTC",
+    "electric_range_km": 125,
+    "accel_0_100_s": 4.8,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "DMO — Australia / New Zealand specification",
+    "power_kw": 400,
+    "power_ps": 544,
+    "torque_nm": 750,
+    "battery_kwh": 31.8,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 100,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "Long Range — 47.8 kWh Blade LFP",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 47.8,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 210,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4890, "width": 1970, "height": 1920, "wheelbase": 2800 },
+  "curb_weight_kg": 3007,
+  "cargo_l": null,
+  "trims": [
+   "31.8 kWh Blade — 125 km CLTC electric, 1,200 km total",
+   "47.8 kWh Long Range — 210 km CLTC electric",
+   "Australia / New Zealand — 400 kW, sold as Denza B5"
+  ],
+  "highlights": [
+   { "title": "Body-on-frame with three differential locks", "desc": "A ladder chassis, three locking differentials, 35-degree approach and 32-degree departure angles. This is genuine off-road hardware, not styling — it is built to do what a Land Cruiser does." },
+   { "title": "505 kW from a plug-in hybrid off-roader", "desc": "687 horsepower and 760 Nm, reaching 100 km/h in 4.8 seconds while weighing three tonnes. No conventional diesel off-roader comes close." },
+   { "title": "Already exported to five markets", "desc": "Brazil, the Philippines, the UAE, Australia and New Zealand. Australian and New Zealand cars are sold as the Denza B5 with a 400 kW tune." },
+   { "title": "1,200 km combined range", "desc": "125 km on electricity plus a petrol engine. An off-road vehicle that runs a working week on battery power and still crosses a desert." }
+  ],
+  "equipment": {
+   "exterior": ["Body-on-frame chassis", "Three differential locks", "Optional Cloud-P active suspension", "Roof rails and side steps"],
+   "interior": ["50-inch head-up display", "Devialet sound system", "Large central touchscreen"],
+   "safety": ["LiDAR on Intelligent Driving edition", "Three differential locks", "BYD Blade LFP battery"]
+  },
+  "positioning": "The Bao 5 is the first model from Fang Cheng Bao, BYD's off-road sub-brand — a 4,890 mm body-on-frame SUV on a 2,800 mm wheelbase with three differential locks and a 35-degree approach angle. Its DMO plug-in hybrid drivetrain pairs a 1.5-litre turbo with two motors for 505 kW and 760 Nm in China specification, reaching 100 km/h in 4.8 seconds despite weighing three tonnes, with 125 km of electric range and 1,200 km CLTC combined.\n\nIt is a serious off-road vehicle rather than a styling exercise, and it is already exported to Brazil, the Philippines, the UAE, Australia and New Zealand — with Australian and New Zealand cars badged as the Denza B5 and detuned to 400 kW. For an importer that existing certification across several regions is a substantial head start, particularly the Gulf and Latin American routes.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "The UAE is a confirmed market; desert off-roading is a mainstream pursuit in the Gulf and buyers there want capability with performance." },
+   { "market": "Latin America", "reason": "Brazil is a confirmed market, and body-on-frame off-roaders serve agricultural and rural transport across the region." },
+   { "market": "Australia and New Zealand", "reason": "Confirmed markets selling it as the Denza B5, with off-road capability that matches local expectations." },
+   { "market": "Central Asia", "reason": "Rough roads and long distances where the plug-in hybrid's 1,200 km total range and four-wheel drive both matter." }
+  ],
+  "export_notes": "Both LHD and RHD exist in practice — Australia and New Zealand take right-hand-drive units badged Denza B5. Note the power difference: China cars produce 505 kW while Australian and New Zealand specification is 400 kW, so quote the correct figure for the destination build. Confirmed export markets are Brazil, the Philippines, the UAE, Australia and New Zealand. Kerb weight of about three tonnes affects driving-licence categories and road tax in some markets — check before ordering. Charging is GB/T on China-market cars.",
+  "rivals": ["Toyota Land Cruiser Prado", "Haval H9", "Ford Bronco"],
+  "faqs": [
+   { "q": "Is this a genuine off-road vehicle?", "a": "Yes. It uses body-on-frame ladder construction with three locking differentials, a 35-degree approach angle and a 32-degree departure angle, plus optional active suspension. That is the same fundamental architecture as a Land Cruiser Prado. The plug-in hybrid drivetrain actually helps off-road, because electric motors deliver precise torque at low speed better than a mechanical transfer case." },
+   { "q": "Why is the Australian version less powerful?", "a": "BYD sells it in Australia and New Zealand as the Denza B5 with a 400 kW tune rather than the Chinese 505 kW, likely for certification and durability reasons in those markets. Torque is nearly the same at 750 Nm against 760. If your destination follows Australian standards, you may receive the lower-output build — so we confirm the exact specification on the invoice rather than quoting Chinese figures." },
+   { "q": "Which battery version should I order?", "a": "The Long Range with the 47.8 kWh Blade pack if it is available for your market — 210 km of electric range against 125 km transforms how the vehicle is used day to day, and the fuel saving for a three-tonne SUV is substantial. The standard 31.8 kWh version costs less and still gives 1,200 km combined range, which is enough for most buyers who mainly want the off-road capability." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fangchengbao_Bao_5",
+   "https://cnevpost.com/2025/10/20/byd-fang-cheng-bao-launches-new-variants-for-bao-5-8/"
+  ]
+ },
+ {
+  "brand_slug": "byd-leopard",
+  "slug": "bao-8",
+  "model": "Bao 8",
+  "model_cn": "方程豹豹8",
+  "years": "2024–present",
+  "generation_note": "Exported as the Denza B8 in Australia and New Zealand with a 425 kW tune against China's 550 kW.",
+  "body": "Full-size off-road SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "DMO — 2.0T plus dual motors, 36.8 kWh Blade LFP (China)",
+    "power_kw": 550,
+    "power_ps": 748,
+    "torque_nm": 760,
+    "battery_kwh": 36.8,
+    "range_km": 1200,
+    "range_standard": "CLTC",
+    "electric_range_km": 125,
+    "accel_0_100_s": 4.8,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "DMO — Australia / New Zealand specification",
+    "power_kw": 425,
+    "power_ps": 578,
+    "torque_nm": 760,
+    "battery_kwh": 36.8,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 100,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 5195, "width": 1994, "height": 1905, "wheelbase": 2920 },
+  "curb_weight_kg": 3305,
+  "cargo_l": null,
+  "trims": [
+   "Seven-seat 2+3+2",
+   "Six-seat 2+2+2",
+   "Five-seat",
+   "China 550 kW / Australia and New Zealand 425 kW"
+  ],
+  "highlights": [
+   { "title": "DiSus-P air suspension with 220–310 mm clearance", "desc": "Ground clearance adjustable across a 90 mm range. It sits low for highway driving and lifts for serious terrain — a capability that costs far more on any European equivalent." },
+   { "title": "748 horsepower in a seven-seat off-roader", "desc": "550 kW and 760 Nm, reaching 100 km/h in 4.8 seconds while weighing 3,305 kg. The numbers are absurd for the category, and they sell the car." },
+   { "title": "Huawei Qiankun ADS 3.0 with LiDAR", "desc": "Huawei's driver-assistance system on a body-on-frame off-roader, plus a 50-inch augmented-reality head-up display and three interior screens." },
+   { "title": "Export programme already running", "desc": "Australia and New Zealand from December 2025, the Philippines from April 2026 and Malaysia from May 2026 — a structured international rollout rather than ad-hoc parallel export." }
+  ],
+  "equipment": {
+   "exterior": ["DiSus-P air suspension, 220–310 mm clearance", "Three automatic differential locks", "Body-on-frame chassis", "Roof rails"],
+   "interior": ["Three screens — 12.3\" + 17.3\" + 12.3\"", "50-inch AR head-up display", "Five, six or seven seats"],
+   "safety": ["Huawei Qiankun ADS 3.0 with LiDAR", "Three differential locks", "Low-speed 4WD with snow, sand, mud and wading modes"]
+  },
+  "positioning": "The Bao 8 is Fang Cheng Bao's flagship — a 5,195 mm body-on-frame SUV on a 2,920 mm wheelbase, seating five, six or seven, weighing 3,305 kg. Its DMO drivetrain pairs a 2.0-litre turbo with two motors for 550 kW and 760 Nm in China specification, with 125 km of electric range and 1,200 km CLTC combined, and DiSus-P air suspension that adjusts ground clearance from 220 to 310 mm.\n\nIt combines genuine off-road hardware — three automatic differential locks, low-range four-wheel drive, wading mode — with Huawei's Qiankun ADS 3.0 driver assistance and a 50-inch head-up display. BYD is rolling it out internationally on a schedule: Australia and New Zealand from December 2025, the Philippines from April 2026, Malaysia from May 2026. That structured export programme is unusual and valuable.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Full-size off-road SUV demand in the Gulf is exceptional, and adjustable air suspension suits both desert and highway use." },
+   { "market": "Australia and New Zealand", "reason": "Confirmed markets from December 2025, sold as the Denza B8, with off-road capability matching local expectations." },
+   { "market": "Southeast Asia", "reason": "The Philippines from April 2026 and Malaysia from May 2026 are confirmed, and seven-seat capability suits regional family sizes." },
+   { "market": "Central Asia", "reason": "Rough terrain and long distances where 1,200 km combined range and locking differentials both earn their keep." }
+  ],
+  "export_notes": "Both LHD and RHD exist — Australia, New Zealand and Malaysia take right-hand-drive units badged Denza B8. Power differs by market: 550 kW in China against 425 kW in Australia and New Zealand, so quote the destination figure. Kerb weight of 3,305 kg exceeds the standard driving-licence limit in several countries and changes road-tax brackets in others — this is the most common registration obstacle for the model and must be checked before ordering. Charging is GB/T on China-market cars.",
+  "rivals": ["Toyota Land Cruiser", "Denza N9", "Land Rover Defender"],
+  "faqs": [
+   { "q": "Is 3,305 kg going to cause registration problems?", "a": "It can. In several markets a vehicle over three tonnes falls outside the standard driving-licence category, moves into a higher road-tax bracket, or triggers commercial-vehicle rules. Check with your registration authority before ordering rather than after the units land — this is the single most common obstacle with vehicles in this class and it is entirely solvable if identified early." },
+   { "q": "What does the air suspension actually do off-road?", "a": "DiSus-P adjusts ground clearance from 220 mm to 310 mm. Lowered, the vehicle handles and consumes fuel like a normal SUV on the highway; raised, it clears obstacles that would ground a fixed-height vehicle. Combined with three automatic differential locks and dedicated snow, sand, mud and wading modes, it means one vehicle genuinely serves both duties rather than compromising on each." },
+   { "q": "When can I get it in my market?", "a": "BYD is following a published rollout: Australia and New Zealand from December 2025, the Philippines from April 2026, Malaysia from May 2026. Where an official launch is scheduled, factory warranty and service will follow and you would be competing with BYD's own channel. Outside those markets it remains parallel-export. Tell us your destination and we will confirm which situation applies." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fangchengbao_Bao_8",
+   "https://cnevpost.com/2025/10/20/byd-fang-cheng-bao-launches-new-variants-for-bao-5-8/"
+  ]
+ },
+ {
+  "brand_slug": "byd-leopard",
+  "slug": "titanium-3",
+  "model": "Titanium 3",
+  "model_cn": "方程豹钛3",
+  "years": "2025–present",
+  "generation_note": "Also written Tai 3 or Ti3. Unlike the Bao models this is a battery-electric compact SUV rather than a body-on-frame off-roader.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "65.28 kWh BYD Blade LFP — RWD",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": null,
+    "battery_kwh": 65.28,
+    "range_km": 510,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "75.6 kWh Blade LFP — AWD flagship",
+    "power_kw": 310,
+    "power_ps": 421,
+    "torque_nm": null,
+    "battery_kwh": 75.6,
+    "range_km": 565,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4605, "width": 1900, "height": 1720, "wheelbase": 2745 },
+  "curb_weight_kg": 2265,
+  "cargo_l": null,
+  "trims": [
+   "65.28 kWh RWD — 510 km CLTC, 160 kW",
+   "72.96 kWh — mid variant",
+   "75.6 kWh AWD — 565 km CLTC, 310 kW",
+   "Ultra — with DJI Lingyuan drone system"
+  ],
+  "highlights": [
+   { "title": "10 to 97 percent in nine minutes", "desc": "BYD's flash-charging technology on a 65.28 kWh Blade pack. Nine minutes is faster than most cars manage 10 to 80 percent, and it fundamentally changes how the car is used." },
+   { "title": "A built-in DJI drone", "desc": "The Ultra variant integrates DJI's Lingyuan drone system with a dedicated launch and charging bay. It is a genuine showroom talking point that no rival offers." },
+   { "title": "Blade LFP with 237 kW DC charging", "desc": "LFP chemistry that tolerates heat and repeated fast charging, combined with charging rates normally reserved for NMC packs." },
+   { "title": "Boxy off-road styling without the weight", "desc": "It looks like the Bao models but weighs 2,265 kg rather than three tonnes, so running costs and registration are far simpler." }
+  ],
+  "equipment": {
+   "exterior": ["Boxy SUV styling", "Roof rails", "DJI drone bay (Ultra variant)", "18\" or 19\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["God's Eye C driver assistance with DiPilot 100", "BYD Blade LFP battery", "195–237 kW DC charging"]
+  },
+  "positioning": "The Titanium 3 — also written Tai 3 or Ti3 — is Fang Cheng Bao's compact electric SUV, launched in March 2025. At 4,605 mm on a 2,745 mm wheelbase it wears the brand's boxy off-road styling but is a conventional monocoque battery-electric car, with BYD Blade LFP packs of 65.28, 72.96 or 75.6 kWh giving 510 to 565 km CLTC from 160 kW rear-drive or 310 kW all-wheel-drive powertrains.\n\nTwo things stand out. BYD's flash-charging technology takes the 65.28 kWh pack from 10 to 97 percent in nine minutes, which is faster than almost anything on sale. And the Ultra variant integrates a DJI Lingyuan drone with its own launch bay — a genuine differentiator in a segment where most cars are hard to tell apart. Export markets are not documented, so this is currently parallel-export.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Blade LFP chemistry tolerates extreme heat, and the boxy styling suits Gulf tastes; BYD has strong regional presence for parts." },
+   { "market": "Southeast Asia", "reason": "BYD has extensive regional distribution and assembly, and compact SUVs are the volume segment." },
+   { "market": "Central Asia", "reason": "Distinctive styling appeals and 565 km CLTC covers regional distances; no manufacturer channel competing." },
+   { "market": "Latin America", "reason": "BYD is expanding rapidly across the region with local assembly in Brazil supporting parts access." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the Titanium 3. Export markets are not published, so this is parallel-export for now — though BYD's global service network often provides practical parts access even for models it does not officially sell locally. Charging is GB/T on China-market cars; the nine-minute flash-charging figure requires a compatible high-power charger that most destination networks do not have. The DJI drone system on the Ultra variant may face import or aviation restrictions in some countries — check before ordering that variant.",
+  "rivals": ["BYD Atto 3", "Zeekr X", "Jetour T2"],
+  "faqs": [
+   { "q": "Is the nine-minute charging claim real?", "a": "It is BYD's figure for 10 to 97 percent on the 65.28 kWh pack using its flash-charging technology, and BYD has demonstrated it publicly. The critical caveat is that it requires a compatible megawatt-class charger, which exists in China and almost nowhere else yet. On a normal 150 kW DC charger the car will still charge quickly at 195 to 237 kW, but not in nine minutes. Set that expectation honestly." },
+   { "q": "What is the DJI drone system?", "a": "The Ultra variant has an integrated bay that houses, launches and charges a DJI Lingyuan drone. It is a real feature rather than an accessory package, and in a showroom it draws attention no specification sheet can. Practical caution: some countries restrict drone imports or require registration, so confirm the rules for your destination before ordering that variant specifically." },
+   { "q": "Is this an off-roader like the Bao 5?", "a": "No, and the styling is misleading. The Titanium 3 is a monocoque battery-electric compact SUV weighing 2,265 kg — it looks rugged but does not have the ladder frame, differential locks or low-range gearing the Bao models carry. It handles rough roads perfectly well but is not built for serious terrain. If your customer needs genuine off-road capability, quote the Bao 5." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fangchengbao_Tai_3",
+   "https://www.carsguide.com.au/car-news/byds-new-ti3-small-suv-is-a-head-turning-new-electric-suv-with-super-fast-flash-charging"
+  ]
+ },
+ {
+  "brand_slug": "byd-leopard",
+  "slug": "tai-7",
+  "model": "Tai 7",
+  "model_cn": "方程豹钛7",
+  "years": "2025–present",
+  "generation_note": "Also written Ti7. A DM Long Range version with a 50 kWh Blade pack and 315 km CLTC electric range arrived in 2026, and a battery-electric version followed.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "DM-i — 26.6 kWh Blade LFP, entry",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 26.6,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 135,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "DM-i — 35.6 kWh Blade LFP",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 35.6,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 200,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "DM Long Range — 50 kWh Blade LFP",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 50,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 315,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4999, "width": 1995, "height": 1865, "wheelbase": 2920 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "26.6 kWh — 135 km CLTC electric",
+   "35.6 kWh — 170–200 km CLTC electric",
+   "DM Long Range 50 kWh — 315 km CLTC electric",
+   "Battery-electric version from 2026"
+  ],
+  "highlights": [
+   { "title": "50,000 units in 80 days", "desc": "One of the fastest-selling plug-in hybrid SUVs China has produced. That commercial velocity means production is mature and parts supply is deep almost immediately." },
+   { "title": "315 km of electric range on the Long Range", "desc": "The 50 kWh Blade pack puts it far beyond normal plug-in hybrid territory — most owners would use the petrol engine only for long trips." },
+   { "title": "Nearly five metres on a 2,920 mm wheelbase", "desc": "4,999 mm long and 1,995 mm wide gives genuine mid-to-full-size interior space, at a price point well below equivalent Japanese or Korean SUVs." },
+   { "title": "BYD Blade batteries throughout", "desc": "LFP chemistry across every variant — durable, heat-tolerant and safe, which matters for high-mileage use in hot markets." }
+  ],
+  "equipment": {
+   "exterior": ["Squared-off SUV styling", "Roof rails", "19\" or 20\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["BYD driver assistance", "Blade LFP battery", "Multi-camera parking"]
+  },
+  "positioning": "The Tai 7 is Fang Cheng Bao's mid-size SUV and its fastest-selling product — 50,000 units in 80 days after its September 2025 launch. It is 4,999 mm long on a 2,920 mm wheelbase with a DM-i plug-in hybrid drivetrain pairing a 1.5-litre turbo with electric drive, offered with Blade LFP batteries of 26.6, 35.6 or 50 kWh giving 135, 200 or 315 km of CLTC electric range.\n\nThe DM Long Range version with 315 km of electric-only capability is the standout: at that range most owners would rarely use the engine, while still having it available. Commercial velocity of this kind means production quality and parts availability mature quickly. Export markets are not yet documented, so this is a parallel-export proposition, though BYD's global network usually supports parts access.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "BYD has extensive regional distribution and assembly, and mid-size SUVs with low running costs suit the market well." },
+   { "market": "Middle East", "reason": "Blade LFP chemistry handles Gulf heat, and 315 km of electric range covers city driving with the engine for intercity trips." },
+   { "market": "Latin America", "reason": "BYD is expanding fast with Brazilian assembly, and mid-size SUV demand is strong across the region." },
+   { "market": "Central Asia", "reason": "Long distances with no charging network — a plug-in hybrid with 315 km electric range is close to ideal for the conditions." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the Tai 7. No published export markets yet, so all destinations are parallel-export — though BYD's global service footprint often provides practical parts access. Charging is GB/T on China-market cars. Note the three battery options give very different electric ranges (135, 200 and 315 km) at different prices, so specify precisely which one you are quoting. Published power and torque figures are incomplete, so we request the manufacturer build sheet before finalising a quote.",
+  "rivals": ["Haval H6 PHEV", "Chery Tiggo 8 PHEV", "Leapmotor C10"],
+  "faqs": [
+   { "q": "Why has it sold so quickly in China?", "a": "It hit 50,000 units in 80 days, which is exceptional even by Chinese standards. The combination is a large 4,999 mm SUV, plug-in hybrid running costs, Blade battery credibility and an aggressive price. For an importer the practical significance is that production ramped fast and stayed there, so build consistency and parts availability are better than a new model would normally offer." },
+   { "q": "Which battery version makes sense for export?", "a": "The 35.6 kWh at 200 km electric range is the balanced choice for most markets. The 50 kWh DM Long Range at 315 km is compelling where electricity is cheap relative to fuel and customers charge at home, since they would almost never buy petrol. The 26.6 kWh entry version at 135 km only makes sense where landed cost decides the purchase." },
+   { "q": "Can I get official warranty support?", "a": "Not currently — no export programme has been published for the Tai 7, so units move through the parallel channel and warranty must be arranged locally. That said, BYD has one of the largest international service footprints of any Chinese manufacturer, and Blade battery and DM-i components are shared across models BYD does sell officially, so practical parts access is usually better than for a niche brand." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fangchengbao_Ti7",
+   "https://cnevpost.com/2026/08/18/byd-fang-cheng-bao-launches-tai-7-dm-long-range/"
+  ]
+ }
+]

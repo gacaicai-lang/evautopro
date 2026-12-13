@@ -1,0 +1,297 @@
+[
+ {
+  "brand_slug": "qiyuan",
+  "brand": "Qiyuan",
+  "brand_cn": "启源",
+  "slug": "nevo-q07",
+  "model": "Changan Nevo Q07",
+  "model_cn": "长安启源Q07",
+  "years": "2025–present",
+  "generation_note": "Launched April 2025, built at Changan's Nanchang plant. Developed under the code C798 and renamed Q07 in January 2025. Trim names follow the CLTC electric range: the 145 series carries the 21.5 kWh pack and the 215 series the 31.7 kWh pack.",
+  "body": "Mid-size SUV",
+  "fuel": "PHEV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "1.5 L naturally aspirated with 21.5 kWh CATL Freevoy LFP",
+    "power_kw": 237,
+    "power_ps": 322,
+    "torque_nm": 455,
+    "battery_kwh": 21.5,
+    "range_km": 1345,
+    "range_standard": "CLTC",
+    "electric_range_km": 145,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "eCVT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5 L naturally aspirated with 31.7 kWh CATL Freevoy LFP",
+    "power_kw": 237,
+    "power_ps": 322,
+    "torque_nm": 455,
+    "battery_kwh": 31.7,
+    "range_km": 1400,
+    "range_standard": "CLTC",
+    "electric_range_km": 215,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "eCVT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5 L turbo with 31.7 kWh CATL Freevoy LFP",
+    "power_kw": 275,
+    "power_ps": 374,
+    "torque_nm": 550,
+    "battery_kwh": 31.7,
+    "range_km": 1400,
+    "range_standard": "CLTC",
+    "electric_range_km": 215,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "eCVT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4837,
+   "width": 1920,
+   "height": 1690,
+   "wheelbase": 2905
+  },
+  "curb_weight_kg": 1935,
+  "cargo_l": null,
+  "trims": [
+   "145 series — 21.5 kWh LFP, 145 km CLTC electric (111 km WLTP), 1,345 km CLTC combined, 1,785 kg",
+   "215 series, 1.5 L — 31.7 kWh LFP, 215 km CLTC electric (166 km WLTP), 1,400 km CLTC combined, 1,875 kg",
+   "215 series, 1.5 T — 31.7 kWh LFP, 215 km CLTC electric (163 km WLTP), 275 kW combined, 1,935 kg"
+  ],
+  "highlights": [
+   {
+    "title": "215 km of electric range on the large pack",
+    "desc": "Well beyond typical plug-in hybrid territory — 215 km CLTC from the 31.7 kWh pack, against 145 km from the 21.5 kWh one. Most owners would use the petrol engine only for long trips, while never depending on a charging network."
+   },
+   {
+    "title": "2,905 mm wheelbase",
+    "desc": "Long for a 4,837 mm SUV, so rear-seat and cargo space are better than the exterior dimensions suggest."
+   },
+   {
+    "title": "CATL Freevoy LFP batteries on every version",
+    "desc": "Lithium iron phosphate tolerates heat and repeated fast charging far better than NMC, and the 3C pack takes 70–95 kW DC for a 30–80% charge in 15 minutes — the right chemistry for hot markets and fleet duty."
+   },
+   {
+    "title": "Authorized Qiyuan supply",
+    "desc": "Qiyuan is Changan's entry NEV brand and we hold dealer authorization through the group relationship, so supply is factory-invoiced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "18\" or 19\" wheels",
+    "Roof rails",
+    "Flush door handles"
+   ],
+   "interior": [
+    "15.4-inch central touchscreen",
+    "AR head-up display in place of an instrument panel",
+    "Five-seat layout",
+    "Panoramic sunroof"
+   ],
+   "safety": [
+    "LFP battery pack",
+    "Level 2 driver assistance (trim dependent)",
+    "Reversing camera",
+    "Continuous damping control suspension"
+   ]
+  },
+  "positioning": "The Nevo Q07 is Qiyuan's mid-size plug-in hybrid SUV — 4,837 mm on a 2,905 mm wheelbase, with a 1.5-litre petrol engine, naturally aspirated or turbocharged, paired to CATL Freevoy LFP batteries of 21.5 or 31.7 kWh. CLTC electric range is 145 km on the small pack and 215 km on the large one, with 1,345 to 1,400 km combined; system output is 237 kW and 455 Nm on the naturally aspirated cars and 275 kW and 550 Nm on the turbo.\n\nThe 215 km figure is the notable one: it covers more than a week of normal commuting, so the engine becomes an occasional backup rather than a routine necessity, and the 3C pack still charges 30–80% in about 15 minutes where DC power exists. LFP chemistry on every version suits hot markets and high-cycle fleet use. Qiyuan is Changan's entry new-energy brand and we hold dealer authorization through the group relationship, so supply is factory-invoiced with genuine warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "LFP handles Gulf heat and the plug-in hybrid delivers fuel savings with no charging infrastructure required."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Long distances with no charging network — 215 km electric plus a generator covers any journey."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Changan group has the strongest Chinese presence there and plug-in hybrids avoid winter range loss."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Fuel-price sensitivity and urban commuting patterns suit a high-electric-range plug-in hybrid."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed per batch. Supplied through our Changan group authorization with factory-traceable invoicing. Charging is GB/T on China-market cars, though the plug-in hybrid functions with no charging at all. The two battery options give very different electric ranges — 145 km CLTC on the 21.5 kWh pack against 215 km on the 31.7 kWh pack, or 111 km and 166 km respectively on WLTP — so specify precisely which configuration a quote covers, and note that kerb weight rises from 1,785 kg to 1,935 kg across the range. Every documented trim is front-wheel drive with a single front motor; some references also list rear-motor and dual-motor layouts for this model, which the trim-level data does not support, so confirm the drivetrain in writing before quoting anything other than FWD.",
+  "rivals": [
+   "BYD Song Plus DM-i",
+   "Haval H6 PHEV",
+   "Chery Tiggo 8 PHEV"
+  ],
+  "faqs": [
+   {
+    "q": "How useful is 215 km of electric range?",
+    "a": "It covers more than a week of typical commuting without using any fuel, which is the threshold where a plug-in hybrid genuinely changes a customer's running costs rather than just marketing well. Below about 100 km, owners tend to stop bothering to charge. Above 200 km, the petrol engine becomes a genuine backup for long trips only."
+   },
+   {
+    "q": "Does it work without any charging?",
+    "a": "Yes. When the battery is depleted it runs as a conventional hybrid, so a customer who never plugs it in still has a working, reasonably efficient SUV — they simply lose the electric-running savings. That makes it a straightforward sale in markets with no charging network, where a pure battery car would be impossible."
+   },
+   {
+    "q": "What does Qiyuan authorization mean?",
+    "a": "Qiyuan is Changan's entry new-energy brand, and our dealer authorization comes through the Changan group relationship. That gives factory-traceable invoicing, warranty documentation and allocation priority — the same footing as our Changan and Deepal supply, and materially different from parallel-importing an unfamiliar brand."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Changan_Nevo_Q07",
+   "https://www.auto-data.net/en/changan-nevo-q07-1.5t-31.7-kwh-374hp-plug-in-hybrid-e-cvt-55526",
+   "https://data.carnewschina.com/database/changan-nevo/changan-qiyuan-q07/2025/params"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "qiyuan",
+  "brand": "Qiyuan",
+  "brand_cn": "启源",
+  "slug": "nevo-a05",
+  "model": "Changan Nevo A05",
+  "model_cn": "长安启源A05",
+  "years": "2023–2026",
+  "generation_note": "The plug-in hybrid version of the Changan Lamore / third-generation Eado compact sedan, launched in October 2023 and sold under the Changan Nevo (Qiyuan) brand with restyled front and rear bumpers. Wikipedia records A05 production as running 2023–2026, so confirm current factory availability before committing to an order. Trim names follow the CLTC electric range: the 70 series carries the 9.1 kWh pack and the 145 series the 18.4 kWh pack.",
+  "body": "Compact sedan",
+  "fuel": "PHEV",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "1.5 L with 9.1 kWh pack — 140 kW drive motor",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 9.1,
+    "range_km": null,
+    "range_standard": "CLTC",
+    "electric_range_km": 70,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "eCVT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5 L with 18.4 kWh pack — 158 kW drive motor",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 18.4,
+    "range_km": null,
+    "range_standard": "CLTC",
+    "electric_range_km": 145,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "eCVT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4785,
+   "width": 1840,
+   "height": 1460,
+   "wheelbase": 2765
+  },
+  "curb_weight_kg": 1535,
+  "cargo_l": null,
+  "trims": [
+   "70 series — 9.1 kWh, 70 km CLTC electric (53 km WLTC), 140 kW drive motor, 1,425 kg",
+   "145 series — 18.4 kWh, 145 km CLTC electric (115 km WLTC), 158 kW drive motor, 1,535 kg"
+  ],
+  "highlights": [
+   {
+    "title": "Plug-in hybrid economics in an entry sedan",
+    "desc": "A 4,785 mm C-segment sedan on Changan's Ark platform, offered only as a plug-in hybrid. It brings plug-in running costs to buyers who would otherwise be shopping conventional petrol compacts."
+   },
+   {
+    "title": "145 km electric on the larger pack",
+    "desc": "The 18.4 kWh version is rated 145 km CLTC — a full week of city commuting without fuel — against 70 km CLTC for the 9.1 kWh version."
+   },
+   {
+    "title": "Ideal taxi and ride-hailing economics",
+    "desc": "High daily mileage plus low electricity cost is exactly where plug-in hybrids pay back fastest, and this is one of the cheapest ways into that."
+   },
+   {
+    "title": "Authorized Changan group supply",
+    "desc": "Factory-invoiced with warranty documentation through our dealer authorization."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "16\" or 17\" wheels",
+    "Four-door sedan body"
+   ],
+   "interior": [
+    "Central touchscreen",
+    "Digital instrument cluster",
+    "Five-seat layout"
+   ],
+   "safety": [
+    "Reversing camera",
+    "Multiple airbags"
+   ]
+  },
+  "positioning": "The Nevo A05 is Qiyuan's entry plug-in hybrid sedan — a 4,785 mm C-segment four-door on a 2,765 mm wheelbase, built on Changan's Ark platform as the plug-in version of the Lamore / third-generation Eado. A 1.5-litre engine works with a 140 kW or 158 kW drive motor through an e-CVT, with packs of 9.1 or 18.4 kWh rated 70 km and 145 km of CLTC electric range and kerb weights of 1,425 and 1,535 kg. Combined system output is not published, so we quote the motor figures only.\n\nIts value is bringing plug-in hybrid economics down to entry-sedan level. For taxi and ride-hailing operators the payback is fast: high daily mileage on cheap electricity, with the engine available so a driver never loses a shift to charging. The 18.4 kWh version at 145 km electric is the one that makes a real difference to running costs. Supplied through our Changan group dealer authorization with factory invoicing.",
+  "best_markets": [
+   {
+    "market": "Central Asia",
+    "reason": "Taxi and ride-hailing fleets where fuel cost dominates and Changan group has strong regional presence."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Fuel-price sensitivity with dense urban commuting that suits the electric range."
+   },
+   {
+    "market": "Africa",
+    "reason": "Entry sedan demand where a plug-in hybrid's fuel saving is significant and no charging network is needed."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Taxi and ride-hailing electrification at a capital cost that fleets can actually justify."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed per batch. Supplied through our Changan group authorization with factory-traceable invoicing. Charging is GB/T, though the car runs as a hybrid with no charging at all. The two battery options differ sharply — 70 km versus 145 km CLTC electric, or 53 km and 115 km on WLTC — and the smaller one is unlikely to change a customer's running costs meaningfully, so we would generally recommend the 18.4 kWh version. Two caveats to settle before ordering: sources disagree on cell chemistry, with the 2025 trim data listing the small pack as ternary NMC and the large pack as LFP while Wikipedia's Lamore entry records the opposite, so ask the factory to confirm chemistry on the specific batch; and Wikipedia gives A05 production as ending in 2026, so current availability needs checking rather than assuming.",
+  "rivals": [
+   "BYD Qin Plus DM-i",
+   "Wuling Starlight",
+   "Chery Arrizo 8"
+  ],
+  "faqs": [
+   {
+    "q": "Which battery version is worth ordering?",
+    "a": "The 18.4 kWh at 145 km CLTC electric range, in almost every case. The 9.1 kWh version's 70 km is short enough that many owners stop bothering to charge, at which point they have paid for a battery they do not use. The price step to the larger pack is modest relative to the running-cost difference it actually delivers."
+   },
+   {
+    "q": "Is this suitable for taxi work?",
+    "a": "It is one of the stronger cases for a plug-in hybrid. Taxi and ride-hailing operators cover high daily mileage, which is exactly where the electricity-versus-fuel saving compounds fastest, and the engine means a driver never loses a shift waiting to charge. The 145 km version is the one to specify; confirm the pack chemistry with the factory, because published sources disagree on it."
+   },
+   {
+    "q": "How does it compare with the BYD Qin Plus DM-i?",
+    "a": "They are direct rivals with similar formulas. BYD has stronger brand recognition and a longer track record with DM-i. The Nevo A05 comes through our Changan group dealer authorization, which means factory invoicing, warranty documentation and allocation priority that a parallel-imported BYD would not have. For a dealer, that supply-side difference often outweighs the badge."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://data.carnewschina.com/database/changan-nevo/changan-qiyuan-a05/2025/params",
+   "https://en.wikipedia.org/wiki/Changan_Lamore"
+  ],
+  "official_export_status": "official"
+ }
+]

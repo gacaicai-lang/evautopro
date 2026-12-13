@@ -1,0 +1,359 @@
+[
+ {
+  "brand_slug": "lexus",
+  "slug": "es",
+  "model": "Lexus ES",
+  "model_cn": "雷克萨斯ES",
+  "years": "2018–present (seventh generation); eighth generation from 2025",
+  "generation_note": "Built in Japan and imported into China — Lexus has no Chinese manufacturing. The eighth-generation ES was revealed at the Shanghai show in April 2025 with both hybrid and battery-electric versions.",
+  "body": "Mid-size luxury sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "HEV",
+    "label": "2.5L hybrid (ES 300h)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "e-CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0L petrol (ES 200)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": 1920, "height": 1560, "wheelbase": 2950 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "ES 200 — 2.0L petrol",
+   "ES 300h — 2.5L hybrid",
+   "Eighth generation adds a battery-electric version"
+  ],
+  "highlights": [
+   { "title": "Japanese-built, not Chinese-built", "desc": "Lexus has no manufacturing in China — every car is imported from Japan. Sourcing one through China means re-exporting a Japanese vehicle, which changes the origin, duty treatment and value proposition entirely." },
+   { "title": "Lexus reliability and build quality", "desc": "Consistently ranked at or near the top of dependability studies worldwide. For buyers in markets with harsh conditions and limited service, that record is the whole argument." },
+   { "title": "The definitive hybrid luxury sedan", "desc": "The ES 300h has been Lexus's volume hybrid for years — refined, economical, and needing no charging infrastructure." },
+   { "title": "Chauffeur and executive fleet staple", "desc": "Rear-seat comfort and quietness make it a default choice for corporate and hotel fleets across Asia and the Middle East." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "17\" or 19\" wheels", "Luxury sedan body"],
+   "interior": ["Large central display", "Mark Levinson audio (trim dependent)", "Leather upholstery", "Rear seat comfort package"],
+   "safety": ["Lexus Safety System+", "Multiple airbags", "360-degree camera (trim dependent)"]
+  },
+  "positioning": "The ES is Lexus's volume luxury sedan, and the crucial commercial fact is that it is built in Japan and imported into China — Lexus operates no Chinese plants. Sourcing one via China therefore means re-exporting a Japanese-built car, which is a fundamentally different transaction from every other model on this site.\n\nThat changes the economics. You are not accessing Chinese production cost; you are moving a Japanese car through a Chinese intermediary, and the price advantage is far smaller or may not exist at all. In most cases sourcing directly from Japan or from a market where Lexus sells officially is cleaner and cheaper. We would only recommend the China route where a specific stock or specification situation makes it genuinely advantageous, and we will say plainly when it does not.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Strong demand for Japanese luxury sedans with limited official Lexus presence in several markets." },
+   { "market": "Middle East", "reason": "Lexus is well established in the Gulf, though official channels there make independent sourcing harder to justify." },
+   { "market": "Africa", "reason": "Executive and government fleet demand where Lexus reliability matters and official coverage is thin." },
+   { "market": "Eastern Europe", "reason": "Luxury sedan demand where Lexus dealer coverage is patchy outside major markets." }
+  ],
+  "export_notes": "Critical: Lexus does not manufacture in China — all Chinese-market cars are imported from Japan. Sourcing through China means re-exporting a Japanese vehicle, so the usual Chinese cost advantage does not apply and duty treatment depends on Japanese origin, not Chinese. For most destinations, direct Japanese sourcing or an official Lexus market is cleaner and often cheaper. LHD and RHD both exist from Japanese production. We will tell you honestly when the China route is not the right one for a Lexus.",
+  "rivals": ["Mercedes-Benz E-Class", "BMW 5 Series", "Genesis G80"],
+  "faqs": [
+   { "q": "Why would I source a Lexus through China at all?", "a": "Usually you would not. Lexus has no Chinese factories — every car in China is imported from Japan — so buying through China means paying a Chinese importer's margin on a Japanese car. Direct Japanese sourcing or an official Lexus market is normally cleaner and cheaper. The exception is a specific stock situation or a China-market specification a customer particularly wants. We will say plainly which applies." },
+   { "q": "Does the Japanese origin affect my import duty?", "a": "Yes, and it can work either way. The car's origin for customs purposes is Japan, not China, so any trade agreement your market has with Japan applies rather than one with China. In some markets Japanese-origin vehicles attract lower duty than Chinese ones; in others the reverse. It is worth checking, because it can be the deciding factor in the whole transaction." },
+   { "q": "What makes the ES worth considering at all?", "a": "Lexus's dependability record, which is consistently among the best measured anywhere, and the ES 300h hybrid's combination of refinement and economy with no charging requirement. For executive and chauffeur fleets in markets with difficult conditions and limited service infrastructure, that reliability is worth a genuine premium — it is simply better bought through a route other than China." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://pressroom.lexus.com/reimagining-the-luxury-sedan-the-all-new-2026-lexus-es/",
+   "https://en.wikipedia.org/wiki/Lexus_ES"
+  ]
+ },
+ {
+  "brand_slug": "lexus",
+  "slug": "rx",
+  "model": "Lexus RX",
+  "model_cn": "雷克萨斯RX",
+  "years": "2022–present (fifth generation)",
+  "generation_note": "Built in Japan and Canada, imported into China — Lexus has no Chinese production. Offered as hybrid, plug-in hybrid and turbo petrol.",
+  "body": "Mid-size luxury SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "HEV",
+    "label": "2.5L hybrid (RX 350h)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "e-CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.4L turbo petrol (RX 350)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "PHEV",
+    "label": "RX 450h+ plug-in hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "RX 350h — 2.5L hybrid",
+   "RX 350 — 2.4L turbo",
+   "RX 450h+ — plug-in hybrid",
+   "RX 500h — performance hybrid"
+  ],
+  "highlights": [
+   { "title": "Imported from Japan, not Chinese-built", "desc": "Lexus operates no Chinese factories. Every RX in China arrives from Japanese or Canadian production, so China sourcing is re-export rather than accessing Chinese manufacturing cost." },
+   { "title": "The original luxury hybrid SUV", "desc": "The RX 400h pioneered the category in 2005 and Lexus has refined the formula for two decades. Hybrid reliability here is genuinely proven rather than new." },
+   { "title": "Exceptional dependability record", "desc": "The RX consistently ranks among the most reliable luxury SUVs measured. In markets with harsh conditions and thin service networks, that matters more than any feature." },
+   { "title": "Plug-in hybrid available", "desc": "The RX 450h+ adds meaningful electric-only running for markets with charging, while the standard hybrid needs none." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "19\" or 21\" wheels", "Roof rails"],
+   "interior": ["Large central display", "Mark Levinson audio (trim dependent)", "Leather upholstery", "Panoramic roof (trim dependent)"],
+   "safety": ["Lexus Safety System+", "All-wheel drive available", "Multiple airbags"]
+  },
+  "positioning": "The RX is Lexus's core luxury SUV and the model that created the luxury hybrid category with the RX 400h in 2005. It is offered as a 2.5-litre hybrid, a 2.4-litre turbo petrol and a plug-in hybrid, with all-wheel drive across most of the range.\n\nAs with every Lexus, the essential fact is that it is not built in China — production is Japanese and Canadian, and Chinese-market cars are imports. Sourcing through China means re-exporting, so the Chinese cost advantage that applies to joint-venture models does not exist here. For most buyers, Japanese sourcing or an official Lexus market is the better route. The RX's genuine value is its dependability record, which is worth paying for in difficult markets — just not through an unnecessary intermediary.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Strong luxury SUV demand with Japanese reliability valued, and limited official Lexus coverage in several markets." },
+   { "market": "Africa", "reason": "Executive and government fleet demand where the RX's durability record justifies the price and official coverage is thin." },
+   { "market": "Middle East", "reason": "Very strong Lexus following in the Gulf, though official dealer networks make independent sourcing hard to justify." },
+   { "market": "Eastern Europe", "reason": "Luxury SUV demand with patchy Lexus dealer coverage outside the major markets." }
+  ],
+  "export_notes": "Lexus does not manufacture in China — RX production is Japanese and Canadian, so a car sourced via China is a re-export with Japanese or Canadian origin for customs purposes. The Chinese cost advantage does not apply. Check whether your market's trade agreements favour Japanese origin. Both LHD and RHD exist from Japanese production. For most destinations we would recommend sourcing directly from Japan or an official Lexus market rather than through China, and we will say so.",
+  "rivals": ["BMW X5", "Mercedes-Benz GLE", "Genesis GV80"],
+  "faqs": [
+   { "q": "Is there any advantage to sourcing an RX through China?", "a": "Rarely. Lexus has no Chinese production, so a China-sourced RX is a Japanese or Canadian car being re-exported with an extra intermediary margin. Direct Japanese sourcing is normally cleaner and cheaper. The exceptions are specific stock availability or a China-market specification a customer wants. We check both routes and tell you which is actually better rather than defaulting to China." },
+   { "q": "Which powertrain should I quote?", "a": "The 2.5-litre hybrid RX 350h for most markets — two decades of proven Lexus hybrid engineering, no charging needed, and strong economy for a luxury SUV. The 2.4-litre turbo where customers want performance and fuel cost is not a concern. The plug-in RX 450h+ only where charging genuinely exists, otherwise the customer pays for a battery they cannot use." },
+   { "q": "Why is Lexus reliability worth a premium?", "a": "Because in markets with poor roads, extreme temperatures and limited service infrastructure, a vehicle that does not break is worth considerably more than one with better features. Lexus consistently ranks at the top of dependability studies, and for government, corporate and remote-area fleet buyers that record translates directly into lower total cost over five years." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lexus_RX",
+   "https://www.lexus.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "lexus",
+  "slug": "nx",
+  "model": "Lexus NX",
+  "model_cn": "雷克萨斯NX",
+  "years": "2021–present (second generation)",
+  "generation_note": "Built in Japan and imported into China. Offered as hybrid, plug-in hybrid and turbo petrol.",
+  "body": "Compact luxury SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "HEV",
+    "label": "2.5L hybrid (NX 350h)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "e-CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.4L turbo petrol (NX 350)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "PHEV",
+    "label": "NX 450h+ plug-in hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "NX 260 — 2.0L petrol",
+   "NX 350h — 2.5L hybrid",
+   "NX 350 — 2.4L turbo",
+   "NX 450h+ — plug-in hybrid"
+  ],
+  "highlights": [
+   { "title": "Japanese-built, imported into China", "desc": "No Chinese production exists for Lexus, so a China-sourced NX is a re-exported Japanese car rather than access to Chinese manufacturing cost." },
+   { "title": "The entry point to Lexus ownership", "desc": "The NX is the model most buyers use to enter the brand, which makes it the highest-volume Lexus in many markets and the one with best parts availability." },
+   { "title": "Plug-in hybrid with real electric range", "desc": "The NX 450h+ offers genuine electric-only capability for markets with charging, backed by Toyota's hybrid engineering." },
+   { "title": "Lexus dependability in a smaller package", "desc": "The same reliability record as larger Lexus models at a considerably lower purchase price, which is why it sells in volume." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "18\" or 20\" wheels", "Roof rails"],
+   "interior": ["Central touchscreen", "Leather upholstery (trim dependent)", "Panoramic roof (trim dependent)"],
+   "safety": ["Lexus Safety System+", "All-wheel drive available", "Multiple airbags"]
+  },
+  "positioning": "The NX is Lexus's compact SUV and the model most buyers use to enter the brand, offered as a 2.5-litre hybrid, a 2.4-litre turbo petrol and a plug-in hybrid, with all-wheel drive available across the range.\n\nLike every Lexus it is built in Japan and imported into China rather than manufactured there, so China sourcing means re-export with an extra margin rather than a cost advantage. For most destinations, direct Japanese sourcing or purchase in an official Lexus market is cleaner. Where the NX genuinely earns its place is dependability at a lower entry price than the RX — the same reliability record in a smaller package, which is why it outsells the larger models in most markets.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Entry luxury SUV demand with Japanese reliability valued and limited official Lexus coverage." },
+   { "market": "Middle East", "reason": "Strong Lexus following in the Gulf, though official dealer coverage limits the independent opportunity." },
+   { "market": "Africa", "reason": "Executive demand where Lexus dependability justifies the price and dealer coverage is thin." },
+   { "market": "Eastern Europe", "reason": "Compact luxury SUV demand with patchy Lexus presence outside major markets." }
+  ],
+  "export_notes": "Lexus has no Chinese manufacturing — the NX is Japanese-built and imported into China, so a China-sourced car is a re-export with Japanese origin for customs. The Chinese cost advantage does not apply and direct Japanese sourcing is usually better. Both LHD and RHD exist from Japanese production. Published China-specification data is limited since these are imports rather than local models, so we obtain the exact build sheet. We will recommend against the China route when it does not serve you.",
+  "rivals": ["BMW X3", "Mercedes-Benz GLC", "Audi Q5"],
+  "faqs": [
+   { "q": "Is the NX worth sourcing through China?", "a": "Usually not, for the same reason as other Lexus models: no Chinese production exists, so you would pay a Chinese importer's margin on a Japanese car. Direct Japanese sourcing normally lands cheaper. We include Lexus on this site because customers ask about it, and the honest answer is that another route is generally better — we would rather tell you that than take an order that does not serve you." },
+   { "q": "Which powertrain suits my market?", "a": "The 2.5-litre hybrid NX 350h in most cases — proven Toyota hybrid engineering, no charging required, strong economy. The 2.4-litre turbo where performance matters and fuel cost does not. The plug-in NX 450h+ only where charging genuinely exists; otherwise the customer carries a battery they never use and pays for the privilege." },
+   { "q": "How does the NX compare with the RX?", "a": "Smaller, cheaper and with the same dependability record. The NX is a compact SUV against the RX's mid-size, so rear space and presence are less, but the reliability, build quality and hybrid engineering are equivalent. For buyers entering the brand or where a large SUV is impractical, the NX is the sensible choice and it sells in higher volume nearly everywhere." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.edmunds.com/lexus/nx/2025/features-specs/",
+   "https://en.wikipedia.org/wiki/Lexus_NX"
+  ]
+ },
+ {
+  "brand_slug": "lexus",
+  "slug": "lm",
+  "model": "Lexus LM",
+  "model_cn": "雷克萨斯LM",
+  "years": "2020–present",
+  "generation_note": "Assembled in Japan at Inabe, Mie and Tahara, Aichi. The first generation was sold only in China, Taiwan, Hong Kong and Southeast Asia; the second generation from 2023 expanded to Japan, Europe, Australia and India. Not sold in North America.",
+  "body": "Luxury MPV",
+  "seats": 4,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "HEV",
+    "label": "2.5L hybrid — second generation",
+    "power_kw": 182,
+    "power_ps": 247,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "e-CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.4L turbo hybrid with Direct4 AWD",
+    "power_kw": 269,
+    "power_ps": 366,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": 5125, "width": 1890, "height": 1955, "wheelbase": 3000 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Four-seat Emperor Suite",
+   "Six-seat",
+   "Seven-seat",
+   "2.5L hybrid 247 hp / 2.4L turbo hybrid 366 hp"
+  ],
+  "highlights": [
+   { "title": "The definitive chauffeur MPV", "desc": "The four-seat Emperor Suite configuration with a partition, reclining rear thrones and a large screen is what hotel and executive-transport operators across Asia specify above anything else." },
+   { "title": "Originally a China-market exclusive", "desc": "The first generation was sold only in China, Taiwan, Hong Kong and Southeast Asia. It was designed around Chinese chauffeur-service expectations, which is why it dominates that role." },
+   { "title": "366 hp from the 2.4-litre turbo hybrid", "desc": "The second generation's higher-output hybrid with Direct4 all-wheel drive gives genuine performance in a five-metre MPV." },
+   { "title": "Lexus dependability in high-mileage service", "desc": "Chauffeur MPVs cover enormous distances. Lexus's reliability record is exactly what an operator needs when the vehicle is earning every day." }
+  ],
+  "equipment": {
+   "exterior": ["Powered sliding doors", "5,125 mm body", "19\" wheels"],
+   "interior": ["Four-seat Emperor Suite with partition", "Large rear entertainment screen", "Reclining rear seats", "Refrigerator (trim dependent)"],
+   "safety": ["Lexus Safety System+", "Direct4 all-wheel drive (2.4T)", "Multiple airbags"]
+  },
+  "positioning": "The LM is Lexus's luxury MPV and the vehicle that defines executive chauffeur transport across Asia — 5,125 mm long on a 3,000 mm wheelbase in second-generation form, with four, six and seven-seat configurations. The four-seat Emperor Suite, with its partition, reclining rear seats and large screen, is what hotel and executive-transport operators specify.\n\nIt is assembled in Japan, and the first generation was sold only in China, Taiwan, Hong Kong and Southeast Asia — designed specifically around Chinese chauffeur expectations. The second generation from 2023 expanded to Japan, Europe, Australia and India. Since it is Japanese-built, China sourcing is re-export rather than accessing Chinese production cost, and direct Japanese or regional sourcing is often better.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "The LM's original market region, where chauffeur MPV culture is strongest and Lexus has established service coverage." },
+   { "market": "Middle East", "reason": "Hotel and executive transport demand in the Gulf where the four-seat configuration matches how these vehicles are actually used." },
+   { "market": "Central Asia", "reason": "Executive transport demand with limited official Lexus coverage, and the LM's status appeals strongly." },
+   { "market": "Africa", "reason": "Government and corporate VIP transport where the Emperor Suite configuration and Lexus reliability both matter." }
+  ],
+  "export_notes": "Assembled in Japan, not China — a China-sourced LM is a re-export with Japanese origin for customs purposes, so the usual Chinese cost advantage does not apply. Both LHD and RHD exist given the Japanese production and Hong Kong, Australia and India markets. Note the 5,125 mm length and 1,955 mm height against local parking and registration rules. Because the second generation is now sold officially in more markets, check whether an official Lexus channel covers your destination before pursuing an independent route.",
+  "rivals": ["Toyota Alphard", "Mercedes-Benz V-Class", "Denza D9"],
+  "faqs": [
+   { "q": "Why is the LM so dominant in Asian chauffeur service?", "a": "Because it was designed for exactly that role. The four-seat Emperor Suite configuration — a partition separating driver from passengers, deeply reclining rear seats, a large screen and a refrigerator — is what hotel and executive-transport operators in China, Hong Kong and Southeast Asia specifically ask for. Combined with Lexus reliability under high daily mileage, it became the default choice." },
+   { "q": "Should I source it through China?", "a": "Probably not. The LM is built in Japan, so a Chinese-sourced car is a re-export with a Chinese intermediary's margin added and Japanese origin for customs. Since the second generation is now sold officially in Japan, Europe, Australia, India and Southeast Asia, there are usually cleaner routes. We compare them honestly rather than defaulting to the China option." },
+   { "q": "Which seating configuration should I order?", "a": "The four-seat Emperor Suite for hotel, VIP and executive chauffeur work — that is the configuration those buyers want and will pay for. Six or seven seats for family use or airport transfer operations where passenger count matters more than individual luxury. The four-seat version commands a substantial premium, so specify based on the actual end use rather than assuming more seats is better." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lexus_LM",
+   "https://www.lexus.com.cn/"
+  ]
+ }
+]

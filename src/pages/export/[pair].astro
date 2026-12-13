@@ -1,0 +1,276 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { exportPairs, exportPairPath, type ExportPair } from '../../data/exportPairs';
+import { powertrainLabels, shortCountryName } from '../../data/importCosts';
+
+export function getStaticPaths() {
+  return exportPairs.map((p) => ({
+    params: { pair: `${p.vehicle.slug}-to-${p.country.slug}` },
+    props: { p },
+  }));
+}
+
+const { p } = Astro.props as { p: ExportPair };
+const { vehicle: v, country: c } = p;
+const name = v.name;
+const classes = v.dutyClasses;
+
+// The point of this page: say which duty lines this specific powertrain triggers here, and which
+// it escapes. A line restricted to powertrains this model does not offer is a saving worth naming.
+const applies = (only?: string[]) => !only || only.some((o) => classes.includes(o as never));
+const applicable = (c.lines ?? []).filter((l) => applies(l.only));
+const escaped = (c.lines ?? []).filter((l) => !applies(l.only));
+
+const pct = (r: number | [number, number]) =>
+  Array.isArray(r) ? `${(r[0] * 100).toFixed(1)}–${(r[1] * 100).toFixed(1)}%` : `${(r * 100).toFixed(1)}%`;
+const baseLabel: Record<string, string> = {
+  cif: 'CIF value',
+  'cif+duty': 'CIF plus duty',
+  'cif+duty+levies': 'CIF plus duty and levies',
+  duty: 'the duty amount',
+};
+
+const calcHref = `/tools/import-cost-calculator/?country=${c.slug}${classes.length === 1 ? `&powertrain=${classes[0]}` : ''}`;
+const powertrainWords = classes.map((k) => powertrainLabels[k]).join(' and ');
+
+// Front-loaded: model and destination are what the buyer types, so they must survive the
+// ~60-character SERP cut. The old phrasing spent 11 characters on "Export the" first.
+// Buyers search "export <model> from dubai" / "<model> dubai" far more than "UAE" (GSC, 28 days to
+// 2026-09-26). Name Dubai on the UAE pages; Jebel Ali is the UAE's main vehicle port.
+const placeName = c.slug === 'uae' ? 'Dubai (UAE)' : shortCountryName(c);
+const longTitle = `${name} to ${placeName}: import duty and landed cost`;
+// Long model names push ~110 titles past what search results show; fall back to the short form.
+const title = longTitle.length <= 62 ? longTitle : `${name} to ${placeName}: import duty`;
+const description = `Duty, levy and VAT lines that apply to a ${powertrainWords.toLowerCase()} ${name} entering ${c.name}, with the source for every rate. Rates checked ${c.verified}.`;
+
+// Questions a buyer actually asks, answered from the figures already computed above. No new claims:
+// every number here is the same data the table renders, so the answer cannot drift from the page.
+// The prose answers for a new unit (what these pages quote); used-unit lines stay in the table, labelled.
+const newUnit = applicable.filter((l) => l.condition !== 'used');
+const dutyLines = newUnit.filter((l) => l.isDuty).map((l) => `${l.label} at ${pct(l.rate)} of CIF`);
+// Powertrain labels read "Battery electric (BEV)"; strip the bracketed code for prose.
+const powertrainProse = classes.map((k) => powertrainLabels[k].replace(/\s*\([^)]*\)/, '').toLowerCase()).join(' and ');
+const otherLines = newUnit.filter((l) => !l.isDuty).map((l) => `${l.label} at ${pct(l.rate)}`);
+
+const pageFaqs = [
+  {
+    q: `What duty does ${c.name} charge on a ${powertrainProse} ${name}?`,
+    a: `${dutyLines.length ? dutyLines.join(', ') : 'No flat duty rate is published'}. ${otherLines.length ? `On top of that: ${otherLines.join(', ')}.` : ''} Assessed on: ${c.valuationBasis} Rates last checked ${c.verified}.`,
+  },
+  ...(escaped.length ? [{
+    q: `Does the ${name} avoid any ${c.name} charges because of its powertrain?`,
+    a: `Yes. ${c.name} applies ${escaped.map((l) => `${l.label} (${pct(l.rate)})`).join(', ')} to other powertrains, but not to a ${powertrainProse} vehicle. That is the practical reason powertrain choice changes landed cost in this market, not just running cost.`,
+  }] : []),
+  {
+    q: `What is the landed cost of a ${name} in ${c.name}?`,
+    a: `It depends on your FOB price, freight and insurance. ${c.name} assesses on: ${c.valuationBasis} Put your own numbers into our landed-cost calculator with ${c.name} preselected and it returns the full duty, levy and VAT stack with the source for every rate. We do not publish a single landed figure because freight is your number, not ours.`,
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: `https://evautopro.com${exportPairPath(p)}`,
+    about: { '@type': 'Car', name, brand: { '@type': 'Brand', name: v.brand } },
+    isPartOf: { '@type': 'WebSite', name: 'EV Auto Pro', url: 'https://evautopro.com/' },
+    // Real date: the day the rates on this page were last checked against their sources. AI answer
+    // engines weight recency, and duty tables go stale faster than almost anything else we publish.
+    dateModified: c.verified,
+    publisher: { '@type': 'Organization', name: 'EV Auto Pro', url: 'https://evautopro.com/' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: pageFaqs.map((f) => ({
+      '@type': 'Question', name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://evautopro.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Export destinations', item: 'https://evautopro.com/export/' },
+      { '@type': 'ListItem', position: 3, name: `${name} to ${c.name}`, item: `https://evautopro.com${exportPairPath(p)}` },
+    ],
+  },
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="bg-ink-50 border-b border-ink-200 py-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-xs text-ink-500 mb-4">
+        <a href="/" class="hover:text-brand-500">Home</a> ·
+        <a href={v.detailHref} class="hover:text-brand-500">{name}</a> ·
+        <span class="text-ink-700">{c.name}</span>
+      </nav>
+      <h1 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-3">Export the {name} to {c.name}</h1>
+      <p class="text-base text-ink-600 max-w-3xl">
+        {v.body}{v.seats ? `, ${v.seats} seats` : ''} · {powertrainWords} · {c.region}. Rates below were last checked {c.verified} and each one carries its source.
+      </p>
+      <div class="flex flex-wrap gap-3 mt-6">
+        <a href={`/contact/quote/?model=${v.slug}&market=${c.slug}`} class="btn-primary">Get my CIF quote to {shortCountryName(c)}</a>
+        <a href="https://wa.me/8615964467914" target="_blank" rel="noopener" class="btn-secondary">WhatsApp us</a>
+        <a href={calcHref} class="btn-secondary">Calculate landed cost</a>
+      </div>
+      <p class="text-sm text-ink-500 mt-3">Itemised quote — vehicle, inland transport, export handling and freight shown separately — usually within 24 hours.</p>
+    </div>
+  </section>
+
+  <section id="duty" class="py-14 scroll-mt-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold text-ink-900 mb-2">What {c.name} charges on a {powertrainWords.toLowerCase()}</h2>
+      <p class="text-sm text-ink-600 mb-6">Assessed on: {c.valuationBasis}</p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm border border-ink-200 rounded-lg overflow-hidden">
+          <thead class="bg-ink-50 text-left">
+            <tr>
+              <th class="px-4 py-3 font-semibold text-ink-900">Charge</th>
+              <th class="px-4 py-3 font-semibold text-ink-900 text-right">Rate</th>
+              <th class="px-4 py-3 font-semibold text-ink-900">Calculated on</th>
+            </tr>
+          </thead>
+          <tbody>
+            {applicable.map((l) => (
+              <tr class="border-t border-ink-100">
+                <td class="px-4 py-3 text-ink-800">{l.label}{l.condition ? ` (${l.condition} units)` : ''}</td>
+                <td class="px-4 py-3 text-right tabular-nums font-medium text-ink-900">{pct(l.rate)}</td>
+                <td class="px-4 py-3 text-ink-600">{baseLabel[l.base] ?? l.base}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      {escaped.length > 0 && (
+        <div class="mt-8 bg-green-50 border border-green-200 rounded-xl p-6">
+          <h3 class="text-base font-bold text-ink-900 mb-2">What this powertrain avoids</h3>
+          <p class="text-sm text-ink-700 mb-3">
+            {c.name} applies these charges to other powertrains, but not to a {powertrainWords.toLowerCase()}:
+          </p>
+          <ul class="space-y-1 text-sm text-ink-700">
+            {escaped.map((l) => (
+              <li>· {l.label} — {pct(l.rate)} on {baseLabel[l.base] ?? l.base}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {c.evNote && (
+        <div class="mt-6 bg-brand-50 border border-brand-200 rounded-xl p-6 text-sm text-ink-800">{c.evNote}</div>
+      )}
+      {c.warning && (
+        <div class="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-6 text-sm text-ink-800">
+          <strong>Before you quote:</strong> {c.warning}
+        </div>
+      )}
+
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href={calcHref} class="btn-primary">Put your FOB price in<span class="cta-arrow" aria-hidden="true"></span></a>
+        {c.guide && <a href={c.guide.href} class="btn-secondary">{c.guide.label}</a>}
+        {c.officialTool && (
+          <a href={c.officialTool.url} target="_blank" rel="nofollow noopener" class="btn-secondary">{c.officialTool.label} ↗</a>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-4">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-xl border border-brand-200 bg-brand-50 p-6 flex flex-col md:flex-row md:items-center gap-4">
+        <div class="flex-1">
+          <p class="text-lg font-semibold text-ink-900">Want the real landed figure for your port?</p>
+          <p class="text-sm text-ink-700 mt-1">Tell us the {name} trim, quantity and destination port in {c.name}. We reply with an itemised CIF quote and the documents {c.name} customs will ask for.</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href={`/contact/quote/?model=${v.slug}&market=${c.slug}`} class="btn-primary">Request quote</a>
+          <a href="https://wa.me/8615964467914" target="_blank" rel="noopener" class="btn-secondary">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 bg-ink-50 border-y border-ink-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-xl font-bold text-ink-900 mb-4">About the {name}</h2>
+        {v.blurb && <p class="text-sm text-ink-700 leading-relaxed mb-4">{v.blurb}</p>}
+        <a href={v.detailHref} class="text-sm font-semibold text-brand-500 hover:underline">{v.detailLabel}<span class="cta-arrow" aria-hidden="true"></span></a>
+      </div>
+      <div>
+        <h2 class="text-xl font-bold text-ink-900 mb-4">Sources for these rates</h2>
+        <ul class="space-y-2 text-sm">
+          {c.sources.map((s) => (
+            <li>
+              <a href={s.url} target="_blank" rel="nofollow noopener" class="text-brand-500 hover:underline">{s.label} ↗</a>
+            </li>
+          ))}
+        </ul>
+        <p class="text-xs text-ink-500 mt-4">
+          Rates change mid-year in these markets. Confirm the full stack with your clearing agent before you price a unit.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-xl font-bold text-ink-900 mb-6">Common questions</h2>
+      <div class="space-y-3 mb-12">
+        {pageFaqs.map((f) => (
+          <details open class="group bg-white border border-ink-200 rounded-xl px-5 py-4">
+            <summary class="cursor-pointer text-sm font-semibold text-ink-900 marker:text-brand-500">{f.q}</summary>
+            <p class="mt-3 text-sm text-ink-700 leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+
+      <h2 class="text-xl font-bold text-ink-900 mb-4">Other destinations for the {name}</h2>
+      <div class="flex flex-wrap gap-2">
+        {exportPairs
+          .filter((o) => o.vehicle.slug === v.slug && o.country.slug !== c.slug)
+          .map((o) => (
+            <a href={exportPairPath(o)} class="px-3 py-1.5 bg-ink-100 hover:bg-brand-50 text-ink-700 hover:text-brand-700 text-sm rounded-lg transition-colors">
+              {o.country.name}<span class="cta-arrow" aria-hidden="true"></span>
+            </a>
+          ))}
+      </div>
+      <h2 class="text-xl font-bold text-ink-900 mt-10 mb-4">Other models into {c.name}</h2>
+      <div class="flex flex-wrap gap-2">
+        {exportPairs
+          .filter((o) => o.country.slug === c.slug && o.vehicle.slug !== v.slug)
+          .slice(0, 20)
+          .map((o) => (
+            <a href={exportPairPath(o)} class="px-3 py-1.5 bg-ink-100 hover:bg-brand-50 text-ink-700 hover:text-brand-700 text-sm rounded-lg transition-colors">
+              {o.vehicle.name}<span class="cta-arrow" aria-hidden="true"></span>
+            </a>
+          ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-ink-900">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Quote the {name} into {c.name}</h2>
+      <p class="text-base text-ink-300 mb-8">
+        Send the configuration and quantity and we return an itemised quote — vehicle, inland transport, export handling, documentation and freight stated separately.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href={`/contact/quote/?model=${v.slug}&market=${c.slug}`} class="inline-flex items-center px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-lg transition-colors">
+          Request a quote
+        </a>
+        <a href="https://wa.me/8615964467914" target="_blank" rel="noopener" class="inline-flex items-center px-8 py-4 bg-white hover:bg-ink-100 text-ink-900 font-semibold rounded-lg transition-colors">
+          WhatsApp us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {jsonLd.map((ld) => (<script type="application/ld+json" set:html={JSON.stringify(ld)} />))}
+</BaseLayout>

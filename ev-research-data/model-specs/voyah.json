@@ -1,0 +1,438 @@
+[
+ {
+  "brand_slug": "voyah",
+  "slug": "dreamer",
+  "model": "Voyah Dreamer",
+  "model_cn": "岚图梦想家",
+  "years": "2021–present",
+  "generation_note": "The 2024 facelift added Huawei's intelligent driving system and HarmonyOS cockpit. Sold as the Rabdan Seven in the UAE.",
+  "body": "Luxury MPV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "82–108.7 kWh battery-electric",
+    "power_kw": 160,
+    "power_ps": 220,
+    "torque_nm": null,
+    "battery_kwh": 108.7,
+    "range_km": 520,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "PHEV",
+    "label": "25.57 kWh plug-in hybrid — 4WD",
+    "power_kw": 130,
+    "power_ps": 180,
+    "torque_nm": null,
+    "battery_kwh": 25.57,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 5.9,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 5315, "width": 1980, "height": 1810, "wheelbase": 3200 },
+  "curb_weight_kg": 2625,
+  "cargo_l": null,
+  "trims": [
+   "EV 82 kWh — entry battery-electric",
+   "EV 108.7 kWh — 520 km CLTC",
+   "PHEV 25.57 kWh — four-wheel drive, 5.9 s"
+  ],
+  "highlights": [
+   { "title": "Already rebadged for the Gulf", "desc": "Sold in the UAE as the Rabdan Seven. That means a Middle Eastern homologation route already exists for this vehicle, which is unusual for a Chinese luxury MPV and shortens the path considerably." },
+   { "title": "3,200 mm wheelbase", "desc": "Longer between the axles than a Toyota Alphard, in a 5,315 mm body. Second and third-row space is the entire proposition for a chauffeur MPV, and this delivers it." },
+   { "title": "Heated, cooled and massaging individual seats", "desc": "Every seat, not just the front pair, in a 2+2+3 layout. For hotel and airport-transfer operators this is the specification that wins the contract." },
+   { "title": "Huawei cockpit and driver assistance", "desc": "The 2024 facelift brought HarmonyOS and Huawei's intelligent driving system — the software stack Chinese buyers rate most highly, now on an export-capable MPV." }
+  ],
+  "equipment": {
+   "exterior": ["Powered sliding doors", "Chrome detailing", "19\" or 20\" wheels"],
+   "interior": ["Three-screen dashboard", "Individual heated, cooled and massaging seats", "2+2+3 seven-seat layout", "HarmonyOS cockpit (2024+)"],
+   "safety": ["Huawei intelligent driving system (2024+)", "Multi-camera parking", "Adaptive cruise"]
+  },
+  "positioning": "The Dreamer is Voyah's luxury MPV and Dongfeng's flagship people carrier — 5,315 mm long on a 3,200 mm wheelbase, seating seven in a 2+2+3 layout with individually heated, cooled and massaging seats. It comes as a battery-electric car with up to 108.7 kWh and 520 km CLTC, or as a four-wheel-drive plug-in hybrid reaching 100 km/h in 5.9 seconds.\n\nVoyah is Dongfeng's premium brand, and the Dreamer competes with the Toyota Alphard, Zeekr 009 and Denza D9. The commercially important detail is that it is already sold in the UAE under the Rabdan Seven name, which means a Gulf homologation route exists. For an importer targeting hotel fleets, chauffeur operators and executive transport in the Middle East or Central Asia, that precedent removes the largest unknown from the project.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Already sold in the UAE as the Rabdan Seven, so Gulf homologation precedent exists; hotel and chauffeur demand is the strongest anywhere." },
+   { "market": "Central Asia", "reason": "Executive transport demand with no Voyah distribution in place; the plug-in hybrid avoids cold-weather range loss." },
+   { "market": "Southeast Asia", "reason": "MPVs dominate family and business transport across the region, and Dongfeng has established commercial-vehicle presence." },
+   { "market": "Russia and the CIS", "reason": "Dongfeng has a strong position in Russia, and large MPVs serve both corporate and family use." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the Dreamer. The UAE Rabdan Seven version establishes a Gulf homologation precedent worth referencing when certifying elsewhere in the region. Charging is GB/T on China-market cars. Note the 2,625 kg kerb weight and 5,315 mm length against local registration categories. Voyah has no published global export programme, so most destinations are served through the parallel-export channel with warranty and service arranged locally.",
+  "rivals": ["Toyota Alphard", "Denza D9", "Zeekr 009"],
+  "faqs": [
+   { "q": "What is the Rabdan Seven and why does it matter?", "a": "It is the Voyah Dreamer sold in the United Arab Emirates under a local brand name. For an importer it matters because it proves the vehicle has already been homologated for a Gulf market, including local certification and any regional specification requirements. That precedent usually shortens and cheapens the approval process elsewhere in the region, and it is worth citing when you approach a certification body." },
+   { "q": "Should I quote the electric or the plug-in hybrid?", "a": "The plug-in hybrid for most chauffeur and hotel operators outside major cities, because it needs no charging infrastructure and its four-wheel drive suits varied road conditions. The battery-electric version with 108.7 kWh and 520 km CLTC is better where an operator has depot charging and wants the lowest running cost — the economics work quickly at the daily mileage these vehicles cover." },
+   { "q": "How does it compare with the Denza D9 or Zeekr 009?", "a": "All three target the same buyer. The Dreamer has the longest wheelbase of the group at 3,200 mm and individual climate-controlled massaging seats throughout. The Denza D9 has far broader official export coverage including factory right-hand drive. The Zeekr 009 offers the longest range. If your market needs RHD, the D9 is the practical answer; for maximum rear-cabin comfort in LHD markets, the Dreamer." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Voyah_Dreamer",
+   "https://www.voyah.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "voyah",
+  "slug": "free",
+  "model": "Voyah Free",
+  "model_cn": "岚图FREE",
+  "years": "2021–present",
+  "generation_note": "Second generation from 2025 with a 43.2 kWh LFP pack and Huawei ADS 4 driver assistance. First-generation cars (2021–2025) had much larger batteries — confirm which generation you are quoting. Sold as the Rabdan One in the UAE.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "First generation 106.7 kWh — RWD",
+    "power_kw": 255,
+    "power_ps": 347,
+    "torque_nm": 520,
+    "battery_kwh": 106.7,
+    "range_km": 631,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.8,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "First generation — dual motor AWD",
+    "power_kw": 510,
+    "power_ps": 694,
+    "torque_nm": 1040,
+    "battery_kwh": 106.7,
+    "range_km": 605,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.3,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "Second generation 43.2 kWh LFP range-extender — AWD",
+    "power_kw": 350,
+    "power_ps": 476,
+    "torque_nm": 720,
+    "battery_kwh": 43.2,
+    "range_km": 1458,
+    "range_standard": "CLTC",
+    "electric_range_km": 235,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4915, "width": 1960, "height": 1690, "wheelbase": 2960 },
+  "curb_weight_kg": 2350,
+  "cargo_l": null,
+  "trims": [
+   "Gen 1 EV 88 kWh / 106.7 kWh — up to 631 km CLTC",
+   "Gen 1 AWD — 510 kW, 1,040 Nm, 4.3 s",
+   "Gen 2 EREV 43.2 kWh LFP — 235 km electric, 1,458 km CLTC total",
+   "Gen 2 RWD — 215 kW"
+  ],
+  "highlights": [
+   { "title": "1,458 km of total range", "desc": "The second-generation range-extender covers 235 km on electricity and 1,458 km CLTC in total. In markets where charging barely exists, that number ends the conversation about range." },
+   { "title": "1,040 Nm from the first-generation AWD", "desc": "510 kW and 1,040 Nm, reaching 100 km/h in 4.3 seconds. Figures that belong to a performance SUV costing several times as much." },
+   { "title": "Huawei ADS 4 on the second generation", "desc": "Huawei's latest driver-assistance package plus a 29-inch augmented-reality head-up display. The software is the part Chinese buyers rate most highly." },
+   { "title": "Gulf homologation already exists", "desc": "Sold in the UAE as the Rabdan One, so a Middle Eastern certification precedent is in place for this vehicle." }
+  ],
+  "equipment": {
+   "exterior": ["Adaptive suspension", "Flush door handles", "20\" or 21\" wheels"],
+   "interior": ["29\" AR head-up display (second generation)", "Large central touchscreen", "Premium audio"],
+   "safety": ["Huawei ADS 4 (second generation)", "Adaptive suspension", "Multi-camera system"]
+  },
+  "positioning": "The Free is Voyah's mid-size luxury SUV, 4,915 mm on a 2,960 mm wheelbase. The first generation ran 2021 to 2025 with battery-electric versions up to 106.7 kWh and 631 km CLTC, including a 510 kW dual-motor car producing 1,040 Nm. The second generation from 2025 shifts to a range-extender layout with a 43.2 kWh LFP pack giving 235 km of electric range and 1,458 km CLTC in total, with Huawei ADS 4 driver assistance.\n\nBoth generations circulate in export channels, and they are very different vehicles — the first is a large-battery electric SUV, the second a range-extender. Being precise about which one a quote covers is essential. Like the Dreamer, the Free is already sold in the UAE, badged the Rabdan One, so Gulf homologation precedent exists. Voyah has no published global export programme, so most destinations are parallel-export.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Already sold in the UAE as the Rabdan One, establishing a certification precedent; premium SUV demand is strong across the Gulf." },
+   { "market": "Central Asia", "reason": "The second-generation range-extender's 1,458 km total range suits very long distances with no charging network." },
+   { "market": "Russia and the CIS", "reason": "Dongfeng has an established position in Russia and the range-extender avoids winter battery range loss entirely." },
+   { "market": "Southeast Asia", "reason": "Premium SUV demand rising, and Dongfeng's regional commercial-vehicle presence helps with parts access." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. The UAE Rabdan One version gives a Gulf homologation precedent. Critical: the first generation (2021–2025) and second generation (2025–) are fundamentally different vehicles — a 106.7 kWh battery-electric SUV versus a 43.2 kWh range-extender — and both appear in export listings. We state the generation, model year and powertrain explicitly on every quote. Charging is GB/T on China-market cars. Voyah has no published export programme, so warranty must be arranged locally.",
+  "rivals": ["Li Auto L7", "Tesla Model Y", "Aito M7"],
+  "faqs": [
+   { "q": "Which generation of the Free am I being offered?", "a": "This is the single most important question with this model. The first generation (2021–2025) is a battery-electric SUV with packs up to 106.7 kWh and up to 631 km CLTC. The second generation (2025 onward) is a range-extender with a much smaller 43.2 kWh battery plus an engine, giving 235 km electric and 1,458 km total. Both are in export channels. We state the generation and full specification on the invoice before production." },
+   { "q": "What is a range-extender and how does it differ from a plug-in hybrid?", "a": "In a range-extender the petrol engine never drives the wheels — it only generates electricity for the motors. The car always drives as an electric vehicle, which means smooth, quiet running with no gearbox shifts, while the engine removes any range limit. A conventional plug-in hybrid can drive its wheels mechanically from the engine. For customers who want an electric driving experience without charging infrastructure, the range-extender is the better answer." },
+   { "q": "Is 1,040 Nm realistic in a family SUV?", "a": "That is the first-generation dual-motor figure, and yes — electric motors produce peak torque instantly, so the number is real and immediately felt. It gives a 4.3-second 0–100 km/h time in a 2,350 kg SUV. The practical caveat is tyre wear and energy consumption under hard use. Most buyers are better served by the rear-drive version; the AWD is a halo product for the showroom." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Voyah_Free",
+   "https://www.voyah.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "voyah",
+  "slug": "courage",
+  "model": "Voyah Courage",
+  "model_cn": "岚图知音",
+  "years": "2024–present",
+  "generation_note": null,
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "77 kWh CATL LFP — RWD",
+    "power_kw": 215,
+    "power_ps": 292,
+    "torque_nm": null,
+    "battery_kwh": 77,
+    "range_km": 625,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "109 kWh CATL NMC — RWD long range",
+    "power_kw": 230,
+    "power_ps": 313,
+    "torque_nm": null,
+    "battery_kwh": 109,
+    "range_km": 901,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "77 kWh — dual motor AWD",
+    "power_kw": 405,
+    "power_ps": 551,
+    "torque_nm": null,
+    "battery_kwh": 77,
+    "range_km": 570,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4725, "width": 1900, "height": 1636, "wheelbase": 2900 },
+  "curb_weight_kg": 2227,
+  "cargo_l": null,
+  "trims": [
+   "77 kWh LFP RWD — 625 km CLTC",
+   "79 kWh NMC — mid",
+   "109 kWh NMC RWD — 901 km CLTC",
+   "77 kWh AWD — 405 kW, 570 km CLTC"
+  ],
+  "highlights": [
+   { "title": "901 km CLTC from a compact SUV", "desc": "The 109 kWh version offers range beyond almost anything in its size class. For markets where charging is scarce, that single number does most of the selling." },
+   { "title": "HarmonyOS cockpit", "desc": "Huawei's operating system rather than an in-house effort. Software quality is where Chinese cars are usually weakest, and this is the exception buyers recognise." },
+   { "title": "2,900 mm wheelbase in a 4,725 mm body", "desc": "Unusually long between the axles for the exterior length, which translates directly into rear-seat and load space above the class norm." },
+   { "title": "LFP and NMC both offered", "desc": "77 kWh LFP for durability and heat tolerance, 109 kWh NMC for maximum range. You can specify chemistry to match your market's conditions rather than accepting one option." }
+  ],
+  "equipment": {
+   "exterior": ["Retractable door handles", "20\" alloy wheels (optional)", "Flush glazing"],
+   "interior": ["HarmonyOS infotainment", "Large central touchscreen", "Panoramic glass roof"],
+   "safety": ["Driver assistance suite", "Multi-camera parking", "CATL battery packs"]
+  },
+  "positioning": "The Courage is Voyah's compact SUV — 4,725 mm on a notably long 2,900 mm wheelbase, with CATL batteries from 77 kWh LFP to 109 kWh NMC delivering 625 to 901 km CLTC from rear motors of 215 to 230 kW, plus a 405 kW dual-motor version.\n\nIt is Voyah's most accessible model and its clearest Tesla Model Y competitor, with a Huawei HarmonyOS cockpit as the differentiating feature. The 901 km CLTC figure on the 109 kWh pack is exceptional for the class and is the specification to lead with in markets where charging infrastructure is the main objection to electric vehicles. Voyah has no published export programme, so this moves through the parallel-export channel for most destinations — worth stating plainly, since warranty and service then need local arrangement.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Long distances where 901 km CLTC is genuinely useful, and Voyah has an existing Gulf presence through its other models' local badging." },
+   { "market": "Central Asia", "reason": "Very long intercity distances with sparse charging; the large-battery version answers the region's main objection to electric cars." },
+   { "market": "Russia and the CIS", "reason": "Dongfeng's established position there, and LFP chemistry that tolerates the cold-weather charging cycle better than NMC." },
+   { "market": "Southeast Asia", "reason": "Rising premium compact SUV demand and Dongfeng's regional service presence." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the Courage. Charging is GB/T on China-market cars. Voyah has no published export programme, so for most destinations these units move through the parallel-export channel and warranty must be arranged locally rather than inherited. Battery chemistry varies by variant — 77 kWh LFP versus 109 kWh NMC — and that choice matters: LFP tolerates heat and frequent fast charging far better, so specify it for hot climates and fleet use even though it offers less range.",
+  "rivals": ["Tesla Model Y", "Xpeng G6", "Zeekr 7X"],
+  "faqs": [
+   { "q": "Is 901 km of range believable?", "a": "It is the CLTC rating for the 109 kWh NMC version, and CLTC is an optimistic cycle — real-world range will be meaningfully lower, as with any manufacturer figure. What the number accurately tells you is that this car carries an exceptionally large battery for a compact SUV. We always quote the standard alongside the figure so your customers can compare fairly rather than being disappointed after delivery." },
+   { "q": "LFP or NMC for my market?", "a": "LFP where it is hot, where customers will fast-charge frequently, or where the car will do fleet duty — it tolerates heat and high cycle counts far better and is safer under abuse. NMC where maximum range is the deciding factor and the climate is temperate. The 77 kWh LFP at 625 km CLTC covers most real requirements; the 109 kWh NMC at 901 km is for customers who genuinely drive very long distances." },
+   { "q": "What is Voyah's standing as a brand?", "a": "Voyah is Dongfeng's premium electric brand — Dongfeng being one of China's largest state-owned automakers with a long history in commercial vehicles and joint ventures with Nissan, Honda and Peugeot. That parentage gives engineering depth and supply-chain stability. Voyah itself is young and has little brand recognition outside China, so expect to sell on specification and the Dongfeng connection rather than on the badge." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Voyah_Courage",
+   "https://www.voyah.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "voyah",
+  "slug": "passion",
+  "model": "Voyah Passion",
+  "model_cn": "岚图追光",
+  "years": "2022–present",
+  "generation_note": null,
+  "body": "Full-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "82.1 kWh Farasis semi-solid-state — AWD",
+    "power_kw": 375,
+    "power_ps": 510,
+    "torque_nm": 730,
+    "battery_kwh": 82.1,
+    "range_km": 580,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.2,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "108.7 kWh CATL — AWD long range",
+    "power_kw": 375,
+    "power_ps": 510,
+    "torque_nm": 730,
+    "battery_kwh": 108.7,
+    "range_km": 730,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.8,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "PHEV",
+    "label": "43 kWh SVOLT plug-in hybrid — AWD",
+    "power_kw": 390,
+    "power_ps": 530,
+    "torque_nm": 810,
+    "battery_kwh": 43,
+    "range_km": 1260,
+    "range_standard": "CLTC",
+    "electric_range_km": 202,
+    "accel_0_100_s": 5.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 5088, "width": 1970, "height": 1515, "wheelbase": 3000 },
+  "curb_weight_kg": 2286,
+  "cargo_l": null,
+  "trims": [
+   "EV 82.1 kWh semi-solid-state — 580 km CLTC, 4.2 s",
+   "EV 108.7 kWh — 730 km CLTC, 3.8 s",
+   "PHEV 43 kWh — 202 km electric WLTP, 1,260 km CLTC total"
+  ],
+  "highlights": [
+   { "title": "Semi-solid-state battery option", "desc": "The 82.1 kWh Farasis pack uses semi-solid-state cells — one of very few production cars with this technology. It is a genuine technical talking point rather than marketing language." },
+   { "title": "202 km of electric range on the plug-in hybrid", "desc": "The 43 kWh SVOLT pack gives more electric-only range than many full battery cars, with 1,260 km CLTC combined. It suits markets with partial charging coverage exactly." },
+   { "title": "Three-metre wheelbase", "desc": "5,088 mm long on a 3,000 mm wheelbase — genuine executive limousine proportions, which is what a chauffeur or corporate fleet buyer measures first." },
+   { "title": "31 sensors for driver assistance", "desc": "12 cameras, 5 radars and 12 ultrasonic sensors. The hardware count matters when a buyer is comparing against a German executive sedan on specification." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "Full-width light bar", "20\" wheels"],
+   "interior": ["Three 12.3\" displays", "Premium audio", "Ventilated and massaging seats (trim dependent)"],
+   "safety": ["31 sensors — 12 cameras, 5 radars, 12 ultrasonic", "Semi-autonomous driving", "Dual-motor all-wheel drive"]
+  },
+  "positioning": "The Passion is Voyah's executive sedan — 5,088 mm on a 3,000 mm wheelbase, all-wheel drive across the range, with a battery-electric version producing 375 kW and 730 Nm for a 3.8-second 0–100 km/h time on the 108.7 kWh pack, and a plug-in hybrid with a 43 kWh SVOLT battery giving 202 km of electric range and 1,260 km CLTC combined.\n\nThe 82.1 kWh Farasis semi-solid-state battery is notable: very few production cars use the technology, and it is a credible technical differentiator when selling against established brands. The car targets buyers who would otherwise consider a BMW 5 Series or Mercedes E-Class, at a fraction of the price. Right-hand drive is not available, and Voyah has no published export programme, so this is a left-hand-drive parallel-export proposition.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Executive sedan demand in the Gulf where buyers compare against German imports; the plug-in hybrid suits long highway distances." },
+   { "market": "Central Asia", "reason": "Large sedans remain the status body style, and the plug-in hybrid's 202 km electric range works without a charging network." },
+   { "market": "Russia and the CIS", "reason": "Dongfeng's established presence, strong executive sedan demand, and a plug-in hybrid that avoids winter range loss." },
+   { "market": "Eastern Europe", "reason": "Executive sedan demand with buyers sensitive to price who will consider an unfamiliar brand for the specification." }
+  ],
+  "export_notes": "LHD only — right-hand drive is not available for the Passion, so it cannot serve RHD markets at all. Charging is GB/T on China-market cars. Voyah has no published export programme, so most destinations are parallel-export with warranty arranged locally. The semi-solid-state battery in the 82.1 kWh version is a newer technology with less field history than conventional cells — not a reason to avoid it, but worth noting when a fleet buyer asks about long-term durability, where the 108.7 kWh CATL pack has the longer track record.",
+  "rivals": ["BMW 5 Series", "Zeekr 007", "Li Auto L6"],
+  "faqs": [
+   { "q": "What is a semi-solid-state battery and should my customers care?", "a": "It uses a partly solid electrolyte instead of entirely liquid, which improves energy density and reduces fire risk compared with conventional lithium-ion cells. Voyah's 82.1 kWh Farasis pack is one of very few in production. It is a genuine technical advance, though the field history is short — for a private buyer it is an attractive talking point, while a fleet buyer concerned with ten-year durability may prefer the conventional 108.7 kWh CATL pack." },
+   { "q": "Is right-hand drive available?", "a": "No. The Passion is left-hand drive only, with no RHD version documented. If your market drives on the left, this model cannot serve it and we would point you to the Denza D9 or another RHD-capable option instead. It is better to know that at the enquiry stage than after a customer has committed to a specification." },
+   { "q": "Which version suits a corporate fleet?", "a": "The plug-in hybrid in most cases. It gives 202 km of electric range for daily city driving plus 1,260 km CLTC combined, so a chauffeur never plans around chargers, and 390 kW with 810 Nm means it never feels underpowered with four passengers. The battery-electric 108.7 kWh version is better where the fleet has depot charging and wants the lowest cost per kilometre." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Voyah_Passion",
+   "https://www.voyah.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "voyah",
+  "slug": "taishan",
+  "model": "Voyah Taishan",
+  "model_cn": "岚图泰山",
+  "years": "2025–present",
+  "generation_note": "Voyah's flagship, launched in China in late 2025. A five-seat Taishan X8 variant followed in 2026. Very new — specifications may change as production settles.",
+  "body": "Full-size six-seat SUV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "65 kWh NMC range-extender with 1.5L generator",
+    "power_kw": 380,
+    "power_ps": 517,
+    "torque_nm": null,
+    "battery_kwh": 65,
+    "range_km": 1400,
+    "range_standard": "CLTC",
+    "electric_range_km": 370,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5230, "width": 2020, "height": 1817, "wheelbase": 3120 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "65 kWh NMC range-extender — 370 km electric, 1,400 km CLTC total",
+   "Taishan X8 — five-seat variant (2026)"
+  ],
+  "highlights": [
+   { "title": "370 km of electric range in a range-extender", "desc": "Most range-extenders offer 150 to 200 km. The Taishan's 65 kWh pack gives 370 km CLTC on electricity alone, so the engine is genuinely a backup rather than a routine necessity." },
+   { "title": "1,400 km total range", "desc": "A full-size six-seat SUV that crosses a country without stopping. In Central Asia, the Gulf and Africa that capability is not a luxury, it is the requirement." },
+   { "title": "Six seats with a ceiling-mounted screen", "desc": "2+2+2 layout with a built-in refrigerator, folding tables, split sunroof and a roof-mounted screen for rear passengers. Built for people who are driven rather than driving." },
+   { "title": "Huawei technology throughout", "desc": "Voyah's flagship leans on Huawei for its cockpit and driver assistance — the same software stack that makes the Aito models successful in China." }
+  ],
+  "equipment": {
+   "exterior": ["Full-size SUV body", "Split sunroof", "21\" wheels"],
+   "interior": ["2+2+2 six-seat layout", "Built-in refrigerator", "Folding tables", "Ceiling-mounted rear screen"],
+   "safety": ["Huawei driver assistance", "All-wheel drive", "Dual-motor layout"]
+  },
+  "positioning": "The Taishan is Voyah's flagship SUV, launched in China in late 2025 — 5,230 mm long, 2,020 mm wide, on a 3,120 mm wheelbase, seating six in a 2+2+2 layout. It uses a range-extender drivetrain: a 65 kWh NMC battery driving two motors for 380 kW, with a 1.5-litre engine as a generator, giving 370 km of electric range and 1,400 km CLTC in total.\n\nIt is aimed at the Zeekr 9X, Li Auto L9 and Aito M9 — China's full-size flagship crossover class — with a built-in refrigerator, folding tables and a ceiling-mounted rear screen. The unusually large 65 kWh battery for a range-extender means the engine rarely runs in normal use. Being brand new, it has no export programme and specifications may still shift, so this is an early-adopter proposition that should be sold with that caveat stated clearly.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Full-size luxury SUV demand is strongest in the Gulf, and 1,400 km total range suits the distances driven there." },
+   { "market": "Central Asia", "reason": "Very long distances with almost no charging infrastructure — the exact conditions a 370 km range-extender is built for." },
+   { "market": "Russia and the CIS", "reason": "Dongfeng's established position, appetite for large luxury SUVs, and a drivetrain that avoids winter battery range loss." },
+   { "market": "Africa", "reason": "Executive and government transport where range and comfort matter and no charging network exists." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. This model launched in China in late 2025 and has no published export programme, so all destinations are parallel-export at present. Because it is very new, specifications may change between production batches — we obtain the manufacturer build sheet for the exact units rather than quoting launch figures. Charging is GB/T. Note the 5,230 mm length and 2,020 mm width against local registration and parking regulations. Parts availability outside China will be limited initially, which should be explained to any customer before they commit.",
+  "rivals": ["Li Auto L9", "Aito M9", "Zeekr 9X"],
+  "faqs": [
+   { "q": "Is it wise to import a model this new?", "a": "It carries real risk and we would say so plainly. The Taishan launched in China in late 2025, so there is no field history, parts stock outside China is minimal, and specifications may change between batches. For a dealer wanting a flagship halo car and willing to accept those conditions, it can work. For a customer who needs dependable service support, an established model like the Denza D9 or Li Auto L9 is the safer recommendation." },
+   { "q": "Why does the range-extender have such a large battery?", "a": "At 65 kWh it is roughly double what most range-extenders carry, giving 370 km of electric-only range against the usual 150 to 200 km. In practice that means the petrol generator almost never runs for normal daily use — the owner drives it as an electric car and the engine exists purely for long trips. It is a more expensive approach, which is why it appears on a flagship." },
+   { "q": "What is the Taishan X8?", "a": "A five-seat variant of the Taishan launched in 2026, positioned slightly below the six-seat flagship. It shares the platform and drivetrain but with a simpler cabin layout and a lower price. If your customers want the size and range without the six-seat executive configuration, the X8 is worth quoting alongside. We confirm exactly which variant is on the invoice, as the names are easily confused in export listings." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://carnewschina.com/2025/10/29/dongfengs-voyah-taishan-luxury-suv-with-65-kwh-battery-revealed-interior-in-china/",
+   "https://en.wikipedia.org/wiki/Voyah_Taishan"
+  ]
+ }
+]

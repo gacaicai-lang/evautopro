@@ -1,0 +1,488 @@
+[
+ {
+  "brand_slug": "bmw",
+  "slug": "3-series-li",
+  "model": "BMW 3 Series Li",
+  "model_cn": "宝马3系Li",
+  "years": "2019–present (G28)",
+  "generation_note": "Built by BMW Brilliance Automotive in Shenyang. The Li body is 110 mm longer in the wheelbase than the standard 3 Series and is produced only for China.",
+  "body": "Compact executive sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol (320Li)",
+    "power_kw": 115,
+    "power_ps": 156,
+    "torque_nm": 250,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol (325Li / 330Li)",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": 400,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD or xDrive",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4829, "width": null, "height": null, "wheelbase": 2961 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "320Li — entry 2.0T",
+   "325Li — mid",
+   "330Li — 190 kW, 400 Nm",
+   "xDrive available on higher trims"
+  ],
+  "highlights": [
+   { "title": "110 mm more wheelbase than the standard car", "desc": "At 2,961 mm the 3 Series Li has more space between the axles than a European 5 Series of a generation ago. All of it goes to rear passengers." },
+   { "title": "Rear-wheel drive retained", "desc": "BMW kept the rear-drive layout on the long-wheelbase car rather than switching to front-drive for packaging. The driving character survives the stretch." },
+   { "title": "Built only in China", "desc": "The Li body is produced exclusively at Shenyang for the Chinese market, so it is unavailable through any other route." },
+   { "title": "BMW's highest-volume model", "desc": "The 3 Series is BMW's core product worldwide, so mechanical parts and workshop familiarity exist almost everywhere even for a parallel import." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "LED or laser headlights (trim dependent)", "17\" to 19\" wheels"],
+   "interior": ["Extended rear legroom", "iDrive infotainment", "Leather upholstery (trim dependent)"],
+   "safety": ["BMW driver assistance", "xDrive available", "Multiple airbags"]
+  },
+  "positioning": "The 3 Series Li is BMW Brilliance's long-wheelbase 3 Series, built in Shenyang exclusively for China. At 4,829 mm with a 2,961 mm wheelbase it carries 110 mm more between the axles than the standard car — more than a previous-generation 5 Series — with all of that added to the rear compartment.\n\nWhat makes it work is that BMW kept rear-wheel drive rather than compromising the layout for packaging. So it retains the driving character the badge implies while offering rear space the European car cannot match. It is a China-only body sold through parallel export with no BMW warranty abroad, though the 3 Series is BMW's highest-volume model globally so mechanical parts and servicing familiarity are widely available.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "German executive sedans carry exceptional status and the extra rear space suits both chauffeur and family use." },
+   { "market": "Middle East", "reason": "Very strong BMW following in the Gulf with executive sedan demand and price-sensitive fleet buyers." },
+   { "market": "Eastern Europe", "reason": "BMW brand strength is high and buyers understand the long-wheelbase advantage." },
+   { "market": "Africa", "reason": "Corporate and government fleet demand where the German badge carries weight and BMW parts are obtainable." }
+  ],
+  "export_notes": "LHD; the Li long-wheelbase body is China-only and right-hand drive is not produced. BMW does not export it, so parallel-export applies with no dealer warranty. Mechanical components are largely shared with the global 3 Series, which makes independent servicing feasible, though long-wheelbase-specific body parts come from China only. Chinese trim designations (320Li, 325Li, 330Li) do not map exactly onto European equivalents, so confirm the actual engine output on the build sheet.",
+  "rivals": ["Audi A4L", "Mercedes-Benz C-Class L", "Cadillac CT5"],
+  "faqs": [
+   { "q": "Does the longer wheelbase spoil the way it drives?", "a": "Less than you might expect, because BMW kept the rear-wheel-drive layout rather than switching to front-drive for packaging convenience. The car is longer and slightly softer than a European 3 Series, but the fundamental balance survives. For buyers who want rear space without abandoning the driving character the badge implies, that engineering decision is the whole point." },
+   { "q": "Do Chinese trim numbers mean the same as European ones?", "a": "Not exactly. A 320Li, 325Li or 330Li does not necessarily match the engine output of the European equivalent — Chinese tunes and tax structures differ. We confirm the actual kW and Nm figures on the manufacturer build sheet rather than assuming the badge tells the whole story, because a customer comparing against a European car will otherwise be surprised." },
+   { "q": "Can it be serviced outside China?", "a": "Mechanically, generally yes. The 3 Series is BMW's highest-volume model worldwide, so engines, transmissions and most components are shared with cars sold officially in your market and workshops know them. Body panels specific to the long-wheelbase version are the exception. What you do not get is BMW's warranty, which must be disclosed clearly for a car at this price." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://paultan.org/2019/01/08/g20-bmw-3-series-li-long-wheelbase-version-for-china/",
+   "https://www.press.bmwgroup.com/global/article/detail/T0294496EN/sportiness-comfort-and-innovations-exclusively-for-the-chinese-market:-the-long-wheelbase-version-of-the-new-bmw-3-series-sedan?language=en"
+  ]
+ },
+ {
+  "brand_slug": "bmw",
+  "slug": "5-series-li",
+  "model": "BMW 5 Series Li",
+  "model_cn": "宝马5系Li",
+  "years": "2017–present",
+  "generation_note": "Produced by BMW Brilliance in Shenyang exclusively for the Chinese market, on a wheelbase extended beyond the global 5 Series.",
+  "body": "Full-size executive sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol (525Li / 530Li)",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": 400,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD or xDrive",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "3.0T inline-six (540Li)",
+    "power_kw": 245,
+    "power_ps": 333,
+    "torque_nm": 450,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "xDrive",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "525Li / 530Li — 2.0T",
+   "540Li — 3.0T inline-six",
+   "xDrive available"
+  ],
+  "highlights": [
+   { "title": "The Chinese executive standard", "desc": "Alongside the Audi A6L, the 5 Series Li is the default corporate and government sedan in China. That institutional status carries into export markets." },
+   { "title": "Inline-six available", "desc": "The 540Li's 3.0-litre straight-six is one of the finest engines BMW makes and increasingly rare as manufacturers downsize. It is a genuine reason to choose this car." },
+   { "title": "Extended wheelbase for rear passengers", "desc": "Built specifically for buyers who are driven rather than driving, with rear space beyond the global 5 Series." },
+   { "title": "xDrive available", "desc": "All-wheel drive on higher trims, useful in markets with winter conditions or poor road surfaces." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "Adaptive LED headlights", "18\" or 19\" wheels"],
+   "interior": ["Extended rear legroom", "iDrive with large displays", "Leather upholstery", "Harman Kardon audio (trim dependent)"],
+   "safety": ["BMW driver assistance", "xDrive available", "Multiple airbags"]
+  },
+  "positioning": "The 5 Series Li is BMW Brilliance's long-wheelbase executive sedan, built in Shenyang exclusively for China and — alongside the Audi A6L — one of the two default corporate and government cars in the country. Engines run from a 190 kW 2.0-litre turbo to a 245 kW 3.0-litre inline-six in the 540Li, with xDrive all-wheel drive available.\n\nThe inline-six is worth highlighting: BMW's straight-six is among the best engines in production and is disappearing from many markets as manufacturers downsize. Combined with rear space beyond the global 5 Series and Chinese production pricing, it is a strong proposition for executive and chauffeur use. Parallel-export applies with no BMW warranty abroad, though mechanical parts are widely shared with global 5 Series production.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Very strong BMW standing in the Gulf, executive sedan demand, and the inline-six suits sustained highway driving." },
+   { "market": "Central Asia", "reason": "German executive sedans carry the highest status and the long-wheelbase rear compartment suits chauffeur use." },
+   { "market": "Africa", "reason": "Government and corporate VIP transport where the BMW badge and rear space both matter." },
+   { "market": "Eastern Europe", "reason": "Strong BMW following with price-sensitive buyers who value the specification." }
+  ],
+  "export_notes": "LHD; the Li body is China-only and right-hand drive is not produced. BMW does not export it, so parallel-export applies with no dealer warranty. Mechanical components are largely shared with global 5 Series production, making independent servicing feasible; long-wheelbase body panels come from China only. Chinese trim numbers do not map exactly onto European outputs — confirm actual figures on the build sheet. The inline-six 540Li will attract higher duty in markets taxing on displacement.",
+  "rivals": ["Audi A6L", "Mercedes-Benz E-Class L", "Genesis G80"],
+  "faqs": [
+   { "q": "Is the inline-six worth the premium?", "a": "For buyers who appreciate engines, yes — BMW's 3.0-litre straight-six is widely regarded as one of the best in production, exceptionally smooth and increasingly rare as manufacturers move to four-cylinders. In markets where executive buyers still value that, it differentiates the 540Li sharply from the 2.0-litre cars. It also costs more to buy, run and tax, so it suits private buyers over fleets." },
+   { "q": "How does it compare with the Audi A6L?", "a": "They are direct rivals and both are China-only long-wheelbase executive sedans. The A6L generally has the edge on rear-seat space and institutional status in China; the BMW has the better engines, particularly the inline-six, and the more engaging chassis. Both are parallel-export with no warranty. Choose on which badge your customers prefer — the practical difference is small." },
+   { "q": "Is xDrive worth specifying?", "a": "In markets with winter conditions, poor road surfaces or sand, yes. BMW's xDrive is a well-proven all-wheel-drive system and it improves traction meaningfully. In consistently dry, well-paved markets it adds weight, cost and fuel consumption for little benefit. It is available on higher trims — we confirm on the build sheet, since it is not standard across the range." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.brillianceauto.com/en/brands/bmw.html",
+   "https://en.wikipedia.org/wiki/BMW_5_Series"
+  ]
+ },
+ {
+  "brand_slug": "bmw",
+  "slug": "x1-li",
+  "model": "BMW X1 Li",
+  "model_cn": "宝马X1 Li",
+  "years": "2016–present",
+  "generation_note": "BMW Brilliance's long-wheelbase X1, introduced in China in 2016. The Chinese X1 has been front-wheel-drive based since that generation, unlike earlier rear-drive X1s.",
+  "body": "Compact luxury SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T three-cylinder petrol",
+    "power_kw": 100,
+    "power_ps": 136,
+    "torque_nm": 220,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 300,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or xDrive",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "sDrive18Li — 1.5T three-cylinder",
+   "sDrive20Li / xDrive25Li — 2.0T",
+   "Long-wheelbase China body"
+  ],
+  "highlights": [
+   { "title": "The entry point to BMW ownership", "desc": "The X1 is how most buyers enter the brand, which makes it BMW's highest-volume SUV in many markets and the one with the best parts availability." },
+   { "title": "Extended wheelbase for China", "desc": "The Li body adds rear legroom beyond the global X1, which matters in a compact SUV where rear space is normally the compromise." },
+   { "title": "xDrive available", "desc": "All-wheel drive on higher trims, useful where roads are poor or winters harsh." },
+   { "title": "A German badge at accessible pricing", "desc": "Chinese production brings BMW ownership within reach of buyers who could not consider a European-built car, which is the entire commercial argument." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "LED headlights", "17\" or 19\" wheels", "Roof rails"],
+   "interior": ["Extended rear legroom", "iDrive infotainment", "Leather upholstery (trim dependent)"],
+   "safety": ["BMW driver assistance", "xDrive available", "Multiple airbags"]
+  },
+  "positioning": "The X1 Li is BMW Brilliance's long-wheelbase compact SUV, introduced in China in 2016 with additional rear legroom over the global X1. Engines are a 1.5-litre three-cylinder turbo and a 2.0-litre four, with front-wheel drive standard and xDrive available on higher trims.\n\nIt is the entry point to BMW ownership in China and consequently one of the brand's highest-volume models there. For export the argument is straightforward: a German premium badge with more rear space than the international car, at Chinese production pricing. Parallel-export applies with no BMW warranty, but the X1 shares most components with globally sold cars, so servicing is more feasible than for a China-exclusive design. Chinese trim numbers do not map directly onto European outputs.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "German badges carry high status and the extra rear space suits family use; BMW dealer coverage is patchy in several markets." },
+   { "market": "Middle East", "reason": "Entry premium SUV demand in the Gulf with strong BMW brand presence and price-sensitive buyers." },
+   { "market": "Eastern Europe", "reason": "BMW following is strong and Chinese production undercuts European-built cars substantially." },
+   { "market": "Africa", "reason": "Executive and corporate demand where a German badge matters and BMW parts channels exist." }
+  ],
+  "export_notes": "LHD; the Li long-wheelbase body is China-only and right-hand drive is not produced. BMW does not export it, so parallel-export applies with no dealer warranty. Note that the Chinese X1 is front-wheel-drive based rather than rear-drive, which surprises buyers who assume all BMWs are rear-drive — worth stating clearly. The three-cylinder 1.5-litre is a specific engine that some buyers dislike; confirm which engine is being quoted. Mechanical parts are largely shared with global X1 production.",
+  "rivals": ["Audi Q3", "Mercedes-Benz GLA", "Volvo XC40"],
+  "faqs": [
+   { "q": "Is the X1 rear-wheel drive?", "a": "No, and this catches people out. Since the 2016 generation the X1 has been built on a front-wheel-drive platform, with xDrive all-wheel drive available on higher trims. Buyers who assume every BMW is rear-drive should be told before they order. It does not make the car bad — it improves interior packaging — but the expectation needs setting honestly." },
+   { "q": "Is the three-cylinder engine a concern?", "a": "It is a genuine consideration. The 1.5-litre three-cylinder is adequate and economical but noticeably less refined than a four-cylinder, and some buyers specifically reject three-cylinder engines in a premium car. In markets where duty is calculated on displacement it may be the only viable option; elsewhere the 2.0-litre is the better recommendation for customer satisfaction." },
+   { "q": "How much more rear space does the Li body give?", "a": "Enough to change the car's usability for rear passengers, which in a compact SUV is normally the weak point. BMW stretched the wheelbase specifically because Chinese buyers in this segment carry passengers more than European buyers do. We confirm the exact dimensional difference on the build sheet, as it has varied between generations." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.brillianceauto.com/en/brands/bmw.html",
+   "https://en.wikipedia.org/wiki/BMW_X1"
+  ]
+ },
+ {
+  "brand_slug": "bmw",
+  "slug": "x3-li",
+  "model": "BMW X3 Li",
+  "model_cn": "宝马X3 Li",
+  "years": "2025–present",
+  "generation_note": "BMW's first long-wheelbase X3, reaching Chinese dealers in February 2025 with a 2,975 mm wheelbase — about 111 mm longer than the standard car.",
+  "body": "Mid-size luxury SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 140,
+    "power_ps": 190,
+    "torque_nm": 310,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "xDrive",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol — higher output",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": 400,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "xDrive",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": 2975 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "xDrive25Li — 2.0T",
+   "xDrive30Li — 2.0T higher output",
+   "2,975 mm wheelbase, China-only"
+  ],
+  "highlights": [
+   { "title": "2,975 mm wheelbase", "desc": "About 111 mm longer than the standard X3, and BMW's first long-wheelbase version of this model. Rear legroom moves into a class above." },
+   { "title": "xDrive standard", "desc": "All-wheel drive across the Chinese range rather than as an option, which suits markets with winter conditions or poor surfaces." },
+   { "title": "New for 2025", "desc": "Reaching Chinese dealers in February 2025, this is a current-generation product rather than a run-out model — the technology and safety equipment are up to date." },
+   { "title": "Rear-drive-based architecture", "desc": "Unlike the X1, the X3 uses BMW's rear-drive-based platform, so the driving character is closer to what the badge implies." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "Adaptive LED headlights", "19\" or 20\" wheels", "Roof rails"],
+   "interior": ["Extended rear legroom", "BMW curved display", "Leather upholstery", "Panoramic roof (trim dependent)"],
+   "safety": ["BMW driver assistance", "xDrive all-wheel drive", "Multiple airbags"]
+  },
+  "positioning": "The X3 Li is BMW's first long-wheelbase X3, reaching Chinese dealers in February 2025 with a 2,975 mm wheelbase — roughly 111 mm longer than the standard car — and xDrive all-wheel drive across the range.\n\nIt is a current-generation product rather than a run-out model, so the technology and safety equipment are up to date, and unlike the X1 it uses BMW's rear-drive-based architecture so the driving character matches the badge. The extra rear space puts it into a class above the global X3 for passenger comfort. Parallel-export applies with no BMW warranty abroad, but mechanical components are shared with the global X3, making independent servicing feasible.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Strong BMW standing in the Gulf, premium SUV demand, and xDrive useful on sand and desert tracks." },
+   { "market": "Central Asia", "reason": "Premium SUV demand with xDrive suiting winter roads and the extra rear space valued by family buyers." },
+   { "market": "Eastern Europe", "reason": "BMW brand strength with buyers who appreciate the long-wheelbase advantage at Chinese pricing." },
+   { "market": "Africa", "reason": "Executive and corporate SUV demand where the German badge carries weight and all-wheel drive handles poor surfaces." }
+  ],
+  "export_notes": "LHD; the Li long-wheelbase body is China-only and right-hand drive is not produced. BMW does not export it, so parallel-export applies with no dealer warranty. Because the model only reached dealers in February 2025, supply may be tighter than for established models and field history is short. Mechanical components are shared with the global X3 so servicing is feasible; long-wheelbase body panels come from China only. Confirm actual engine outputs on the build sheet, as Chinese trim numbers differ from European ones.",
+  "rivals": ["Audi Q5L", "Mercedes-Benz GLC L", "Volvo XC60"],
+  "faqs": [
+   { "q": "How new is this model?", "a": "It reached Chinese dealers in February 2025, making it BMW's first long-wheelbase X3 and a current-generation product. That means up-to-date technology and safety equipment, but also a short field history and potentially tighter supply than established models. For a first order we would suggest a modest quantity to confirm the service situation before scaling up." },
+   { "q": "Is xDrive standard?", "a": "Across the Chinese X3 Li range, yes — BMW fits all-wheel drive rather than offering it as an option. That is useful for export to markets with winter conditions, poor road surfaces or sand, and it means you do not need to check drivetrain per unit. It does add weight and fuel consumption compared with a rear-drive car, which matters less on an SUV." },
+   { "q": "Does it drive like a proper BMW?", "a": "More so than the X1, because the X3 uses BMW's rear-drive-based architecture rather than a front-drive platform. The 111 mm of extra wheelbase makes it slightly less agile than the standard X3 but the fundamental balance is intact. For customers who want the driving character the badge implies alongside rear-seat space, this is a better answer than the X1 Li." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://carnewschina.com/2025/02/10/china-made-bmw-x3-with-a-wheelbase-of-2975-mm-reached-dealers/",
+   "https://www.carscoops.com/2025/02/china-gets-its-own-long-wheelbase-2025-bmw-x3/"
+  ]
+ },
+ {
+  "brand_slug": "bmw",
+  "slug": "i3",
+  "model": "BMW i3",
+  "model_cn": "宝马i3",
+  "years": "2022–present",
+  "generation_note": "Not the old carbon-fibre i3 hatchback — this is BMW Brilliance's electric 3 Series sedan for China, badged i3. A long-wheelbase i3 50L was unveiled at Auto China 2026.",
+  "body": "Compact executive electric sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "i3 eDrive35L — rear motor",
+    "power_kw": 210,
+    "power_ps": 286,
+    "torque_nm": 400,
+    "battery_kwh": 70,
+    "range_km": 526,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.2,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "i3 eDrive40L — larger battery",
+    "power_kw": 250,
+    "power_ps": 340,
+    "torque_nm": 430,
+    "battery_kwh": 79.1,
+    "range_km": 592,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "eDrive35L — 210 kW, 526 km CLTC",
+   "eDrive40L — 250 kW, 592 km CLTC",
+   "i3 50L long-wheelbase from 2026"
+  ],
+  "highlights": [
+   { "title": "An electric 3 Series, not the old i3", "desc": "The China-built BMW i3 shares nothing with BMW's discontinued carbon-fibre city car. It is the 3 Series body with an electric drivetrain, built for China and sold nowhere else under this name." },
+   { "title": "Rear-wheel drive with 400 Nm", "desc": "BMW kept the rear-drive layout, so the electric i3 drives like a BMW rather than like a generic electric sedan." },
+   { "title": "China-only model", "desc": "Sold exclusively in China, which makes it genuinely exclusive in export markets — no local grey competition on the same car." },
+   { "title": "A new long-wheelbase version from 2026", "desc": "BMW unveiled the i3 50L at Auto China 2026 with an extended body, so the model line is being developed rather than run out." }
+  ],
+  "equipment": {
+   "exterior": ["3 Series body with electric-specific detailing", "LED headlights", "18\" or 19\" wheels"],
+   "interior": ["BMW curved display", "iDrive 8", "Leather upholstery (trim dependent)"],
+   "safety": ["BMW driver assistance", "Rear-wheel drive", "Multiple airbags"]
+  },
+  "positioning": "The Chinese i3 is not the discontinued carbon-fibre city car — it is BMW Brilliance's electric 3 Series sedan, sold only in China. It offers 70 and 79.1 kWh batteries giving 526 and 592 km CLTC from rear motors of 210 and 250 kW, with 400 to 430 Nm.\n\nBMW kept rear-wheel drive, so it retains the driving character the badge implies rather than becoming a generic electric sedan. Being China-only, it is genuinely exclusive in export markets. A long-wheelbase i3 50L was unveiled at Auto China 2026, so the line is being developed. Parallel-export applies with no BMW warranty — a more serious consideration on an electric car, where battery and high-voltage service typically need manufacturer tooling.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium electric sedan demand in the Gulf with strong BMW brand presence and expanding charging infrastructure." },
+   { "market": "Central Asia", "reason": "German badge status with 592 km CLTC covering regional distances; no official route to this model exists." },
+   { "market": "Eastern Europe", "reason": "BMW following is strong, charging networks are expanding, and buyers are price-sensitive." },
+   { "market": "Southeast Asia", "reason": "Premium electric demand in Singapore, Thailand and Malaysia where BMW has dealer presence for parts." }
+  ],
+  "export_notes": "LHD; this China-only model is not produced in right-hand drive. BMW does not export it, so parallel-export applies with no dealer warranty — significant on an electric car, since battery diagnostics and high-voltage service usually require manufacturer tooling that independent workshops lack. Charging is GB/T on China cars, needing an adapter in CCS2 markets. Note the name collision with BMW's discontinued carbon-fibre i3 — be explicit in marketing which car you are selling.",
+  "rivals": ["Tesla Model 3", "Audi A4L", "Zeekr 007"],
+  "faqs": [
+   { "q": "Is this the same as the old BMW i3?", "a": "No, and the name collision causes real confusion. BMW's original i3 was a small carbon-fibre city car discontinued in 2022. The Chinese i3 is an electric 3 Series sedan built by BMW Brilliance — a completely different vehicle sharing only the name. When marketing it, be explicit about which car you are selling, because customers who remember the old one will have entirely wrong expectations." },
+   { "q": "Does it drive like a BMW?", "a": "More than most electric sedans, because BMW kept the rear-wheel-drive layout and the 3 Series chassis underneath. 400 Nm delivered instantly to the rear wheels gives it the character the badge implies. Electric cars in this class are frequently front-drive and numb; this one is not, which is the main reason to choose it over a cheaper Chinese electric sedan." },
+   { "q": "How serious is the lack of warranty on an electric car?", "a": "More serious than on a combustion car. Battery diagnostics, software updates and high-voltage repairs typically need manufacturer-specific tooling and trained technicians, which independent workshops rarely have. A parallel-imported combustion BMW can be serviced almost anywhere; an electric one is harder. We would want to understand your service arrangement before recommending this model." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.electrive.com/2026/04/27/auto-china-bmw-unveils-long-wheelbase-versions-of-the-ix3-and-i3/",
+   "https://www.brillianceauto.com/en/brands/bmw.html"
+  ]
+ },
+ {
+  "brand_slug": "bmw",
+  "slug": "ix3",
+  "model": "BMW iX3",
+  "model_cn": "宝马iX3",
+  "years": "2020–present; Neue Klasse generation from 2025",
+  "generation_note": "The new Neue Klasse iX3 has a China-specific long-wheelbase version. The iX3 50L xDrive is rated 919 km CLTC on a 108 kWh battery, and an entry iX3 30L uses a 77 kWh LFP pack.",
+  "body": "Mid-size electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "iX3 30L — 77 kWh LFP",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 77,
+    "range_km": 630,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "iX3 50L xDrive — 108 kWh, dual motor",
+    "power_kw": 350,
+    "power_ps": 476,
+    "torque_nm": 645,
+    "battery_kwh": 108,
+    "range_km": 919,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "xDrive",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "iX3 30L — 77 kWh LFP, 630 km CLTC",
+   "iX3 50L xDrive — 108 kWh, 919 km CLTC, 469 hp"
+  ],
+  "highlights": [
+   { "title": "919 km CLTC", "desc": "The long-wheelbase iX3 50L is rated at 919 km with consumption of 13.6 kWh per 100 km. That is among the longest-range electric SUVs of any brand." },
+   { "title": "Neue Klasse platform", "desc": "BMW's new dedicated electric architecture rather than an adapted combustion platform. Efficiency, packaging and charging all improve materially as a result." },
+   { "title": "LFP on the entry car", "desc": "The iX3 30L uses lithium iron phosphate — cheaper, longer-lasting and more heat-tolerant, which suits hot markets and high-cycle fleet use." },
+   { "title": "469 hp with xDrive", "desc": "350 kW and 645 Nm through all-wheel drive gives the 50L genuine performance alongside its exceptional range." }
+  ],
+  "equipment": {
+   "exterior": ["Neue Klasse design", "Long-wheelbase China body", "20\" or 21\" wheels", "Flush door handles"],
+   "interior": ["BMW Panoramic Vision display", "Extended rear legroom", "Premium audio", "Panoramic roof"],
+   "safety": ["BMW driver assistance", "xDrive all-wheel drive (50L)", "800 V-class architecture"]
+  },
+  "positioning": "The new iX3 is BMW's first Neue Klasse model — a dedicated electric architecture rather than a converted combustion platform — and China gets a long-wheelbase version. The iX3 50L xDrive pairs a 108 kWh battery with dual motors producing 350 kW and 645 Nm, rated 919 km CLTC at 13.6 kWh per 100 km. An entry iX3 30L uses a 77 kWh LFP pack for 630 km.\n\nThe range figure is the headline and it is genuinely exceptional, achieved through Neue Klasse efficiency rather than simply a huge battery. The LFP entry car is the practical choice for hot markets and fleet use. Parallel-export applies with no BMW warranty, which on a new-generation electric vehicle with novel architecture is a meaningful risk — diagnostics and service will be difficult outside BMW's network.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium electric SUV demand in the Gulf with fast-charging investment, and LFP on the entry car suits the heat." },
+   { "market": "Central Asia", "reason": "919 km CLTC genuinely changes what is possible in a region with long distances and sparse charging." },
+   { "market": "Eastern Europe", "reason": "Strong BMW following with expanding charging infrastructure and price-sensitive premium buyers." },
+   { "market": "Southeast Asia", "reason": "Premium electric demand with BMW dealer presence supporting parts access in several markets." }
+  ],
+  "export_notes": "LHD; the long-wheelbase China body is not produced in right-hand drive. BMW does not export the Chinese iX3 long-wheelbase, so parallel-export applies with no dealer warranty. This is a particular concern here: the Neue Klasse is a brand-new architecture, so independent workshops will have no experience with it and diagnostics require BMW tooling. Charging is GB/T on China cars. BMW also sells a standard-wheelbase iX3 globally through official channels — for many destinations that is the better route.",
+  "rivals": ["Audi Q6L e-tron", "Mercedes-Benz EQE SUV", "Zeekr 7X"],
+  "faqs": [
+   { "q": "Is 919 km realistic?", "a": "It is the CLTC rating, which is optimistic — real-world range will be lower, as with every manufacturer's figure. What is genuinely notable is the consumption number behind it: 13.6 kWh per 100 km is exceptionally efficient for a mid-size SUV, and that efficiency is a real engineering achievement of the Neue Klasse platform rather than just a big battery. Expect strong real-world range even after discounting the test cycle." },
+   { "q": "Should I buy the Chinese long-wheelbase or the global iX3?", "a": "BMW sells a standard-wheelbase iX3 globally through official channels with warranty and service. The Chinese long-wheelbase car has more rear space and the 919 km rating but no warranty abroad and a brand-new architecture that independent workshops cannot service. For most buyers the official global car is the better answer — we would say so rather than pushing the China route." },
+   { "q": "Why does the entry car use LFP?", "a": "Cost and durability. Lithium iron phosphate is cheaper to produce, lasts longer under high cycle counts and tolerates heat better than the nickel chemistry in the larger pack. It gives less range per kilogram, which is why the 30L is rated 630 km against the 50L's 919. For hot markets and fleet use the LFP car is often the smarter buy despite the lower headline figure." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.bmwblog.com/2026/07/27/long-wheelbase-bmw-ix3-571-miles-range-china/",
+   "https://carnewschina.com/2026/07/25/bmws-new-ix3-long-wheelbase-ev-range-exposed-919km-and-13-6-kwh-100-km/"
+  ]
+ }
+]

@@ -1,0 +1,421 @@
+[
+ {
+  "brand_slug": "mazda",
+  "slug": "ez-6",
+  "model": "Mazda EZ-6 / Mazda 6e",
+  "model_cn": "马自达EZ-6",
+  "years": "2024–present",
+  "generation_note": "Developed with Changan on the EPA platform and built in China. Exported to Europe as the Mazda 6e — one of the few China-built Japanese models with an official export programme.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "56.1 kWh LFP — rear motor",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": null,
+    "battery_kwh": 56.1,
+    "range_km": 480,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "68.8 kWh LFP — long range",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": null,
+    "battery_kwh": 68.8,
+    "range_km": 600,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "Range-extender — 1.5L generator plus 160 kW motor",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": 1301,
+    "range_standard": "CLTC",
+    "electric_range_km": 200,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "56.1 kWh LFP — 480 km CLTC",
+   "68.8 kWh LFP — 600 km CLTC",
+   "EREV — 130 or 200 km electric, 1,301 km total"
+  ],
+  "highlights": [
+   { "title": "Officially exported to Europe as the Mazda 6e", "desc": "One of very few China-built Japanese models with a real manufacturer export programme. European homologation exists, which is a substantial advantage over parallel-only models." },
+   { "title": "Rear-wheel drive", "desc": "Unusual at this price and true to Mazda's driving-focused reputation. It gives better balance than the front-drive electric sedans it competes against." },
+   { "title": "1,301 km total range on the EREV", "desc": "The range-extender version offers up to 200 km on electricity and 1,301 km combined. That eliminates any charging concern while keeping electric running for daily use." },
+   { "title": "30 to 80 percent in 15 minutes", "desc": "Both LFP packs charge quickly, and LFP chemistry handles that repeated fast charging better than NMC over a long service life." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "LED headlights", "18\" or 19\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Mazda driver assistance", "LFP battery pack", "Multi-camera parking"]
+  },
+  "positioning": "The EZ-6 is Mazda's electric and range-extender sedan for China, developed with Changan on the EPA platform. It offers 56.1 and 68.8 kWh LFP batteries giving 480 and 600 km CLTC from a 190 kW rear motor, plus a range-extender version with a 1.5-litre generator and a 160 kW motor delivering up to 200 km electric and 1,301 km combined.\n\nWhat separates it from other China-built Japanese models is that Mazda exports it officially — to Europe as the Mazda 6e. That means real homologation, a manufacturer standing behind the car, and in some markets official warranty. Rear-wheel drive is unusual at this price and consistent with Mazda's driving-focused identity. The range-extender version is the pragmatic choice for markets without charging infrastructure.",
+  "best_markets": [
+   { "market": "Europe and Eastern Europe", "reason": "Officially sold as the Mazda 6e with European homologation, which can be referenced for neighbouring markets." },
+   { "market": "Middle East", "reason": "Mazda has solid Gulf presence, LFP suits the heat, and the range-extender works without charging infrastructure." },
+   { "market": "Southeast Asia", "reason": "Mazda's regional brand standing is strong and the EREV version suits markets electrifying without charging networks." },
+   { "market": "Central Asia", "reason": "The range-extender's 1,301 km combined range matches the region's long distances and absent charging." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability should be verified — Mazda serves RHD markets elsewhere but this model's RHD status is not documented. Critically, Mazda exports this car officially to Europe as the Mazda 6e, so check whether official distribution reaches your market before treating it as parallel import — official channels bring warranty. Charging is GB/T on China cars and CCS2 on European specification. The EREV and battery-electric versions are genuinely different products, so specify which one a quote covers.",
+  "rivals": ["BYD Seal", "Toyota bZ3", "Nissan N7"],
+  "faqs": [
+   { "q": "Is this officially exported or a parallel import?", "a": "Both situations exist. Mazda sells this car officially in Europe as the Mazda 6e, so in those markets it is a manufacturer product with proper warranty. Elsewhere it moves through the parallel channel. That makes it unusual among China-built Japanese models — most have no export programme at all. We check the official status for your specific destination before quoting, since it changes the warranty position entirely." },
+   { "q": "Electric or range-extender?", "a": "The range-extender where charging is unreliable — up to 200 km on electricity for daily driving and 1,301 km combined, so the customer never plans around chargers. The battery-electric version at 600 km CLTC is better where charging exists, and its LFP chemistry with 15-minute 30-to-80 percent charging suits frequent fast charging in hot climates." },
+   { "q": "Why is it rear-wheel drive?", "a": "Because Mazda positions itself on driving dynamics, and rear-wheel drive gives better weight balance and steering feel than the front-drive layout most electric sedans in this class use. For a customer who cares how a car drives rather than only what it costs, that is a genuine differentiator — and it is rare at this price point in any market." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2024/10/26/mazda-launches-ez-6-with-1301-km-range-at-19100-starting-price/",
+   "https://en.wikipedia.org/wiki/Mazda_6e"
+  ]
+ },
+ {
+  "brand_slug": "mazda",
+  "slug": "ez-60",
+  "model": "Mazda EZ-60 / CX-6e",
+  "model_cn": "马自达EZ-60",
+  "years": "2025–present",
+  "generation_note": "Developed with Changan on the EPA platform. Exported globally as the Mazda CX-6e, where it is battery-electric only with 190 PS and 484 km WLTP.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "77.94 kWh LFP — rear motor",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": null,
+    "battery_kwh": 77.94,
+    "range_km": 600,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "Range-extender version",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4850, "width": 1935, "height": 1620, "wheelbase": 2902 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "77.94 kWh LFP — 600 km CLTC, 190 kW",
+   "Range-extender version",
+   "CX-6e (export) — 484 km WLTP, 195 kW DC charging"
+  ],
+  "highlights": [
+   { "title": "Exported globally as the CX-6e", "desc": "Mazda sells this China-built SUV internationally under the CX-6e name with WLTP certification, which means manufacturer backing rather than parallel import in those markets." },
+   { "title": "195 kW DC fast charging", "desc": "High charging power for an LFP-equipped SUV, which shortens stops considerably on longer journeys." },
+   { "title": "Rear-wheel drive with 190 kW", "desc": "Mazda kept rear-wheel drive for its electric SUV, consistent with the brand's driving-focused positioning and unusual in this segment." },
+   { "title": "Six screens in the cabin", "desc": "The EZ-60's interior is far more technology-heavy than Mazda's conventional models, reflecting what Chinese buyers expect and what the Changan partnership brings." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "LED headlights", "19\" or 20\" wheels", "Panoramic glass roof"],
+   "interior": ["Multiple display screens", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Mazda driver assistance", "LFP battery", "195 kW DC charging"]
+  },
+  "positioning": "The EZ-60 is Mazda's electric SUV for China, developed with Changan on the EPA platform — 4,850 mm on a 2,902 mm wheelbase with a 77.94 kWh LFP battery driving a 190 kW rear motor for 600 km CLTC, plus a range-extender version. Mazda exports it globally as the CX-6e, where it is battery-electric only with 484 km WLTP and 195 kW DC charging.\n\nLike the EZ-6, it benefits from being a genuine Mazda export product rather than a parallel-only China-market car — WLTP certification exists and Mazda stands behind it in the markets it serves. Rear-wheel drive and Mazda's chassis tuning differentiate it from the front-drive electric SUVs it competes with, and the cabin carries far more screen technology than Mazda's conventional models.",
+  "best_markets": [
+   { "market": "Europe and Eastern Europe", "reason": "Sold officially as the CX-6e with WLTP certification, which can be referenced for neighbouring market homologation." },
+   { "market": "Middle East", "reason": "Mazda has solid Gulf presence and LFP chemistry with 195 kW charging suits the climate and driving distances." },
+   { "market": "Southeast Asia", "reason": "Strong regional Mazda brand standing with electric incentives expanding across several markets." },
+   { "market": "Central Asia", "reason": "600 km CLTC covers regional distances, and the range-extender version removes charging dependency entirely." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability should be verified for the CX-6e export version, as Mazda serves RHD markets. Mazda exports this car officially as the CX-6e, so check whether official distribution reaches your destination before assuming parallel import. Note the export CX-6e is battery-electric only at 484 km WLTP while China also gets a range-extender at 600 km CLTC — different products under related names. Charging is GB/T on China cars, CCS2 on export specification.",
+  "rivals": ["Tesla Model Y", "Toyota bZ3X", "BYD Sealion 7"],
+  "faqs": [
+   { "q": "Is the EZ-60 the same as the CX-6e?", "a": "Closely related but not identical. The EZ-60 is the China-market car, available as battery-electric with 600 km CLTC or as a range-extender. The CX-6e is the export version, which is battery-electric only and rated 484 km WLTP. Same underlying vehicle, different specification and different range standards. We confirm which build and which figures apply to your destination before quoting." },
+   { "q": "Why does Mazda export this one when other Japanese brands do not?", "a": "Mazda is a smaller manufacturer than Toyota or Honda and lacks the scale to develop electric platforms alone, so the Changan partnership gave it competitive electric vehicles quickly. Rather than treating them as China-only products, Mazda uses them as its global electric offering. That works in an importer's favour: real homologation, manufacturer support and WLTP figures rather than CLTC-only claims." },
+   { "q": "How does it drive compared with rivals?", "a": "Mazda kept rear-wheel drive and applied its own chassis tuning, which is unusual in this segment where most rivals are front-drive. For customers who notice how a car handles rather than only its specification sheet, that is a genuine point of difference — and it is consistent with what Mazda buyers expect from the brand in its conventional models." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2025/09/26/mazda-ez-60-suv-officially-launched-priced-from-16800-usd-in-china/",
+   "https://paultan.org/2026/01/12/mazda-cx-6e-global-ez-60-is-ev-only-with-190-ps-484-km-wltp-range-195-kw-dc-fast-charging/"
+  ]
+ },
+ {
+  "brand_slug": "mazda",
+  "slug": "mazda3-axela",
+  "model": "Mazda3 Axela",
+  "model_cn": "马自达3昂克赛拉",
+  "years": "2019–present",
+  "generation_note": "Built in China by the Changan Mazda joint venture (formerly FAW-Mazda). Sold as the Axela in China, the Mazda3 elsewhere.",
+  "body": "Compact sedan / hatchback",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L Skyactiv-G petrol",
+    "power_kw": 86,
+    "power_ps": 117,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed manual / 6-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0L Skyactiv-G petrol",
+    "power_kw": 116,
+    "power_ps": 158,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed manual / 6-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5L — 117 hp",
+   "2.0L — 158 hp",
+   "6-speed manual or 6-speed automatic"
+  ],
+  "highlights": [
+   { "title": "Conventional automatic, not a CVT", "desc": "Mazda uses a six-speed torque-converter automatic rather than a CVT. In markets where CVT servicing expertise is thin or buyers distrust them, that is a genuine advantage." },
+   { "title": "Manual gearbox available", "desc": "A six-speed manual is offered on both engines — increasingly rare, and valued in markets where manual transmissions remain preferred." },
+   { "title": "Mazda's driving reputation", "desc": "The Mazda3 has consistently been rated the best-handling car in its class. For buyers who care how a car feels rather than only what it costs, that reputation sells itself." },
+   { "title": "Naturally aspirated Skyactiv engines", "desc": "No turbocharger means fewer components to fail and simpler servicing — practical advantages in markets with limited workshop sophistication or poor fuel quality." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "16\" or 18\" wheels", "Sedan or hatchback body"],
+   "interior": ["Central display", "Rotary infotainment controller", "Five-seat layout"],
+   "safety": ["Mazda i-Activsense", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Mazda3, sold in China as the Axela, is built by the Changan Mazda joint venture with naturally aspirated 1.5 and 2.0-litre Skyactiv petrol engines producing 117 and 158 hp, through a six-speed manual or a conventional six-speed automatic.\n\nTwo things distinguish it commercially. Mazda uses a torque-converter automatic rather than a CVT, which matters in markets where CVT reliability or servicing is a concern. And the Mazda3 has a long-standing reputation as the best-handling car in its class — a genuine differentiator against the Corolla and Civic for buyers who care. The engines are naturally aspirated, which means simpler servicing and better tolerance of variable fuel quality. It is a China-market car, so parallel export applies.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Mazda has a solid Gulf following and the naturally aspirated engines suit sustained high-speed driving in heat." },
+   { "market": "Southeast Asia", "reason": "Strong regional Mazda brand standing and compact sedans are a core segment." },
+   { "market": "Central Asia", "reason": "Compact sedan demand where the conventional automatic and simple engines suit local servicing capability." },
+   { "market": "Latin America", "reason": "Compact sedan is the volume segment and Mazda's driving reputation differentiates it from Japanese rivals." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built cars are not documented, though Mazda builds RHD Mazda3 elsewhere. Mazda does not export the Chinese Axela officially, so parallel-export applies with no dealer warranty. Mazda builds the Mazda3 in Japan, Mexico and Thailand as well, so compare landed cost and duty across origins — for many destinations another origin will be officially supported and may land at similar cost. The manual gearbox must be specified explicitly, as automatic is the default.",
+  "rivals": ["Toyota Corolla", "Honda Civic", "Nissan Sylphy"],
+  "faqs": [
+   { "q": "Why does the transmission matter?", "a": "Mazda uses a conventional six-speed torque-converter automatic where most rivals in this class use a CVT. In markets where CVT servicing expertise is limited, or where buyers have had poor experiences with them, that is a real selling point. Torque-converter automatics are simpler to service, more familiar to local workshops, and generally more durable under hard use or towing." },
+   { "q": "Should I source from China or another origin?", "a": "Compare carefully. Mazda builds the Mazda3 in Japan, Mexico and Thailand as well as China, and those cars are officially supported in more markets. Chinese production is usually cheapest ex-works, but if a Thai or Mexican-built car carries lower duty and comes with dealer warranty in your market, that is usually the better overall deal. We check the options for your destination." },
+   { "q": "Which engine should I order?", "a": "The 1.5-litre at 117 hp for markets where duty is calculated on displacement or where fuel cost dominates — it is adequate for city and suburban driving. The 2.0-litre at 158 hp for buyers who drive long distances or expect performance. Both are naturally aspirated Skyactiv units, which means simple servicing and good tolerance of variable fuel quality." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.autocango.com/carspecs-detail/Mazda-3-Axela-LVDMDQ",
+   "https://en.wikipedia.org/wiki/Mazda3"
+  ]
+ },
+ {
+  "brand_slug": "mazda",
+  "slug": "cx-5",
+  "model": "Mazda CX-5",
+  "model_cn": "马自达CX-5",
+  "years": "2017–present",
+  "generation_note": "The Chinese CX-5 is built by Changan Mazda. Related models sold in China include the CX-4 and CX-8, which do not exist in most other markets.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L Skyactiv-G petrol",
+    "power_kw": 116,
+    "power_ps": 158,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.5L Skyactiv-G petrol",
+    "power_kw": 141,
+    "power_ps": 192,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0L — 158 hp, front-wheel drive",
+   "2.5L — 192 hp, front or all-wheel drive"
+  ],
+  "highlights": [
+   { "title": "A genuinely well-regarded SUV", "desc": "The CX-5 has consistently ranked among the best compact SUVs to drive, with interior quality above its price point. It is one of Mazda's strongest global products." },
+   { "title": "Conventional automatic transmission", "desc": "A six-speed torque-converter automatic rather than a CVT — simpler to service and more familiar to workshops in markets with limited technical infrastructure." },
+   { "title": "Naturally aspirated Skyactiv engines", "desc": "No turbocharger means fewer failure points and better tolerance of variable fuel quality, which matters in markets where fuel standards are inconsistent." },
+   { "title": "All-wheel drive available", "desc": "The 2.5-litre version offers all-wheel drive, useful in markets with poor road surfaces or winter conditions." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights", "17\" or 19\" wheels"],
+   "interior": ["Central display with rotary controller", "Leather upholstery (trim dependent)", "Five-seat layout"],
+   "safety": ["Mazda i-Activsense", "Multiple airbags", "All-wheel drive available"]
+  },
+  "positioning": "The CX-5 is Mazda's compact SUV and one of its strongest global products, built in China by Changan Mazda with naturally aspirated 2.0 and 2.5-litre Skyactiv petrol engines producing 158 and 192 hp through a conventional six-speed automatic, with all-wheel drive available on the larger engine.\n\nIt has consistently been rated among the best compact SUVs to drive, with interior quality above its price point. The commercial arguments for the Chinese-built car are price and the conventional automatic — no CVT, no turbocharger, simpler servicing and better tolerance of variable fuel quality. Mazda does not export the Chinese CX-5 officially, and since it builds the model in Japan and elsewhere for global markets, compare origins carefully before ordering.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Mazda has solid Gulf standing and naturally aspirated engines suit sustained high-speed driving with air conditioning at full load." },
+   { "market": "Central Asia", "reason": "Compact SUV demand with all-wheel drive useful in winter, and simple mechanicals suited to local servicing." },
+   { "market": "Southeast Asia", "reason": "Strong regional Mazda presence, though note Mazda builds locally in Thailand which may compete on duty." },
+   { "market": "Africa", "reason": "Naturally aspirated engines tolerate variable fuel quality, and Mazda's reliability record supports resale." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built CX-5 is not documented, though Mazda builds RHD CX-5 in Japan and Thailand. Mazda does not export the Chinese version officially — parallel-export with no dealer warranty. Since Mazda produces the CX-5 in Japan, Thailand and Mexico for global markets, most destinations have an officially supported alternative origin; compare landed cost carefully, because the Chinese price advantage may not outweigh losing warranty. Published China-specification data is limited, so we obtain the build sheet.",
+  "rivals": ["Toyota RAV4", "Honda CR-V", "Nissan X-Trail"],
+  "faqs": [
+   { "q": "Should I import the Chinese CX-5 or another origin?", "a": "Compare carefully, because unlike some models here the CX-5 has officially supported alternatives. Mazda builds it in Japan, Thailand and Mexico, and those cars come with dealer warranty in most markets. The Chinese car is cheaper ex-works but carries no warranty. For fleet buyers the price gap may justify it; for private customers who expect Mazda service backing, usually not." },
+   { "q": "Why naturally aspirated rather than turbocharged?", "a": "Mazda's Skyactiv philosophy favours high-compression naturally aspirated engines over small turbos. Practically that means fewer components to fail, no turbo lag, better tolerance of poor fuel quality, and simpler servicing. In markets with inconsistent fuel standards or limited workshop sophistication, that is a genuine reliability advantage over turbocharged rivals." },
+   { "q": "Which engine and drivetrain?", "a": "The 2.5-litre at 192 hp with all-wheel drive where roads are poor, winters are harsh, or customers expect performance. The 2.0-litre front-drive at 158 hp where duty is calculated on displacement or where landed cost decides. Both use the same conventional six-speed automatic, so servicing requirements are identical." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mazda_CX-5",
+   "https://www.changan-mazda.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "mazda",
+  "slug": "cx-50",
+  "model": "Mazda CX-50",
+  "model_cn": "马自达CX-50",
+  "years": "2022–present",
+  "generation_note": "The Chinese CX-50 is built by Changan Mazda and is slightly longer than the North American version at 4,785 mm, with 55 mm more rear legroom.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L Skyactiv-G petrol",
+    "power_kw": 116,
+    "power_ps": 158,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "6-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.5L Skyactiv-G petrol",
+    "power_kw": 141,
+    "power_ps": 192,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4785, "width": 1920, "height": null, "wheelbase": 2814 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0L — 158 hp",
+   "2.5L — 192 hp",
+   "China version 4,785 mm with extra rear legroom"
+  ],
+  "highlights": [
+   { "title": "Longer than the American version", "desc": "The Chinese CX-50 is 4,785 mm against 4,719 mm for the North American car, with 55 mm more rear legroom. Rear space is what family buyers measure, so the Chinese car is objectively the better one." },
+   { "title": "More rugged styling than the CX-5", "desc": "The CX-50 is positioned as the outdoor-oriented alternative to the CX-5, with squared-off styling and cladding that appeals in markets where an SUV should look capable." },
+   { "title": "Conventional automatic and naturally aspirated engines", "desc": "No CVT and no turbo, which means simpler servicing and better tolerance of poor fuel quality — practical advantages outside developed markets." },
+   { "title": "All-wheel drive on both engines", "desc": "Unlike the CX-5 where all-wheel drive is limited to the larger engine, the CX-50 offers it across the range." }
+  ],
+  "equipment": {
+   "exterior": ["Rugged body cladding", "Roof rails", "17\" or 20\" wheels", "LED headlights"],
+   "interior": ["Central display with rotary controller", "Five-seat layout", "Leather upholstery (trim dependent)"],
+   "safety": ["Mazda i-Activsense", "All-wheel drive available", "Multiple airbags"]
+  },
+  "positioning": "The CX-50 is Mazda's outdoor-oriented compact SUV, and the Chinese version built by Changan Mazda is actually the better one — 4,785 mm long against the North American car's 4,719 mm, with 55 mm more rear legroom on a 2,814 mm wheelbase. Engines are naturally aspirated 2.0 and 2.5-litre Skyactiv units producing 158 and 192 hp through a conventional six-speed automatic, with all-wheel drive available across the range.\n\nIt sits alongside the CX-5 rather than replacing it, with more rugged styling for buyers who want an SUV that looks capable. The longer Chinese body is a genuine advantage worth mentioning — it is one of the few cases where the Chinese-market version is objectively more practical than the global one. Mazda does not export the Chinese car officially.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Rugged SUV styling appeals in the Gulf, all-wheel drive suits desert tracks, and Mazda has solid regional presence." },
+   { "market": "Central Asia", "reason": "All-wheel drive with extra rear legroom suits families and poor road surfaces; simple mechanicals suit local servicing." },
+   { "market": "Latin America", "reason": "Compact SUV is the volume segment and the outdoor styling matches regional taste." },
+   { "market": "Africa", "reason": "Naturally aspirated engines tolerate variable fuel quality and the rugged positioning suits road conditions." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built CX-50 is not documented. Mazda does not export the Chinese version officially, so parallel-export applies with no dealer warranty. Note the Chinese car is dimensionally different from the North American one — longer with more rear legroom — so a customer comparing against the American specification will find the Chinese car larger, which is an advantage worth stating explicitly. Mazda also builds the CX-50 in North America, so compare origins where relevant.",
+  "rivals": ["Toyota RAV4", "Honda CR-V", "Chery Tiggo 8"],
+  "faqs": [
+   { "q": "Is the Chinese CX-50 different from the American one?", "a": "Yes, and in your favour. The Chinese car is 4,785 mm long against 4,719 mm for the North American version, with a longer rear bumper and 55 mm more rear legroom. Changan Mazda lengthened it for Chinese buyers who prioritise rear-seat space. For most export markets that makes the Chinese car the more practical of the two, which is unusual — normally the China version is the compromised one." },
+   { "q": "How does the CX-50 differ from the CX-5?", "a": "The CX-50 is positioned as the outdoor-oriented alternative with more rugged styling, body cladding and all-wheel drive available across the engine range rather than only on the larger engine. Mechanically they share much. In markets where an SUV is expected to look capable rather than urban, the CX-50 is the easier sale; the CX-5 is the more conventional family choice." },
+   { "q": "Are these engines suitable for poor fuel quality?", "a": "Better than most modern alternatives. Mazda's Skyactiv engines are naturally aspirated with high compression rather than turbocharged, which means fewer components exposed to fuel contamination and no turbo to damage. They are still modern direct-injection engines and not indifferent to fuel quality, but they tolerate variability better than a small turbo, and servicing is simpler." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mazda_CX-50",
+   "https://www.changan-mazda.com.cn/"
+  ]
+ }
+]

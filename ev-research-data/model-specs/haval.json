@@ -1,0 +1,499 @@
+[
+ {
+  "brand_slug": "haval",
+  "slug": "h6",
+  "model": "Haval H6",
+  "model_cn": "哈弗H6",
+  "years": "2020–present (third generation)",
+  "generation_note": "Third generation, facelifted in 2024. Also sold as the H6S / H6 GT coupé-SUV on a longer 4,714 mm body. Petrol, HEV and PHEV versions are all current — specify which one you are quoting.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 126,
+    "power_ps": 171,
+    "torque_nm": 285,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed manual / 7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 167,
+    "power_ps": 227,
+    "torque_nm": 385,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "9-speed DCT"
+   },
+   {
+    "type": "HEV",
+    "label": "1.5L hybrid (DHT)",
+    "power_kw": 179,
+    "power_ps": 243,
+    "torque_nm": 530,
+    "battery_kwh": 1.6,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "multi-mode DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5T plug-in hybrid",
+    "power_kw": 240,
+    "power_ps": 326,
+    "torque_nm": null,
+    "battery_kwh": 27.54,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 201,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "Hi4 AWD plug-in hybrid",
+    "power_kw": 269,
+    "power_ps": 366,
+    "torque_nm": null,
+    "battery_kwh": 45,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 4.8,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4703, "width": 1886, "height": 1730, "wheelbase": 2738 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T petrol — 126 kW, entry",
+   "2.0T petrol — 167 kW, FWD or AWD",
+   "1.5L HEV — 179 kW combined, 530 Nm",
+   "1.5T PHEV — up to 201 km electric (Thailand specification)",
+   "Hi4 AWD PHEV — 269 kW, 4.8 s 0–100 km/h"
+  ],
+  "highlights": [
+   { "title": "The best-selling SUV in China's history", "desc": "The H6 has been China's top-selling SUV for much of the past decade. Volume on that scale means mature engineering, cheap parts and a model buyers in export markets have often already heard of." },
+   { "title": "Assembled on four continents", "desc": "Great Wall builds the H6 in China, Thailand, Malaysia, Pakistan, Iran, Brazil and Uzbekistan. Local assembly means existing type approval and real parts channels in those regions." },
+   { "title": "Petrol, hybrid and plug-in hybrid", "desc": "One body covers a 126 kW petrol entry car, a 179 kW self-charging hybrid and a 269 kW Hi4 all-wheel-drive plug-in hybrid reaching 100 km/h in 4.8 seconds." },
+   { "title": "530 Nm from the hybrid", "desc": "The DHT hybrid produces 530 Nm — more torque than the 2.0T petrol — while using markedly less fuel. It is the version to lead with where fuel price drives purchase decisions." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Roof rails", "18\" or 19\" alloy wheels", "Panoramic sunroof (trim dependent)"],
+   "interior": ["14.6\" display with Coffee OS 3.0", "Wireless phone charging", "Memory seats (trim dependent)", "Facial recognition (trim dependent)"],
+   "safety": ["FOTA over-the-air updates", "Level 2 driver assistance (trim dependent)", "Hi4 all-wheel-drive system (PHEV AWD)"]
+  },
+  "positioning": "The Haval H6 is the single highest-volume SUV nameplate China has produced, and the third generation launched in 2020 remains Great Wall Motor's global anchor product. It is a 4,703 mm mid-size SUV on a 2,738 mm wheelbase, offered with 1.5T and 2.0T petrol engines, a 179 kW self-charging hybrid and plug-in hybrids up to 269 kW with the Hi4 all-wheel-drive system.\n\nFor an importer, the H6's value is that almost nothing about it is unknown. GWM assembles it in Thailand, Malaysia, Pakistan, Iran, Brazil and Uzbekistan and retails it in Australia, South Africa, Mexico, the Philippines, Indonesia and Vietnam, so homologation precedents and parts supply exist across most of the developing world. It competes with the Honda CR-V and Toyota RAV4 on size and equipment at a substantially lower price.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Assembly plants in Thailand and Malaysia; the Thai-market PHEV with 201 km electric range is already homologated for the region." },
+   { "market": "Latin America", "reason": "Brazilian assembly at Iracemápolis and Mexican retail presence give an established route into the region." },
+   { "market": "Central Asia", "reason": "Uzbek assembly at Jizzakh makes the H6 a locally-built car in the region, with the service network that implies." },
+   { "market": "Africa", "reason": "South Africa is a long-standing GWM market where the H6 competes directly with Japanese mid-size SUVs on price." }
+  ],
+  "export_notes": "LHD standard; GWM supplies right-hand-drive H6 to Australia, South Africa, Thailand and Malaysia through its own distributors, but RHD availability is not confirmed for every powertrain variant — verify before quoting. Because GWM assembles this model in seven countries, check whether your destination is served by a GWM plant or distributor first: where it is, the manufacturer's channel holds the warranty and you would be competing with it. PHEV battery size differs sharply by market (27.54 kWh to 45 kWh), so confirm which pack and which electric range applies to the units you are quoting.",
+  "rivals": ["Toyota RAV4", "Honda CR-V", "Chery Tiggo 8"],
+  "faqs": [
+   { "q": "Which H6 powertrain should I lead with in my market?", "a": "In markets with cheap fuel and price-sensitive buyers, the 1.5T petrol at 126 kW. Where fuel is expensive, the 1.5L DHT hybrid is the stronger product: 179 kW and 530 Nm combined with meaningfully lower consumption and no charging requirement. The plug-in hybrids suit markets with some charging availability and buyers who want performance — the Hi4 all-wheel-drive version reaches 100 km/h in 4.8 seconds." },
+   { "q": "Is the H6 already assembled near my market?", "a": "Great Wall builds the H6 in China, Thailand, Malaysia, Pakistan, Iran, Brazil and Uzbekistan. If your destination is close to one of those plants, homologation precedent and parts supply are usually already in place, which shortens your lead time and lowers your service risk. It also means GWM may have its own distributor there — send us the country and we will confirm the position before you order." },
+   { "q": "What is the difference between the H6 and the H6S?", "a": "The H6S, also sold as the H6 GT, is the coupé-SUV version on a longer 4,714 mm body with a wider 1,940 mm track and a sloping roofline. Mechanically it shares the standard car's engines. It suits markets where buyers want a sportier look and accept slightly less rear headroom. We can quote both on the same order if you want to test which sells better in your showroom." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haval_H6",
+   "https://www.gwm-global.com/"
+  ]
+ },
+ {
+  "brand_slug": "haval",
+  "slug": "jolion",
+  "model": "Haval Jolion",
+  "model_cn": "哈弗初恋",
+  "years": "2021–present",
+  "generation_note": "Facelifted in 2024, when the 1.5T petrol was re-rated to 105 kW. Primarily an export model — it was sold in China only during 2021.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol (pre-2024)",
+    "power_kw": 110,
+    "power_ps": 150,
+    "torque_nm": 220,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed manual / 7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T petrol (2024 facelift)",
+    "power_kw": 105,
+    "power_ps": 143,
+    "torque_nm": 210,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "HEV",
+    "label": "1.5L hybrid (DHT)",
+    "power_kw": 140,
+    "power_ps": 190,
+    "torque_nm": 375,
+    "battery_kwh": 1.6,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "multi-mode DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4472, "width": 1841, "height": 1619, "wheelbase": 2700 },
+  "curb_weight_kg": 1370,
+  "cargo_l": null,
+  "trims": [
+   "1.5T petrol — manual or 7-speed DCT",
+   "1.5L HEV — 140 kW combined, 375 Nm"
+  ],
+  "highlights": [
+   { "title": "Built for export, not adapted for it", "desc": "The Jolion was sold in China for one year only and is otherwise an export-market product. Its equipment levels and specification were set with overseas buyers in mind from the start." },
+   { "title": "Assembled in seven countries", "desc": "China, Russia, Thailand, Uzbekistan, Pakistan, Indonesia and Sri Lanka all build the Jolion. Few Chinese compact SUVs have a wider local-assembly footprint." },
+   { "title": "375 Nm hybrid in a compact SUV", "desc": "The DHT hybrid produces 140 kW and 375 Nm — strong for the class, and the reason the Jolion has taken share from Japanese compact SUVs in Australia and Thailand." },
+   { "title": "Light at 1,370 kg", "desc": "Low kerb weight keeps fuel consumption and tyre costs down, which matters to the fleet and ride-hailing buyers who make up a large part of this segment." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Roof rails", "17\" or 18\" alloy wheels"],
+   "interior": ["12.3\" touchscreen", "Apple CarPlay", "7.0\" instrument display", "Head-up display and wireless charging (trim dependent)"],
+   "safety": ["Level 2 driver assistance (trim dependent)", "Reversing camera", "Multiple airbags"]
+  },
+  "positioning": "The Jolion is Great Wall's compact SUV and, unusually, a model built primarily for export — it was sold in China for a single year before becoming an overseas-focused product. At 4,472 mm on a 2,700 mm wheelbase it sits directly against the Chery Tiggo 7, MG ZS and Toyota Corolla Cross, with a 1.5-litre turbo petrol engine and a 140 kW DHT hybrid producing 375 Nm.\n\nIts export credentials are unusually strong: assembly in China, Russia, Thailand, Uzbekistan, Pakistan, Indonesia and Sri Lanka, with retail in Australia, South Africa, Mexico, the Philippines, Vietnam and parts of Europe. For a dealer, this is a car designed around what export customers want rather than a domestic model shipped abroad, and the hybrid version competes credibly with Japanese rivals on both economy and torque.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Thai and Indonesian assembly; the compact footprint and hybrid economy suit congested urban driving." },
+   { "market": "Russia and the CIS", "reason": "Russian and Uzbek assembly with established GWM service coverage across the region." },
+   { "market": "Africa", "reason": "South Africa is a core GWM market where the Jolion competes directly on price with Japanese and Korean compact SUVs." },
+   { "market": "Latin America", "reason": "Mexican retail presence and strong demand for affordable compact SUVs with modern equipment." }
+  ],
+  "export_notes": "LHD standard; GWM sells right-hand-drive Jolion officially in Australia, South Africa, Thailand and Sri Lanka, so factory RHD exists — confirm which variants are available in RHD before quoting. Note the 2024 facelift re-rated the 1.5T from 110 kW to 105 kW, so figures quoted from older material may not match the car delivered. With assembly in seven countries, check whether GWM has a plant or distributor in your destination before committing, since that determines both competition and warranty coverage.",
+  "rivals": ["Chery Tiggo 7", "MG ZS", "Toyota Corolla Cross"],
+  "faqs": [
+   { "q": "Is the hybrid Jolion worth the extra cost over the petrol?", "a": "In most markets, yes. The DHT hybrid produces 140 kW and 375 Nm against 105 kW and 210 Nm for the current petrol car, so it is both quicker and more economical. It needs no charging infrastructure because it charges its own 1.6 kWh battery. The payback depends on local fuel prices and duty treatment of hybrids — several markets tax them more favourably, which can close the price gap entirely." },
+   { "q": "Why was the Jolion barely sold in China?", "a": "Great Wall positioned it as an export product. It was offered in China during 2021 and then concentrated on overseas markets, where it fills the compact-SUV slot below the H6. That is an advantage for an importer: the specification, equipment levels and homologation work were all done with export buyers in mind rather than adapted afterwards from a domestic car." },
+   { "q": "Which markets already have Jolion service coverage?", "a": "GWM assembles the Jolion in Russia, Thailand, Uzbekistan, Pakistan, Indonesia and Sri Lanka as well as China, and retails it in Australia, South Africa, Mexico, the Philippines, Vietnam and parts of Europe. Where a plant or official distributor exists, parts and service are established but you would be competing with GWM's own channel. Tell us your destination and we will confirm the position before you order." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haval_Jolion",
+   "https://www.gwm-global.com/"
+  ]
+ },
+ {
+  "brand_slug": "haval",
+  "slug": "h9",
+  "model": "Haval H9",
+  "model_cn": "哈弗H9",
+  "years": "2014–present (second generation from 2024)",
+  "generation_note": "The second generation launched in 2024 on a longer 2,850 mm wheelbase. Figures below are the second-generation car unless noted; the first generation ran 2014–2024 and is still found in some markets.",
+  "body": "Full-size body-on-frame SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 180,
+    "power_ps": 245,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 10.6,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "8-speed or 9-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.4T diesel (second generation)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "9-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 5070, "width": 1976, "height": 1930, "wheelbase": 2850 },
+  "curb_weight_kg": 2250,
+  "cargo_l": null,
+  "trims": [
+   "2.0T petrol — 8/9-speed automatic, four-wheel drive",
+   "2.4T diesel — second generation, 9-speed automatic",
+   "5-seat and 7-seat layouts"
+  ],
+  "highlights": [
+   { "title": "Body-on-frame, not a soft-roader", "desc": "The H9 uses a ladder-frame chassis with a solid rear axle — genuine off-road and heavy-duty construction rather than a raised hatchback. It is built for the work a Land Cruiser Prado does." },
+   { "title": "Diesel available", "desc": "The second generation offers a 2.4-litre turbo diesel. In markets where diesel is cheaper, more available or expected in a large SUV, this is often the deciding factor." },
+   { "title": "Nine all-terrain modes", "desc": "Auto, Snow, Sand, Mud and low-range 4WD with an all-terrain control system, plus double-wishbone front suspension and a multi-link solid rear axle." },
+   { "title": "Prado money it is not", "desc": "It competes with the Toyota Land Cruiser Prado and Mitsubishi Pajero on capability while costing far less — the argument that wins fleet, government and expedition buyers." }
+  ],
+  "equipment": {
+   "exterior": ["Full-size roof rails", "All-terrain tyres (trim dependent)", "Side steps", "Rear-mounted spare wheel (variant dependent)"],
+   "interior": ["Seven-seat layout available", "Panoramic sunroof (LUX trim)", "Large central touchscreen"],
+   "safety": ["Lane departure warning", "Blind spot monitoring", "All-terrain control system with 4 Low", "Double-wishbone front / multi-link solid rear axle"]
+  },
+  "positioning": "The H9 is Great Wall's full-size body-on-frame SUV, a 5,070 mm seven-seater on a 2,850 mm wheelbase in second-generation form. Unlike most Chinese SUVs it uses a ladder frame and a solid rear axle, with a 2.0-litre turbo petrol engine and, from the second generation, a 2.4-litre turbo diesel, driving all four wheels through an 8- or 9-speed automatic.\n\nIt is explicitly aimed at the Toyota Land Cruiser Prado and Mitsubishi Pajero, and it is the Chinese SUV to quote when a customer genuinely needs off-road capability, towing or durability on poor roads rather than a road-biased crossover. GWM builds it in China, Russia, Brazil and Uzbekistan. Fleet, government, mining and expedition buyers are its natural audience, and those buyers care more about frame construction and diesel availability than about touchscreens.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Desert driving, high ambient temperatures and a strong preference for large body-on-frame SUVs; Saudi Arabia is an established GWM market." },
+   { "market": "Russia and Central Asia", "reason": "Russian and Uzbek assembly, harsh winter roads and long distances where a ladder-frame SUV is the practical choice." },
+   { "market": "Africa", "reason": "Poor road surfaces, NGO and mining fleet demand, and diesel availability make this the natural Prado alternative." },
+   { "market": "Latin America", "reason": "Brazilian assembly at Iracemápolis; rural and agricultural buyers need towing and load capacity." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not confirmed for the second generation — verify before quoting Australia or southern Africa, where the first generation was previously sold in RHD. Diesel availability varies by market and emissions regime, so confirm that the 2.4T diesel can be homologated for your destination before promising it to a customer. Assembly exists in China, Russia, Brazil and Uzbekistan. The first-generation car (2014–2024) is still in circulation, so be explicit about which generation a quote covers.",
+  "rivals": ["Toyota Land Cruiser Prado", "Mitsubishi Pajero", "Chery Tiggo 9"],
+  "faqs": [
+   { "q": "Is the H9 a genuine off-road vehicle or a road SUV?", "a": "Genuine. It uses body-on-frame ladder construction with a multi-link solid rear axle and double-wishbone front suspension, four-wheel drive with a low range, and an all-terrain control system with modes for snow, sand and mud. That is the same architecture as a Land Cruiser Prado, and it is why the H9 is bought by mining, agricultural and government fleets rather than only by private buyers." },
+   { "q": "Can I get the H9 with a diesel engine?", "a": "The second generation launched in 2024 offers a 2.4-litre turbo diesel alongside the 2.0-litre turbo petrol. Whether it can be imported into your market depends on the local emissions regime — some markets restrict or heavily tax diesel. We confirm homologation feasibility for the diesel before you order rather than after, because it is the variant most likely to hit a certification obstacle." },
+   { "q": "How does it compare with the Toyota Land Cruiser Prado?", "a": "The H9 matches the Prado's basic architecture — ladder frame, solid rear axle, low-range four-wheel drive, seven seats — at a fraction of the price. Where Toyota wins is resale value, parts availability in remote regions and decades of proven durability. For a fleet buyer calculating total cost over five years, the purchase-price gap usually outweighs those advantages; for an individual buyer in a remote area, it may not." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haval_H9",
+   "https://www.gwm-global.com/"
+  ]
+ },
+ {
+  "brand_slug": "haval",
+  "slug": "dargo",
+  "model": "Haval Dargo",
+  "model_cn": "哈弗大狗",
+  "years": "2020–present (second generation from 2023)",
+  "generation_note": "Sold as Big Dog (大狗) in China and Dargo for export. The second generation from 2023 adds a plug-in hybrid and a longer 2,810 mm wheelbase.",
+  "body": "Compact off-road SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol (first generation)",
+    "power_kw": 126,
+    "power_ps": 171,
+    "torque_nm": 285,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or 4WD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 175,
+    "power_ps": 238,
+    "torque_nm": 325,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or 4WD",
+    "transmission": "9-speed DCT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5T plug-in hybrid (second generation)",
+    "power_kw": 240,
+    "power_ps": 326,
+    "torque_nm": 530,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 150,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "2-speed DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4705, "width": 1908, "height": 1780, "wheelbase": 2810 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T petrol — 126 kW, 7-speed DCT",
+   "2.0T petrol — 175 kW, 9-speed DCT",
+   "1.5T PHEV — 240 kW, 50–150 km electric range"
+  ],
+  "highlights": [
+   { "title": "Off-road looks with two diff locks", "desc": "The second generation carries two differential locks, computer-controlled four-wheel drive, a tank-turn function and nine all-terrain modes — real hardware behind the rugged styling." },
+   { "title": "Boxy design that photographs well", "desc": "The upright, squared-off body is the reason this model sells. In markets where a car is a statement, the Dargo's look does the marketing for you." },
+   { "title": "Plug-in hybrid with four-wheel drive", "desc": "The second-generation PHEV pairs 240 kW and 530 Nm with up to 150 km of electric range and four-wheel drive — an unusual combination in this size and price class." },
+   { "title": "Unibody, not a truck", "desc": "It uses a monocoque body rather than a ladder frame, so it rides and handles like a car on the road while still handling rough surfaces. The right choice when customers want capability without a truck's compromises." }
+  ],
+  "equipment": {
+   "exterior": ["Squared-off body with cladding", "Roof rails", "All-terrain styling package"],
+   "interior": ["Full LCD instrument panel", "Central control touchscreen"],
+   "safety": ["Two differential locks (second generation)", "Nine all-terrain modes", "Computer-controlled four-wheel drive"]
+  },
+  "positioning": "The Dargo — Big Dog in China — is Great Wall's boxy compact off-road SUV, built on a unibody rather than a ladder frame. The second generation from 2023 runs to 4,705 mm on a 2,810 mm wheelbase, with 1.5T and 2.0T petrol engines and a 240 kW plug-in hybrid producing 530 Nm with up to 150 km of electric range and four-wheel drive.\n\nIt occupies a specific niche: buyers who want the look and some of the capability of a serious off-roader without the ride quality, fuel consumption and price of a body-on-frame vehicle. Two differential locks and nine terrain modes mean the hardware is real, not decorative. Confirmed export markets are Russia, Saudi Arabia, Australia and South Africa, which is narrower than the H6 or Jolion, so there is more open territory for an independent importer.",
+  "best_markets": [
+   { "market": "Russia and the CIS", "reason": "A confirmed export market where boxy off-road styling and four-wheel drive suit both the roads and the taste." },
+   { "market": "Middle East", "reason": "Saudi Arabia is a confirmed market; desert-capable styling with terrain modes appeals to recreational buyers." },
+   { "market": "Central Asia", "reason": "Rough rural roads with buyers who want capability but cannot justify a full body-on-frame SUV's running costs." },
+   { "market": "Africa", "reason": "South Africa is a confirmed GWM market with strong demand for capable, distinctive-looking SUVs." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not confirmed by the manufacturer, though Australia and South Africa are listed export markets — verify before quoting an RHD destination. Confirmed export presence is narrower than for the H6 and Jolion, covering Russia, Saudi Arabia, Australia and South Africa, so for other markets homologation may need to be established. The plug-in hybrid's electric range is quoted between 50 and 150 km depending on the battery fitted, so specify the exact pack when quoting.",
+  "rivals": ["Suzuki Jimny", "Jetour T2", "Ford Bronco Sport"],
+  "faqs": [
+   { "q": "Does the Dargo have real off-road capability?", "a": "The second generation has two differential locks, computer-controlled four-wheel drive, a tank-turn function and nine all-terrain modes, so the hardware is genuine. What it does not have is a ladder frame or a low-range transfer case, which limits it against a Land Cruiser or the Haval H9 on extreme terrain. For gravel, sand, snow and rough rural roads it is entirely capable; for expedition or mining work, quote the H9 instead." },
+   { "q": "Which markets is the Dargo confirmed for?", "a": "Russia, Saudi Arabia, Australia and South Africa are documented export markets. That is narrower than the H6 or Jolion, which means two things: there is more open territory for an independent importer, but homologation for a market outside that list may need to be established from scratch rather than inherited from an existing GWM approval. Tell us your destination and we will confirm what exists." },
+   { "q": "Is the plug-in hybrid version available for export?", "a": "The 240 kW plug-in hybrid arrived with the second generation in 2023 and offers up to 150 km of electric range with four-wheel drive. Availability outside China is limited and varies by market. Because the quoted electric range spans 50 to 150 km depending on which battery is fitted, we confirm the exact pack and range figure on the build sheet before the order rather than quoting the headline number." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Haval_Dargo",
+   "https://www.gwm-global.com/"
+  ]
+ },
+ {
+  "brand_slug": "haval",
+  "slug": "raptor",
+  "model": "Haval Raptor",
+  "model_cn": "哈弗猛龙",
+  "years": "2023–present",
+  "generation_note": "The 2026 model year raised combined output to 330 kW. A Plus variant with a 2,850 mm wheelbase and up to seven seats was added in 2026. No relation to the Ford Ranger Raptor despite the shared name.",
+  "body": "Mid-size off-road SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "Hi4-T 1.5T plug-in hybrid — 18.74 kWh",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 18.74,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 102,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "Hi4-T 1.5T plug-in hybrid — 27.54 kWh",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 27.54,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 145,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "2026 Hi4-T — 35.43 kWh, dual motor",
+    "power_kw": 330,
+    "power_ps": 449,
+    "torque_nm": 750,
+    "battery_kwh": 35.43,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 200,
+    "accel_0_100_s": 5.9,
+    "top_speed_kmh": 190,
+    "drive": "4WD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4800, "width": 1950, "height": 1843, "wheelbase": 2738 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "18.74 kWh — 102 km CLTC electric",
+   "27.54 kWh — 145 km CLTC electric",
+   "2026 35.43 kWh — 330 kW, 750 Nm, 200 km CLTC electric",
+   "Plus — 2,850 mm wheelbase, up to seven seats"
+   ],
+  "highlights": [
+   { "title": "750 Nm through four-wheel drive", "desc": "The 2026 Hi4-T produces 330 kW and 750 Nm from a 1.5-litre engine and two motors, reaching 100 km/h in 5.9 seconds. Very few off-road SUVs at any price match that." },
+   { "title": "200 km of electric range off-road", "desc": "The 35.43 kWh pack gives 200 km CLTC electric-only range. An off-road SUV that can complete a normal week without fuel is unusual and genuinely useful for park, survey and estate fleets." },
+   { "title": "Plug-in hybrid four-wheel drive", "desc": "Hi4-T delivers torque electrically to both axles. Low-speed off-road control is more precise than a mechanical transfer case, because electric motors control torque directly." },
+   { "title": "Seven seats on the Plus", "desc": "The 2026 Plus variant stretches the wheelbase to 2,850 mm and adds a third row — an off-road SUV that also carries a family." }
+  ],
+  "equipment": {
+   "exterior": ["Off-road styling package", "Roof rails", "All-terrain tyres (trim dependent)"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five- or seven-seat layouts (Plus)"],
+   "safety": ["Hi4-T four-wheel-drive system", "Terrain modes", "Driver assistance suite (trim dependent)"]
+  },
+  "positioning": "The Raptor is Great Wall's plug-in hybrid off-road SUV, built around the Hi4-T system that pairs a 1.5-litre turbo engine with electric motors driving all four wheels. The 2026 model produces 330 kW and 750 Nm, reaches 100 km/h in 5.9 seconds and offers up to 200 km of electric-only range from a 35.43 kWh pack.\n\nIt occupies territory almost nobody else does: a rugged four-wheel-drive SUV that can run a full week on electricity and still tackle rough terrain, with performance numbers that belong to a sports SUV. Despite the name it has no connection to the Ford Ranger Raptor. It is primarily a China-market model so far, which means official export presence is limited and units for most destinations move through the parallel-export channel — worth being explicit about with customers before they order.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Desert recreation demand with buyers who want both capability and performance, and fuel cost is not the constraint." },
+   { "market": "Central Asia", "reason": "Rough roads and long distances; 200 km of electric range covers local driving while the engine handles intercity trips." },
+   { "market": "Russia", "reason": "Established Great Wall market with strong appetite for capable four-wheel-drive SUVs and rugged styling." },
+   { "market": "Southeast Asia", "reason": "Growing plug-in hybrid incentives in several markets, combined with rural road conditions that suit four-wheel drive." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not confirmed for this model. The Raptor is primarily a China-market vehicle with limited official export presence, so for most destinations units move through the parallel-export channel — homologation, warranty and after-sales need to be arranged rather than inherited, and we will be explicit about that before you commit. Three battery sizes exist with very different electric ranges (102, 145 and 200 km CLTC), so specify which one you are quoting. Charging on China-market cars is GB/T.",
+  "rivals": ["Jetour T2", "BYD Fang Cheng Bao Bao 5", "Tank 300"],
+  "faqs": [
+   { "q": "Is this related to the Ford Ranger Raptor?", "a": "No. Despite the shared name, the Haval Raptor is an unrelated Chinese plug-in hybrid SUV from Great Wall Motor. It is a five- or seven-seat monocoque SUV rather than a pickup. If your market associates the Raptor name strongly with Ford, that may create confusion in marketing material — some importers use the Chinese name Menglong or a market-specific name instead, which we can discuss when the order is placed." },
+   { "q": "What does the Hi4-T system actually do?", "a": "It is Great Wall's plug-in hybrid four-wheel-drive system: a 1.5-litre turbo engine plus electric motors that drive both axles. Because torque is delivered electrically rather than through a mechanical transfer case, low-speed traction control off-road is more precise. On the 2026 car the combined output is 330 kW and 750 Nm, with 200 km of electric-only range and a 5.9-second 0–100 km/h time." },
+   { "q": "Can the Raptor be officially exported to my market?", "a": "It is primarily a China-market model and official export presence is limited. For most destinations that means parallel export: we source the units, handle export and destination documentation and shipping, but manufacturer warranty and after-sales support are not automatically available in your country. We will tell you plainly whether an official channel exists for your market before you commit to an order, rather than after the units ship." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2025/08/19/2026-haval-raptor-phev-launched-with-330-kw-output-starts-at-23720-usd-in-china/",
+   "https://en.wikipedia.org/wiki/Haval_Raptor"
+  ]
+ }
+]

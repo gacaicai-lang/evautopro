@@ -134,7 +134,7 @@ const featuredModels = [
     lead: '15-25 days',
     fob: 'Quote by trim',
     note: 'Family SUV for higher-ticket showroom demand',
-    href: '/contact/quote/?model=changan-cs75-plus',
+    href: '/brands/changan/changan-cs75-plus/',
   },
   {
     name: 'UNI-K',
@@ -145,7 +145,7 @@ const featuredModels = [
     lead: '20-30 days',
     fob: 'Quote by trim',
     note: 'Premium SUV option for dealer image upgrade',
-    href: '/contact/quote/?model=changan-uni-k',
+    href: '/brands/changan/changan-uni-k/',
   },
   {
     name: 'UNI-Z',
@@ -156,7 +156,7 @@ const featuredModels = [
     lead: '25-35 days',
     fob: 'Quote by trim',
     note: 'Bridge model from ICE to NEV',
-    href: '/contact/quote/?model=changan-uni-z',
+    href: '/brands/changan/changan-uni-z/',
   },
 ].slice(0, 5);
 
@@ -600,6 +600,10 @@ const faqs = [
   </section>
 
   <!-- 10 FAQ + Inquiry -->
+  {/* #quote is the site-wide anchor every other brand page exposes (BrandQuoteForm) and the
+      news brand-bridge links to. This page keeps its own form and #inquiry-form id; the extra
+      target just makes the shared link land here instead of at the top of the page. */}
+  <div id="quote" class="scroll-mt-20"></div>
   <section id="inquiry-form" class="bg-ink-50 py-20 lg:py-28">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.84fr,1fr] lg:px-8">
       <div>
@@ -607,7 +611,7 @@ const faqs = [
         <h2 class="h-section">Questions buyers ask before requesting Changan prices.</h2>
         <div class="mt-8 divide-y divide-ink-200 rounded-2xl border border-ink-200 bg-white">
           {faqs.map((item, index) => (
-            <details class="group p-6" open={index === 0}>
+            <details open class="group p-6">
               <summary class="flex cursor-pointer list-none items-center justify-between gap-6 text-left font-bold text-ink-900">
                 {item.q}
                 <span class="text-brand-500 transition group-open:rotate-90" set:html={icon('arrow', 'h-4 w-4')}></span>
@@ -631,6 +635,8 @@ const faqs = [
 
         <form id="changan-inquiry-form" class="space-y-4">
           <input type="hidden" name="source_page" value="brands/changan" />
+          <input type="hidden" name="car_brand" value="Changan" />
+          <input type="hidden" name="source" value="brand-page-changan" />
           <input type="text" name="honeypot" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
           <div class="grid gap-4 sm:grid-cols-2">
             <div>
@@ -659,6 +665,7 @@ const faqs = [
               <textarea name="message" rows="4" class="w-full resize-none rounded-lg border border-ink-300 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-500" placeholder="Destination port, shipping term, color, trim, timeline..."></textarea>
             </div>
           </div>
+          <label class="flex items-start gap-2 text-xs text-ink-600 mb-4"><input type="checkbox" name="consent" required class="mt-1" /><span>I agree to be contacted by EV Auto Pro regarding this inquiry. We never share data with third parties.</span></label>
           <button type="submit" class={`${primaryButton} w-full`}>Send Changan inquiry</button>
           <div id="changan-inquiry-status" class="hidden text-center text-sm"></div>
         </form>

@@ -1,0 +1,684 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import WhatsAppField from '../../../components/WhatsAppField.astro';
+import { sourcedModels, modelsByBrand, modelPath, modelPathByName, fullModelName, type SourcedModel } from '../../../data/sourcedModels';
+import { aliasesFor, aliasNames } from '../../../data/modelAliases';
+import { priceFor, priceLabel, usdApprox } from '../../../data/modelPrices';
+import { markets as marketData } from '../../../data/markets';
+import { services } from '../../../data/services';
+
+// =====================================================================
+// Sourced-model detail page — /brands/{brand}/{model}/
+//
+// Only models with researched specs get a page (see has_specs). Models still
+// awaiting research keep their card on the brand page linking to the quote
+// form, so no route is ever generated without real content behind it.
+//
+// Discipline, same as the brand pages: nothing invented. Every figure comes
+// from ev-research-data/model-specs/{brand}.json with its sources recorded.
+// These are quote-on-request models — no stock counts, no published FOB.
+// Vehicles we actually hold in bonded stock live in cars.ts with /cars/ pages.
+// =====================================================================
+
+export function getStaticPaths() {
+  return sourcedModels
+    .filter((m) => m.has_specs)
+    .map((m) => ({ params: { brand: m.brand_slug, model: m.slug }, props: { m } }));
+}
+
+interface Props { m: SourcedModel; }
+const { m } = Astro.props;
+
+const name = fullModelName(m);
+const pageUrl = `https://evautopro.com/brands/${m.brand_slug}/${m.slug}/`;
+const WA = 'https://wa.me/8615964467914';
+const wa = (t: string) => `${WA}?text=${encodeURIComponent(t)}`;
+const quoteHref = `/contact/quote/?brand=${encodeURIComponent(m.brand)}&model=${encodeURIComponent(name)}`;
+
+const pts = m.powertrains ?? [];
+const dim = m.dimensions_mm;
+const isElectrified = pts.some((p) => ['BEV', 'PHEV', 'EREV', 'HEV'].includes(String(p.type)));
+
+// Headline numbers — the best figure available across powertrains, labelled with its standard.
+const num = (vals: (number | null | undefined)[]) => {
+  const ok = vals.filter((v): v is number => typeof v === 'number');
+  return ok.length ? Math.max(...ok) : null;
+};
+const maxRange = num(pts.map((p) => p.range_km));
+const rangeStd = pts.find((p) => p.range_km === maxRange)?.range_standard ?? null;
+const maxBattery = num(pts.map((p) => p.battery_kwh));
+const maxPowerKw = num(pts.map((p) => p.power_kw));
+const maxPowerPs = num(pts.map((p) => p.power_ps));
+const bestAccel = (() => {
+  const ok = pts.map((p) => p.accel_0_100_s).filter((v): v is number => typeof v === 'number');
+  return ok.length ? Math.min(...ok) : null;
+})();
+const maxElectric = num(pts.map((p) => p.electric_range_km));
+// A PHEV/EREV may quote only an electric figure; label that with its own standard.
+const electricStd = pts.find((p) => p.electric_range_km === maxElectric)?.range_standard ?? null;
+
+const heroStats = [
+  maxRange && { num: `${maxRange}`, unit: 'km', label: 'Range', sub: rangeStd ?? 'manufacturer figure' },
+  maxBattery && { num: `${maxBattery}`, unit: 'kWh', label: 'Battery', sub: 'largest pack offered' },
+  maxPowerKw && { num: `${maxPowerKw}`, unit: 'kW', label: 'Power', sub: maxPowerPs ? `${maxPowerPs} PS` : 'peak output' },
+  bestAccel && { num: `${bestAccel}`, unit: 's', label: '0–100 km/h', sub: 'quickest version' },
+  !maxRange && maxElectric && { num: `${maxElectric}`, unit: 'km', label: 'Electric range', sub: electricStd ?? 'manufacturer figure' },
+  !maxRange && !maxElectric && m.seats && { num: `${m.seats}`, unit: '', label: 'Seats', sub: m.body },
+  !maxBattery && dim?.wheelbase && { num: `${dim.wheelbase}`, unit: 'mm', label: 'Wheelbase', sub: 'cabin space' },
+].filter(Boolean).slice(0, 4) as { num: string; unit: string; label: string; sub: string }[];
+
+const heroBadges = [m.body, ...new Set(pts.map((p) => p.type).filter(Boolean))].filter(Boolean) as string[];
+
+// Dimension / body rows shown next to the powertrain table.
+const bodyRows: [string, string][] = [
+  m.years ? ['Production', m.years] : null,
+  ['Body', m.body],
+  m.seats ? ['Seats', `${m.seats}`] : null,
+  m.doors ? ['Doors', `${m.doors}`] : null,
+  dim?.length ? ['Length', `${dim.length} mm`] : null,
+  dim?.width ? ['Width', `${dim.width} mm`] : null,
+  dim?.height ? ['Height', `${dim.height} mm`] : null,
+  dim?.wheelbase ? ['Wheelbase', `${dim.wheelbase} mm`] : null,
+  m.curb_weight_kg ? ['Kerb weight', `up to ${m.curb_weight_kg} kg`] : null,
+  m.cargo_l ? ['Boot space', `${m.cargo_l} L`] : null,
+].filter(Boolean) as [string, string][];
+
+const equipmentCols = [
+  { title: 'Exterior', items: m.equipment?.exterior ?? [] },
+  { title: 'Interior', items: m.equipment?.interior ?? [] },
+  { title: 'Safety & platform', items: m.equipment?.safety ?? [] },
+].filter((c) => c.items.length > 0);
+
+const steps = (services['export-process'].steps ?? []).slice(0, 4);
+
+// Destination cards, matched to this model's best markets where the site has a market page.
+const marketPages = Object.values(marketData);
+const linkedMarket = (label: string) =>
+  marketPages.find((mk) => label.toLowerCase().includes(mk.name.toLowerCase()));
+
+const siblings = modelsByBrand(m.brand_slug).filter((s) => s.slug !== m.slug);
+const siblingWithPages = siblings.filter((s) => s.has_specs);
+
+const genericFaqs = [
+  { q: `Can EV Auto Pro supply the ${name} for export?`, a: m.export_status === 'parallel-only'
+    ? `Yes, with an honest caveat. ${m.brand} sells this model through official channels in China only, so export units move through China's parallel-export channel. We source the vehicles, handle export and destination-market documentation and shipping, and explain the warranty and after-sales position for your country before you commit. Tell us the quantity and destination and we will confirm feasibility and send a real quote.`
+    : `Yes. We source the ${name} in China for export to dealers and fleet buyers. Tell us the configuration, destination country and quantity, and we will confirm current availability and send an FOB/CIF quote with the duty and certification picture for your market.` },
+  { q: `What does a ${name} quote include?`, a: 'We quote per confirmed configuration rather than publishing a fixed price we cannot hold. Every quote states the vehicle cost, inland transport, export handling, documentation and shipping separately, as EXW, FOB or CIF depending on your request — so you can see exactly what is and is not included before you commit to a deposit.' },
+  { q: 'How is the vehicle checked before shipment?', a: 'We check condition, appearance, mileage, configuration, battery status and basic functions before loading, and send you a photo and video report. If something does not match the specification you ordered, it is resolved before the unit is loaded rather than after it arrives at your port.' },
+  { q: `What warranty applies to an exported ${name}?`, a: 'Warranty policy depends on brand, model and destination country, and some manufacturer warranties are limited or void outside China. We explain the actual warranty position for your market before order confirmation rather than after, and we supply common spare and maintenance parts for units we have exported.' },
+];
+const allFaqs = [...(m.faqs ?? []), ...genericFaqs];
+
+// Badges this car is sold under elsewhere — buyers search the name on the car in their own market.
+const aliases = aliasesFor(m.slug);
+const price = priceFor(m.slug, m.brand_slug);
+
+const jsonLd = [
+  // Car, not Product. These pages carry specifications and no price: the previous Product node
+  // shipped an Offer whose priceSpecification had no price in it, which is invalid markup, and it
+  // had no image either. Car is a Vehicle subtype, so the real data we hold — powertrain, seats,
+  // dimensions, drive — becomes structured instead of being flattened into a fake product listing.
+  // No offers node at all: we do not publish a price for these models, so we do not claim an offer.
+  {
+    '@context': 'https://schema.org', '@type': 'Car',
+    name, description: (m.positioning ?? m.note).split('\n\n')[0],
+    ...(aliases.length ? { alternateName: aliasNames(m.slug) } : {}),
+    brand: { '@type': 'Brand', name: m.brand, alternateName: m.brand_cn },
+    image: new URL(`/images/vehicles/evautopro-${m.slug}-spec.svg`, Astro.site).href,
+    category: m.body, url: pageUrl,
+    ...(m.seats ? { vehicleSeatingCapacity: m.seats } : {}),
+    ...(m.doors ? { numberOfDoors: m.doors } : {}),
+    ...(m.body ? { bodyType: m.body } : {}),
+    ...(pts.length ? {
+      fuelType: [...new Set(pts.map((p) => p.type).filter(Boolean))].join(' / '),
+      vehicleEngine: pts
+        .filter((p) => p.power_kw || p.torque_nm)
+        .map((p) => ({
+          '@type': 'EngineSpecification',
+          name: p.label ?? p.type,
+          ...(p.power_kw ? { enginePower: { '@type': 'QuantitativeValue', value: p.power_kw, unitCode: 'KWT' } } : {}),
+          ...(p.torque_nm ? { torque: { '@type': 'QuantitativeValue', value: p.torque_nm, unitCode: 'NU' } } : {}),
+        })),
+    } : {}),
+    ...(dim?.length ? { vehicleLength: { '@type': 'QuantitativeValue', value: dim.length, unitCode: 'MMT' } } : {}),
+    // An offers node only where we hold a real figure. Models priced on request carry none, which
+    // is why the earlier empty priceSpecification had to go.
+    ...(price && price.kind === 'fob' ? {
+      offers: {
+        '@type': 'Offer', priceCurrency: price.currency, price: price.low,
+        availability: 'https://schema.org/PreOrder', url: pageUrl,
+        seller: { '@type': 'Organization', name: 'EV Auto Pro' },
+      },
+    } : {}),
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://evautopro.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Brands', item: 'https://evautopro.com/brands/' },
+      { '@type': 'ListItem', position: 3, name: m.brand, item: `https://evautopro.com/brands/${m.brand_slug}/` },
+      { '@type': 'ListItem', position: 4, name: m.model, item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: allFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+
+const metaBits = [
+  `Source the ${name} from China for export.`,
+  price && price.kind === 'china-guide' ? `China guide price from ¥${price.low.toLocaleString()} (about ${usdApprox(price.low)}).` : '',
+  maxRange ? `${maxRange} km ${rangeStd ?? ''} range,`.replace(' ,', ',') : '',
+  maxBattery ? `${maxBattery} kWh battery.` : '',
+  'Specs, export notes and a landed-cost quote within 24 hours from EV Auto Pro.',
+].filter(Boolean).join(' ');
+// Put the rebadge names early enough to survive the 300-character trim — they are what a buyer
+// in Russia or Mexico actually types.
+const metaFull = aliases.length
+  ? `${metaBits} Also sold as ${aliasNames(m.slug).join(', ')}.`
+  : metaBits;
+const metaDesc = metaFull.length > 300 ? metaFull.slice(0, 297).replace(/\s+\S*$/, '') + '...' : metaFull;
+---
+
+<BaseLayout title={price && price.kind === 'fob'
+  ? `${name} Price: from US$${price.low.toLocaleString()} FOB — Specs`
+  : price
+    ? `${name} Price in China: from ¥${price.low.toLocaleString()} — Specs & Export`
+    : `${name} specs, export price and quote`} description={metaDesc}>
+
+  <!-- HERO -->
+  <section class="relative bg-ink-900 overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="/images/faq-sourcing.webp" alt="" class="w-full h-full object-cover opacity-25" />
+      <div class="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/80 to-ink-900/50"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <nav class="text-xs text-ink-400 mb-6">
+        <a href="/" class="hover:text-brand-500">Home</a> ·
+        <a href="/brands/" class="hover:text-brand-500">Brands</a> ·
+        <a href={`/brands/${m.brand_slug}/`} class="hover:text-brand-500">{m.brand}</a> ·
+        <span class="text-white">{m.model}</span>
+      </nav>
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-2xl bg-white p-2.5 flex items-center justify-center">
+          <img src={`/images/brand-${m.brand_slug}.svg`} alt={m.brand} class="w-full h-full object-contain" />
+        </div>
+        <div>
+          <a href={`/brands/${m.brand_slug}/`} class="text-brand-500 font-bold text-sm uppercase tracking-widest hover:text-brand-400">{m.brand_cn} · {m.brand}</a>
+          {m.model_cn && <div class="text-xs text-ink-400 mt-1">China market name: {m.model_cn}</div>}
+        </div>
+      </div>
+      <h1 class="text-4xl lg:text-6xl font-bold text-white leading-tight mb-5">{name}</h1>
+      {price && (
+        <div class="mb-5 inline-flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-lg bg-white/10 px-4 py-2">
+          <span class="text-xl font-bold text-white">{priceLabel(price)}</span>
+          <span class="text-xs text-ink-300">
+            {price.kind === 'fob'
+              ? 'Indicative, per unit, before freight and duty — confirmed on quote'
+              : `About ${usdApprox(price.low)}${price.high && price.high !== price.low ? `–${usdApprox(price.high).replace('US$', '')}` : ''}. Manufacturer price in China, not an export quote${price.note ? ` · ${price.note}` : ''}`}
+          </span>
+        </div>
+      )}
+      {aliases.length > 0 && (
+        <p class="text-sm text-ink-300 mb-5">
+          Also sold as{' '}
+          {aliases.map((a, i) => (
+            <span>{i > 0 ? ', ' : ''}<strong class="text-white font-semibold">{a.name}</strong> in {a.markets}</span>
+          ))}.
+        </p>
+      )}
+      <div class="flex flex-wrap gap-2 mb-8">
+        {heroBadges.map((b) => (
+          <span class="px-3 py-1.5 bg-white/10 border border-white/20 text-white text-xs rounded-full">{b}</span>
+        ))}
+        {m.export_status === 'parallel-only' && (
+          <span class="px-3 py-1.5 bg-white/10 border border-white/20 text-white text-xs rounded-full">Parallel-export sourcing</span>
+        )}
+      </div>
+
+      {heroStats.length > 0 && (
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-10 max-w-3xl">
+          {heroStats.map((s) => (
+            <div>
+              <div class="text-3xl lg:text-4xl font-bold text-brand-500">{s.num}<span class="text-lg ml-0.5">{s.unit}</span></div>
+              <div class="text-sm font-semibold text-white mt-1">{s.label}</div>
+              <div class="text-xs text-ink-400">{s.sub}</div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      <div class="flex flex-wrap gap-3">
+        <a href="#quote" class="inline-flex items-center px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-lg transition-colors">Get an FOB / CIF quote</a>
+        <a href={wa(`Hi, I would like to source the ${name} for export. Can you share availability and a quote?`)} target="_blank" rel="noopener" class="inline-flex items-center px-8 py-4 bg-white hover:bg-ink-100 text-ink-900 font-semibold rounded-lg transition-colors">💬 WhatsApp Cai</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY DEALERS CHOOSE IT -->
+  {m.highlights && m.highlights.length > 0 && (
+    <section class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">Why this model</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">What makes the {name} worth importing</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {m.highlights.map((h, i) => (
+            <div class="relative bg-white border border-ink-200 rounded-xl p-6">
+              <div class="text-[32px] font-bold text-brand-500/15 absolute top-3 right-4 tabular-nums">{`0${i + 1}`}</div>
+              <h3 class="text-base font-semibold text-ink-900 mb-2 pr-8">{h.title}</h3>
+              <p class="text-sm text-ink-600 leading-relaxed">{h.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- SPECIFICATIONS -->
+  <section id="specs" class="py-16 lg:py-24 bg-ink-50 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
+        <div>
+          <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">Specifications</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">{name} technical data</h2>
+          <p class="text-sm text-ink-500 mt-3 max-w-2xl">Manufacturer figures for the China-market {name}. Equipment and certification vary by trim, production batch and destination — we confirm the exact build sheet before the order is placed.</p>
+        </div>
+        <a href="#quote" class="inline-flex items-center px-5 py-3 bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold rounded-lg transition-colors whitespace-nowrap">Request full configuration sheet</a>
+      </div>
+
+      {pts.length > 0 && (
+        <div class="bg-white border border-ink-200 rounded-xl overflow-hidden mb-6">
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm min-w-[720px]">
+              <thead class="bg-ink-100 text-ink-700">
+                <tr>
+                  <th class="text-left font-semibold px-5 py-3">Version</th>
+                  <th class="text-right font-semibold px-4 py-3">Power</th>
+                  <th class="text-right font-semibold px-4 py-3">Torque</th>
+                  {isElectrified && <th class="text-right font-semibold px-4 py-3">Battery</th>}
+                  <th class="text-right font-semibold px-4 py-3">Range</th>
+                  <th class="text-right font-semibold px-4 py-3">0–100</th>
+                  <th class="text-right font-semibold px-5 py-3">Drive</th>
+                </tr>
+              </thead>
+              <tbody>
+                {pts.map((p) => (
+                  <tr class="border-t border-ink-100">
+                    <td class="px-5 py-3">
+                      <div class="font-semibold text-ink-900">{p.label ?? p.type}</div>
+                      {p.label && p.type && <div class="text-xs text-ink-500 mt-0.5">{p.type}{p.transmission ? ` · ${p.transmission}` : ''}</div>}
+                    </td>
+                    <td class="px-4 py-3 text-right tabular-nums text-ink-900">{p.power_kw ? `${p.power_kw} kW` : '—'}{p.power_ps ? <span class="block text-xs text-ink-500">{p.power_ps} PS</span> : null}</td>
+                    <td class="px-4 py-3 text-right tabular-nums text-ink-900">{p.torque_nm ? `${p.torque_nm} Nm` : '—'}</td>
+                    {isElectrified && <td class="px-4 py-3 text-right tabular-nums text-ink-900">{p.battery_kwh ? `${p.battery_kwh} kWh` : '—'}</td>}
+                    <td class="px-4 py-3 text-right tabular-nums text-ink-900">
+                      {p.range_km ? `${p.range_km} km` : '—'}
+                      {p.range_standard && <span class="block text-xs text-ink-500">{p.range_standard}</span>}
+                      {p.electric_range_km && <span class="block text-xs text-brand-500">{p.electric_range_km} km electric · {p.range_standard ?? 'manufacturer figure'}</span>}
+                    </td>
+                    <td class="px-4 py-3 text-right tabular-nums text-ink-900">{p.accel_0_100_s ? `${p.accel_0_100_s} s` : '—'}</td>
+                    <td class="px-5 py-3 text-right text-ink-900">{p.drive ?? '—'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="text-[11px] text-ink-500 px-5 py-3 border-t border-ink-100">A dash means the manufacturer does not publish that figure for this version — we do not estimate it. Range standards differ: CLTC and NEDC read higher than WLTP for the same car, so compare like with like when quoting against a European rival.</p>
+        </div>
+      )}
+
+      <div class="grid lg:grid-cols-2 gap-6">
+        <div class="bg-white border border-ink-200 rounded-xl p-6">
+          <h3 class="text-base font-bold text-ink-900 mb-4">Body & dimensions</h3>
+          <div class="grid sm:grid-cols-2 gap-x-8">
+            {bodyRows.map(([label, val]) => (
+              <div class="flex items-center justify-between py-2.5 border-b border-ink-100">
+                <span class="text-xs text-ink-500 font-medium">{label}</span>
+                <span class="text-sm text-ink-900 font-semibold text-right tabular-nums">{val}</span>
+              </div>
+            ))}
+          </div>
+          {m.trims && m.trims.length > 0 && (
+            <div class="mt-5">
+              <h4 class="text-xs font-bold text-ink-900 uppercase tracking-wider mb-2">Trim levels</h4>
+              <ul class="space-y-1.5">
+                {m.trims.map((t) => (
+                  <li class="flex items-start gap-2 text-xs text-ink-700"><span class="text-brand-500 font-bold">·</span>{t}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+
+        {equipmentCols.length > 0 && (
+          <div class="bg-white border border-ink-200 rounded-xl p-6">
+            <h3 class="text-base font-bold text-ink-900 mb-4">Documented equipment</h3>
+            <div class="grid sm:grid-cols-2 gap-5">
+              {equipmentCols.map((col) => (
+                <div>
+                  <div class="text-xs font-bold text-ink-900 uppercase tracking-wider mb-2.5">{col.title}</div>
+                  <ul class="space-y-2">
+                    {col.items.map((item) => (
+                      <li class="flex items-start gap-2 text-xs text-ink-700">
+                        <svg class="w-3.5 h-3.5 text-emerald-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <p class="text-[11px] text-ink-500 mt-5 pt-4 border-t border-ink-100">Only equipment documented by the manufacturer is listed. Trim levels differ by production batch — <a href="#quote" class="text-brand-500 font-medium hover:underline">request the current configuration and colour sheet</a> for your market.</p>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <!-- POSITIONING -->
+  {m.positioning && (
+    <section class="py-16 lg:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">About this model</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-8">Where the {name} sits in the market</h2>
+        {m.positioning.split('\n\n').map((p) => (
+          <p class="text-base text-ink-700 leading-relaxed mb-5">{p}</p>
+        ))}
+        {m.generation_note && (
+          <div class="bg-ink-50 border-l-4 border-brand-500 rounded-r-xl p-5 mt-6">
+            <div class="text-xs font-bold text-brand-500 uppercase tracking-wider mb-1.5">Which version are you quoting?</div>
+            <p class="text-sm text-ink-700 leading-relaxed">{m.generation_note}</p>
+          </div>
+        )}
+        {m.rivals && m.rivals.length > 0 && (
+          <div class="mt-8">
+            <div class="text-xs font-bold text-ink-900 uppercase tracking-wider mb-3">Buyers cross-shop it against</div>
+            <div class="flex flex-wrap gap-2">
+              {m.rivals.map((r) => {
+                const href = modelPathByName(r);
+                return href ? (
+                  <a href={href} class="px-3 py-1.5 bg-ink-100 hover:bg-brand-50 text-ink-700 hover:text-brand-700 text-sm rounded-lg transition-colors">{r}<span class="cta-arrow" aria-hidden="true"></span></a>
+                ) : (
+                  <span class="px-3 py-1.5 bg-ink-100 text-ink-700 text-sm rounded-lg">{r}</span>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+
+  <!-- EXPORT NOTES — the honest section -->
+  {m.export_notes && (
+    <section class="py-16 lg:py-24 bg-ink-900 text-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid sm:grid-cols-[64px_1fr] gap-6 items-start">
+          <div class="w-16 h-16 rounded-2xl bg-brand-500 flex items-center justify-center text-3xl">📋</div>
+          <div>
+            <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">Before you order</p>
+            <h2 class="text-2xl lg:text-3xl font-bold mb-4">What an importer must know about the {name}</h2>
+            <p class="text-base text-ink-300 leading-relaxed"><span class="font-semibold text-white">{name} import notes:</span> {m.export_notes}</p>
+            <a href="/tools/import-cost-calculator/" class="inline-flex items-center mt-6 px-5 py-3 bg-white/10 hover:bg-white/20 border border-white/20 text-white text-sm font-semibold rounded-lg transition-colors">Estimate duty and landed cost for your market<span class="cta-arrow" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- BEST MARKETS -->
+  {m.best_markets && m.best_markets.length > 0 && (
+    <section class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">Market fit</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">Where the {name} sells</h2>
+          <p class="text-sm text-ink-500 mt-3 max-w-2xl">Markets for the {name}, based on documented export presence and how the vehicle suits local conditions — not a guarantee of homologation, which we confirm per market before you order.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          {m.best_markets.map((b) => {
+            const mk = linkedMarket(b.market);
+            return (
+              <div class="bg-white border border-ink-200 rounded-xl p-6">
+                <div class="flex items-center gap-2 mb-2">
+                  {mk && <span class="text-2xl">{mk.flag}</span>}
+                  <h3 class="text-lg font-semibold text-ink-900">{b.market}</h3>
+                </div>
+                <p class="text-sm text-ink-600 leading-relaxed">{b.reason}</p>
+                {mk && (
+                  <a href={`/markets/${mk.slug}/`} class="inline-flex items-center text-sm font-semibold text-brand-500 hover:text-brand-600 mt-3">
+                    {mk.name} import process, duties and routes<span class="cta-arrow" aria-hidden="true"></span>
+                  </a>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- PROCESS -->
+  <section class="py-16 lg:py-24 bg-ink-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">How it works</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">From your {name} inquiry to your port</h2>
+        <p class="text-sm text-ink-500 mt-3 max-w-2xl">Every {name} order is tracked milestone by milestone, with every fee disclosed up front. Founder Cai reviews each order personally.</p>
+      </div>
+      <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {steps.map((s) => (
+          <li class="bg-white border border-ink-200 rounded-xl p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="w-8 h-8 rounded-full bg-brand-500 text-white text-sm font-bold flex items-center justify-center">{s.num}</span>
+              <span class="text-xs text-ink-500">{s.days}</span>
+            </div>
+            <div class="text-[10px] uppercase tracking-wider text-brand-500 font-semibold mb-1">{s.phase}</div>
+            <h3 class="text-base font-semibold text-ink-900">{s.title}</h3>
+          </li>
+        ))}
+      </ol>
+      <div class="mt-6 text-sm text-ink-600">All eight steps, with what you do and what we do at each step: <a href="/services/export-process/" class="text-brand-500 font-semibold">Export process</a></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">{name} FAQ</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">Questions importers ask about the {name}</h2>
+      </div>
+      <div class="space-y-3">
+        {allFaqs.map((f) => (
+          <details open class="group bg-white border border-ink-200 rounded-xl">
+            <summary class="flex items-center justify-between cursor-pointer px-6 py-4 text-base font-semibold text-ink-900 list-none">
+              <span class="pr-4">{f.q}</span>
+              <span class="text-brand-500 group-open:rotate-45 transition-transform text-xl leading-none flex-shrink-0">+</span>
+            </summary>
+            <div class="px-6 pb-5 text-sm text-ink-600 leading-relaxed">{f.a}</div>
+          </details>
+        ))}
+      </div>
+      <p class="text-sm text-ink-500 text-center mt-8">More on payment, shipping, documents and warranty in our <a href="/faq/" class="text-brand-500 font-semibold">full FAQ</a>.</p>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section id="quote" class="py-16 lg:py-24 bg-ink-50 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-5 gap-12 items-start">
+        <div class="lg:col-span-2">
+          <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">Get your numbers</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-4">{name} quote for your market within 24 hours</h2>
+          <p class="text-base text-ink-600 mb-6">Tell us the version, destination and quantity. Founder Cai reviews every inquiry personally and replies with:</p>
+          <ul class="space-y-3 text-sm text-ink-700 mb-8">
+            <li class="flex gap-3"><span class="text-brand-500 font-bold">✓</span><span>Current availability and lead time for the {name}</span></li>
+            <li class="flex gap-3"><span class="text-brand-500 font-bold">✓</span><span>FOB and CIF pricing to your port, every fee itemised</span></li>
+            <li class="flex gap-3"><span class="text-brand-500 font-bold">✓</span><span>The duty and certification picture for your country</span></li>
+            <li class="flex gap-3"><span class="text-brand-500 font-bold">✓</span><span>The exact configuration sheet for the units being quoted</span></li>
+          </ul>
+          <div class="bg-white border border-ink-200 rounded-xl p-5 text-sm text-ink-700 space-y-2">
+            <div>Prefer chat? <a href={wa(`Hi, I would like a quote for the ${name}.`)} target="_blank" rel="noopener" class="text-brand-500 font-semibold">💬 WhatsApp +86 159 6446 7914</a></div>
+            <div>Email: <a href="mailto:info@evautopro.com" class="text-brand-500 font-semibold">info@evautopro.com</a></div>
+            <div class="text-xs text-ink-500 pt-1">MOQ 1 unit · Mixed-model orders welcome · We never share your data.</div>
+          </div>
+        </div>
+
+        <form id="model-quote-form" class="lg:col-span-3 bg-white border border-ink-200 rounded-2xl p-6 lg:p-8 space-y-5 shadow-sm" novalidate>
+          <input type="text" name="honeypot" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" />
+          <input type="hidden" name="car_brand" value={m.brand} />
+          <input type="hidden" name="model_interested" value={name} />
+          <input type="hidden" name="source" value={`model-page-${m.brand_slug}-${m.slug}`} />
+        <input type="hidden" name="source_page" value={modelPath(m)} />
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold text-ink-700 mb-1">Full Name <span class="text-brand-500">*</span></label>
+              <input type="text" name="name" required class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-ink-700 mb-1">Company</label>
+              <input type="text" name="company" class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold text-ink-700 mb-1">Business Email <span class="text-brand-500">*</span></label>
+              <input type="email" name="email" required class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+            </div>
+            <div>
+              <WhatsAppField required label="WhatsApp"
+                labelClass="block text-sm font-semibold text-ink-700 mb-1"
+                fieldClass="px-3 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold text-ink-700 mb-1">Version wanted</label>
+              <select name="trim" class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm bg-white">
+                <option value="">— Not sure yet, advise me —</option>
+                {(m.trims ?? pts.map((p) => p.label).filter(Boolean) as string[]).map((t) => (<option>{t}</option>))}
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-ink-700 mb-1">Quantity <span class="text-brand-500">*</span></label>
+              <input type="number" name="quantity" min="1" required placeholder="e.g. 10" class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold text-ink-700 mb-1">Target Market <span class="text-brand-500">*</span></label>
+              <select name="target_market" required class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm bg-white">
+                <option value="">— Choose country —</option>
+                <option>Russia</option><option>UAE</option><option>Kazakhstan</option><option>Uzbekistan</option>
+                <option>Saudi Arabia</option><option>Egypt</option><option>Brazil</option><option>Mexico</option><option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-ink-700 mb-1">Target Delivery Time</label>
+              <select name="delivery_time" class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm bg-white">
+                <option value="">— Optional —</option>
+                <option>ASAP (within 1 month)</option><option>1-2 months</option><option>2-3 months</option><option>Flexible</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-ink-700 mb-1">Message</label>
+            <textarea name="message" rows="4" placeholder="Colour, LHD/RHD, port of destination, anything else we should know…" class="w-full px-4 py-2 border border-ink-300 rounded-lg focus:border-brand-500 focus:outline-none text-sm"></textarea>
+          </div>
+          <label class="flex items-start gap-2 text-xs text-ink-600">
+            <input type="checkbox" name="consent" required class="mt-1" />
+            <span>I agree to be contacted by EV Auto Pro regarding this inquiry. We never share data with third parties.</span>
+          </label>
+          <button type="submit" class="w-full px-6 py-3 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-lg transition-colors">Send my {name} inquiry</button>
+          <div id="model-quote-status" class="text-sm text-center hidden"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIBLING MODELS -->
+  {siblings.length > 0 && (
+    <section class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">More from {m.brand}</p>
+            <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">Other {m.brand} models we source</h2>
+          </div>
+          <a href={`/brands/${m.brand_slug}/`} class="text-sm font-semibold text-brand-500 hover:text-brand-600 whitespace-nowrap">All {m.brand} models<span class="cta-arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {siblings.slice(0, 4).map((s) => (
+            <a href={s.has_specs ? modelPath(s) : `/contact/quote/?brand=${encodeURIComponent(s.brand)}&model=${encodeURIComponent(fullModelName(s))}`}
+               class="group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-lg rounded-xl p-6 transition-all">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="px-2 py-0.5 bg-ink-100 text-ink-600 text-xs rounded">{s.body}</span>
+                <span class="px-2 py-0.5 bg-brand-50 text-brand-700 text-xs rounded">{s.fuel}</span>
+              </div>
+              <h3 class="text-lg font-semibold text-ink-900 group-hover:text-brand-500 transition-colors mb-2">{s.model}</h3>
+              <p class="text-sm text-ink-600 leading-relaxed line-clamp-3">{s.note}</p>
+              <span class="inline-flex items-center text-sm font-semibold text-brand-500 mt-4">{s.has_specs ? 'View specs' : 'Request a quote'}<span class="cta-arrow" aria-hidden="true"></span></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- FINAL CTA -->
+  <section class="py-16 bg-ink-900 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10"><img src="/images/faq-logistics.webp" alt="" class="w-full h-full object-cover" /></div>
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl lg:text-4xl font-bold text-white mb-4">Source the {name} from China</h2>
+      <p class="text-base text-ink-300 mb-8 max-w-2xl mx-auto">Factory-traceable units, inspected before loading, documented for your market, shipped to your port. Ask for the numbers and decide with facts.</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#quote" class="inline-flex items-center px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-lg transition-colors">Request a quote</a>
+        <a href={`/brands/${m.brand_slug}/`} class="inline-flex items-center px-8 py-4 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold rounded-lg transition-colors">All {m.brand} models</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE STICKY BAR -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-ink-200 p-3 grid grid-cols-2 gap-3">
+    <a href="#quote" class="inline-flex items-center justify-center px-4 py-3 bg-brand-500 text-white text-sm font-semibold rounded-lg">Get quote</a>
+    <a href={wa(`Hi, I would like to source the ${name} for export.`)} target="_blank" rel="noopener" class="inline-flex items-center justify-center px-4 py-3 bg-ink-900 text-white text-sm font-semibold rounded-lg">💬 WhatsApp</a>
+  </div>
+  <div class="lg:hidden h-16"></div>
+
+  {jsonLd.map((ld) => (<script type="application/ld+json" set:html={JSON.stringify(ld)} />))}
+</BaseLayout>
+
+<script>
+  // Same contract as every other form on the site: POST FormData to /api/inquiry.
+  const form = document.getElementById('model-quote-form') as HTMLFormElement | null;
+  const status = document.getElementById('model-quote-status') as HTMLDivElement | null;
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!status) return;
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    status.classList.remove('hidden', 'text-green-600', 'text-red-600');
+    status.classList.add('text-ink-500');
+    status.textContent = 'Sending…';
+    const fd = new FormData(form);
+    try {
+      const resp = await fetch('/api/inquiry', { method: 'POST', body: fd });
+      const data = await resp.json();
+      if (resp.ok && data.ok === true && data.lead_id) {
+        status.classList.add('text-green-600');
+        status.textContent = '✓ ' + (data.message ?? 'Thank you! Cai will reply within 24 hours.');
+        window.dispatchEvent(new CustomEvent('evauto:lead', { detail: { formId: 'model-quote-form', leadId: data.lead_id } }));
+        form.reset();
+      } else {
+        status.classList.add('text-red-600');
+        status.textContent = '⚠ ' + (data.error ?? 'Something went wrong. Please try again or WhatsApp us.');
+      }
+    } catch {
+      status.classList.add('text-red-600');
+      status.textContent = '⚠ Network error. Please try again or WhatsApp us directly.';
+    }
+  });
+</script>

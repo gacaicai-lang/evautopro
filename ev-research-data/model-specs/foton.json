@@ -1,0 +1,394 @@
+[
+ {
+  "brand_slug": "foton",
+  "slug": "tunland-g7",
+  "model": "Foton Tunland G7 / G9",
+  "model_cn": "福田拓陆者G7 / G9",
+  "years": "2022–present",
+  "generation_note": "Two related pickups. The G9 is the higher-specification model with an 8-speed ZF-type automatic; the G7 is offered with manual and automatic transmissions. Both use the same 2.0-litre turbo diesel.",
+  "body": "Double-cab pickup",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L turbo diesel — G7",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 390,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "6-speed manual / automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0L turbo diesel — G9 with 8-speed automatic",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 390,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "G7 double cab — 2.0L diesel, 975 kg payload, 3,500 kg towing",
+   "G9 — 8-speed automatic, Euro 5 diesel"
+  ],
+  "highlights": [
+   { "title": "3,500 kg braked towing", "desc": "The benchmark figure pickup buyers check first. Anything below it is excluded from a large share of fleet and private purchases regardless of price." },
+   { "title": "Euro 5 diesel available", "desc": "The G9 is offered in Euro 5 specification, which matters enormously: most Chinese pickups are built only to Chinese domestic emissions standards and cannot be certified in stricter markets." },
+   { "title": "8-speed automatic on the G9", "desc": "A modern automatic in a working pickup opens the model to buyers who dismiss Chinese trucks as crude, and it suits highway-heavy fleet use." },
+   { "title": "Foton is China's largest commercial-vehicle maker", "desc": "Trucks and vans are Foton's core business rather than a sideline, and it has decades of export experience with established parts networks across Africa, Asia and Latin America." }
+  ],
+  "equipment": {
+   "exterior": ["Double-cab body", "Side steps", "17\" or 18\" wheels", "Bed liner (trim dependent)"],
+   "interior": ["Touchscreen infotainment", "Five-seat cab", "Hard-wearing trim"],
+   "safety": ["Four-wheel drive", "ABS and stability control", "Multiple airbags (trim dependent)"]
+  },
+  "positioning": "The Tunland G7 and G9 are Foton's current double-cab pickups, both using a 2.0-litre turbocharged diesel producing 120 kW and 390 Nm. The G7 offers around 975 kg payload and 3,500 kg braked towing; the G9 adds an 8-speed automatic transmission and is offered in Euro 5 specification.\n\nFoton is China's largest commercial-vehicle manufacturer, and that matters more than any specification detail. Trucks are the company's core business, with decades of export experience and established parts networks across Africa, Southeast Asia and Latin America. Euro 5 availability on the G9 is the crucial commercial fact — it means the model can be certified in markets that reject most Chinese diesel pickups outright, which considerably widens where you can sell it.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Foton has one of the deepest commercial-vehicle networks on the continent, and pickups are core agricultural and small-business transport." },
+   { "market": "Southeast Asia", "reason": "Pickup-dominated markets with existing Foton distribution and service coverage." },
+   { "market": "Latin America", "reason": "Enormous pickup market where diesel capability, towing rating and price determine fleet purchases." },
+   { "market": "Middle East", "reason": "Construction and utility fleets, and Foton has an established GCC commercial presence." }
+  ],
+  "export_notes": "Both LHD and RHD available — Foton sells pickups in South Africa and Australia, so factory RHD exists. The G9 in Euro 5 specification is the version to quote for markets with stricter emissions rules; Chinese domestic specification will not certify there. Payload and seating configuration determine duty classification in most markets, so specify the exact body and cab. Published dimensional data varies by market and body configuration, so we obtain the manufacturer build sheet for the exact units rather than quoting generic figures.",
+  "rivals": ["Toyota Hilux", "Ford Ranger", "Maxus T60"],
+  "faqs": [
+   { "q": "Can this pickup be certified in a Euro 5 or Euro 6 market?", "a": "The G9 is offered in Euro 5 specification, which opens markets that reject most Chinese diesel pickups. Euro 6 is a different question and depends on the specific destination and model year. This is worth settling before anything else, because emissions certification is the single most common reason a Chinese pickup import fails. We confirm feasibility for your exact destination at the quotation stage." },
+   { "q": "Is the 3,500 kg towing rating genuine?", "a": "It is the braked towing figure Foton publishes for the G7 double cab, and it matches the benchmark set by the Ford Ranger and Toyota Hilux. That number matters commercially because tender specifications and private buyers both use it as a threshold — a pickup rated below 3,500 kg is simply excluded from consideration by a large part of the market." },
+   { "q": "What is the difference between the G7 and G9?", "a": "Both use the same 2.0-litre turbo diesel at 120 kW and 390 Nm. The G9 is the higher-specification model with an 8-speed automatic transmission and Euro 5 emissions availability, aimed at buyers who want a more refined truck. The G7 offers manual and automatic options at a lower price. For fleet work where cost decides, the G7; for markets with strict emissions or buyers wanting an automatic, the G9." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Foton_Tunland",
+   "https://www.group1foton.co.za/foton-tunland-g7-dc/"
+  ]
+ },
+ {
+  "brand_slug": "foton",
+  "slug": "aumark",
+  "model": "Foton Aumark",
+  "model_cn": "福田奥铃",
+  "years": "1996–present",
+  "generation_note": "A family of light and medium-duty trucks from 3 to 14 tonnes gross weight, not a single model. The Aumark C and S series are the main current lines, and an electric e-Aumark is also offered.",
+  "body": "Light / medium-duty truck",
+  "seats": 3,
+  "doors": 2,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "Cummins ISF 2.8L diesel",
+    "power_kw": 78,
+    "power_ps": 105,
+    "torque_nm": 280,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "manual"
+   },
+   {
+    "type": "ICE",
+    "label": "Cummins ISF 3.8L diesel",
+    "power_kw": 127,
+    "power_ps": 173,
+    "torque_nm": 600,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "manual"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": 3360 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Aumark C — Cummins ISF 2.8L or 3.8L",
+   "Aumark S3 — 8.3 tonne GVW, 3,360 mm wheelbase",
+   "e-Aumark — electric version",
+   "Gross weight range 3 to 14 tonnes"
+  ],
+  "highlights": [
+   { "title": "Cummins engines throughout", "desc": "The Aumark uses Cummins ISF diesels rather than a Chinese in-house engine. For a fleet buyer that is decisive — Cummins parts and service exist in every market on earth." },
+   { "title": "3 to 14 tonnes in one product family", "desc": "A distributor can serve everything from a small delivery truck to a medium-duty freight vehicle from a single supply relationship and one parts inventory." },
+   { "title": "Foton is the world's largest truck maker by volume", "desc": "Not a car company that also makes trucks — commercial vehicles are the entire business, with the export experience and dealer infrastructure that implies." },
+   { "title": "Electric version available", "desc": "The e-Aumark serves urban delivery operators facing low-emission zones or fuel-cost pressure, from the same brand and dealer." }
+  ],
+  "equipment": {
+   "exterior": ["Cab-over-engine layout", "Flatbed, box or chassis-cab bodies", "Steel wheels"],
+   "interior": ["Three-seat cab", "Basic instrumentation", "Air conditioning (trim dependent)"],
+   "safety": ["ABS", "Driver airbag (trim dependent)", "Cummins ISF diesel engines"]
+  },
+  "positioning": "The Aumark is Foton's light and medium-duty truck family, spanning 3 to 14 tonnes gross vehicle weight — a product range rather than a single model. The Aumark C uses Cummins ISF diesels of 2.8 and 3.8 litres producing 105 to 173 hp and 280 to 600 Nm, and the Aumark S3 has a 3,360 mm wheelbase at 8.3 tonnes GVW. An electric e-Aumark is also built.\n\nThe Cummins engines are the commercial argument. A fleet operator anywhere in the world can service a Cummins ISF, which removes the parts-availability risk that makes buyers hesitate over Chinese trucks. Foton is the world's largest commercial-vehicle manufacturer by volume with decades of export experience, so this is a mature product sold through established channels rather than a speculative import.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Foton's commercial network is among the deepest on the continent, and light trucks are the backbone of distribution across it." },
+   { "market": "Southeast Asia", "reason": "Established Foton distribution and enormous light-truck demand for regional freight and last-mile delivery." },
+   { "market": "Latin America", "reason": "Growing logistics sector where Cummins engine familiarity reassures operators considering a Chinese truck." },
+   { "market": "Middle East", "reason": "Construction and distribution fleets with Foton's established GCC dealer presence." }
+  ],
+  "export_notes": "Both LHD and RHD available across the range. The Cummins ISF engines are widely certified internationally, which makes emissions homologation considerably easier than for trucks with Chinese in-house engines — a genuine advantage worth confirming for your specific market and model year. Gross vehicle weight determines licensing and road-tax categories everywhere, so specify the exact GVW rating your customer needs. Because Aumark is a family spanning 3 to 14 tonnes, always state the exact model, GVW, wheelbase and body type on the order.",
+  "rivals": ["Isuzu N-Series", "JAC N-Series", "Dongfeng Captain"],
+  "faqs": [
+   { "q": "Why do the Cummins engines matter so much?", "a": "Because parts and service availability is the main risk in buying a Chinese commercial vehicle. A Cummins ISF can be serviced in essentially any market — the engines are used worldwide across many brands, so filters, injectors and rebuild parts are locally available rather than requiring a shipment from China. For an operator whose truck earning capacity depends on uptime, that single fact often decides the purchase." },
+   { "q": "Which Aumark model do I actually need?", "a": "Depends entirely on payload and licensing. The range spans 3 to 14 tonnes gross weight, and in most markets the driving-licence category and road-tax bracket change at specific thresholds — often 3.5 and 7.5 tonnes. Buying one tonne above what a customer's drivers are licensed for makes the truck unusable. Tell us the payload needed and the local licence categories and we will specify accordingly." },
+   { "q": "Is the electric version worth considering?", "a": "In specific cases. The e-Aumark suits urban delivery operators facing low-emission zones, high fuel costs or overnight depot charging. It does not suit regional freight where routes are long and charging does not exist. Because the duty cycle of a light truck is usually predictable — fixed routes, return to depot — the economics are often easier to calculate than for passenger cars." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://foton-international.com/product/foton-e-aumark-cargo/",
+   "https://www.fotonaustralia.com.au/trucks/series/aumark-s/"
+  ]
+ },
+ {
+  "brand_slug": "foton",
+  "slug": "view",
+  "model": "Foton View",
+  "model_cn": "福田风景",
+  "years": "2000–present",
+  "generation_note": "A series rather than one model — minivan, minibus, panel van, crew van and ambulance bodies are all built on the View platform. The View C2 and CS2 are current panel-van versions.",
+  "body": "Light commercial van",
+  "seats": 3,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L turbo diesel",
+    "power_kw": 100,
+    "power_ps": 134,
+    "torque_nm": 193,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 120,
+    "drive": "RWD",
+    "transmission": "manual"
+   },
+   {
+    "type": "ICE",
+    "label": "Petrol — entry",
+    "power_kw": 57,
+    "power_ps": 76,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 120,
+    "drive": "RWD",
+    "transmission": "manual"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "View C2 — 2.0 TD panel van",
+   "View CS2 — commercial panel van",
+   "Minivan, minibus, crew van and ambulance bodies"
+  ],
+  "highlights": [
+   { "title": "One platform, six body types", "desc": "Panel van, crew van, minibus, minivan, chassis cab and ambulance. A distributor can serve delivery firms, schools, hotels and health services from a single supply relationship." },
+   { "title": "In production since 2000", "desc": "A quarter-century of continuous production means the design is thoroughly debugged and parts are cheap and everywhere. For commercial buyers that matters more than novelty." },
+   { "title": "Diesel and petrol both offered", "desc": "Diesel where fuel cost and torque matter, petrol where diesel is taxed heavily or unavailable. The same vehicle serves both regulatory environments." },
+   { "title": "Ambulance and minibus conversions already exist", "desc": "Factory-built specialist bodies rather than local conversions, which matters for government and health-sector tenders that require type approval." }
+  ],
+  "equipment": {
+   "exterior": ["Sliding side door", "Rear barn doors", "Multiple body configurations", "Steel wheels"],
+   "interior": ["Three-seat cab or minibus seating", "Basic instrumentation", "Air conditioning (trim dependent)"],
+   "safety": ["ABS (trim dependent)", "Driver airbag (trim dependent)"]
+  },
+  "positioning": "The View is Foton's light commercial van series, in production since 2000 and built in panel van, crew van, minibus, minivan, chassis cab and ambulance configurations. Engines range from a 76 hp petrol to a 2.0-litre turbo diesel producing around 134 hp and 193 Nm, driving the rear wheels through a manual gearbox, with a 120 km/h top speed.\n\nThis is deliberately basic transport and that is the entire point. Twenty-five years of production means the design is settled and parts cost very little. For a distributor the appeal is breadth: one platform covers delivery firms, hotel shuttles, schools and health services, with factory-built ambulance and minibus bodies that satisfy tender requirements local conversions often cannot. Foton's commercial network across Africa, Asia and the Middle East supports it.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Foton's deepest commercial network, and light vans serve delivery, shuttle and ambulance roles across the continent." },
+   { "market": "Southeast Asia", "reason": "Established Foton distribution with strong demand for versatile light commercial vehicles." },
+   { "market": "Middle East", "reason": "Hotel shuttle, construction crew transport and delivery fleets with existing Foton dealer presence." },
+   { "market": "Central Asia", "reason": "Small-business transport where purchase price and mechanical simplicity are the deciding factors." }
+  ],
+  "export_notes": "Both LHD and RHD available. Diesel emissions certification is the usual obstacle for stricter markets — confirm the engine specification and emissions standard for your destination before ordering. Body configuration determines duty classification almost everywhere: a panel van, a minibus and an ambulance version of the same vehicle can be taxed very differently, and passenger-carrying versions often attract much higher duty. Specify the exact body, seat count and engine at order time. Published dimensional data varies by body, so we obtain the build sheet for the exact configuration.",
+  "rivals": ["Maxus V80", "JAC Sunray", "Wuling Hongguang V"],
+  "faqs": [
+   { "q": "Which body configuration should I order?", "a": "It depends on the end use and, critically, on your local duty structure. Panel vans, crew vans, minibuses and ambulances are usually classified and taxed differently, sometimes with large gaps between them. A minibus configuration might carry double the duty of a panel van in some markets. Tell us how your customs authority classifies them alongside what your customer needs, and we will specify the build accordingly." },
+   { "q": "Are the ambulance versions factory-built?", "a": "Foton builds ambulance configurations on the View platform, which is meaningful for government and health-sector tenders. A factory-built specialist body usually satisfies type-approval requirements that a local conversion does not, and it comes with proper documentation. If you are bidding for a health-service tender, that distinction can decide whether your bid is even accepted." },
+   { "q": "Is a 25-year-old design a problem?", "a": "For a commercial vehicle, generally the opposite. Continuous production since 2000 means the design faults were resolved long ago, parts are abundant and cheap, and any workshop knows the vehicle. Commercial buyers are not paying for novelty — they need something that runs, is cheap to fix and does not strand a driver. Age of design works in the vehicle's favour here." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Foton_View",
+   "https://foton-global.com/product/view-cs2.html"
+  ]
+ },
+ {
+  "brand_slug": "foton",
+  "slug": "auman",
+  "model": "Foton Auman",
+  "model_cn": "福田欧曼",
+  "years": "2002–present",
+  "generation_note": "A heavy-truck family covering the EST, ETX and GTL series in tractor, rigid and dumper configurations. The EST was jointly developed with Cummins and Daimler.",
+  "body": "Heavy-duty truck",
+  "seats": 2,
+  "doors": 2,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "Cummins ISG 11.8L straight-six turbo diesel — EST",
+    "power_kw": 316,
+    "power_ps": 430,
+    "torque_nm": 2000,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4x2 or 6x4",
+    "transmission": "ZF TraXon 12-speed automated"
+   },
+   {
+    "type": "ICE",
+    "label": "ETX 9 series — 350 hp Euro 5 dumper",
+    "power_kw": 257,
+    "power_ps": 350,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "6x4",
+    "transmission": "manual"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Auman EST — Cummins ISG 11.8L, 424–430 hp, ZF TraXon 12-speed",
+   "Auman ETX 9 — 350 hp Euro 5, 6x4 dumper",
+   "Auman GTL — logistics tractor",
+   "4x2 and 6x4 configurations"
+  ],
+  "highlights": [
+   { "title": "Cummins engine and ZF transmission", "desc": "The EST pairs a Cummins ISG 11.8-litre with a ZF TraXon 12-speed automated gearbox. Both are globally serviced components, which removes the parts risk that stops operators buying Chinese heavy trucks." },
+   { "title": "2,000 Nm from 1,000 rpm", "desc": "424 hp with peak torque available from just 1,000 rpm and held to 1,400. That flat torque curve is exactly what a fully laden truck needs on gradients." },
+   { "title": "Developed with Daimler involvement", "desc": "The EST programme drew on Daimler engineering through Foton's joint venture. For an operator comparing against European trucks, that lineage is a concrete reassurance." },
+   { "title": "Euro 5 available on the ETX", "desc": "Euro 5 certification on the ETX 9 dumper opens markets that reject Chinese-standard heavy diesels outright." }
+  ],
+  "equipment": {
+   "exterior": ["Sleeper or day cab", "Tractor, rigid or dumper configurations", "Steel wheels"],
+   "interior": ["Two-berth sleeper cab (EST)", "Air-suspended driver seat", "Air conditioning"],
+   "safety": ["ABS and EBS", "Cummins ISG engine", "ZF TraXon automated transmission"]
+  },
+  "positioning": "The Auman is Foton's heavy-truck range, covering the EST, ETX and GTL series in tractor, rigid and dumper form. The flagship EST pairs a Cummins ISG 11.8-litre straight-six producing 424 hp and 2,000 Nm from 1,000 rpm with a ZF TraXon 12-speed automated transmission, in 4x2 and 6x4 configurations. The ETX 9 series includes a 350 hp Euro 5 dumper.\n\nComponent choice is what makes this exportable. Cummins engines and ZF transmissions can be serviced worldwide, which addresses the objection that stops most operators buying Chinese heavy trucks — that a breakdown means waiting weeks for a part from China. The EST programme also drew on Daimler engineering through Foton's joint venture. Foton is the world's largest commercial-vehicle maker by volume, with export infrastructure to match.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Mining, construction and long-haul freight demand, with Foton's deep continental network and Cummins service availability." },
+   { "market": "Central Asia", "reason": "Long-haul freight corridors and mining operations where heavy trucks are bought on total cost rather than badge." },
+   { "market": "Middle East", "reason": "Construction and logistics fleets with established Foton commercial presence across the GCC." },
+   { "market": "Latin America", "reason": "Mining and agricultural freight where Cummins familiarity reassures operators evaluating a Chinese heavy truck." }
+  ],
+  "export_notes": "Both LHD and RHD available. Cummins and ZF components make international emissions certification and service far easier than for trucks with Chinese in-house driveline — confirm the exact emissions standard for your destination and model year. Heavy trucks face axle-load limits, length regulations and licensing rules that vary sharply between markets, so specify the exact configuration (4x2, 6x4, wheelbase, body type) your customer's operating conditions require. We obtain the manufacturer build sheet for the exact specification rather than quoting from a range brochure.",
+  "rivals": ["Sinotruk Howo", "Shacman X3000", "Isuzu Giga"],
+  "faqs": [
+   { "q": "Why choose a Foton Auman over a Sinotruk or Shacman?", "a": "Mainly the driveline. The Auman EST uses a Cummins ISG engine and ZF TraXon transmission — components serviced worldwide with locally available parts. Many competing Chinese heavy trucks use in-house engines and gearboxes, which means every significant repair waits on a shipment from China. For an operator whose truck must earn every day, that difference usually outweighs a lower purchase price." },
+   { "q": "What does 2,000 Nm from 1,000 rpm actually mean for an operator?", "a": "Peak torque available almost at idle and held to 1,400 rpm means the truck pulls a full load up a gradient without downshifting repeatedly. That reduces driveline wear, fuel consumption and driver fatigue, and it matters most on the mountain routes and poor surfaces where these trucks typically work. It is a more useful figure than peak horsepower for evaluating a heavy truck." },
+   { "q": "Will it meet my market's emissions and axle-load rules?", "a": "Emissions: the ETX 9 is available in Euro 5, and Cummins engines are certified across many regimes, so the position is better than for most Chinese heavy trucks — but confirm for your exact destination and model year. Axle loads and length limits vary enormously between markets and determine which configuration is even legal. We work through both with you before quoting a specification." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://foton-international.com/product/foton-auman-truck-specifications/",
+   "https://www.chinatrucks.org/product/truck/1359.html"
+  ]
+ },
+ {
+  "brand_slug": "foton",
+  "slug": "toano",
+  "model": "Foton Toano",
+  "model_cn": "福田图雅诺",
+  "years": "2016–present",
+  "generation_note": "Built as a panel van, chassis cab and minibus. The Toano Grand-V is the higher-specification passenger version.",
+  "body": "Large van / minibus",
+  "seats": 15,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.8L Cummins ISF common-rail turbo diesel",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 360,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "manual"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Panel van",
+   "Chassis cab",
+   "Minibus — up to 15 seats",
+   "Toano Grand-V — higher-specification passenger version"
+  ],
+  "highlights": [
+   { "title": "Cummins ISF 2.8 diesel", "desc": "120 kW and 360 Nm from an engine serviced worldwide. For a minibus operator in a market with thin dealer coverage, a globally supported engine is the difference between a working asset and a liability." },
+   { "title": "Minibus up to 15 seats", "desc": "The passenger configuration serves shuttle, school, hotel and informal public-transport operators — often the highest-volume commercial vehicle segment in developing markets." },
+   { "title": "Established in the Philippines and beyond", "desc": "Foton has real market presence for the Toano rather than occasional exports, with local pricing, dealer networks and service established." },
+   { "title": "Three body types from one order", "desc": "Panel van, chassis cab and minibus on a single platform, so a distributor can serve cargo and passenger operators from the same supply relationship." }
+  ],
+  "equipment": {
+   "exterior": ["Sliding side door", "High-roof body options", "Steel wheels", "Rear barn doors"],
+   "interior": ["Up to 15 seats in minibus form", "Basic instrumentation", "Air conditioning (trim dependent)"],
+   "safety": ["ABS", "Driver airbag (trim dependent)", "Cummins ISF diesel"]
+  },
+  "positioning": "The Toano is Foton's large van, built as a panel van, chassis cab and minibus with up to 15 seats. It uses a 2.8-litre Cummins ISF common-rail turbo diesel producing 120 kW and 360 Nm, driving the rear wheels through a manual gearbox.\n\nIts strongest market is passenger transport. In much of Southeast Asia, Africa and Latin America, 15-seat minibuses are the backbone of shuttle services, school transport, hotel operations and informal public transport, and buyers in that segment care about seat count, purchase price and whether the engine can be serviced locally. The Cummins ISF answers the third point decisively. Foton already has established Toano presence in the Philippines and other markets with local dealer networks.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "The Philippines is an established Toano market, and 15-seat minibuses are core passenger transport across the region." },
+   { "market": "Africa", "reason": "Minibus passenger transport is the dominant urban mode across much of the continent, and Foton's network is deep." },
+   { "market": "Middle East", "reason": "Labour transport, hotel shuttle and construction crew movement, with Foton's established GCC dealer presence." },
+   { "market": "Central Asia", "reason": "Intercity minibus services and small-business cargo transport where purchase price decides." }
+  ],
+  "export_notes": "Both LHD and RHD available. The Cummins ISF 2.8 is widely certified internationally, which eases emissions homologation compared with Chinese in-house engines — confirm the standard for your destination. Seat count is critical for duty: passenger-carrying versions are usually taxed very differently from panel vans, and some markets have specific rules at 12, 15 or 16 seats. Specify the exact seat count and body type. Published dimensional data varies by body configuration, so we obtain the build sheet for the exact units.",
+  "rivals": ["Toyota Hiace", "JAC Sunray", "Maxus Deliver 9"],
+  "faqs": [
+   { "q": "How does it compare with a Toyota Hiace?", "a": "The Hiace is the segment benchmark and holds its resale value far better. The Toano undercuts it substantially on purchase price with a Cummins engine that is equally serviceable, and offers similar seat counts. For an operator buying several vehicles where capital cost limits the fleet size, the Toano lets them buy more units. For an owner-operator planning to sell in five years, the Hiace's residual value may still win." },
+   { "q": "Does seat count affect my import duty?", "a": "Almost always, and often dramatically. Passenger-carrying vehicles are classified differently from cargo vans in most tariff schedules, and many markets have specific thresholds at 12, 15 or 16 seats that change the rate or trigger additional requirements. A 15-seat minibus and a panel van version of the same vehicle can land at very different costs. Confirm your local classification before we specify the build." },
+   { "q": "Is the Cummins engine the same as in other Foton products?", "a": "Yes — the ISF family is used across Foton's Toano, Aumark and other light commercial lines. That is an advantage for a distributor: one parts inventory covers several vehicle types, workshop training transfers between them, and the engines are supported globally by Cummins rather than depending on Foton's own parts channel." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Foton_Toano",
+   "https://foton-global.com/product/toano.html"
+  ]
+ }
+]

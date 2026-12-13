@@ -1,0 +1,572 @@
+[
+ {
+  "slug": "audi",
+  "brand_en": "Audi",
+  "brand_cn": "奥迪",
+  "tagline": "German Premium, Built in China with Long-Wheelbase Bodies",
+  "founded": "1909",
+  "hq": "Ingolstadt, Germany",
+  "badges": [
+   "German premium marque",
+   "JV-built in China",
+   "Long-wheelbase China models"
+  ],
+  "positioning": "Audi is Volkswagen Group's premium brand and one of the longest-established foreign marques in China, where it has been building cars with FAW since 1988 and more recently with SAIC. The China-built range is not the same as the European one: most sedans and SUVs get a stretched long-wheelbase body for rear-seat space, and several models such as the A7L and the new AUDI E5 Sportback exist only in China.",
+  "export_markets": "Audi sells worldwide, but it supplies its overseas markets from its own plants in Germany, Hungary, Mexico and elsewhere. The cars built in China are engineered and homologated for Chinese buyers, so a China-built Audi is a China-market car — its equipment, emissions certification and infotainment are set up for that market, and those are the details that decide whether it can be registered where you are.",
+  "ownership": "Audi AG is a wholly owned subsidiary of Volkswagen Group, headquartered in Ingolstadt, Germany. In China it manufactures through the FAW-Volkswagen and Audi FAW NEV joint ventures in the north and through SAIC Audi in Shanghai.",
+  "models": [
+   {
+    "name": "Audi A6L",
+    "body": "Executive sedan",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase A6 built by FAW-Audi — for decades the default Chinese executive and government car, with rear legroom no European A6 offers."
+   },
+   {
+    "name": "Audi A4L",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The stretched A4, the volume premium sedan of the Chinese range."
+   },
+   {
+    "name": "Audi Q5L",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase Q5, the brand's highest-volume SUV in China."
+   },
+   {
+    "name": "Audi A7L",
+    "body": "Executive sedan",
+    "fuel": "Petrol",
+    "note": "A China-exclusive four-door built by SAIC Audi — a notchback executive car sold nowhere else in the world."
+   },
+   {
+    "name": "Audi Q6L e-tron",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "The long-wheelbase electric SUV built in Changchun for the Chinese market."
+   },
+   {
+    "name": "AUDI E5 Sportback",
+    "body": "Mid-size sportback",
+    "fuel": "BEV",
+    "note": "From the China-only AUDI sub-brand developed with SAIC — a fully electric sportback that does not exist outside China."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "📏",
+    "title": "Long-Wheelbase Only in China",
+    "desc": "The stretched A4L, A6L and Q5L bodies are built for Chinese buyers and are not sold in Europe — genuine differentiation for chauffeur and executive fleets."
+   },
+   {
+    "icon": "🚗",
+    "title": "China-Exclusive Models",
+    "desc": "The A7L and the AUDI E5 Sportback are built in China and sold nowhere else, so there is no factory alternative source for them."
+   },
+   {
+    "icon": "🏭",
+    "title": "Mature JV Manufacturing",
+    "desc": "Audi has built cars in China since 1988. The FAW and SAIC plants are among the most established premium lines in the country."
+   },
+   {
+    "icon": "📋",
+    "title": "We State the Channel Plainly",
+    "desc": "We tell you up front that these move as parallel-export units and what that means for warranty and after-sales, before you commit money."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "stat": "Brand home, supplied from EU plants"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Audi does not run a China export programme — it supplies its overseas markets from its own European and Mexican plants, and its China-built cars are made for Chinese customers. Units bought in China and shipped abroad therefore move through China's parallel-export channel. That is legal in the right corridors, but the factory warranty, software updates and dealer after-sales support in your country will not necessarily apply, and we tell you exactly where you stand before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "bmw",
+  "brand_en": "BMW",
+  "brand_cn": "宝马",
+  "tagline": "Munich Engineering, Shenyang Production, China-Only Bodies",
+  "founded": "1916",
+  "hq": "Munich, Germany",
+  "badges": [
+   "German premium marque",
+   "JV-built in China",
+   "Long-wheelbase China models"
+  ],
+  "positioning": "BMW builds cars in China through BMW Brilliance Automotive in Shenyang, one of the largest premium car operations in the country. As with Audi, the Chinese range is distinct: the 3 Series, 5 Series, X1, X3 and X5 are all offered in stretched long-wheelbase form for rear-seat comfort, and the i3 electric sedan is a China-only model that shares nothing with the European car of the same name.",
+  "export_markets": "BMW sells worldwide and supplies its markets from its own plants in Germany, the United States, Mexico, South Africa and elsewhere. Its Chinese production is directed at Chinese customers. A China-built BMW is therefore a China-market car — equipment, emissions class and connected services are configured for China, and those are the practical details that decide whether it can be registered and serviced where you are.",
+  "ownership": "Bayerische Motoren Werke AG is an independent listed German automaker (Frankfurt Exchange: BMW), with the Quandt family as long-standing major shareholders. Its Chinese manufacturing runs through BMW Brilliance Automotive, in which BMW holds a 75% controlling stake.",
+  "models": [
+   {
+    "name": "BMW 3 Series Li",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase 3 Series, built only in Shenyang. Noticeably more rear legroom than the European car."
+   },
+   {
+    "name": "BMW 5 Series Li",
+    "body": "Executive sedan",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The stretched 5 Series — the core executive car of BMW's Chinese range and a common chauffeur choice."
+   },
+   {
+    "name": "BMW X1 Li",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase X1, the entry SUV of the Chinese line-up and a high-volume model."
+   },
+   {
+    "name": "BMW X3 Li",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The stretched X3, built in Shenyang for Chinese buyers."
+   },
+   {
+    "name": "BMW i3",
+    "body": "Mid-size electric sedan",
+    "fuel": "BEV",
+    "note": "A China-only electric sedan based on the 3 Series body — unrelated to the earlier European i3 city car."
+   },
+   {
+    "name": "BMW iX3",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "The electric X3, which was built in China and exported by BMW itself to several markets in its first generation."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "📏",
+    "title": "Long-Wheelbase Exclusives",
+    "desc": "The Li-badged 3 Series, 5 Series, X1 and X3 bodies exist only in China — real product differentiation, not just a price play."
+   },
+   {
+    "icon": "⚡",
+    "title": "China-Only Electric i3",
+    "desc": "The i3 electric sedan is built and sold only in China, so there is no alternative factory source for it anywhere."
+   },
+   {
+    "icon": "🏭",
+    "title": "Large-Scale Premium Plant",
+    "desc": "BMW Brilliance in Shenyang is one of BMW's biggest production bases worldwide, with mature quality systems."
+   },
+   {
+    "icon": "📋",
+    "title": "Honest About the Channel",
+    "desc": "We say plainly that these are parallel-export units and walk you through the warranty and service consequences before any money moves."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "stat": "Brand home, supplied from EU plants"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "BMW does not run a general China export programme for third parties — its overseas markets are supplied from its own plants, and China-built cars are made for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but factory warranty, connected services and dealer after-sales in your country will not necessarily apply, and we set that out before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "buick",
+  "brand_en": "Buick",
+  "brand_cn": "别克",
+  "tagline": "An American Badge That Sells Mostly in China",
+  "founded": "1899",
+  "hq": "Detroit, USA",
+  "badges": [
+   "GM premium-mainstream brand",
+   "JV-built in China",
+   "GL8 MPV specialist"
+  ],
+  "positioning": "Buick is an unusual case: an American marque whose centre of gravity moved to China. Built by SAIC-GM in Shanghai, it sells far more cars in China than in North America, and the GL8 MPV has been the default Chinese business and airport-transfer vehicle for two decades. The Chinese range also includes sedans, crossovers and the Electra family of EVs that have no North American equivalent.",
+  "export_markets": "General Motors supplies its own overseas markets from its regional plants, and the Buick range built in China is engineered for Chinese buyers. In practice Buick barely exists as a retail brand outside China and North America. A China-built Buick is a China-market car, with China emissions certification and Chinese-language infotainment, and those are the details that determine registration in your country.",
+  "ownership": "Buick is a brand of General Motors (New York Stock Exchange: GM). In China it is manufactured by SAIC-GM, a joint venture between General Motors and SAIC Motor, headquartered in Shanghai.",
+  "models": [
+   {
+    "name": "Buick GL8",
+    "body": "Full-size MPV",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The definitive Chinese business MPV — for years the standard vehicle for corporate transfers and airport shuttles. Almost a category of its own."
+   },
+   {
+    "name": "Buick Envision / Envision S",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The volume SUV of the Chinese range, sold in two distinct body styles that do not both exist elsewhere."
+   },
+   {
+    "name": "Buick Excelle",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "A long-running affordable sedan that has been one of SAIC-GM's highest-volume nameplates."
+   },
+   {
+    "name": "Buick Electra E5",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "An electric SUV on GM's Ultium platform, developed for and sold only in China."
+   },
+   {
+    "name": "Buick Regal",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The China-market Regal, positioned as a sportier alternative to the Excelle."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚐",
+    "title": "The GL8 Is Unique",
+    "desc": "No other MPV owns a business-transfer market the way the GL8 owns China's. For hotel, corporate and airport fleets it is a genuinely specific product."
+   },
+   {
+    "icon": "🇺🇸",
+    "title": "An American Badge",
+    "desc": "In markets where a Chinese brand faces resistance, a Buick badge changes the conversation with your end customers."
+   },
+   {
+    "icon": "🔋",
+    "title": "GM Ultium Electrics",
+    "desc": "The Electra models use GM's global Ultium battery platform, built in China but engineered to GM's worldwide standards."
+   },
+   {
+    "icon": "📋",
+    "title": "We Name the Channel",
+    "desc": "We state up front that these move as parallel-export units, and what it means for warranty and parts, before you commit."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Primary market for the brand"
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "General Motors does not run a China export programme for third-party traders, and the Chinese Buick range is built for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but the factory warranty and dealer support in your market will not necessarily apply, and parts for China-only models like the GL8 need a plan of their own — we set all of that out before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "chevrolet",
+  "brand_en": "Chevrolet",
+  "brand_cn": "雪佛兰",
+  "tagline": "GM's Value Brand in the Chinese Market",
+  "founded": "1911",
+  "hq": "Detroit, USA",
+  "badges": [
+   "GM mainstream brand",
+   "JV-built in China",
+   "Value sedans and SUVs"
+  ],
+  "positioning": "Chevrolet in China is the value end of SAIC-GM's line-up, sitting below Buick and Cadillac. The Chinese range is built around affordable sedans and crossovers — the Monza, Cavalier, Tracker and Equinox — and is quite different from the pickup-and-truck-led Chevrolet that North American buyers know. The brand's Chinese volume has narrowed considerably in recent years as local NEV makers took the value segment.",
+  "export_markets": "General Motors supplies Chevrolet's global markets from its own plants in North America, South America, Korea and elsewhere, and the China-built range is engineered for Chinese buyers. A China-built Chevrolet is a China-market car with China emissions certification and Chinese-language infotainment. Those specifics, not the badge, decide whether it can be registered and serviced in your country.",
+  "ownership": "Chevrolet is a brand of General Motors (New York Stock Exchange: GM). In China it is manufactured by SAIC-GM, the joint venture between General Motors and SAIC Motor.",
+  "models": [
+   {
+    "name": "Chevrolet Monza",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "A China-market compact sedan with fastback styling — one of the brand's higher-volume local nameplates."
+   },
+   {
+    "name": "Chevrolet Cavalier",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "The entry sedan of the Chinese range, built to a price for first-time buyers and fleet use."
+   },
+   {
+    "name": "Chevrolet Tracker",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A small crossover sold in several markets but built in China for Chinese buyers with local specification."
+   },
+   {
+    "name": "Chevrolet Equinox",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The family SUV of the Chinese range, distinct in specification from the North American Equinox."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🇺🇸",
+    "title": "A Globally Known Badge",
+    "desc": "Chevrolet needs no explanation to your end customers, which shortens the sales conversation in markets wary of unfamiliar Chinese brands."
+   },
+   {
+    "icon": "💰",
+    "title": "Value Positioning",
+    "desc": "The Chinese Chevrolet range is built for price-sensitive buyers, which is exactly the segment most export markets are shopping."
+   },
+   {
+    "icon": "🏭",
+    "title": "SAIC-GM Production",
+    "desc": "Built by the joint venture of General Motors and China's largest automaker, with GM's global quality systems applied locally."
+   },
+   {
+    "icon": "📋",
+    "title": "Channel Stated Up Front",
+    "desc": "We tell you these are parallel-export units and what that means for warranty and parts before you commit any money."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "General Motors does not run a China export programme for third-party traders, and the Chinese Chevrolet range is built for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but factory warranty and dealer after-sales in your market will not necessarily apply, and we say exactly where you stand before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "ford",
+  "brand_en": "Ford",
+  "brand_cn": "福特",
+  "tagline": "Changan Ford and JMC Ford Product, Including China-Only Models",
+  "founded": "1903",
+  "hq": "Dearborn, Michigan, USA",
+  "badges": [
+   "American mainstream marque",
+   "JV-built in China",
+   "SUVs, pickups and Mach-E"
+  ],
+  "positioning": "Ford builds in China through two joint ventures: Changan Ford for passenger cars and SUVs, and Jiangling Motors, JMC, for commercial vehicles and pickups. The Chinese range includes models that never reached North America, such as the Territory and the current China-market Mondeo, alongside locally built versions of the Explorer, Kuga and Mustang Mach-E. Ford has publicly described China as an export base for some of its own models.",
+  "export_markets": "Ford does export selected China-built vehicles through its own network to markets in Latin America, Asia-Pacific and elsewhere, but that is Ford shipping to Ford — it is not a channel open to third-party traders. Cars bought on the Chinese domestic market and shipped abroad are a different route, with different documentation and different after-sales consequences, and we treat the two as the separate things they are.",
+  "ownership": "Ford Motor Company (New York Stock Exchange: F) is an American automaker headquartered in Dearborn, Michigan. In China it manufactures through the Changan Ford joint venture with Changan Automobile and through Jiangling Motors Corporation, JMC, in which Ford holds a significant stake.",
+  "models": [
+   {
+    "name": "Ford Territory",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "Developed in China and exported by Ford itself to several markets — a family SUV that never went to North America."
+   },
+   {
+    "name": "Ford Mondeo",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The current Mondeo is a China-market car with a very different design from the European model Ford discontinued."
+   },
+   {
+    "name": "Ford Explorer",
+    "body": "Full-size SUV",
+    "fuel": "Petrol",
+    "note": "Built locally by Changan Ford for Chinese buyers, positioned as the flagship of the range."
+   },
+   {
+    "name": "Ford Mustang Mach-E",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "The electric Mustang crossover, built in China by Changan Ford for the Chinese market."
+   },
+   {
+    "name": "Ford Ranger (JMC)",
+    "body": "Pickup",
+    "fuel": "Diesel",
+    "note": "The China-built Ranger from the Jiangling joint venture — a work pickup with a long history in Chinese commercial fleets."
+   },
+   {
+    "name": "Ford Everest",
+    "body": "Full-size SUV",
+    "fuel": "Diesel and petrol",
+    "note": "The body-on-frame seven-seat SUV built alongside the Ranger, aimed at rural and fleet buyers."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🌏",
+    "title": "China-Only Models",
+    "desc": "The Territory and the current Mondeo were developed for China. If you want them, China is where they come from."
+   },
+   {
+    "icon": "🛻",
+    "title": "JMC Commercial Line",
+    "desc": "The Jiangling joint venture gives access to Ford-badged pickups and work vehicles built for tough commercial duty."
+   },
+   {
+    "icon": "🏭",
+    "title": "Two Manufacturing Partners",
+    "desc": "Changan Ford for passenger product, JMC for commercial — a wide catalogue from a single sourcing conversation."
+   },
+   {
+    "icon": "📋",
+    "title": "Two Channels, Named Clearly",
+    "desc": "Ford's own China exports and third-party parallel export are not the same thing, and we tell you which one your order would use."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "MX",
+    "name": "Mexico",
+    "stat": "Receives some Ford China exports"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Ford exports some China-built models through its own distribution network, but that channel is not open to third-party traders. Units bought on the Chinese domestic market and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but factory warranty and Ford dealer support in your country will not necessarily apply, and we make the distinction explicit before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "gac-mitsubishi",
+  "brand_en": "GAC Mitsubishi",
+  "brand_cn": "广汽三菱",
+  "tagline": "A Joint Venture That Has Wound Down — Read Before You Order",
+  "founded": "2012",
+  "hq": "Changsha, Hunan, China",
+  "badges": [
+   "Former GAC-Mitsubishi JV",
+   "ICE",
+   "Production wound down"
+  ],
+  "positioning": "GAC Mitsubishi was the joint venture between Guangzhou Automobile Group and Mitsubishi Motors, based in Changsha and best known for the Outlander and the China-only Eclipse Cross and Airtrek EV. It is the one brand on this list we will not oversell: Mitsubishi withdrew from local production in China in 2023 and GAC took over the Changsha plant, so the joint venture no longer builds new vehicles.",
+  "export_markets": "Because the joint venture has stopped producing, there is no new-vehicle supply to export and no factory channel behind it. Mitsubishi continues to sell worldwide from its plants in Japan, Thailand and Indonesia, and those are the sources for genuine new Mitsubishi product. If you specifically need GAC Mitsubishi units, talk to us first about what actually exists rather than placing an order against a catalogue that is no longer being built.",
+  "ownership": "GAC Mitsubishi Motors was a joint venture between GAC Group (Hong Kong Exchange: 2238) and Mitsubishi Motors of Japan. Mitsubishi exited local Chinese production in 2023 and GAC took over the Changsha plant for its own use. Mitsubishi Motors itself remains part of the wider Nissan-Renault-Mitsubishi alliance.",
+  "models": [
+   {
+    "name": "Mitsubishi Outlander (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The joint venture's volume model. New local production has ended — availability, if any, is stock-dependent and must be confirmed unit by unit."
+   },
+   {
+    "name": "Mitsubishi Eclipse Cross (China)",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A locally specified crossover from the joint venture. Same caveat: no current local production."
+   },
+   {
+    "name": "Mitsubishi Airtrek / Eupheme EV",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A China-only electric SUV developed with GAC. Very limited volume and no ongoing production."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚠️",
+    "title": "We Will Tell You No",
+    "desc": "GAC Mitsubishi no longer builds new vehicles in China. We would rather say that plainly than take a deposit against supply that does not exist."
+   },
+   {
+    "icon": "🔄",
+    "title": "We Can Redirect You",
+    "desc": "If you wanted a mid-size petrol SUV at this price, the Chinese market has several current alternatives we can quote against your actual requirement."
+   },
+   {
+    "icon": "🌏",
+    "title": "Genuine Mitsubishi Elsewhere",
+    "desc": "Mitsubishi still manufactures in Japan, Thailand and Indonesia. For new Mitsubishi product those are the real sources, and we will say so."
+   },
+   {
+    "icon": "📋",
+    "title": "Stock Checked Unit by Unit",
+    "desc": "If any remaining units exist we verify them individually, with documentation, rather than quoting from a brochure."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Local production ended 2023"
+   },
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Mitsubishi home production"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Mitsubishi manufacturing base"
+   },
+   {
+    "code": "ID",
+    "name": "Indonesia",
+    "stat": "Mitsubishi manufacturing base"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "The joint venture stopped building vehicles in China in 2023, so there is no current factory supply and no official export channel. Anything still available would be residual stock moving through the parallel-export channel, verified unit by unit. Rather than take an order against a catalogue that is no longer produced, we would normally point you at a current alternative — tell us the requirement and we will quote what genuinely exists.",
+  "focus_tag": "ICE"
+ }
+]

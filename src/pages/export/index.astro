@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { exportPairs, exportPairPath } from '../../data/exportPairs';
+
+// Group by destination: a buyer arrives knowing where the cars are going, not which model yet.
+const byCountry = new Map<string, typeof exportPairs>();
+for (const p of exportPairs) {
+  const k = p.country.slug;
+  if (!byCountry.has(k)) byCountry.set(k, []);
+  byCountry.get(k)!.push(p);
+}
+
+const title = 'Export Destinations — Duty and Requirements by Model and Market | EV Auto Pro';
+const description = `Duty, levy and VAT treatment for ${new Set(exportPairs.map((p) => p.vehicle.slug)).size} models across ${byCountry.size} destination markets, with the source for every rate.`;
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="bg-ink-50 border-b border-ink-200 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-3">Export destinations</h1>
+      <p class="text-base text-ink-600 max-w-3xl">
+        What each market actually charges on each model, broken down by powertrain — because a battery-electric unit and a petrol one do not face the same duty stack. Every rate carries the source it came from and the date we last checked it.
+      </p>
+      <div class="flex flex-wrap gap-3 mt-6">
+        <a href="/tools/import-cost-calculator/" class="btn-primary">Landed-cost calculator</a>
+        <a href="/brands/" class="btn-secondary">All brands and models</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      {[...byCountry.entries()].map(([slug, pairs]) => (
+        <div>
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+            <h2 class="text-2xl font-bold text-ink-900">{pairs[0].country.name}</h2>
+            <span class="text-xs text-ink-500">{pairs[0].country.region} · rates checked {pairs[0].country.verified}</span>
+          </div>
+          <p class="text-sm text-ink-600 mb-4">Assessed on: {pairs[0].country.valuationBasis}</p>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {pairs.map((p) => (
+              <a href={exportPairPath(p)} class="block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-sm rounded-lg px-4 py-3 transition-all">
+                <div class="text-sm font-semibold text-ink-900">{p.vehicle.name}</div>
+                <div class="text-xs text-ink-500 mt-0.5">{p.vehicle.body}</div>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

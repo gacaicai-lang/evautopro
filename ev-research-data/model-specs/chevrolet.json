@@ -1,0 +1,339 @@
+[
+ {
+  "brand_slug": "chevrolet",
+  "slug": "monza",
+  "model": "Chevrolet Monza",
+  "model_cn": "雪佛兰科鲁泽",
+  "years": "2019–present",
+  "generation_note": "Built by SAIC-GM in Wuhan. A China-market compact sedan unrelated to the historical Brazilian or American Monza.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.0L EcoTec turbo three-cylinder",
+    "power_kw": 92,
+    "power_ps": 125,
+    "torque_nm": 180,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed manual / automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "1.3L EcoTec turbo three-cylinder",
+    "power_kw": 121,
+    "power_ps": 165,
+    "torque_nm": 240,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5L naturally aspirated",
+    "power_kw": 83,
+    "power_ps": 113,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4656, "width": 1798, "height": 1485, "wheelbase": 2640 },
+  "curb_weight_kg": 1265,
+  "cargo_l": null,
+  "trims": [
+   "1.0T — 125 hp",
+   "1.3T — 165 hp",
+   "1.5L naturally aspirated — 113 hp"
+  ],
+  "highlights": [
+   { "title": "Light at 1,265 kg", "desc": "Low weight for a 4,656 mm sedan keeps fuel consumption, tyre wear and brake costs down — the running-cost factors that matter to fleet and taxi buyers." },
+   { "title": "Naturally aspirated option available", "desc": "The 1.5-litre without a turbo tolerates poor fuel quality better and is simpler to service, which matters in markets with variable fuel standards." },
+   { "title": "Manual gearbox offered", "desc": "A six-speed manual is available, increasingly rare and genuinely valued where manual transmissions remain preferred or automatic servicing is costly." },
+   { "title": "Chevrolet's global recognition", "desc": "The bowtie badge is known essentially everywhere, and GM's parts networks span most markets — a different starting position from an unknown Chinese brand." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights (trim dependent)", "16\" or 17\" wheels", "Compact sedan body"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Fabric or synthetic leather trim"],
+   "safety": ["ABS and stability control", "Multiple airbags", "Reversing camera (trim dependent)"]
+  },
+  "positioning": "The Monza is SAIC-GM's compact sedan, built in Wuhan since 2019 — a 4,656 mm four-door weighing as little as 1,225 kg, with 1.0 and 1.3-litre EcoTec turbo three-cylinders and a 1.5-litre naturally aspirated four, and manual, automatic or dual-clutch transmissions.\n\nIt is a straightforward, light, affordable car with a globally recognised badge. The low kerb weight keeps running costs down for taxi and fleet operators, the naturally aspirated engine option suits markets with poor fuel quality, and GM's parts networks make servicing practical almost anywhere. Note the name: this Monza is unrelated to the historical Brazilian or American cars. Parallel-export applies with no GM warranty abroad.",
+  "best_markets": [
+   { "market": "Latin America", "reason": "Chevrolet is one of the strongest brands in the region and compact sedans are the volume segment." },
+   { "market": "Africa", "reason": "GM parts networks exist across the continent, and the naturally aspirated engine tolerates variable fuel quality." },
+   { "market": "Central Asia", "reason": "Entry sedan and taxi demand where low weight and simple mechanics suit local conditions." },
+   { "market": "Middle East", "reason": "Taxi and entry fleet demand with Chevrolet recognition and GM service infrastructure." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Monza is not documented. SAIC-GM does not export it officially, so parallel-export applies with no dealer warranty, though GM parts channels ease independent servicing. Important naming point: this Monza is a China-market compact sedan unrelated to the historical Brazilian or American Monza, which causes real confusion in Latin American markets — be explicit in marketing. The three-cylinder turbo engines are less refined than a four; specify the 1.5-litre where that matters.",
+  "rivals": ["Buick Excelle", "Hyundai Elantra", "Chery Arrizo 5"],
+  "faqs": [
+   { "q": "Is this the same Monza sold in Brazil years ago?", "a": "No, and the confusion is real in Latin American markets. The classic Monza was a completely different car from a different era. This is a SAIC-GM compact sedan built in Wuhan since 2019 for the Chinese market. If you are selling into a market where buyers remember the original, be explicit about it — otherwise expectations will be wrong from the start." },
+   { "q": "Are the three-cylinder engines a problem?", "a": "They are worth considering. The 1.0 and 1.3-litre EcoTec turbos are three-cylinder units, which are economical but noticeably less smooth than a four-cylinder and some buyers reject them on principle. The 1.5-litre naturally aspirated four is smoother and simpler, though less powerful. Where duty is calculated on displacement the smaller turbos may be the only viable option." },
+   { "q": "Why does the low weight matter?", "a": "At 1,225 to 1,265 kg the Monza is light for a car of its size, which directly reduces fuel consumption, tyre wear and brake costs. For a taxi or ride-hailing operator running high daily mileage, those consumables are a large part of total cost. It is a less visible advantage than a feature list but it shows up in the operating accounts." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chevrolet_Monza_(China)",
+   "https://www.saic-gm.com/"
+  ]
+ },
+ {
+  "brand_slug": "chevrolet",
+  "slug": "cavalier",
+  "model": "Chevrolet Cavalier",
+  "model_cn": "雪佛兰科沃兹",
+  "years": "2016–present (China)",
+  "generation_note": "Built by SAIC-GM for China and also exported to Mexico and some Latin American markets under the Cavalier name. Unrelated to the historical American Cavalier.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L naturally aspirated petrol",
+    "power_kw": 83,
+    "power_ps": 113,
+    "torque_nm": 141,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "5-speed manual / 6-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "1.0L turbo three-cylinder",
+    "power_kw": 92,
+    "power_ps": 125,
+    "torque_nm": 170,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5L naturally aspirated",
+   "1.0T turbo",
+   "Manual or automatic"
+  ],
+  "highlights": [
+   { "title": "Already exported to Latin America", "desc": "GM sells the China-built Cavalier in Mexico and other Latin American markets, so an official export route and homologation precedent already exist for the region." },
+   { "title": "Naturally aspirated 1.5-litre", "desc": "Simple, durable and tolerant of poor fuel quality — the practical choice for taxi fleets and markets with variable fuel standards." },
+   { "title": "Manual gearbox available", "desc": "A five-speed manual keeps purchase price down and suits markets where manual transmissions remain the norm." },
+   { "title": "GM's global parts infrastructure", "desc": "Chevrolet parts and service exist across most of the world, which makes ownership practical in a way an unfamiliar Chinese brand cannot match." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights (trim dependent)", "15\" or 16\" wheels", "Compact sedan body"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Fabric trim"],
+   "safety": ["ABS", "Multiple airbags", "Reversing camera (trim dependent)"]
+  },
+  "positioning": "The Cavalier is SAIC-GM's entry compact sedan, built in China since 2016 with a 1.5-litre naturally aspirated engine and a 1.0-litre turbo, in manual and automatic forms.\n\nWhat sets it apart from most China-built cars here is that GM already exports it officially — Mexico and other Latin American markets receive the China-built Cavalier through Chevrolet's own channels. That means homologation precedent exists for the region and, in those markets, warranty follows the official channel. For destinations outside that programme, parallel-export applies. The naturally aspirated engine and manual gearbox make it a practical taxi and entry fleet vehicle in markets with basic servicing.",
+  "best_markets": [
+   { "market": "Latin America", "reason": "GM already exports the China-built Cavalier to Mexico officially, so homologation and distribution precedent exist for the region." },
+   { "market": "Africa", "reason": "Entry sedan and taxi demand with GM parts channels and a naturally aspirated engine that tolerates poor fuel." },
+   { "market": "Central Asia", "reason": "Price-led sedan demand where simple mechanics suit local workshops." },
+   { "market": "Middle East", "reason": "Taxi and entry fleet demand with Chevrolet recognition across the Gulf." }
+  ],
+  "export_notes": "LHD; right-hand-drive is not documented. Important: GM exports the China-built Cavalier officially to Mexico and other Latin American markets — check whether official distribution covers your destination first, since that brings warranty and you would otherwise compete with GM's own channel. Elsewhere parallel-export applies. The Cavalier name is unrelated to the historical American car of the same name. Published China-specification data varies, so we obtain the manufacturer build sheet.",
+  "rivals": ["Chevrolet Monza", "Hyundai Accent", "Chery Arrizo 5"],
+  "faqs": [
+   { "q": "Is this officially exported?", "a": "To some markets, yes. GM sells the China-built Cavalier in Mexico and other Latin American countries through Chevrolet's own channels, with warranty and service. If your destination is covered by that programme you would be competing with GM directly, but the homologation work is done. Outside it, parallel-export applies. We check the position for your market before quoting." },
+   { "q": "Which engine for taxi use?", "a": "The 1.5-litre naturally aspirated. It is simpler than the turbo, tolerates poor fuel quality far better, costs less to buy and service, and in many markets falls into a lower duty bracket. The 1.0-litre turbo gives more power at 125 hp but adds a turbocharger to maintain and is a three-cylinder, which some drivers dislike in daily service." },
+   { "q": "Is it related to the old American Cavalier?", "a": "No. The historical Chevrolet Cavalier was a North American compact sold until 2005. This is an unrelated SAIC-GM car built in China since 2016 that revived the name. In markets where buyers remember the original, being clear about this avoids mismatched expectations — the current car is a modern design with no connection beyond the badge." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chevrolet_Cavalier",
+   "https://www.saic-gm.com/"
+  ]
+ },
+ {
+  "brand_slug": "chevrolet",
+  "slug": "tracker",
+  "model": "Chevrolet Tracker",
+  "model_cn": "雪佛兰创酷",
+  "years": "2019–2025 (China production ended)",
+  "generation_note": "IMPORTANT: Chinese production ended in 2025 with the closure of GM's Shenyang plant. Any units available are existing stock. The Tracker continues in production elsewhere, notably South America.",
+  "body": "Subcompact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.0L turbo three-cylinder",
+    "power_kw": 84,
+    "power_ps": 114,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic / CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.3L turbo three-cylinder",
+    "power_kw": 121,
+    "power_ps": 165,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4270, "width": 1791, "height": 1627, "wheelbase": 2570 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.0T — 114 hp",
+   "1.3T — 165 hp"
+  ],
+  "highlights": [
+   { "title": "Chinese production has ended", "desc": "GM closed its Shenyang plant in 2025 and Tracker production there stopped. Anything available from China is existing stock, which affects both availability and how it should be sold." },
+   { "title": "Still built elsewhere", "desc": "The Tracker remains in production in South America, so for most markets sourcing from an active plant is the better route — parts and warranty follow." },
+   { "title": "Compact 4,270 mm footprint", "desc": "Genuinely small for an SUV, which suits dense cities where parking and manoeuvrability matter more than size." },
+   { "title": "165 hp from the 1.3-litre turbo", "desc": "Strong output for the displacement, keeping the car in favourable tax brackets while giving adequate performance." }
+  ],
+  "equipment": {
+   "exterior": ["Compact SUV body", "LED headlights (trim dependent)", "16\" or 17\" wheels"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Fabric or synthetic leather trim"],
+   "safety": ["ABS and stability control", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Tracker was SAIC-GM's subcompact SUV, built in Shenyang from 2019 on GM's GEM platform — 4,270 mm long on a 2,570 mm wheelbase with 1.0 and 1.3-litre turbo three-cylinder engines producing 114 and 165 hp.\n\nThe essential fact is that Chinese production ended in 2025 when GM closed the Shenyang plant. Anything sourced from China is existing stock rather than current production, which affects availability, parts commitment and how the car should be presented to a customer. The Tracker continues to be built in South America, so for most markets sourcing from an active plant is the better route. We would only recommend Chinese stock where a specific price or availability situation justifies it, and we will say when it does not.",
+  "best_markets": [
+   { "market": "Latin America", "reason": "The Tracker is still built in South America, so regional sourcing from an active plant is usually better than Chinese end-of-production stock." },
+   { "market": "Central Asia", "reason": "Compact SUV demand where end-of-production pricing on remaining Chinese stock could be attractive if parts are addressed." },
+   { "market": "Africa", "reason": "GM parts networks exist, and compact SUVs suit urban use — though sourcing from an active plant is preferable." },
+   { "market": "Middle East", "reason": "Entry SUV demand with Chevrolet recognition, again subject to parts availability given production has ended." }
+  ],
+  "export_notes": "Critical: Chinese production ended in 2025 with GM's Shenyang plant closure, so China-sourced units are existing stock only. That affects availability, long-term parts commitment and resale, and must be disclosed to any customer. The Tracker is still built in South America — for most markets that is the better source, with active production, official support and parts continuity. LHD; right-hand-drive China-built Tracker is not documented. We would rather point you to the South American route than sell end-of-line stock that creates a service problem later.",
+  "rivals": ["Chery Tiggo 4", "Hyundai Venue", "Kia Sonet"],
+  "faqs": [
+   { "q": "Should I buy end-of-production Chinese stock?", "a": "Usually not. GM closed the Shenyang plant in 2025 and Tracker production there ended, so China-sourced cars are remaining inventory. Parts commitment for a discontinued production line is uncertain and resale suffers. The Tracker is still built in South America with active production and official support — for most markets that is the better route, and we would recommend it over Chinese stock." },
+   { "q": "Why did production end?", "a": "GM closed its Shenyang plant as part of restructuring its Chinese operations, which have contracted substantially in recent years. It was a corporate decision about manufacturing footprint rather than any problem with the vehicle. The Tracker itself remains a current model elsewhere, which is why sourcing from an active plant is straightforward." },
+   { "q": "Is there any case for the Chinese cars?", "a": "Only if the price on remaining stock is low enough to offset the parts and resale risk, and the customer understands the position. For a fleet buyer who services vehicles themselves and holds them to end of life, end-of-line pricing can work. For a dealer selling to private customers who expect support, it creates problems later. We would be explicit about which situation applies." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chevrolet_Tracker_(2019)",
+   "https://www.saic-gm.com/"
+  ]
+ },
+ {
+  "brand_slug": "chevrolet",
+  "slug": "equinox",
+  "model": "Chevrolet Equinox",
+  "model_cn": "雪佛兰探界者",
+  "years": "2017–present (China)",
+  "generation_note": "IMPORTANT: the Equinox EV is built in Mexico, not China — it is not a Chinese-sourced vehicle. SAIC-GM has built petrol Equinox models in China, but the electric version comes from Ramos Arizpe.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol (China-built)",
+    "power_kw": 191,
+    "power_ps": 260,
+    "torque_nm": 353,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "type": "BEV",
+    "label": "Equinox EV — built in Mexico, not China",
+    "power_kw": 164,
+    "power_ps": 223,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4836, "width": 1915, "height": 1613, "wheelbase": 2954 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T petrol — China-built",
+   "Equinox EV — Mexican production, 220–300 hp"
+  ],
+  "highlights": [
+   { "title": "The EV is Mexican, not Chinese", "desc": "The Equinox EV is assembled at Ramos Arizpe in Mexico. If a customer wants the electric Equinox, China is not the source — that matters for origin, duty and how you approach the transaction." },
+   { "title": "260 hp from the China-built 2.0T", "desc": "191 kW and 353 Nm through a nine-speed automatic with all-wheel drive available gives genuine mid-size SUV capability." },
+   { "title": "A globally familiar nameplate", "desc": "The Equinox is one of Chevrolet's core products worldwide, so buyers, workshops and parts suppliers all know it." },
+   { "title": "GM's service infrastructure", "desc": "Chevrolet parts and workshops exist across most of the world, which makes independent servicing practical." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights", "18\" or 19\" wheels"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Leather upholstery (trim dependent)"],
+   "safety": ["GM driver assistance", "All-wheel drive available", "Multiple airbags"]
+  },
+  "positioning": "The Equinox is Chevrolet's mid-size SUV, and there is an important sourcing distinction to make. SAIC-GM has built petrol Equinox models in China with a 191 kW 2.0-litre turbo producing 353 Nm through a nine-speed automatic. The Equinox EV, however, is assembled in Mexico at Ramos Arizpe — it is not a Chinese vehicle at all.\n\nSo if a customer asks for an electric Equinox, China is the wrong source and we will say so; Mexican production is the route, with different origin and duty implications. For the petrol car, Chinese sourcing is genuine but carries no GM warranty abroad. In both cases GM's global parts networks make servicing practical, which is more than most cars on this site offer.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Chevrolet has strong Gulf networks and mid-size SUV demand is high; the 2.0T suits highway driving in heat." },
+   { "market": "Latin America", "reason": "GM's regional presence is extensive, though for the EV Mexican production is the natural source." },
+   { "market": "Central Asia", "reason": "Mid-size SUV demand with all-wheel drive useful in winter and GM parts channels available." },
+   { "market": "Africa", "reason": "Corporate fleet demand where GM service infrastructure supports long-term ownership." }
+  ],
+  "export_notes": "Critical distinction: the Equinox EV is built in Mexico at Ramos Arizpe, not China. Only petrol Equinox models have Chinese production. If a customer wants the electric version, Mexican sourcing is the correct route and the origin is Mexican for customs purposes — quite different from a Chinese import. For the China-built petrol car, parallel-export applies with no GM warranty, though GM parts networks ease servicing. LHD; right-hand-drive China production is not documented.",
+  "rivals": ["Toyota RAV4", "Honda CR-V", "Buick Envision"],
+  "faqs": [
+   { "q": "Can I source the electric Equinox from China?", "a": "No. The Equinox EV is assembled in Mexico at Ramos Arizpe, not in China. If a customer specifically wants the electric version, the sourcing route is Mexican and the origin for customs purposes is Mexico, which changes duty treatment entirely. We would rather correct that assumption at the enquiry stage than have you discover it during shipping arrangements." },
+   { "q": "Which Equinox does China actually build?", "a": "Petrol models, with a 2.0-litre turbo producing 191 kW and 353 Nm through a nine-speed automatic, front or all-wheel drive. That is a genuine Chinese-sourced vehicle and the price advantage applies. It carries no GM warranty abroad as a parallel import, though the mechanical components are shared with globally sold Chevrolets so servicing is workable." },
+   { "q": "Does origin matter that much for duty?", "a": "Frequently, yes. A Mexican-origin vehicle and a Chinese-origin one face different tariff treatment in most markets, and the gap can be large — some countries have trade agreements with one and anti-dumping measures against the other. For the Equinox specifically, where petrol and electric come from different countries, it is worth calculating both before committing." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chevrolet_Equinox_EV",
+   "https://gmauthority.com/blog/gm/chevrolet/equinox/2024-chevrolet-equinox/2024-chevrolet-equinox-specifications/"
+  ]
+ }
+]

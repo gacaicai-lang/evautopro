@@ -1,6 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { marketSlugs } from '../../data/markets';
+import { specPath } from '../../data/sourcedModels';
+import BrandQuoteForm from '../../components/BrandQuoteForm.astro';
+
+const BRAND_SLUG = 'qiyuan';
 
 const marketHref = (name: string) => {
   const slug = name.toLowerCase().replace(/\s+/g, '-');
@@ -43,10 +47,10 @@ const brandStory = `Changan Qiyuan (长安启源), launched August 27, 2023, is 
 NEVO Q05 (all-electric) is confirmed on official retail sale in Thailand (since May 2026) and Uzbekistan; the older plug-in hybrid Q05 generation is sold in the Philippines — these are two different cars sharing one name, not the same vehicle. NEVO A07 (BEV or EREV) has real delivery records to Russia, Kyrgyzstan and Saudi Arabia through export trading channels. NEVO Q07 has no official overseas retail launch yet, but genuine trade-platform inventory and real owner reports exist in Kazakhstan and Russia. EV Auto Pro sources through these established export channels — every unit traceable to factory invoice, zero grey market.`;
 
 const models = [
-  { slug: 'nevo-q05', name: 'NEVO Q05', body: 'Compact Electric SUV', fuel: 'BEV', price_min: 18500, stock: 0, ready: true },
-  { slug: 'nevo-a07', name: 'NEVO A07', body: 'Mid-Large Sedan', fuel: 'EREV', price_min: 19640, stock: 0, ready: true },
-  { slug: 'nevo-q07', name: 'NEVO Q07', body: 'Mid-size PHEV SUV', fuel: 'PHEV', price_min: 15999, stock: 0, ready: false },
-  { slug: 'nevo-a05', name: 'NEVO A05', body: 'Compact PHEV Sedan/CUV', fuel: 'PHEV', price_min: 20600, stock: 0, ready: false },
+  { slug: 'nevo-q05', name: 'Q05', body: 'Compact Electric SUV', fuel: 'BEV', price_min: 18500, stock: 0, ready: true },
+  { slug: 'nevo-a07', name: 'A07', body: 'Mid-Large Sedan', fuel: 'EREV', price_min: 19640, stock: 0, ready: true },
+  { slug: 'nevo-q07', name: 'Q07', body: 'Mid-size PHEV SUV', fuel: 'PHEV', price_min: 15999, stock: 0, ready: false },
+  { slug: 'nevo-a05', name: 'A05', body: 'Compact PHEV Sedan/CUV', fuel: 'PHEV', price_min: 20600, stock: 0, ready: false },
 ];
 
 const subBrands = [
@@ -156,8 +160,8 @@ const brandFaqs = [
         </div>
         <div class="space-y-6 text-base lg:text-lg text-ink-700 leading-relaxed">
           {brandStory.split('\n\n').map(para => <p>{para}</p>)}
-          <a href="https://www.qiyuan.com.cn" target="_blank" rel="noopener" class="inline-flex items-center text-sm font-semibold text-brand-500 hover:text-brand-600 mt-4">
-            Visit Qiyuan official site ↗
+          <a href="https://www.changan.com.cn" target="_blank" rel="noopener" class="inline-flex items-center text-sm font-semibold text-brand-500 hover:text-brand-600 mt-4">
+            Visit Changan official site ↗
           </a>
         </div>
       </div>
@@ -187,12 +191,12 @@ const brandFaqs = [
           <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">Available Models</p>
           <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">{models.length} Qiyuan models for export</h2>
         </div>
-        <a href="/cars/?brand=qiyuan" class="text-sm font-semibold text-brand-500 hover:text-brand-600">All Qiyuan models →</a>
+        <a href="/cars/?brand=qiyuan" class="text-sm font-semibold text-brand-500 hover:text-brand-600">All Qiyuan models<span class="cta-arrow" aria-hidden="true"></span></a>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {models.map(m => (
-          <a href={m.ready ? `/cars/${m.slug}/` : '/contact/quote/?model=' + m.slug}
+          <a href={m.ready ? `/cars/${m.slug}/` : (specPath(BRAND_SLUG, m.slug) ?? '/contact/quote/?model=' + m.slug)}
              class="group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-lg rounded-xl overflow-hidden transition-all">
             <div class="aspect-[16/10] bg-ink-100 overflow-hidden flex items-center justify-center">
               {['nevo-q05','nevo-a07'].includes(m.slug)
@@ -326,7 +330,7 @@ const brandFaqs = [
       </div>
       <div class="space-y-3">
         {brandFaqs.map(f => (
-          <details class="group bg-white border border-ink-200 rounded-xl overflow-hidden hover:border-brand-500 transition-colors">
+          <details open class="group bg-white border border-ink-200 rounded-xl overflow-hidden hover:border-brand-500 transition-colors">
             <summary class="flex items-start justify-between gap-4 cursor-pointer p-5 list-none">
               <span class="font-semibold text-base text-ink-900 flex-1 group-open:text-brand-500 transition-colors">{f.q}</span>
               <svg class="flex-shrink-0 w-5 h-5 text-ink-500 group-open:rotate-180 transition-transform mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
@@ -374,4 +378,6 @@ const brandFaqs = [
     foundingDate: '1862',
     url: `https://evautopro.com/brands/${brand.slug}/`,
   })} />
+
+  <BrandQuoteForm brandName={brand.name} brandSlug="qiyuan" modelOptions={models.map(m => `${brand.name} ${m.name}`)} />
 </BaseLayout>

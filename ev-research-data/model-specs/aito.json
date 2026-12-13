@@ -1,0 +1,388 @@
+[
+ {
+  "brand_slug": "aito",
+  "slug": "m5",
+  "model": "AITO M5",
+  "model_cn": "问界M5",
+  "years": "2022–present",
+  "generation_note": "The 2025 Ultra adds Huawei ADS 3.3 as standard. Exported under several local names — Seres 5 generally, Seres M5 in Russia, Eres M5 in Iran and NWONE in the UAE.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "40 kWh CATL range-extender — RWD",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 360,
+    "battery_kwh": 40,
+    "range_km": 1275,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "40 kWh range-extender — dual motor AWD",
+    "power_kw": 365,
+    "power_ps": 496,
+    "torque_nm": 720,
+    "battery_kwh": 40,
+    "range_km": 1440,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.4,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "83 kWh CATL battery-electric",
+    "power_kw": 365,
+    "power_ps": 496,
+    "torque_nm": 720,
+    "battery_kwh": 83,
+    "range_km": 620,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4785, "width": 1930, "height": 1620, "wheelbase": 2880 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "EREV RWD — 200 kW, 1,275 km CLTC total",
+   "EREV AWD — 365 kW, 720 Nm, 4.4 s, 1,440 km CLTC",
+   "BEV 83 kWh — 620 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Already exported under four local badges", "desc": "Seres 5 for general export, Seres M5 in Russia, Eres M5 in Iran and NWONE in the UAE. Multiple homologation routes already exist, which is rare for a Chinese premium SUV." },
+   { "title": "The first HarmonyOS car", "desc": "The M5 was among the first vehicles to run Huawei's HarmonyOS 3. Software quality is where Chinese cars are usually weakest and where Huawei's involvement genuinely changes the product." },
+   { "title": "1,440 km on the range-extender", "desc": "The engine works only as a generator, so the car always drives as an electric vehicle while total range removes any charging concern." },
+   { "title": "Huawei ADS 3.3 on the 2025 Ultra", "desc": "Huawei's driver-assistance system is regarded as the most capable in China. For a buyer comparing against European premium SUVs on technology, it is the strongest single argument." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Flush door handles", "19\" or 20\" wheels"],
+   "interior": ["15.6\" central touchscreen", "10.4\" dashboard display", "HarmonyOS 3 cockpit", "Premium audio"],
+   "safety": ["Huawei ADS 3.3 (2025 Ultra)", "Multi-camera system", "CATL battery packs"]
+  },
+  "positioning": "The AITO M5 is the model that launched Huawei's automotive partnership with Seres — a 4,785 mm mid-size SUV on a 2,880 mm wheelbase, offered as a range-extender with a 40 kWh CATL pack and up to 1,440 km CLTC total range, or as a battery-electric car with an 83 kWh pack rated 620 km CLTC. The dual-motor version produces 365 kW and 720 Nm, reaching 100 km/h in 4.4 seconds.\n\nHuawei's involvement is the point: HarmonyOS in the cabin and the ADS driver-assistance system, the software stack Chinese buyers rate above anything domestic rivals offer. Commercially, the M5 is unusually export-ready — it already sells as the Seres 5 internationally, the Seres M5 in Russia, the Eres M5 in Iran and the NWONE in the UAE, with Huawei branding removed for Western markets. Those existing homologation routes shorten the certification path considerably.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Already sold in the UAE as the NWONE, so Gulf certification precedent exists; premium SUV demand is strong." },
+   { "market": "Russia and the CIS", "reason": "Sold officially as the Seres M5, with the range-extender avoiding winter battery range loss entirely." },
+   { "market": "Central Asia", "reason": "Long distances with no charging network — the range-extender's 1,440 km total range answers that directly." },
+   { "market": "Southeast Asia", "reason": "Premium SUV demand rising and Seres has regional export experience through its own badge." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Important for marketing: Huawei branding is removed on export versions, and the car is sold under local names — Seres 5, Seres M5 in Russia, Eres M5 in Iran, NWONE in the UAE. Confirm which badge applies to your market, as it affects both marketing material and parts ordering. Charging is GB/T on China-market cars. The multiple existing export routes mean homologation precedent may already exist near your destination, which usually shortens approval.",
+  "rivals": ["Li Auto L6", "Tesla Model Y", "Voyah Free"],
+  "faqs": [
+   { "q": "Why is this car sold under so many different names?", "a": "Seres, the manufacturer, exports it under its own brand rather than the AITO name, and local partners add their own badges: Seres 5 generally, Seres M5 in Russia, Eres M5 in Iran, NWONE in the UAE. Huawei branding is removed on export versions for commercial and regulatory reasons. For you it means an existing homologation route may already exist near your market — worth checking before starting certification from scratch." },
+   { "q": "Range-extender or battery-electric?", "a": "The range-extender in most export markets. It gives up to 1,440 km CLTC total range with the engine acting purely as a generator, so the car always drives as an electric vehicle but never depends on a charger. The 83 kWh battery-electric version at 620 km CLTC is better where charging is reliable and running cost is the priority. In practice the range-extender is the easier sale almost everywhere outside major cities." },
+   { "q": "What does Huawei actually contribute?", "a": "The HarmonyOS cabin software, the ADS driver-assistance system, and on later models the electric drive units. Huawei does not build the car — Seres does — but the software and electronics are Huawei's, and that is what distinguishes these vehicles in China. Note that Huawei branding is stripped from export versions, so the marketing angle must be handled carefully depending on your market." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AITO_M5",
+   "https://www.seresgroup.com/"
+  ]
+ },
+ {
+  "brand_slug": "aito",
+  "slug": "m7",
+  "model": "AITO M7",
+  "model_cn": "问界M7",
+  "years": "2022–present",
+  "generation_note": "Second generation from 2025 on a longer 3,030 mm wheelbase with Huawei ADS 4 and battery options up to 100 kWh. First-generation cars (2022–2025) are a different vehicle — confirm which you are quoting. Exported as the Seres 7 with Huawei branding removed.",
+  "body": "Mid-size 5/6-seat SUV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "Gen 2 — 37 kWh LFP range-extender",
+    "power_kw": 227,
+    "power_ps": 309,
+    "torque_nm": null,
+    "battery_kwh": 37,
+    "range_km": 1350,
+    "range_standard": "CLTC",
+    "electric_range_km": 175,
+    "accel_0_100_s": 7.8,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "Gen 2 — 53.4 kWh NMC range-extender AWD",
+    "power_kw": 392,
+    "power_ps": 533,
+    "torque_nm": null,
+    "battery_kwh": 53.4,
+    "range_km": 1625,
+    "range_standard": "CLTC",
+    "electric_range_km": 255,
+    "accel_0_100_s": 4.7,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Gen 2 — 100 kWh NMC battery-electric",
+    "power_kw": 392,
+    "power_ps": 533,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": 710,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5080, "width": 1999, "height": 1780, "wheelbase": 3030 },
+  "curb_weight_kg": 2680,
+  "cargo_l": null,
+  "trims": [
+   "Gen 2 EREV 37 kWh LFP — 175 km electric, 1,350 km CLTC",
+   "Gen 2 EREV 53.4 kWh NMC — 255 km electric, 1,625 km CLTC",
+   "Gen 2 BEV 100 kWh — 710 km CLTC",
+   "Five-seat or six-seat layouts"
+  ],
+  "highlights": [
+   { "title": "1,625 km of combined range", "desc": "The 53.4 kWh range-extender covers 255 km on electricity and 1,625 km CLTC in total. Very few vehicles of any kind go further between stops." },
+   { "title": "Huawei DriveONE motors and ADS 4", "desc": "The second generation uses Huawei's own electric drive units alongside its latest driver-assistance system and in-cabin LiDAR. This is Huawei's deepest automotive integration." },
+   { "title": "Five or six seats on a 3,030 mm wheelbase", "desc": "Both layouts on a wheelbase longer than most full-size SUVs. Six-seat versions with individual middle-row chairs are what large families and chauffeur operators ask for." },
+   { "title": "Exported as the Seres 7", "desc": "An export badge already exists with Huawei branding removed, so a route to Western and other markets has been established." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "LED light bar", "20\" or 21\" wheels"],
+   "interior": ["HarmonyOS cockpit", "19-speaker sound system", "Five- or six-seat layouts", "Large central touchscreen"],
+   "safety": ["Huawei ADS 4", "Limera in-cabin LiDAR", "Huawei DriveONE motors"]
+  },
+  "positioning": "The M7 is AITO's volume SUV and the model that made the Huawei-Seres partnership commercially serious. The second generation launched in 2025 is 5,080 mm long on a 3,030 mm wheelbase, seating five or six, with range-extender versions using 37 kWh LFP or 53.4 kWh NMC packs for up to 1,625 km CLTC combined, and a battery-electric version with a 100 kWh pack rated 710 km CLTC.\n\nHuawei's contribution runs deeper here than on the M5: DriveONE electric drive units, the ADS 4 driver-assistance system and in-cabin LiDAR. It competes directly with the Li Auto L7 and L8 in China's six-seat range-extender segment. Exported as the Seres 7 with Huawei branding removed. Note the two generations differ substantially — the first-generation car has a 2,820 mm wheelbase and smaller batteries — so precision matters when ordering.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Large-family and executive SUV demand in the Gulf, where 1,625 km total range and six-seat comfort both matter." },
+   { "market": "Central Asia", "reason": "Very long distances with minimal charging; the range-extender is built for exactly these conditions." },
+   { "market": "Russia and the CIS", "reason": "Seres has an established Russian channel through its own badge, and range-extenders avoid winter range loss." },
+   { "market": "Southeast Asia", "reason": "Six- and seven-seat vehicles are the default family purchase, and premium demand is rising in the region." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Exported as the Seres 7 with Huawei branding removed — confirm which badge applies to your market. Critical: the first generation (2022–2025, 5,020 mm on a 2,820 mm wheelbase, 40 kWh battery) and the second generation (2025 onward, 5,080 mm on 3,030 mm, up to 100 kWh) are materially different vehicles and both appear in export channels. We state the generation and full specification on every quote. Charging is GB/T. Note the kerb weight of up to 2,680 kg against local registration categories.",
+  "rivals": ["Li Auto L7", "Denza N9", "Leapmotor C16"],
+  "faqs": [
+   { "q": "How do the two generations differ?", "a": "Substantially. The first generation (2022–2025) is 5,020 mm on a 2,820 mm wheelbase with a 40 kWh battery and up to 330 kW. The second generation (2025 onward) is 5,080 mm on a much longer 3,030 mm wheelbase, with batteries up to 100 kWh, up to 392 kW, Huawei ADS 4 and in-cabin LiDAR. Rear-seat space and technology are both considerably better on the newer car. We state which generation is on the invoice." },
+   { "q": "Which range-extender battery should I order?", "a": "The 53.4 kWh NMC version if your customers value electric-only running — 255 km covers a full week of commuting and total range reaches 1,625 km CLTC. The 37 kWh LFP version at 175 km electric is cheaper to land and LFP chemistry lasts better under frequent fast charging and heat, which suits hot markets and fleet duty. Both work without any charging infrastructure at all." },
+   { "q": "Can I market this as a Huawei car?", "a": "Not on export versions. Huawei branding is removed and the vehicle is sold as the Seres 7 in Western markets. The Huawei technology is still in the car — HarmonyOS, ADS 4, DriveONE motors — but you cannot use the Huawei name in marketing material for those versions. In markets where Huawei has strong brand recognition this is a real commercial constraint, so plan the positioning accordingly." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AITO_M7",
+   "https://www.seresgroup.com/"
+  ]
+ },
+ {
+  "brand_slug": "aito",
+  "slug": "m8",
+  "model": "AITO M8",
+  "model_cn": "问界M8",
+  "years": "2025–present",
+  "generation_note": "The battery-electric version launched in August 2025 on Huawei's Whale 800-volt platform. Range-extender versions arrived earlier in 2025.",
+  "body": "Full-size SUV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "36 kWh LFP range-extender",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 36,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 201,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "52 kWh NMC range-extender",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 52,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 310,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "100 kWh CATL on Huawei Whale 800 V platform",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": 705,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5190, "width": 1999, "height": 1795, "wheelbase": 3105 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "EREV 36 kWh LFP — 201 km CLTC electric",
+   "EREV 52 kWh NMC — 310 km CLTC electric",
+   "BEV 100 kWh CATL — 705 km CLTC, 800 V"
+  ],
+  "highlights": [
+   { "title": "310 km of electric range in a range-extender", "desc": "The 52 kWh version covers well over a week of normal driving on electricity alone, so the petrol generator becomes genuinely occasional rather than routine." },
+   { "title": "Huawei Whale 800-volt platform", "desc": "The battery-electric version runs an 800 V architecture, which roughly halves DC charging time against 400 V rivals. Charging speed is what premium buyers compare first." },
+   { "title": "Huawei ADS 4 across the range", "desc": "Huawei's latest driver-assistance system as standard, not an option. It is the most capable system available on a Chinese production car." },
+   { "title": "3,105 mm wheelbase, six seats", "desc": "Full-size SUV proportions sitting between the M7 and the M9 flagship, which is where most family and executive buyers actually land on price." }
+  ],
+  "equipment": {
+   "exterior": ["Full-size SUV body", "Flush door handles", "21\" wheels"],
+   "interior": ["HarmonyOS cockpit", "Six-seat layout", "Large central touchscreen", "Premium audio"],
+   "safety": ["Huawei ADS 4", "800 V Whale platform (BEV)", "CATL battery packs"]
+  },
+  "positioning": "The M8 slots between the M7 and the flagship M9 in AITO's range — a 5,190 mm full-size SUV on a 3,105 mm wheelbase, launched in 2025. Range-extender versions use 36 kWh LFP or 52 kWh NMC packs giving 201 or 310 km of electric range, and the battery-electric version launched in August 2025 pairs a 100 kWh CATL pack with Huawei's Whale 800-volt platform for 705 km CLTC.\n\nIt occupies the price point where most buyers in this class actually transact — below the M9 flagship but with the same Huawei ADS 4 system and HarmonyOS cabin. Being new, it has no established export programme, so all destinations are parallel-export for now and parts support outside China is limited. Detailed power figures are not consistently published, so we obtain the manufacturer build sheet before quoting rather than estimating.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Full-size SUV demand in the Gulf where buyers want size, technology and range without paying flagship money." },
+   { "market": "Central Asia", "reason": "Long distances with no charging network; 310 km of electric range plus a generator covers any journey." },
+   { "market": "Russia and the CIS", "reason": "Seres has an established channel in the region and range-extenders suit the winter climate." },
+   { "market": "Southeast Asia", "reason": "Large family SUV demand with rising interest in Huawei-equipped vehicles." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Launched in 2025 with no published export programme, so all destinations are parallel-export at present and parts availability outside China is limited — state that to customers before they commit. Charging is GB/T on China-market cars; the BEV's 800 V platform only reaches full charging speed on a high-power DC charger. Published power and torque figures are incomplete for this model, so we request the manufacturer build sheet for the exact units rather than quoting estimates.",
+  "rivals": ["Li Auto L8", "Denza N9", "Zeekr 9X"],
+  "faqs": [
+   { "q": "Where does the M8 sit between the M7 and M9?", "a": "Between them in both size and price: 5,190 mm against the M7's 5,080 mm and the M9's 5,230 mm, on a 3,105 mm wheelbase. It carries the same Huawei ADS 4 system and HarmonyOS cabin as the flagship but costs less. For most buyers it is the sensible choice in the range — the M9 premium buys length and prestige rather than fundamentally better technology." },
+   { "q": "What does the 800-volt Whale platform give my customers?", "a": "Substantially faster DC charging on the battery-electric version — roughly half the time of a 400 V car on a suitable charger. The caveat is that the destination charger must support high power, and most public networks outside China and Western Europe do not yet. The range-extender versions do not use this platform because they charge less often, which is worth explaining when comparing the two." },
+   { "q": "Is it too early to import this model?", "a": "It launched in 2025 with no export programme, so parts stock outside China is minimal and field history is short. For a dealer who wants a current flagship-adjacent product and can accept those conditions, it works. For a customer needing dependable long-term service, the M7 or M9 have more units in circulation and better parts availability. We say which applies rather than pushing the newest model." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2025/08/25/huaweis-aito-m8-bev-officially-launched-at-50000-usd-with-catl-battery-and-705km-range/",
+   "https://en.wikipedia.org/wiki/AITO_M8"
+  ]
+ },
+ {
+  "brand_slug": "aito",
+  "slug": "m9",
+  "model": "AITO M9",
+  "model_cn": "问界M9",
+  "years": "2023–present",
+  "generation_note": "Second generation from 2026 with batteries up to 120 kWh Qilin and outputs to 664 kW. Launched in the UAE in February 2026 as the AITO 9. Over 300,000 units delivered by July 2026.",
+  "body": "Full-size flagship SUV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "Gen 1 — 42/52 kWh NMC CATL range-extender",
+    "power_kw": 365,
+    "power_ps": 496,
+    "torque_nm": 675,
+    "battery_kwh": 52,
+    "range_km": 1474,
+    "range_standard": "CLTC",
+    "electric_range_km": 290,
+    "accel_0_100_s": 4.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Gen 1 — 100 kWh NMC CATL",
+    "power_kw": 390,
+    "power_ps": 530,
+    "torque_nm": 673,
+    "battery_kwh": 100,
+    "range_km": 630,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.3,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Gen 2 — 120 kWh CATL Qilin",
+    "power_kw": 664,
+    "power_ps": 903,
+    "torque_nm": null,
+    "battery_kwh": 120,
+    "range_km": 750,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5230, "width": 1999, "height": 1800, "wheelbase": 3110 },
+  "curb_weight_kg": 2340,
+  "cargo_l": null,
+  "trims": [
+   "Gen 1 EREV 42/52 kWh — up to 290 km electric, 1,474 km CLTC",
+   "Gen 1 BEV 100 kWh — 630 km CLTC, 4.3 s",
+   "Gen 2 EREV 60/75.4 kWh — 340–422 km electric",
+   "Gen 2 BEV 120 kWh Qilin — 750 km CLTC, up to 664 kW"
+  ],
+  "highlights": [
+   { "title": "Over 300,000 units delivered", "desc": "China's best-selling full-size luxury SUV, outselling the BMW X5 and Mercedes GLE in its home market. That volume means mature production and real parts availability." },
+   { "title": "Already launched in the UAE", "desc": "Sold there as the AITO 9 since February 2026, so a Gulf homologation route exists — unusual for a Chinese flagship and a genuine head start." },
+   { "title": "Satellite communications", "desc": "Huawei's Xinghe satellite connectivity works where there is no mobile network at all. For buyers who drive in remote desert or mountain regions it is a substantive safety feature, not a gimmick." },
+   { "title": "1,474 km on the range-extender", "desc": "290 km of electric range plus a generator. A full-size six-seat SUV that crosses a country without stopping, and drives as an electric car the whole time." }
+  ],
+  "equipment": {
+   "exterior": ["Full-size SUV body", "Projection headlights", "21\" or 22\" wheels", "Air suspension"],
+   "interior": ["HarmonyOS cockpit", "Six-seat layout", "Rear entertainment screens", "Premium audio", "Refrigerator"],
+   "safety": ["Huawei ADS up to version 5", "Xinghe satellite communications", "LiDAR", "Air suspension"]
+  },
+  "positioning": "The M9 is AITO's flagship and the best-selling full-size luxury SUV in China, with more than 300,000 units delivered by mid-2026 — a figure that puts it ahead of the BMW X5 and Mercedes GLE in their own segment. It is 5,230 mm long on a 3,110 mm wheelbase, seating six, as a range-extender with up to 290 km of electric range and 1,474 km CLTC combined, or as a battery-electric car with 100 kWh and 630 km CLTC. The second generation from 2026 raises this to a 120 kWh Qilin pack and 664 kW.\n\nHuawei's full technology stack is here: HarmonyOS, ADS up to version 5, and Xinghe satellite communications that function beyond mobile coverage. It launched in the UAE as the AITO 9 in February 2026, giving a Gulf homologation precedent. For an importer this is the most credible Chinese flagship SUV available — proven in volume, technologically distinctive, and with an export route already established in the region where it sells best.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Officially launched in the UAE as the AITO 9, so certification precedent exists; full-size luxury SUV demand in the Gulf is the strongest in the world." },
+   { "market": "Central Asia", "reason": "Flagship SUV buyers comparing against German imports, with 1,474 km range and satellite connectivity suiting remote driving." },
+   { "market": "Russia and the CIS", "reason": "Seres has an established regional channel and the range-extender avoids winter range loss in a market that buys large SUVs." },
+   { "market": "Africa", "reason": "Government, corporate and NGO executive transport where range and satellite communications have real operational value." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Launched in the UAE in February 2026 as the AITO 9 — that Gulf certification is the most useful precedent available for this model. Charging is GB/T on China-market cars. Two generations exist with materially different batteries and outputs (100 kWh and 390 kW versus 120 kWh Qilin and 664 kW), so we confirm the generation and model year on every quote. Satellite communications may be subject to local telecommunications regulation in some markets — worth checking, as it occasionally requires separate approval.",
+  "rivals": ["BMW X5", "Li Auto L9", "Denza N9"],
+  "faqs": [
+   { "q": "Does it really outsell the BMW X5 in China?", "a": "Yes. The M9 passed 300,000 cumulative deliveries by July 2026, with 156,051 units in 2024 alone, which put it ahead of the established German full-size SUVs in the Chinese market. For an importer that figure matters in two ways: it demonstrates the product is genuinely competitive rather than merely cheap, and the production volume means parts supply and build quality are mature." },
+   { "q": "What is the satellite communication feature?", "a": "Huawei's Xinghe system lets the car send messages via satellite where there is no mobile coverage at all. In remote desert, mountain or rural regions that is a real safety capability rather than a novelty. One caveat: satellite communications are regulated in some countries and may need separate approval or may be disabled — worth checking for your destination before promising the feature to a customer." },
+   { "q": "Which generation and drivetrain should I order?", "a": "The first-generation range-extender with the 52 kWh pack is the safest choice for most export markets: 290 km electric, 1,474 km total, proven in volume, and no charging dependency. The second-generation 120 kWh battery-electric version at 664 kW is more advanced but needs real charging infrastructure and has less field history. We confirm generation, model year and drivetrain on the invoice before production." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AITO_M9",
+   "https://www.seresgroup.com/"
+  ]
+ }
+]

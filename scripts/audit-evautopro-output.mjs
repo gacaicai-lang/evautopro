@@ -48,7 +48,9 @@ async function resolvesInternalPath(pathname) {
 
 const files = await walk(outputRoot);
 const htmlFiles = files.filter((file) => file.endsWith(".html"));
-const contentFiles = htmlFiles.filter((file) => !/[\\/]404\.html$/.test(file) && !/[\\/]admin[\\/]index\.html$/.test(file));
+// Search-engine ownership proofs (Google HTML-file verification) are not content pages.
+const isVerificationFile = (file) => /[\\/]google[0-9a-f]{16}\.html$/.test(file);
+const contentFiles = htmlFiles.filter((file) => !/[\\/]404\.html$/.test(file) && !/[\\/]admin[\\/]index\.html$/.test(file) && !isVerificationFile(file));
 const titles = new Map();
 const canonicals = new Map();
 const issues = [];

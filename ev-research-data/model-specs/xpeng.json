@@ -1,0 +1,471 @@
+[
+ {
+  "brand_slug": "xpeng",
+  "slug": "g6",
+  "model": "Xpeng G6",
+  "model_cn": "小鹏G6",
+  "years": "2023–present",
+  "generation_note": "The 2025 model year added 68.5 kWh and 80.8 kWh CALB LFP packs alongside the existing NMC options. Confirm which battery is in the units you are quoting.",
+  "body": "Coupé SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "66 kWh CALB LFP — RWD",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": 440,
+    "battery_kwh": 66,
+    "range_km": 580,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.7,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "87.5 kWh CALB NMC — RWD long range",
+    "power_kw": 218,
+    "power_ps": 296,
+    "torque_nm": 450,
+    "battery_kwh": 87.5,
+    "range_km": 755,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "87.5 kWh — dual motor AWD",
+    "power_kw": 358,
+    "power_ps": 487,
+    "torque_nm": 660,
+    "battery_kwh": 87.5,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 3.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4753, "width": 1920, "height": 1650, "wheelbase": 2890 },
+  "curb_weight_kg": 2116,
+  "cargo_l": null,
+  "trims": [
+   "66 kWh LFP RWD — 580 km CLTC",
+   "80.8 kWh — mid specification",
+   "87.5 kWh NMC RWD — 755 km CLTC",
+   "87.5 kWh AWD — 358 kW, 3.9 s"
+  ],
+  "highlights": [
+   { "title": "800 volts with silicon carbide", "desc": "Silicon-carbide power electronics on an 800-volt architecture charge 10 to 80 percent in 12 to 20 minutes. Few cars in this price class have either technology, let alone both." },
+   { "title": "Already sold officially across Asia-Pacific and Europe", "desc": "Australia, Europe, Hong Kong, Indonesia, Malaysia, Singapore and Thailand are confirmed export markets, so type approval exists against several major regimes." },
+   { "title": "Dual LiDAR and 11 cameras", "desc": "Xpeng's driver-assistance hardware is the most advanced of any Chinese volume brand, running up to 1,500 TOPS on the Turing AI chip. It is the technical argument against a Tesla Model Y." },
+   { "title": "755 km CLTC without all-wheel drive", "desc": "The 87.5 kWh rear-drive version is the range leader of the line-up. Most buyers do not need 358 kW, and the single-motor car goes considerably further." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "Frameless mirrors (market dependent)", "20\" wheels (trim dependent)", "Panoramic glass roof"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Snapdragon or MediaTek processor"],
+   "safety": ["Dual LiDAR units", "11 cameras and mmWave radars", "800 V silicon-carbide architecture", "XNGP driver assistance"]
+  },
+  "positioning": "The Xpeng G6 is a 4,753 mm coupé-SUV built on an 800-volt architecture with silicon-carbide power electronics — a technical specification normally found on cars costing far more. Battery options run from a 66 kWh CALB LFP pack to 87.5 kWh NMC, with rear-drive versions up to 218 kW and 755 km CLTC, and a 358 kW dual-motor car that reaches 100 km/h in 3.9 seconds.\n\nIt is Xpeng's most exported model and competes directly with the Tesla Model Y. The company already sells it officially in Australia, Europe, Hong Kong, Indonesia, Malaysia, Singapore and Thailand, which means real homologation precedent against both European and Asia-Pacific standards. Where Xpeng has appointed a distributor you would be competing with the manufacturer's own channel, so the strongest independent openings are the Middle East, Central Asia and Africa.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "No official Xpeng retail in most Gulf states, strong premium SUV demand, and fast-charging investment that suits the 800 V platform." },
+   { "market": "Southeast Asia", "reason": "Indonesia, Malaysia, Singapore and Thailand are confirmed export markets with existing homologation and parts flow." },
+   { "market": "Central Asia", "reason": "Open territory where the 755 km CLTC range handles long intercity distances and buyers compare against imported German SUVs." },
+   { "market": "Africa", "reason": "Growing premium EV interest with almost no manufacturer-appointed distribution, leaving the field to independent importers." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive is not explicitly documented for the G6, but Australia, Hong Kong, Malaysia, Singapore and Thailand are confirmed export markets and several are RHD — verify the specific build before quoting. Charging is GB/T on China-market cars and CCS2 on European and Australian specification. The 12–20 minute fast-charging figure requires a high-power DC charger; on a slower destination network the real time will be longer, so set that expectation with the end customer. Where Xpeng has an official distributor, factory warranty follows that channel and not a parallel-imported unit.",
+  "rivals": ["Tesla Model Y", "Zeekr 7X", "BYD Sealion 7"],
+  "faqs": [
+   { "q": "What does the 800-volt architecture actually give my customers?", "a": "Faster DC charging — 10 to 80 percent in 12 to 20 minutes on a suitable charger, against roughly twice that for a 400 V car. It also allows thinner cabling and better efficiency at speed. The catch is that the destination charger must support high power; on a slow network the advantage largely disappears. In markets investing in fast-charging infrastructure, it is a genuine selling point worth leading with." },
+   { "q": "Which G6 version should I order for volume?", "a": "The 87.5 kWh rear-drive car at 755 km CLTC. It has the longest range in the line-up and 218 kW is more than adequate. The 358 kW all-wheel-drive version is a showroom halo — quick at 3.9 seconds but with less range and higher consumable costs. The 66 kWh LFP car suits markets where landed cost decides and daily distances are short." },
+   { "q": "How does Xpeng's driver assistance compare with Tesla's?", "a": "On hardware, Xpeng is ahead: dual LiDAR units, eleven cameras, mmWave radars and up to 1,500 TOPS of processing, against Tesla's camera-only approach. What varies is which functions are legally enabled in each country, since driver-assistance features are regulated market by market. We confirm the active function list for your destination build rather than promising the full China-market capability set." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/XPeng_G6",
+   "https://www.xpeng.com/"
+  ]
+ },
+ {
+  "brand_slug": "xpeng",
+  "slug": "g9",
+  "model": "Xpeng G9",
+  "model_cn": "小鹏G9",
+  "years": "2022–present",
+  "generation_note": "2025-onward cars add 5C charging capability (10–80 percent in about 12 minutes) and the Turing AI driver-assistance system.",
+  "body": "Large SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "78.2 kWh LFP — RWD",
+    "power_kw": 230,
+    "power_ps": 313,
+    "torque_nm": 430,
+    "battery_kwh": 78.2,
+    "range_km": 570,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.6,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "98 kWh CALB NMC — RWD long range",
+    "power_kw": 258,
+    "power_ps": 351,
+    "torque_nm": 465,
+    "battery_kwh": 98,
+    "range_km": 725,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "98 kWh — dual motor AWD",
+    "power_kw": 423,
+    "power_ps": 575,
+    "torque_nm": 717,
+    "battery_kwh": 98,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 3.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4891, "width": 1937, "height": 1680, "wheelbase": 2998 },
+  "curb_weight_kg": 2435,
+  "cargo_l": null,
+  "trims": [
+   "78.2 kWh LFP RWD — 570 km CLTC",
+   "93.1 kWh LFP — mid specification",
+   "98 kWh NMC RWD — 725 km CLTC",
+   "98 kWh AWD — 423 kW, 717 Nm, 3.9 s"
+  ],
+  "highlights": [
+   { "title": "200 km of range in five minutes", "desc": "The 800-volt platform with 5C charging on 2025-onward cars adds around 200 km in five minutes and completes 10 to 80 percent in about twelve. That is the fastest charging of any SUV in this price class." },
+   { "title": "Three-metre wheelbase", "desc": "A 2,998 mm wheelbase in a 4,891 mm body gives genuine large-SUV rear-seat space — the dimension that matters for family and chauffeur use." },
+   { "title": "717 Nm from the AWD", "desc": "423 kW and 717 Nm, reaching 100 km/h in 3.9 seconds while carrying five people and luggage. It competes on performance with SUVs costing twice as much." },
+   { "title": "Nvidia Orin with LiDAR", "desc": "Driver-assistance hardware built on Nvidia Drive Orin processors with LiDAR sensors, upgraded to the Turing AI system on 2025 cars." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "Air suspension (trim dependent)", "20\" or 21\" wheels", "Panoramic glass roof"],
+   "interior": ["Dual-screen dashboard", "Premium audio system", "Ventilated and heated seats (trim dependent)"],
+   "safety": ["LiDAR sensors", "Nvidia Drive Orin processors", "XNGP / Turing AI driver assistance", "800 V architecture with 5C charging (2025+)"]
+  },
+  "positioning": "The G9 is Xpeng's flagship SUV, a 4,891 mm five-seater on a 2,998 mm wheelbase with an 800-volt architecture that supports 5C charging on 2025-onward cars — around 200 km of range recovered in five minutes. Battery options run from 78.2 kWh LFP to 98 kWh NMC, with rear-drive versions up to 258 kW and 725 km CLTC, and a 423 kW dual-motor car reaching 100 km/h in 3.9 seconds.\n\nIt sits above the G6 and competes with the Tesla Model Y Performance, Nio ES7 and Li Auto L7. Xpeng's official export footprint for the G9 is less clearly documented than for the G6, which means more open territory for an independent importer but also that homologation for a new market may need to be established rather than inherited. This is a premium sale where charging speed and rear-seat space are the two arguments that close it.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Large premium SUV demand in the Gulf, long highway distances, and fast-charging investment that rewards 5C capability." },
+   { "market": "Central Asia", "reason": "Open territory with buyers comparing against imported German SUVs; the 725 km CLTC range covers long distances between cities." },
+   { "market": "Southeast Asia", "reason": "Xpeng has regional distribution presence and premium SUV demand is rising in Singapore, Thailand and Malaysia." },
+   { "market": "Eastern Europe", "reason": "Premium SUV demand with expanding charging infrastructure and limited official Xpeng coverage outside Western Europe." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the G9 specifically — verify before quoting an RHD market. Charging is GB/T on China-market cars, CCS2 on European specification. The 5C charging capability applies to 2025-onward cars only, and requires a charger able to deliver that power — on a typical destination network the real-world time will be longer. Official export presence for this model is less established than for the G6, so for most destinations it moves through the parallel-export channel with the warranty implications that carries.",
+  "rivals": ["Tesla Model Y Performance", "Nio ES7", "Li Auto L7"],
+  "faqs": [
+   { "q": "What is 5C charging and does my market support it?", "a": "5C means the battery accepts a charging current five times its capacity in amp-hours, allowing 10 to 80 percent in about twelve minutes and roughly 200 km of range in five. It requires a high-power DC charger to deliver it — most public networks outside China and Western Europe cannot yet. The car still charges normally on slower chargers, just without the headline speed, so it is worth being honest with customers about local conditions." },
+   { "q": "How is the G9 different from the G6?", "a": "The G9 is larger — 4,891 mm on a 2,998 mm wheelbase against the G6's 4,753 mm and 2,890 mm — with a taller SUV body rather than a coupé roofline, bigger batteries up to 98 kWh, and more power at up to 423 kW. It also carries more equipment, including air suspension on higher trims. The G6 is the volume car; the G9 is the flagship for buyers who want size and presence." },
+   { "q": "Is the G9 officially exported to my market?", "a": "Xpeng's documented export footprint is clearer for the G6 than the G9, so for most destinations G9 units move through the parallel-export channel. That means we source the vehicles and handle export and destination documentation, but manufacturer warranty and after-sales are not automatically available locally. We confirm what official presence exists for your specific market before you commit rather than after the units ship." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/XPeng_G9",
+   "https://www.xpeng.com/"
+  ]
+ },
+ {
+  "brand_slug": "xpeng",
+  "slug": "p7plus",
+  "model": "Xpeng P7+ / P7",
+  "model_cn": "小鹏P7+ / P7",
+  "years": "2020–present",
+  "generation_note": "Three related cars share this name: the original P7 (2020–2025), the refreshed P7i (2023), and the second-generation P7 (2025–present) on a 5,017 mm body with 800 V and 5C charging as standard. The P7+ is the space-focused family variant. Specify exactly which one you want quoted.",
+  "body": "Fastback sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Second generation — 74.9 kWh LFP, RWD",
+    "power_kw": 270,
+    "power_ps": 367,
+    "torque_nm": 465,
+    "battery_kwh": 74.9,
+    "range_km": 702,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.8,
+    "top_speed_kmh": 230,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Second generation — 92.2 kWh NMC, RWD long range",
+    "power_kw": 270,
+    "power_ps": 367,
+    "torque_nm": 465,
+    "battery_kwh": 92.2,
+    "range_km": 820,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 230,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Second generation — dual motor AWD",
+    "power_kw": 437,
+    "power_ps": 594,
+    "torque_nm": 695,
+    "battery_kwh": 92.2,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 3.7,
+    "top_speed_kmh": 230,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5017, "width": 1970, "height": 1427, "wheelbase": 3008 },
+  "curb_weight_kg": 2220,
+  "cargo_l": null,
+  "trims": [
+   "74.9 kWh LFP RWD — 702 km CLTC",
+   "92.2 kWh NMC RWD — 820 km CLTC",
+   "92.2 kWh AWD — 437 kW, 3.7 s",
+   "Wing Edition with scissor doors"
+  ],
+  "highlights": [
+   { "title": "0.201 drag coefficient", "desc": "One of the lowest of any production car. That is why the second-generation P7 reaches 820 km CLTC on a 92.2 kWh pack — aerodynamics, not just battery size." },
+   { "title": "87-inch AR head-up display", "desc": "Co-developed with Huawei, paired with a 15.6-inch centre screen that moves on three axes and a 23-speaker audio system. The cabin closes sales in showroom demonstrations." },
+   { "title": "Three Turing AI chips", "desc": "750 TOPS each — 2,250 TOPS total. No other production sedan carries that much driver-assistance processing power." },
+   { "title": "800 volts and 5C standard", "desc": "Not an option on the second-generation car: every version has the fast-charging architecture, so you are not explaining trim differences to customers." }
+  ],
+  "equipment": {
+   "exterior": ["Scissor doors (Wing Edition)", "Flush door handles", "0.201 Cd body", "Liftback tailgate (second generation)"],
+   "interior": ["87\" AR head-up display", "15.6\" three-axis moveable centre screen", "23-speaker audio system"],
+   "safety": ["Three Turing AI chips at 750 TOPS each", "LiDAR (P7i and later)", "800 V architecture with 5C charging"]
+  },
+  "positioning": "The P7 is Xpeng's electric fastback sedan and the model the company built its reputation on. The second generation launched in 2025 is a substantially different car — 5,017 mm long on a 3,008 mm wheelbase with a liftback tailgate, an 0.201 drag coefficient, 800-volt architecture with 5C charging as standard, and up to 820 km CLTC from a 92.2 kWh pack. The dual-motor version produces 437 kW and reaches 100 km/h in 3.7 seconds.\n\nThe naming needs care: the original P7 ran 2020–2025, the P7i was a 2023 refresh, and the P7+ is the space-focused family variant. All three circulate in export channels. Xpeng states the second-generation car is intended for global markets but has not documented a specific export list, so most destinations will be served through the parallel-export channel until official distribution is appointed.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium sedan demand in the Gulf, long highway distances suited to 820 km CLTC, and fast-charging investment that rewards 5C." },
+   { "market": "Central Asia", "reason": "Buyers compare directly against imported German executive sedans; no established Xpeng channel in most of the region." },
+   { "market": "Southeast Asia", "reason": "Xpeng has regional presence and premium sedan demand is growing in Singapore, Thailand and Malaysia." },
+   { "market": "Eastern Europe", "reason": "Executive sedan demand with expanding fast-charging networks and limited official Xpeng coverage." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented — verify before quoting an RHD market. Charging is GB/T on China-market cars. Be precise about which car you are quoting: the original P7 (2020–2025), the P7i refresh, the second-generation P7 (2025–present) and the P7+ family variant are all different vehicles with different specifications, and all appear in export channels. Xpeng describes the second-generation car as intended for global markets but has not published a market-by-market list, so most destinations are parallel-export for now.",
+  "rivals": ["Tesla Model 3", "Zeekr 007", "BYD Seal"],
+  "faqs": [
+   { "q": "What is the difference between the P7, P7i and P7+?", "a": "The original P7 ran from 2020 to 2025 with up to 316 kW and 706 km NEDC. The P7i was a 2023 refresh adding LiDAR, Nvidia Orin chips and more power. The second-generation P7 launched in 2025 is a new car — longer at 5,017 mm, with a liftback tailgate, 800 V and 5C charging standard, and up to 437 kW. The P7+ is the variant that prioritises interior space for family use over outright technology. We state exactly which one is on the invoice." },
+   { "q": "Is the 820 km range figure comparable to European ratings?", "a": "No — 820 km is the CLTC rating, which is an optimistic cycle. A WLTP figure for the same car would be meaningfully lower, typically by 15 to 25 percent. When quoting into a European market, use WLTP figures where they exist so your customers can compare fairly. We always state which standard a number comes from, because mixing CLTC and WLTP figures across competing quotes creates disputes at delivery." },
+   { "q": "How practical is the 87-inch AR head-up display?", "a": "It projects navigation and driver-assistance information across a wide area of the windscreen, co-developed with Huawei. In a showroom it is one of the most effective demonstration features on any Chinese car — customers remember it. Function availability can vary by market because head-up display content is regulated differently in some countries, so we confirm what is enabled on the destination build." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/XPeng_P7",
+   "https://www.xpeng.com/"
+  ]
+ },
+ {
+  "brand_slug": "xpeng",
+  "slug": "x9",
+  "model": "Xpeng X9",
+  "model_cn": "小鹏X9",
+  "years": "2023–present",
+  "generation_note": "2025-onward cars use 94.8 kWh LFP and 105 kWh NMC packs; a 110 kWh version is specific to Thailand. A range-extender (PHEV) variant with a 63.3 kWh pack also exists.",
+  "body": "Luxury MPV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "84.5 kWh Eve LFP — FWD",
+    "power_kw": 235,
+    "power_ps": 320,
+    "torque_nm": 450,
+    "battery_kwh": 84.5,
+    "range_km": 610,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.7,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "101.5 kWh CALB NMC — dual motor AWD",
+    "power_kw": 370,
+    "power_ps": 503,
+    "torque_nm": 640,
+    "battery_kwh": 101.5,
+    "range_km": 702,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.7,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "PHEV",
+    "label": "Range-extender variant — 63.3 kWh LFP",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 63.3,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5316, "width": 1988, "height": 1785, "wheelbase": 3160 },
+  "curb_weight_kg": 2750,
+  "cargo_l": null,
+  "trims": [
+   "84.5 kWh LFP FWD — 610 km CLTC",
+   "101.5 kWh NMC AWD — 370 kW, 702 km CLTC, 5.7 s",
+   "110 kWh — Thailand market",
+   "Range-extender PHEV — 63.3 kWh"
+  ],
+  "highlights": [
+   { "title": "Right-hand drive across six markets", "desc": "Hong Kong, Thailand, Singapore, Malaysia, Australia and Indonesia all take RHD X9 officially. For an MPV that is exceptional coverage, and it means factory RHD rather than conversion." },
+   { "title": "Five degrees of rear-wheel steering as standard", "desc": "A 5,316 mm MPV that turns like a much smaller car. In multi-storey car parks and narrow city streets — where chauffeur MPVs actually spend their time — this is the feature drivers notice first." },
+   { "title": "Dual-chamber air suspension", "desc": "Ride quality is the entire proposition for a rear-seat passenger, and air suspension is what separates a premium MPV from a converted van." },
+   { "title": "A range-extender version exists", "desc": "The PHEV variant with a 63.3 kWh pack removes charging dependency entirely — the practical answer for markets where an operator cannot rely on public charging." }
+  ],
+  "equipment": {
+   "exterior": ["Powered sliding doors", "Dual-chamber air suspension", "Flush door handles", "5-degree rear-wheel steering"],
+   "interior": ["17.3\" infotainment display", "21.4\" rear passenger screen", "Seven seats in 2-2-3 layout", "Reclining second-row seats"],
+   "safety": ["LiDAR sensors", "Hawk Eye ADAS (2025+)", "800 V architecture with 3C charging"]
+  },
+  "positioning": "The X9 is Xpeng's luxury electric MPV — 5,316 mm long on a 3,160 mm wheelbase, seating seven in a 2-2-3 layout, with dual-chamber air suspension and five degrees of rear-wheel steering as standard. Battery options run from 84.5 kWh LFP to 105 kWh NMC, with a front-drive version at 235 kW and a dual-motor car producing 370 kW that reaches 100 km/h in 5.7 seconds despite weighing up to 2,750 kg.\n\nWhat makes it unusually exportable is right-hand-drive availability across Hong Kong, Thailand, Singapore, Malaysia, Australia and Indonesia — genuine factory RHD, not conversions. It targets Toyota Alphard and Honda Odyssey buyers: chauffeur companies, hotels, airport transfer fleets and large families. A range-extender variant also exists for markets where charging cannot be relied upon.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Thailand, Singapore, Malaysia and Indonesia are confirmed RHD export markets, and MPVs are the dominant family and business segment across the region." },
+   { "market": "Middle East", "reason": "Hotel, airport-transfer and large-family demand in the Gulf; rear-wheel steering makes a 5.3-metre vehicle usable in city traffic." },
+   { "market": "Australia and New Zealand", "reason": "Confirmed RHD market with premium MPV demand for both private and chauffeur use." },
+   { "market": "Central Asia", "reason": "Executive transport and large-family demand with no Xpeng distribution in place." }
+  ],
+  "export_notes": "Both LHD and factory RHD available — Hong Kong, Thailand, Singapore, Malaysia, Australia and Indonesia are confirmed RHD markets. Charging is GB/T on China-market cars. Note the kerb weight of up to 2,750 kg: check the driving-licence category and road-tax bracket for vehicles of this weight in your destination, since it occasionally causes registration problems. Thailand receives a market-specific 110 kWh battery, so confirm which pack applies to your units. The range-extender variant is the option to quote where public charging is unreliable.",
+  "rivals": ["Toyota Alphard", "Zeekr 009", "Denza D9"],
+  "faqs": [
+   { "q": "Is factory right-hand drive genuinely available?", "a": "Yes. Xpeng supplies right-hand-drive X9 to Hong Kong, Thailand, Singapore, Malaysia, Australia and Indonesia. These are factory builds on a production line, not aftermarket conversions, so build quality and homologation match the left-hand-drive car. RHD production is scheduled separately from LHD, so lead times are typically longer — tell us your destination early so we can confirm the slot before you commit to a delivery date." },
+   { "q": "Why does rear-wheel steering matter on an MPV?", "a": "Five degrees of rear-wheel steering shortens the turning circle substantially, which is what makes a 5,316 mm vehicle usable in multi-storey car parks, hotel forecourts and narrow city streets. That is precisely where chauffeur and airport-transfer MPVs spend their working lives. It is the single feature most likely to convince a fleet operator who has driven an Alphard for years." },
+   { "q": "Should I quote the electric or the range-extender version?", "a": "The battery-electric X9 is the better product where an operator has depot charging — lower running cost, quieter, and 702 km CLTC on the 101.5 kWh pack covers a full working day. The range-extender with its 63.3 kWh pack is the answer where public charging is unreliable or an operator cannot install a depot charger: it removes the dependency entirely at the cost of some efficiency." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/XPeng_X9",
+   "https://www.xpeng.com/"
+  ]
+ },
+ {
+  "brand_slug": "xpeng",
+  "slug": "mona-m03",
+  "model": "Xpeng Mona M03",
+  "model_cn": "小鹏MONA M03",
+  "years": "2024–present",
+  "generation_note": "Mona is Xpeng's mass-market sub-brand. The M03 passed 200,000 units produced in October 2025 and accounts for roughly 40 percent of Xpeng's monthly deliveries.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "51.8 kWh FinDreams LFP Blade — 515",
+    "power_kw": 140,
+    "power_ps": 190,
+    "torque_nm": null,
+    "battery_kwh": 51.8,
+    "range_km": 515,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.8,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "62.2 kWh FinDreams LFP Blade — 620",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": null,
+    "battery_kwh": 62.2,
+    "range_km": 620,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.4,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4780, "width": 1896, "height": 1445, "wheelbase": 2815 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "515 — 51.8 kWh, 140 kW, 515 km CLTC",
+   "620 — 62.2 kWh, 160 kW, 620 km CLTC",
+   "580 Max — driver-assistance package"
+  ],
+  "highlights": [
+   { "title": "620 km CLTC at entry-market money", "desc": "A 4,780 mm sedan with 620 km of CLTC range from a 62.2 kWh pack. The range-per-price ratio is the reason this car sells 200,000 units in roughly a year." },
+   { "title": "BYD Blade batteries", "desc": "The packs are FinDreams LFP Blade units — BYD's own cell technology, bought in by Xpeng. Long cycle life, strong thermal stability and a supply chain that is not going to disappear." },
+   { "title": "Xpeng's volume model", "desc": "Around 40 percent of Xpeng's monthly deliveries. High volume means mature production, cheap parts and fast availability — the practical advantages a first-time importer needs." },
+   { "title": "Export programme already running", "desc": "Germany, South Korea, Thailand and Cambodia have all received the M03, with the Middle East and North Africa as a declared export focus." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Flush door handles", "Low-drag body"],
+   "interior": ["Central touchscreen infotainment", "Digital instrument cluster"],
+   "safety": ["FinDreams LFP Blade battery", "Driver assistance package on Max trim"]
+  },
+  "positioning": "The Mona M03 is Xpeng's mass-market compact sedan, sold under the Mona sub-brand, and the company's highest-volume product — around 40 percent of monthly deliveries and more than 200,000 units built by late 2025. It is a 4,780 mm four-door on a 2,815 mm wheelbase with FinDreams LFP Blade batteries of 51.8 kWh or 62.2 kWh, delivering 515 or 620 km CLTC from 140 kW or 160 kW front-mounted motors.\n\nThe proposition is range and equipment per unit of price rather than performance. Xpeng began exporting it in October 2025, with Cambodia as the first overseas market and Germany, South Korea and Thailand following; the Middle East and North Africa are a declared focus. It is also moving in volume through parallel-export channels — Macao buyers reportedly pay a premium to import it privately. For a dealer opening an electric line-up in a price-sensitive market, this is the most straightforward Xpeng to start with.",
+  "best_markets": [
+   { "market": "Middle East and North Africa", "reason": "Declared as Xpeng's first export focus region for the M03, and price-sensitive buyers there respond to the range-per-cost ratio." },
+   { "market": "Southeast Asia", "reason": "Thailand and Cambodia already receive the model; urban commuting patterns suit a 620 km compact sedan." },
+   { "market": "Central Asia", "reason": "Entry-price electric demand with long distances between cities where 620 km CLTC is genuinely useful." },
+   { "market": "Latin America", "reason": "Growing appetite for affordable electric sedans in taxi and ride-hailing fleets where running cost decides purchases." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the M03 — verify before quoting an RHD market. Charging is GB/T on China-market cars, with DC charging at 72–92 kW and 30 to 80 percent in 26 minutes. Xpeng's official export programme started in October 2025 and is still expanding market by market, so for many destinations units currently move through the parallel-export channel — we will tell you which applies to yours. Because this is a high-volume model, availability and lead times are usually better than for Xpeng's premium products.",
+  "rivals": ["BYD Qin Plus EV", "Wuling Starlight", "Nio Firefly"],
+  "faqs": [
+   { "q": "Why is the M03 selling so well?", "a": "Range and equipment for the money. A 4,780 mm sedan with 620 km CLTC range from a proven BYD Blade LFP pack, at a price level normally associated with much smaller cars. It passed 200,000 units produced within roughly a year of launch and accounts for around 40 percent of Xpeng's monthly deliveries. For an importer, that volume means mature production quality and reliable parts supply." },
+   { "q": "Whose batteries does it use?", "a": "FinDreams LFP Blade packs — that is BYD's battery division, supplying a competitor. LFP chemistry contains no nickel or cobalt, tolerates heat well, and has a long cycle life, which suits hot markets and high-mileage fleet use. DC charging runs at 72 to 92 kW, taking about 26 minutes from 30 to 80 percent. It is not the fastest-charging Xpeng, but the technology is well proven." },
+   { "q": "Can I import the M03 officially?", "a": "Xpeng started an official export programme in October 2025, beginning with Cambodia and extending to Germany, South Korea and Thailand, with the Middle East and North Africa a declared focus. Coverage is still expanding market by market. Where official channels do not yet exist, the car moves through parallel export — which is already happening at volume. Tell us your destination and we will confirm which route applies before you order." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/XPeng_Mona_M03",
+   "https://cnevpost.com/2025/10/13/xpeng-begins-exporting-mona-m03-sedan/"
+  ]
+ }
+]

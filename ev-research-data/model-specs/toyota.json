@@ -1,0 +1,550 @@
+[
+ {
+  "brand_slug": "toyota",
+  "slug": "bz3",
+  "model": "Toyota bZ3",
+  "model_cn": "丰田bZ3",
+  "years": "2023–present",
+  "generation_note": "Developed jointly by Toyota, BYD and FAW Toyota through the BYD Toyota EV Technology joint venture. Uses BYD Blade batteries and BYD motor technology under a Toyota body.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "49.9 kWh BYD Blade LFP",
+    "power_kw": 135,
+    "power_ps": 184,
+    "torque_nm": null,
+    "battery_kwh": 49.9,
+    "range_km": 460,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "65.3 kWh BYD Blade LFP",
+    "power_kw": 180,
+    "power_ps": 245,
+    "torque_nm": null,
+    "battery_kwh": 65.3,
+    "range_km": 600,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4725, "width": 1835, "height": 1475, "wheelbase": 2880 },
+  "curb_weight_kg": 1840,
+  "cargo_l": null,
+  "trims": [
+   "49.9 kWh Blade — 135 kW",
+   "65.3 kWh Blade — 180 kW, 600 km CLTC"
+  ],
+  "highlights": [
+   { "title": "BYD Blade battery in a Toyota", "desc": "The bZ3 uses BYD's LFP Blade cells and motor technology under Toyota's body and quality control. For a buyer who trusts Toyota but wants proven Chinese battery technology, that combination is genuinely appealing." },
+   { "title": "Toyota's first electric sedan", "desc": "Built on the e-TNGA platform with a 0.218 drag coefficient. Toyota moved slowly into electric cars, and this is the product of that caution applied to a Chinese partnership." },
+   { "title": "2,880 mm wheelbase", "desc": "Long for a 4,725 mm sedan, which gives rear-seat space above the class norm — relevant for taxi, ride-hailing and corporate fleet buyers." },
+   { "title": "Toyota badge, Chinese price", "desc": "In markets where Toyota's reputation for durability is decisive, this is the only way to buy that badge on an electric car at a Chinese price point." }
+  ],
+  "equipment": {
+   "exterior": ["0.218 Cd body", "LED headlights", "17\" or 18\" wheels"],
+   "interior": ["Central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Toyota Safety Sense", "BYD Blade LFP battery", "e-TNGA platform"]
+  },
+  "positioning": "The bZ3 is Toyota's first battery-electric sedan, developed with BYD and FAW Toyota through their joint venture. It is a 4,725 mm four-door on a 2,880 mm wheelbase using BYD Blade LFP batteries of 49.9 or 65.3 kWh with front motors of 135 or 180 kW, rated up to 600 km CLTC.\n\nThe combination is the selling point: BYD's battery and motor technology, which has been proven across millions of vehicles, inside a Toyota-engineered body with Toyota's quality processes. It is a China-market car that Toyota does not export officially, so units move through the parallel channel. For buyers in markets where Toyota's reputation carries decisive weight but Chinese electric technology is what they actually want, there is no other product like it.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Toyota's brand strength in the Gulf is exceptional, and LFP chemistry suits the heat; no official electric Toyota alternative at this price." },
+   { "market": "Central Asia", "reason": "Toyota is the default trusted brand across the region, and buyers there are cautious about unfamiliar Chinese marques." },
+   { "market": "Africa", "reason": "Toyota's reputation for durability dominates purchasing decisions, and this is the affordable electric route to that badge." },
+   { "market": "Southeast Asia", "reason": "Very strong Toyota loyalty combined with growing electric interest and government incentives in several markets." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented — this is a China-market model and Toyota does not export it officially. Units move through the parallel-export channel: Toyota's own dealer network will generally not honour warranty on a parallel-imported China-market car, which is a significant disclosure given that buyers choose Toyota specifically for its service backing. Charging is GB/T. Be explicit with customers that the badge does not bring Toyota's usual warranty with it in this case.",
+  "rivals": ["BYD Qin Plus EV", "Nissan Sylphy Zero Emission", "Aion S"],
+  "faqs": [
+   { "q": "Is this really a Toyota or a rebadged BYD?", "a": "Both, genuinely. The battery is BYD's Blade LFP and the motor technology is BYD's, developed through the BYD Toyota EV Technology joint venture. The body, chassis tuning, interior and quality control are Toyota's, on the e-TNGA platform. It is not a rebadged BYD — it is a jointly engineered car. For a customer, that means Toyota's build standards with BYD's proven electric hardware." },
+   { "q": "Will Toyota honour the warranty in my market?", "a": "Generally no. The bZ3 is a China-market model that Toyota does not export officially, so a parallel-imported unit will usually not be covered by Toyota's local dealer network. That matters more than usual here, because buyers choose Toyota specifically for service backing. We are explicit about this before the order rather than letting the badge imply protection that does not exist." },
+   { "q": "Which battery version should I quote?", "a": "The 65.3 kWh at 600 km CLTC with the 180 kW motor. The range and performance gap over the 49.9 kWh car is substantial and the price step is usually modest. Both use BYD Blade LFP chemistry, which tolerates daily fast charging and heat well — a genuine advantage for taxi and fleet operators in hot markets, where NMC packs degrade faster." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toyota_bZ3",
+   "https://www.ftms.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "toyota",
+  "slug": "bz3x",
+  "model": "Toyota bZ3X",
+  "model_cn": "丰田铂智3X",
+  "years": "2025–present",
+  "generation_note": "Built by GAC Toyota and around 65 percent Chinese-developed. Launched March 2025 at a price that undercut most Chinese rivals.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "50.03 kWh LFP",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": null,
+    "battery_kwh": 50.03,
+    "range_km": 430,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "58 kWh LFP",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": null,
+    "battery_kwh": 58,
+    "range_km": 520,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "67.9 kWh LFP — long range",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": null,
+    "battery_kwh": 67.9,
+    "range_km": 610,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4600, "width": 1875, "height": 1645, "wheelbase": 2765 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "50.03 kWh — 430 km CLTC",
+   "58 kWh — 520 km CLTC",
+   "67.9 kWh — 610 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Around 65 percent Chinese-developed", "desc": "GAC Toyota led the engineering rather than adapting a Japanese design. That is why it is priced against Chinese rivals rather than above them, and why the technology is current." },
+   { "title": "610 km CLTC on the large pack", "desc": "The 67.9 kWh LFP battery delivers range competitive with anything in the compact electric SUV class, and LFP chemistry suits hot climates and high-cycle use." },
+   { "title": "Toyota badge at a Chinese price", "desc": "Launched in China at a price undercutting most domestic rivals. For markets where Toyota's reputation dominates purchase decisions, that combination is unusually powerful." },
+   { "title": "Three battery sizes", "desc": "50, 58 and 67.9 kWh lets a dealer position the same car against three different price points and use cases from one supply relationship." }
+  ],
+  "equipment": {
+   "exterior": ["Compact SUV body", "LED headlights", "Roof rails", "18\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Toyota Safety Sense", "LFP battery pack", "Multi-camera parking"]
+  },
+  "positioning": "The bZ3X is GAC Toyota's compact electric SUV, launched in March 2025 — 4,600 mm on a 2,765 mm wheelbase with LFP batteries of 50.03, 58 or 67.9 kWh giving 430 to 610 km CLTC from a 150 kW front motor.\n\nWhat makes it commercially interesting is that roughly 65 percent of the development was Chinese. GAC Toyota led the engineering rather than localising a Japanese design, which is why it launched at a price undercutting most Chinese rivals while carrying a Toyota badge. In markets where Toyota's reputation for durability decides purchases — much of Africa, Central Asia and Southeast Asia — that combination is difficult for a domestic Chinese brand to answer. It is a China-market model, so parallel export applies.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Toyota loyalty across the region is exceptional and electric incentives are expanding in Thailand, Indonesia and Vietnam." },
+   { "market": "Middle East", "reason": "Toyota dominates the Gulf market and LFP chemistry handles the heat; no comparable official electric Toyota at this price." },
+   { "market": "Africa", "reason": "Toyota's reputation determines most purchase decisions, and this is the affordable route to an electric one." },
+   { "market": "Central Asia", "reason": "Toyota is the default trusted brand and buyers are cautious about unfamiliar Chinese marques." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented — a China-market model that Toyota does not export officially. Parallel-export units will generally not be covered by Toyota's local dealer warranty, which is a significant disclosure since Toyota buyers specifically expect that backing. Charging is GB/T on China-market cars. The three battery sizes give substantially different ranges (430, 520 and 610 km CLTC), so specify precisely which one a quote covers.",
+  "rivals": ["BYD Atto 3", "Aion V", "MG ZS EV"],
+  "faqs": [
+   { "q": "How is this cheaper than Chinese rivals with a Toyota badge?", "a": "Because it was largely engineered in China. GAC Toyota led roughly 65 percent of the development using Chinese suppliers and Chinese cost structures, rather than adapting an expensive Japanese design. The result is a car built to Chinese market pricing that still passes Toyota's quality processes — which is exactly why it launched below most domestic competitors." },
+   { "q": "Does the Toyota badge bring Toyota's warranty?", "a": "Not on a parallel import. This is a China-market model Toyota does not export, so its local dealer networks will generally not honour warranty on an imported unit. This is the most important thing to explain to a customer, because people buy Toyota precisely for that service backing. The car's build quality is genuine; the warranty coverage in your market is not automatic." },
+   { "q": "Which battery for a hot-climate market?", "a": "All three are LFP, which is the right chemistry for heat and frequent fast charging — a genuine advantage over NMC-equipped rivals in the Gulf, Africa or Southeast Asia. Choose the size on range need and price: 58 kWh at 520 km CLTC is the balanced choice for most markets, 67.9 kWh at 610 km where distances between cities are long." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toyota_bZ3X",
+   "https://carnewschina.com/2025/03/07/all-electric-toyota-bz3x-suv-launched-for-15100-usd-its-65-chinese/"
+  ]
+ },
+ {
+  "brand_slug": "toyota",
+  "slug": "rav4",
+  "model": "Toyota RAV4 / Wildlander",
+  "model_cn": "丰田RAV4荣放 / 威兰达",
+  "years": "2019–present",
+  "generation_note": "Sold as the RAV4 by FAW Toyota and the Wildlander by GAC Toyota — the same vehicle with different styling. The 2026 models add larger screens and China-specific powertrain options not offered globally.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.0L hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or E-Four AWD",
+    "transmission": "e-CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.5L hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or E-Four AWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": 4620, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0L petrol — FWD or AWD",
+   "2.0L hybrid — FWD or E-Four",
+   "2.5L hybrid — FWD or E-Four",
+   "Wildlander (GAC Toyota) 4,600 mm / RAV4 (FAW Toyota) 4,620 mm"
+  ],
+  "highlights": [
+   { "title": "The world's best-selling SUV", "desc": "The RAV4 nameplate outsells every other SUV globally. Resale value, parts availability and buyer familiarity are all at a level no Chinese rival approaches." },
+   { "title": "China gets more powertrain choice", "desc": "The Chinese versions offer a 2.0-litre petrol plus 2.0 and 2.5-litre hybrids with front or E-Four all-wheel drive — a wider range than most global markets receive." },
+   { "title": "Larger screens than global cars", "desc": "The 2026 Chinese models carry significantly bigger displays than the equivalent cars sold in Europe or the United States, at a much lower price." },
+   { "title": "Hybrid without charging", "desc": "Toyota's e-CVT hybrid system self-charges. In markets with no electric infrastructure it delivers real fuel savings with no behaviour change required." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights", "18\" or 19\" wheels"],
+   "interior": ["Large central touchscreen (2026 models)", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Toyota Safety Sense", "E-Four all-wheel drive (hybrid)", "Multiple airbags"]
+  },
+  "positioning": "The RAV4 is the best-selling SUV in the world, and China builds it twice: as the RAV4 through FAW Toyota and as the Wildlander through GAC Toyota, the same vehicle with different front-end styling. Chinese versions offer a 2.0-litre petrol and 2.0 or 2.5-litre hybrids, with front-wheel drive or Toyota's E-Four all-wheel-drive system, and the 2026 models carry larger screens than their global equivalents at a considerably lower price.\n\nFor an importer the appeal is straightforward: this is the most universally trusted SUV nameplate in existence, and the Chinese-built version costs substantially less than the same car from Japan or Europe. The complication is that Toyota sells the RAV4 officially in almost every market, so a parallel-imported China car competes with the manufacturer's own product and carries no dealer warranty.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Enormous RAV4 demand with price sensitivity; China-built cars land far cheaper than Japanese-built equivalents." },
+   { "market": "Middle East", "reason": "Toyota dominates the Gulf, and the price gap between China and Japan-built cars is significant for fleet buyers." },
+   { "market": "Africa", "reason": "The RAV4 is a default choice across the continent and the Chinese price advantage is substantial." },
+   { "market": "Eastern Europe", "reason": "Strong RAV4 demand where buyers are willing to trade dealer warranty for a lower purchase price." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built RAV4 is not documented. Critical commercial point: Toyota sells the RAV4 officially almost everywhere, so you would be competing with the manufacturer's own product and a parallel-imported Chinese car carries no dealer warranty. The advantage is purely price. Specification also differs from global cars — Chinese models have different equipment, larger screens and China-specific powertrain combinations, so a customer expecting the local-market specification may be surprised. Confirm exactly which build and which badge (RAV4 or Wildlander) is on the invoice.",
+  "rivals": ["Honda CR-V", "Nissan X-Trail", "Chery Tiggo 8"],
+  "faqs": [
+   { "q": "What is the difference between the RAV4 and the Wildlander?", "a": "The same vehicle with different front-end styling and badging, built by Toyota's two Chinese joint ventures — FAW Toyota sells the RAV4, GAC Toyota sells the Wildlander. Dimensions differ marginally, 4,620 mm against 4,600 mm. Mechanically they are identical. Which one you can source depends on the supplier, and we state clearly which badge is on the units being quoted." },
+   { "q": "Why buy a Chinese RAV4 when Toyota sells it locally?", "a": "Purely price. The China-built car costs substantially less than the same model from Japan or Europe, and the 2026 Chinese versions actually carry larger screens and more equipment. What you give up is dealer warranty and the assurance of local-market specification. For fleet buyers calculating capital cost, that trade often works; for a private buyer wanting Toyota's service backing, it does not." },
+   { "q": "Is the hybrid worth the extra cost?", "a": "In most markets, yes. Toyota's hybrid system is the most proven in the world, self-charges with no infrastructure required, and delivers substantial real-world fuel savings. The 2.5-litre hybrid with E-Four all-wheel drive is the strongest version. Where fuel is very cheap and the price gap is large, the 2.0-litre petrol remains the pragmatic choice." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.carscoops.com/2025/11/toyota-rav4-twins-debut-in-china-with-larger-screens-and-ice-option/",
+   "https://en.wikipedia.org/wiki/Toyota_RAV4"
+  ]
+ },
+ {
+  "brand_slug": "toyota",
+  "slug": "corolla",
+  "model": "Toyota Corolla / Levin",
+  "model_cn": "丰田卡罗拉 / 雷凌",
+  "years": "2019–present",
+  "generation_note": "Sold as the Corolla by FAW Toyota and the Levin by GAC Toyota — twins with different styling. The 2026 models are stretched compared with global Corollas: the Levin GT runs a 2,750 mm wheelbase against the standard 2,700 mm.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.2L turbo petrol",
+    "power_kw": 85,
+    "power_ps": 116,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0L petrol",
+    "power_kw": 126,
+    "power_ps": 172,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "1.8L hybrid",
+    "power_kw": 100,
+    "power_ps": 137,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": 4635, "width": 1780, "height": 1455, "wheelbase": 2700 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.2T — 114 hp",
+   "2.0L — 170 hp",
+   "1.8L hybrid — 135 hp",
+   "Levin GT — 4,720 mm on 2,750 mm wheelbase"
+  ],
+  "highlights": [
+   { "title": "The best-selling car in history", "desc": "More than 50 million Corollas have been built. Every mechanic in the world knows the car, parts are universally available, and buyers need no persuading about reliability." },
+   { "title": "Stretched for China", "desc": "The Chinese versions have longer wheelbases than global Corollas — the Levin GT runs 2,750 mm — giving rear-seat space that matters for taxi and family use." },
+   { "title": "1.8-litre hybrid available", "desc": "Toyota's hybrid system in the world's most familiar sedan, self-charging with no infrastructure required. Ideal for taxi fleets where fuel is the largest operating cost." },
+   { "title": "12.1-inch display on 2026 cars", "desc": "The Chinese models carry considerably more cabin technology than global Corollas, reflecting what Chinese buyers expect at this price." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "16\" or 17\" wheels", "Compact sedan body"],
+   "interior": ["12.1-inch display (2026 models)", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Toyota Safety Sense", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Corolla is the best-selling car ever made, and China builds it as the Corolla through FAW Toyota and the Levin through GAC Toyota. Chinese versions are stretched compared with global cars — the standard car runs 4,635 mm on a 2,700 mm wheelbase and the Levin GT reaches 4,720 mm on 2,750 mm — with 1.2-litre turbo and 2.0-litre petrol engines plus a 1.8-litre hybrid, and a 12.1-inch display on 2026 models.\n\nFor taxi and ride-hailing fleets this is close to the ideal vehicle: universally serviceable, proven over decades, with a hybrid option that cuts fuel cost without needing any charging infrastructure. The Chinese-built car costs meaningfully less than Japanese production. Toyota sells the Corolla officially in almost every market, so a parallel import competes with the manufacturer and carries no dealer warranty — the advantage is price alone.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "The Corolla is a default choice and price sensitivity is high; China-built cars land considerably cheaper." },
+   { "market": "Africa", "reason": "Taxi and private demand across the continent, where the Corolla's reputation for surviving poor roads is decisive." },
+   { "market": "Middle East", "reason": "Fleet and taxi demand in the Gulf, with the hybrid version cutting fuel costs for high-mileage operators." },
+   { "market": "Latin America", "reason": "Strong Corolla demand where the Chinese price advantage over local or Japanese production is meaningful." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built cars are not documented. Toyota sells the Corolla officially in essentially every market, so a parallel-imported Chinese car competes with the manufacturer's own product without dealer warranty — price is the only advantage. Note the Chinese cars are dimensionally different from global Corollas (longer wheelbase) and carry different equipment, so a customer expecting local-market specification may be surprised. Confirm which badge, Corolla or Levin, and which body length is on the invoice.",
+  "rivals": ["Honda Civic", "Nissan Sylphy", "Chery Arrizo 8"],
+  "faqs": [
+   { "q": "Corolla or Levin — what is the difference?", "a": "Twins built by Toyota's two Chinese joint ventures: FAW Toyota sells the Corolla, GAC Toyota sells the Levin. Different front-end styling and badging, mechanically the same. The Levin GT is the stretched version at 4,720 mm on a 2,750 mm wheelbase. Which one you can source depends on the supplier, and we state exactly which badge and body length is on the invoice." },
+   { "q": "Is the hybrid right for a taxi fleet?", "a": "It is one of the strongest cases for it. Toyota's hybrid system is the most proven in the world, needs no charging infrastructure, and cuts fuel consumption substantially — which is the largest controllable cost in taxi operation. Combined with the Corolla's durability record, a hybrid Corolla taxi fleet has a very predictable cost per kilometre, which is what operators actually buy on." },
+   { "q": "How much cheaper is the Chinese-built car?", "a": "It depends on the destination and duty structure, but the ex-works difference against Japanese or European production is usually substantial. What you trade is dealer warranty and local-market specification. Since Toyota sells the Corolla officially almost everywhere, we would only recommend this route where the price gap genuinely outweighs losing warranty — typically fleet purchases rather than private sales." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.chinapev.com/faw/faw-toyota/all-new-toyota-corolla-launched-in-china-market-powered-by-1-2t-1-8l-hybrid-features-12-1in-display/",
+   "https://en.wikipedia.org/wiki/Toyota_Corolla_(E210)"
+  ]
+ },
+ {
+  "brand_slug": "toyota",
+  "slug": "highlander",
+  "model": "Toyota Highlander / Crown Kluger",
+  "model_cn": "丰田汉兰达 / 皇冠陆放",
+  "years": "2021–present",
+  "generation_note": "The Highlander is GAC Toyota's version and the Crown Kluger is FAW Toyota's upmarket twin, sold only in China. Both are three-row seven-seaters.",
+  "body": "Full-size seven-seat SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 182,
+    "power_ps": 248,
+    "torque_nm": 380,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "HEV",
+    "label": "2.5L hybrid",
+    "power_kw": 141,
+    "power_ps": 192,
+    "torque_nm": 238,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or E-Four AWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": 5015, "width": 1930, "height": 1750, "wheelbase": 2850 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.5L hybrid — 141 kW, seven seats standard",
+   "2.0T petrol AWD — 182 kW, 380 Nm",
+   "Crown Kluger — FAW Toyota upmarket version",
+   "Highlander — GAC Toyota version"
+  ],
+  "highlights": [
+   { "title": "Seven seats as standard", "desc": "The entire Crown Kluger range is seven-seat. In markets where large families are the norm, seat count decides the purchase before anything else is considered." },
+   { "title": "5,015 mm on a 2,850 mm wheelbase", "desc": "Genuinely full-size, with a third row usable by adults rather than children only — the distinction that separates a real seven-seater from a marketing claim." },
+   { "title": "Hybrid or turbo petrol", "desc": "A 2.5-litre hybrid for fuel economy or a 182 kW 2.0-litre turbo with all-wheel drive for performance. Both suit different market conditions from the same model line." },
+   { "title": "TSS 3.0 safety standard", "desc": "Toyota's latest Safety Sense package fitted across the range rather than as a premium option." }
+  ],
+  "equipment": {
+   "exterior": ["Full-size SUV body", "Roof rails", "19\" or 20\" wheels", "LED headlights"],
+   "interior": ["Seven seats in three rows", "Large central touchscreen", "Leather upholstery (trim dependent)"],
+   "safety": ["Toyota Safety Sense 3.0", "E-Four all-wheel drive (hybrid)", "Multiple airbags"]
+  },
+  "positioning": "The Highlander and its upmarket twin the Crown Kluger are Toyota's full-size three-row SUVs for China — 5,015 mm on a 2,850 mm wheelbase, seven seats standard, with a 141 kW 2.5-litre hybrid or a 182 kW 2.0-litre turbo producing 380 Nm through an 8-speed automatic with all-wheel drive.\n\nThe Crown Kluger is a China-only model, sold by FAW Toyota as a more upscale alternative to GAC Toyota's Highlander. For markets where large families are standard and Toyota's reputation dominates purchasing — the Gulf, Central Asia, much of Africa — a genuine seven-seat Toyota at Chinese pricing is a strong proposition. Both are China-market cars, so parallel export applies with no dealer warranty.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Large-family demand in the Gulf is exceptional and Toyota dominates the market; seven-seat SUVs are the family default." },
+   { "market": "Central Asia", "reason": "Multi-generational families and long distances, with Toyota as the most trusted brand across the region." },
+   { "market": "Africa", "reason": "Seven-seat capability plus Toyota durability reputation, at a price well below Japanese-built equivalents." },
+   { "market": "Southeast Asia", "reason": "Large-family transport is the core segment and Toyota loyalty is very strong across the region." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built versions are not documented. The Crown Kluger is a China-only model, so no official export exists for it anywhere — genuinely parallel-export. The Highlander is sold globally by Toyota, so a China-built one competes with the manufacturer's own product in most markets. Neither carries Toyota dealer warranty when parallel-imported. Note the 5,015 mm length against parking and registration rules in some markets. Confirm which badge and which powertrain is on the invoice.",
+  "rivals": ["Honda Pilot", "Chery Tiggo 9", "Hyundai Palisade"],
+  "faqs": [
+   { "q": "What is the Crown Kluger?", "a": "FAW Toyota's upmarket version of the Highlander, sold only in China. It carries Crown branding — a prestige nameplate in Japan and China — with a more upscale interior and standard seven seats. Because it exists nowhere else, it is genuinely exclusive in an export market, though it also means absolutely no official service or parts support outside China." },
+   { "q": "Hybrid or 2.0-litre turbo?", "a": "The 2.5-litre hybrid where fuel cost matters and the vehicle does city and suburban driving — it self-charges and Toyota's system is the most proven in the world. The 182 kW 2.0-litre turbo with all-wheel drive where customers want performance, tow, or drive sustained highway speeds in heat, as in the Gulf. The turbo has meaningfully more torque at 380 Nm." },
+   { "q": "Is the third row actually usable?", "a": "Yes, in this class. At 5,015 mm on a 2,850 mm wheelbase, the third row accommodates adults rather than children only, which is the distinction that matters when a customer is comparing against smaller seven-seaters that claim the same seat count. It is worth demonstrating physically in a showroom — the difference against a compact seven-seater is immediately obvious." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.autocango.com/carspecs-detail/Toyota-Crown-Kluger-WBXGDX",
+   "https://en.wikipedia.org/wiki/Toyota_Highlander"
+  ]
+ },
+ {
+  "brand_slug": "toyota",
+  "slug": "camry",
+  "model": "Toyota Camry",
+  "model_cn": "丰田凯美瑞",
+  "years": "2024–present (XV80)",
+  "generation_note": "The XV80 generation. China receives a 2.0-litre petrol plus 2.0 and 2.5-litre hybrids — a wider powertrain range than most markets.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L M20C-FKS petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.0L M20F-FXS hybrid",
+    "power_kw": 112,
+    "power_ps": 152,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "e-CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.5L A25D-FXS hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": 4920, "width": 1840, "height": 1445, "wheelbase": 2825 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0L petrol — CVT",
+   "2.0L hybrid — 152 hp",
+   "2.5L hybrid — flagship"
+  ],
+  "highlights": [
+   { "title": "The executive sedan benchmark", "desc": "The Camry is what a mid-size sedan is measured against in most of the world. Resale value, parts availability and buyer confidence are all at a level Chinese rivals cannot match." },
+   { "title": "Two hybrid systems offered", "desc": "China gets 2.0 and 2.5-litre hybrids plus a 2.0-litre petrol — more choice than most markets, letting a dealer position the same car across several price points." },
+   { "title": "4,920 mm on a 2,825 mm wheelbase", "desc": "Full mid-size proportions with the rear-seat space that makes it credible for corporate fleet and chauffeur work as well as private buyers." },
+   { "title": "Hybrid needs no charging", "desc": "Toyota's e-CVT hybrid self-charges. For taxi and executive fleets in markets with no electric infrastructure, it delivers the fuel saving without any operational change." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "17\" or 18\" wheels", "Mid-size sedan body"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Leather upholstery (trim dependent)"],
+   "safety": ["Toyota Safety Sense", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Camry is Toyota's mid-size sedan and the global benchmark for the class. The XV80 generation built in China runs 4,885 to 4,920 mm on a 2,825 mm wheelbase, with a 2.0-litre petrol engine and both 2.0 and 2.5-litre hybrid systems — a wider powertrain range than most markets receive.\n\nIts natural buyers are executive fleets, taxi operators and private buyers who want a large sedan that will run for years without trouble. The hybrid versions cut fuel costs substantially with no charging infrastructure required, which is the decisive argument for high-mileage fleet use. Toyota sells the Camry officially in most markets, so a China-built parallel import competes with the manufacturer's own car and carries no dealer warranty — the case rests on price.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "The Camry is a fleet and private staple across the Gulf, and the hybrid cuts running costs for high-mileage users." },
+   { "market": "Central Asia", "reason": "Strong mid-size sedan preference with Toyota as the most trusted brand; price sensitivity favours Chinese production." },
+   { "market": "Africa", "reason": "Executive and government fleet demand where Toyota's durability record decides purchases." },
+   { "market": "Southeast Asia", "reason": "Corporate and chauffeur fleet demand with very strong Toyota loyalty across the region." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built cars are not documented. Toyota sells the Camry officially in most markets, so a parallel-imported Chinese car competes with the manufacturer and carries no dealer warranty — the advantage is price only. Chinese specification differs from global cars in equipment and powertrain availability, so a customer expecting the local-market car may be surprised. Detailed China-specification power figures are not consistently published, so we obtain the manufacturer build sheet before quoting rather than estimating.",
+  "rivals": ["Honda Accord", "Nissan Teana", "Chery Arrizo 8"],
+  "faqs": [
+   { "q": "Which hybrid should I quote for a fleet?", "a": "The 2.0-litre hybrid for taxi and ride-hailing work — lower purchase price, lower duty in markets that tax on displacement, and adequate performance for city and intercity driving. The 2.5-litre hybrid suits executive and chauffeur fleets where refinement and overtaking performance matter. Both self-charge, so neither needs any infrastructure investment from the operator." },
+   { "q": "Why buy a China-built Camry rather than the local one?", "a": "Price, and only price. The China-built car lands considerably cheaper than Japanese or local production, but Toyota sells the Camry officially almost everywhere and a parallel import carries no dealer warranty. For a fleet buyer purchasing several units where capital cost limits fleet size, that trade can work. For a private buyer wanting Toyota's service backing, it usually does not, and we would say so." },
+   { "q": "Is the Chinese Camry the same car as the global one?", "a": "The same XV80 generation and platform, but with China-specific powertrain options and different equipment levels. China gets both 2.0 and 2.5-litre hybrids where some markets receive only one. Interior technology and trim also differ. It is a genuine Camry rather than a separate model, but do not assume a customer's expectations from the local-market car will match what arrives." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Toyota_Camry_(XV80)",
+   "https://www.auto-in-china.com/product/2025-toyota-camry-2-0l-152hp-l4-hybrid-china-car-exporter/"
+  ]
+ }
+]

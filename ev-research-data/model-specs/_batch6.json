@@ -1,0 +1,211 @@
+[
+ {
+  "brand_slug": "mazda",
+  "brand": "Mazda",
+  "brand_cn": "马自达",
+  "model": "Mazda EZ-6 / Mazda 6e",
+  "slug": "ez-6",
+  "body": "Mid-size sedan",
+  "fuel": "BEV and EREV",
+  "note": "Developed with Changan and built in China. Mazda exports it to Europe as the 6e — the clearest case of a China-built Mazda going global.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "mazda",
+  "brand": "Mazda",
+  "brand_cn": "马自达",
+  "model": "Mazda EZ-60",
+  "slug": "ez-60",
+  "body": "Mid-size SUV",
+  "fuel": "BEV and EREV",
+  "note": "The SUV companion to the EZ-6, also China-developed with Changan.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "mazda",
+  "brand": "Mazda",
+  "brand_cn": "马自达",
+  "model": "Mazda3 Axela",
+  "slug": "mazda3-axela",
+  "body": "Compact sedan",
+  "fuel": "Petrol",
+  "note": "The Chinese Mazda3, built by Changan Mazda with local specification.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "mazda",
+  "brand": "Mazda",
+  "brand_cn": "马自达",
+  "model": "Mazda CX-5 (China)",
+  "slug": "cx-5",
+  "body": "Mid-size SUV",
+  "fuel": "Petrol",
+  "note": "The long-running volume SUV of the Chinese range.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "mazda",
+  "brand": "Mazda",
+  "brand_cn": "马自达",
+  "model": "Mazda CX-50",
+  "slug": "cx-50",
+  "body": "Mid-size SUV",
+  "fuel": "Petrol and hybrid",
+  "note": "Built in China for Chinese buyers, including a hybrid version developed with Toyota technology.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "nissan",
+  "brand": "Nissan",
+  "brand_cn": "日产",
+  "model": "Nissan Sylphy",
+  "slug": "sylphy",
+  "body": "Compact sedan",
+  "fuel": "Petrol",
+  "note": "For years one of the single best-selling cars in China. Simple, durable and cheap to run — a natural fleet and taxi car.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "nissan",
+  "brand": "Nissan",
+  "brand_cn": "日产",
+  "model": "Nissan N7",
+  "slug": "n7",
+  "body": "Mid-size sedan",
+  "fuel": "BEV",
+  "note": "A China-developed electric sedan built by Dongfeng Nissan, and one of the models Nissan has earmarked for export from China.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "nissan",
+  "brand": "Nissan",
+  "brand_cn": "日产",
+  "model": "Nissan X-Trail (China)",
+  "slug": "x-trail",
+  "body": "Mid-size SUV",
+  "fuel": "Petrol and e-Power hybrid",
+  "note": "The Chinese X-Trail, offered with Nissan's e-Power series-hybrid drivetrain.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "nissan",
+  "brand": "Nissan",
+  "brand_cn": "日产",
+  "model": "Nissan Frontier Pro",
+  "slug": "frontier-pro",
+  "body": "Pickup",
+  "fuel": "Plug-in hybrid",
+  "note": "A China-developed plug-in hybrid pickup aimed at both the domestic market and export.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "nissan",
+  "brand": "Nissan",
+  "brand_cn": "日产",
+  "model": "Nissan Teana",
+  "slug": "teana",
+  "body": "Mid-size sedan",
+  "fuel": "Petrol",
+  "note": "The Chinese-market equivalent of the Altima, positioned as the comfortable family sedan of the range.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "tesla",
+  "brand": "Tesla",
+  "brand_cn": "特斯拉",
+  "model": "Tesla Model 3",
+  "slug": "model-3",
+  "body": "Mid-size sedan",
+  "fuel": "BEV",
+  "note": "Built at Giga Shanghai and exported worldwide by Tesla. The most widely recognised electric sedan in the world.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "tesla",
+  "brand": "Tesla",
+  "brand_cn": "特斯拉",
+  "model": "Tesla Model Y",
+  "slug": "model-y",
+  "body": "Mid-size SUV",
+  "fuel": "BEV",
+  "note": "Tesla's global volume model, also built in Shanghai and exported by Tesla to many markets.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "tesla",
+  "brand": "Tesla",
+  "brand_cn": "特斯拉",
+  "model": "Tesla Model Y L",
+  "slug": "model-y-l",
+  "body": "Six-seat SUV",
+  "fuel": "BEV",
+  "note": "A longer, three-row Model Y developed for the Chinese market — the one genuinely China-specific Tesla body.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "toyota",
+  "brand": "Toyota",
+  "brand_cn": "丰田",
+  "model": "Toyota bZ3",
+  "slug": "bz3",
+  "body": "Mid-size sedan",
+  "fuel": "BEV",
+  "note": "An electric sedan developed with BYD and built by FAW Toyota — Toyota badge, BYD Blade battery, sold only in China.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "toyota",
+  "brand": "Toyota",
+  "brand_cn": "丰田",
+  "model": "Toyota bZ3X",
+  "slug": "bz3x",
+  "body": "Compact SUV",
+  "fuel": "BEV",
+  "note": "A GAC Toyota electric SUV priced far below what a Toyota EV costs anywhere else in the world. China-only.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "toyota",
+  "brand": "Toyota",
+  "brand_cn": "丰田",
+  "model": "Toyota RAV4 / Wildlander",
+  "slug": "rav4",
+  "body": "Mid-size SUV",
+  "fuel": "Petrol and hybrid",
+  "note": "The same vehicle sold by both joint ventures under different names, with hybrid versions widely available.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "toyota",
+  "brand": "Toyota",
+  "brand_cn": "丰田",
+  "model": "Toyota Corolla / Levin",
+  "slug": "corolla",
+  "body": "Compact sedan",
+  "fuel": "Petrol and hybrid",
+  "note": "The world's best-known compact sedan, built by both Chinese joint ventures with local specification.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "toyota",
+  "brand": "Toyota",
+  "brand_cn": "丰田",
+  "model": "Toyota Highlander / Crown Kluger",
+  "slug": "highlander",
+  "body": "Full-size SUV",
+  "fuel": "Petrol and hybrid",
+  "note": "The seven-seat family SUV of the Chinese range, again twinned across the two joint ventures.",
+  "export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "toyota",
+  "brand": "Toyota",
+  "brand_cn": "丰田",
+  "model": "Toyota Camry (China)",
+  "slug": "camry",
+  "body": "Mid-size sedan",
+  "fuel": "Petrol and hybrid",
+  "note": "Built by GAC Toyota, the executive sedan of the Chinese line-up.",
+  "export_status": "parallel-only"
+ }
+]

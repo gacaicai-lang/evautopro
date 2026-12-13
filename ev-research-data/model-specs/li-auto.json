@@ -1,0 +1,457 @@
+[
+ {
+  "brand_slug": "li-auto",
+  "brand": "Li Auto",
+  "brand_cn": "理想",
+  "slug": "li-l6",
+  "model": "Li L6",
+  "model_cn": "理想L6",
+  "years": "2024–present",
+  "generation_note": "Li Auto's entry model, launched April 2024. Five seats rather than the six of the larger L-series cars, and the only one with an LFP battery. A second generation followed on 16 July 2026 with a 51 kWh Sunwoda LFP pack and 300 km CLTC electric range on a 4,935 mm body weighing 2,520 kg. The dimensions and kerb weight recorded here are the first generation, which Wikipedia gives as 2,330–2,345 kg.",
+  "body": "Mid-size SUV",
+  "fuel": "EREV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "First generation — 36.8 kWh CATL LFP with 1.5T range extender, dual motor AWD",
+    "power_kw": 300,
+    "power_ps": 408,
+    "torque_nm": 529,
+    "battery_kwh": 36.8,
+    "range_km": 1390,
+    "range_standard": "CLTC",
+    "electric_range_km": 212,
+    "accel_0_100_s": 5.4,
+    "top_speed_kmh": 180,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "Second generation (2026) — 51 kWh Sunwoda LFP with 1.5T range extender",
+    "power_kw": 300,
+    "power_ps": 408,
+    "torque_nm": 529,
+    "battery_kwh": 51.0,
+    "range_km": 1250,
+    "range_standard": "CLTC",
+    "electric_range_km": 300,
+    "accel_0_100_s": 5.4,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4925,
+   "width": 1960,
+   "height": 1735,
+   "wheelbase": 2920
+  },
+  "curb_weight_kg": 2345,
+  "cargo_l": null,
+  "trims": [
+   "First generation Pro / Max — 36.8 kWh LFP, 212 km CLTC electric (182 km WLTP), 1,390 km CLTC combined, 2,330–2,345 kg",
+   "Second generation (2026) Ultra — 51 kWh LFP, 300 km CLTC electric (245 km WLTC), 1,250 km CLTC combined, 2,520 kg"
+  ],
+  "highlights": [
+   {
+    "title": "The car that made Li Auto a volume brand",
+    "desc": "Launched in April 2024 as the cheapest L-series model, the L6 immediately became Li Auto's best seller and passed 200,000 deliveries within nine months. High volume means mature production and strong parts supply."
+   },
+   {
+    "title": "LFP battery, unlike the rest of the range",
+    "desc": "The L6 uses lithium iron phosphate where the L7 and L9 use NMC. LFP tolerates heat and repeated fast charging far better, which suits hot export markets and fleet use."
+   },
+   {
+    "title": "300 kW, and 212 or 300 km of electric range",
+    "desc": "Dual motors give 300 kW and 529 Nm through all-wheel drive, with 0–100 km/h in 5.4 seconds. The first generation covers 212 km CLTC on battery alone; the 2026 second generation raises that to 300 km on a 51 kWh pack."
+   },
+   {
+    "title": "Range-extender means no charging dependency",
+    "desc": "The 1.5-litre turbo engine only generates electricity — it never drives the wheels. The car always drives as an EV but needs no charging network at all, with 1,390 km CLTC combined on the first generation."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Full-width LED light bar",
+    "Flush door handles",
+    "19\" or 20\" wheels",
+    "Panoramic glass roof"
+   ],
+   "interior": [
+    "Dual dashboard displays",
+    "Five-seat layout",
+    "Premium audio",
+    "Refrigerator (trim dependent)"
+   ],
+   "safety": [
+    "Li Auto AD driver assistance",
+    "LFP battery pack",
+    "Dual-motor all-wheel drive"
+   ]
+  },
+  "positioning": "The L6 is Li Auto's entry model and its highest-volume car. The first generation, launched in April 2024, is a 4,925 mm five-seat SUV on a 2,920 mm wheelbase, pairing a 36.8 kWh CATL LFP battery with a 1.5-litre turbo generator and dual motors producing 300 kW and 529 Nm, for 212 km of CLTC electric range and 1,390 km CLTC combined. The second generation, launched in July 2026, moves to a 51 kWh Sunwoda LFP pack rated 300 km CLTC electric and 1,250 km combined on a slightly longer body.\n\nIt is the only L-series car with LFP chemistry, which matters for export: LFP handles heat and frequent fast charging far better than the NMC packs in the L7 and L9, making it the more durable choice for hot markets and high-mileage fleet duty. The range-extender layout means the car drives as an electric vehicle but requires no charging infrastructure. Li Auto runs no official export programme, so every destination is parallel-export with warranty and service arranged locally.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "LFP chemistry suits Gulf heat, and the range-extender removes any dependence on charging infrastructure."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Long distances with no charging network — 1,390 km CLTC combined on the first generation covers them without planning."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Premium SUV demand rising and LFP tolerates the year-round heat and humidity."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Cold weather where a range-extender avoids the winter range collapse that affects pure battery cars."
+   }
+  ],
+  "export_notes": "LHD; right-hand-drive is not documented — Li Auto has focused entirely on the Chinese market. No official export programme exists, so all destinations are parallel-export with warranty and service arranged locally. Charging is GB/T on China-market cars. The range-extender runs as a hybrid when the battery is depleted, so it functions with no charging at all. Two generations are now in circulation and they are not interchangeable: the 2024–2026 first generation has 36.8 kWh, 212 km CLTC electric and a 2,330–2,345 kg kerb weight, while the July 2026 second generation has 51 kWh, 300 km CLTC electric, a 4,935 mm body and 2,520 kg — state the generation and model year on every quote. Note also that the L6 is five-seat while the L7, L8 and L9 are six-seat — confirm which the customer actually needs.",
+  "rivals": [
+   "Aito M7",
+   "Leapmotor C16",
+   "Denza N9"
+  ],
+  "faqs": [
+   {
+    "q": "Why does the L6 use a different battery chemistry?",
+    "a": "Li Auto fitted LFP to the L6 to hit its lower price point, while the L7 and L9 use NMC. For export that is an advantage rather than a compromise: LFP tolerates heat and repeated fast charging much better and lasts longer under high cycle counts. In Gulf, African or Southeast Asian conditions, the L6's battery will outlive the more expensive cars' packs."
+   },
+   {
+    "q": "How does a range-extender differ from a plug-in hybrid?",
+    "a": "The 1.5-litre engine only generates electricity — it never drives the wheels. So the car always behaves as an electric vehicle: instant torque, no gear changes, quiet running. A conventional plug-in hybrid drives its wheels mechanically part of the time. For customers who want the electric experience without any charging infrastructure, the range-extender is the closer match."
+   },
+   {
+    "q": "Five seats or six?",
+    "a": "The L6 is five-seat only. The L7, L8 and L9 are six-seat with individual captain's chairs in the middle row. If your customer specifically wants three rows or the executive middle-row seating, the L6 will disappoint them regardless of its other merits — quote the L7 or L9 instead and be clear about the difference at the enquiry stage."
+   }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://cnevpost.com/2024/04/18/li-auto-launches-li-l6/",
+   "https://en.wikipedia.org/wiki/Li_L6"
+  ],
+  "official_export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "li-auto",
+  "brand": "Li Auto",
+  "brand_cn": "理想",
+  "slug": "li-l7",
+  "model": "Li L7",
+  "model_cn": "理想L7",
+  "years": "2023–present",
+  "generation_note": "The five-seat variant of Li Auto's mid-size L-series. The March 2024 facelift renamed the Air/Pro/Max trims to Pro/Max/Ultra and introduced the 42.8 kWh Sunwoda and 52.3 kWh CATL packs; the range was updated again in May 2025, when the Max moved to the 52.3 kWh pack and dual-chamber air suspension became standard.",
+  "body": "Full-size SUV",
+  "fuel": "EREV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "2023–2024 — 40.9 kWh NMC with 1.5T range extender",
+    "power_kw": 330,
+    "power_ps": 449,
+    "torque_nm": 620,
+    "battery_kwh": 40.9,
+    "range_km": 1315,
+    "range_standard": "CLTC",
+    "electric_range_km": 210,
+    "accel_0_100_s": 5.3,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "2024–present — 42.8 kWh Sunwoda NMC — Pro",
+    "power_kw": 330,
+    "power_ps": 449,
+    "torque_nm": 620,
+    "battery_kwh": 42.8,
+    "range_km": 1360,
+    "range_standard": "CLTC",
+    "electric_range_km": 225,
+    "accel_0_100_s": 5.3,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "2024–present — 52.3 kWh CATL NMC — Max / Ultra",
+    "power_kw": 330,
+    "power_ps": 449,
+    "torque_nm": 620,
+    "battery_kwh": 52.3,
+    "range_km": 1421,
+    "range_standard": "CLTC",
+    "electric_range_km": 286,
+    "accel_0_100_s": 5.3,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 5050,
+   "width": 1995,
+   "height": 1750,
+   "wheelbase": 3005
+  },
+  "curb_weight_kg": 2500,
+  "cargo_l": null,
+  "trims": [
+   "Pro — 42.8 kWh Sunwoda NMC, 225 km CLTC electric (190 km WLTC), 1,360 km CLTC combined",
+   "Max — 52.3 kWh CATL NMC, 286 km CLTC electric (240 km WLTC), 1,421 km CLTC combined",
+   "Ultra — 52.3 kWh CATL NMC, top specification",
+   "2023–2024 cars — 40.9 kWh NMC, 210 km CLTC electric (170 km WLTC), 1,315 km CLTC combined"
+  ],
+  "highlights": [
+   {
+    "title": "Three-metre wheelbase in a five-seat layout",
+    "desc": "5,050 mm long on a 3,005 mm wheelbase but configured for five rather than six. Rear passengers get limousine space instead of a third row."
+   },
+   {
+    "title": "620 Nm and 330 kW",
+    "desc": "330 kW (449 PS) through dual motors and all-wheel drive, 0–100 km/h in 5.3 seconds. Genuinely quick for a large family SUV, and the torque is delivered instantly."
+   },
+   {
+    "title": "286 km electric on the Max and Ultra",
+    "desc": "The 52.3 kWh pack is rated 286 km CLTC on battery alone and 1,421 km CLTC combined — well over a week of normal driving before the generator is needed at all."
+   },
+   {
+    "title": "Li Auto defined this segment",
+    "desc": "The L-series created China's range-extender SUV category and still leads it. The engineering is mature and the production volume is large."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Full-width LED light bar",
+    "Air suspension",
+    "20\" or 21\" wheels",
+    "Panoramic glass roof"
+   ],
+   "interior": [
+    "Dual 15.7-inch displays",
+    "Five-seat layout with reclining rear",
+    "Refrigerator",
+    "21-speaker audio"
+   ],
+   "safety": [
+    "Li Auto AD Max driver assistance",
+    "Air suspension",
+    "Dual-motor all-wheel drive"
+   ]
+  },
+  "positioning": "The L7 is the five-seat member of Li Auto's L-series — 5,050 mm on a 3,005 mm wheelbase, using NMC batteries of 40.9, 42.8 or 52.3 kWh with a 1.5-litre turbo generator and dual motors producing 330 kW and 620 Nm. Electric range runs from 210 km CLTC on the earliest cars to 286 km on the 52.3 kWh Max and Ultra, with up to 1,421 km CLTC combined, and every version reaches 100 km/h in 5.3 seconds at a kerb weight of 2,450–2,500 kg.\n\nThe five-seat configuration is the point: it has close to the L9's footprint but devotes the space to rear-seat comfort rather than a third row, with reclining seats, a refrigerator and dual-chamber air suspension since the May 2025 update. Li Auto created China's range-extender SUV segment and still leads it, so the engineering is mature and volumes are high. There is no official export programme, so parallel-export applies with warranty and service arranged locally.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Large luxury SUV demand in the Gulf where rear-seat comfort matters and charging infrastructure is still developing."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Long distances with sparse charging; up to 1,421 km CLTC combined covers any journey without planning."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Cold weather where range-extenders avoid the winter range loss that hurts pure battery cars."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Premium SUV demand growing, with executive buyers who value rear-seat space."
+   }
+  ],
+  "export_notes": "LHD; right-hand-drive is not documented — Li Auto builds only for China. No official export programme, so parallel-export applies with no manufacturer warranty abroad. Charging is GB/T. Three battery versions have been sold and they are easy to confuse: 40.9 kWh on 2023–2024 cars, then 42.8 kWh Sunwoda on the Pro and 52.3 kWh CATL on the Max and Ultra — confirm the pack, not just the trim name, because the Max moved from 42.8 to 52.3 kWh in May 2025. Kerb weight is 2,450–2,500 kg, which is worth checking against local licence categories. NMC chemistry on the L7 degrades faster than the L6's LFP under frequent fast charging and high heat — worth noting for hot-climate fleet buyers, where the L6 may actually serve better despite being the cheaper car. The range-extender needs no charging to function.",
+  "rivals": [
+   "Aito M7",
+   "Denza N9",
+   "Voyah Free"
+  ],
+  "faqs": [
+   {
+    "q": "L7 or L9 — what is the real difference?",
+    "a": "The first-generation L9 is longer at 5,218 mm with six seats in three rows and a larger battery; the L7 is 5,050 mm with five seats and devotes that space to rear-passenger comfort instead. Both share the range-extender drivetrain, 330 kW and 620 Nm. If your customer carries more than five people the L9 is necessary; if not, the L7 gives better rear-seat space for less money."
+   },
+   {
+    "q": "Which battery version should I order?",
+    "a": "The 52.3 kWh pack fitted to the Max and Ultra, rated 286 km CLTC electric and 1,421 km CLTC combined. The step up from the 42.8 kWh Pro is meaningful in daily use — most owners would rarely start the engine. It also brings the higher driver-assistance specification. The Pro makes sense only where landed cost is the deciding factor."
+   },
+   {
+    "q": "Can I get service support outside China?",
+    "a": "No. Li Auto has no export programme and no overseas dealer network, so a parallel-imported L7 has no manufacturer warranty or service anywhere. That is significant for a vehicle at this price with air suspension and a complex hybrid drivetrain. We would want to know your service arrangement before recommending it to a customer."
+   }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Li_L7",
+   "https://carnewschina.com/2025/05/08/li-auto-launched-updated-l-series-erev-crossovers-in-china/"
+  ],
+  "official_export_status": "parallel-only"
+ },
+ {
+  "brand_slug": "li-auto",
+  "brand": "Li Auto",
+  "brand_cn": "理想",
+  "slug": "li-l9",
+  "model": "Li L9",
+  "model_cn": "理想L9",
+  "years": "2022–present",
+  "generation_note": "Li Auto's flagship. The first generation launched in June 2022 with a 42.6 kWh pack and moved to 52.3 kWh in 2024; it measures 5,218 × 1,998 × 1,800 mm on a 3,105 mm wheelbase and weighs 2,520–2,570 kg. A second generation was unveiled in February 2026 and launched in May 2026 with a 72.7 kWh battery, 420 km CLTC electric range, steer-by-wire and four-wheel steering; it is larger at 5,255 × 2,000 × 1,810 mm on a 3,125 mm wheelbase and heavier at 2,755–2,835 kg. The dimensions and kerb weight fields below are the first generation.",
+  "body": "Full-size six-seat SUV",
+  "fuel": "EREV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "EREV",
+    "label": "First gen 2022–23 — 42.6 kWh CATL NMC with 1.5T range extender",
+    "power_kw": 330,
+    "power_ps": 449,
+    "torque_nm": 620,
+    "battery_kwh": 42.6,
+    "range_km": null,
+    "range_standard": "CLTC",
+    "electric_range_km": 215,
+    "accel_0_100_s": 5.3,
+    "top_speed_kmh": 180,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "First gen 2024–25 — 52.3 kWh CATL NMC with 1.5T range extender",
+    "power_kw": 330,
+    "power_ps": 449,
+    "torque_nm": 620,
+    "battery_kwh": 52.3,
+    "range_km": 1412,
+    "range_standard": "CLTC",
+    "electric_range_km": 280,
+    "accel_0_100_s": 5.3,
+    "top_speed_kmh": 180,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "Second gen (2026) — 72.7 kWh CATL NMC",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 72.7,
+    "range_km": 1650,
+    "range_standard": "CLTC",
+    "electric_range_km": 420,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 5218,
+   "width": 1998,
+   "height": 1800,
+   "wheelbase": 3105
+  },
+  "curb_weight_kg": 2570,
+  "cargo_l": null,
+  "trims": [
+   "First gen 2022–23 — 42.6 kWh NMC, 215 km CLTC electric (175 km WLTP), 2,520 kg",
+   "First gen 2024–25 — 52.3 kWh NMC, 280 km CLTC electric (235 km WLTP), 1,412 km CLTC combined, 2,570 kg",
+   "Second gen (2026) — 72.7 kWh NMC, 420 km CLTC electric (332–340 km WLTP), 1,650 km CLTC combined, 2,755–2,835 kg"
+  ],
+  "highlights": [
+   {
+    "title": "The car that defined the segment",
+    "desc": "The L9 created China's six-seat range-extender flagship category in 2022. Every rival here — Aito M9, Denza N9, Voyah Taishan — is answering this car."
+   },
+   {
+    "title": "1,650 km total range on the second generation",
+    "desc": "420 km CLTC on electricity alone plus the generator, against 280 km and 1,412 km CLTC on the current first-generation cars. It crosses a country without stopping."
+   },
+   {
+    "title": "Six seats with genuine executive comfort",
+    "desc": "Three rows of two, with individual captain's chairs, air suspension and a 21.4-inch rear display on 2025 cars. Built for people who are driven."
+   },
+   {
+    "title": "Dual-chamber air suspension",
+    "desc": "Upgraded in the 2025 update. Ride quality is the single thing rear passengers notice most, and this is where the L9 spends its engineering budget."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Full-width LED light bar",
+    "Dual-chamber air suspension",
+    "21\" wheels",
+    "Panoramic glass roof"
+   ],
+   "interior": [
+    "Dual 15.7-inch front displays",
+    "21.4-inch rear display (2025+)",
+    "Six seats in 2+2+2",
+    "Refrigerator",
+    "Premium audio"
+   ],
+   "safety": [
+    "Li Auto AD Max with LiDAR",
+    "Air suspension",
+    "Four-wheel steering (second generation)"
+   ]
+  },
+  "positioning": "The L9 is Li Auto's flagship and the vehicle that created China's six-seat range-extender SUV segment in 2022. The first generation is 5,218 mm on a 3,105 mm wheelbase with a 52.3 kWh NMC battery, a 1.5-litre turbo generator and dual motors producing 330 kW and 620 Nm, reaching 100 km/h in 5.3 seconds with 280 km CLTC electric range and 1,412 km CLTC combined. The 2026 second generation raises this to 72.7 kWh, 420 km electric and 1,650 km combined, adding steer-by-wire and four-wheel steering on a longer, heavier body.\n\nEvery competitor in this class — the Aito M9, Denza N9, Voyah Taishan — exists in response to the L9. For an importer it is the benchmark product: proven, high-volume and with the strongest brand recognition in the category, which shortens the explaining a dealer has to do. There is no official export programme, so it moves on parallel-export terms with warranty and service arranged locally.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Full-size luxury SUV demand in the Gulf is the strongest anywhere, and six-seat family transport is the norm."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Very long distances with almost no charging network — 1,412 km CLTC combined answers that completely."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Large luxury SUV appetite and a drivetrain that avoids winter battery range collapse."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Executive and large-family transport where the L9's reputation has already spread through Chinese business communities."
+   }
+  ],
+  "export_notes": "LHD; right-hand-drive is not documented. Li Auto runs no official export programme and has no overseas dealer network, so parallel-export applies with no manufacturer warranty or service abroad. Charging is GB/T. Two generations exist with substantially different batteries and range — 52.3 kWh / 280 km CLTC electric and 1,412 km combined on the current first generation, against 72.7 kWh / 420 km and 1,650 km on the 2026 second generation — and both circulate in export channels, so we state the generation and model year on every quote. Kerb weight rises from 2,520–2,570 kg on the first generation to 2,755–2,835 kg on the second, which should be checked against local licence categories. Wikipedia also lists Kostanay, Kazakhstan as an assembly site for the second generation alongside Changzhou; that is local assembly rather than an export programme, but it is worth verifying if a Central Asian customer asks about locally built cars.",
+  "rivals": [
+   "Aito M9",
+   "Denza N9",
+   "Voyah Taishan"
+  ],
+  "faqs": [
+   {
+    "q": "Why is the L9 the benchmark in this class?",
+    "a": "It created the category. When Li Auto launched it in 2022, a six-seat range-extender flagship with air suspension and a large battery did not exist in China. It sold in volume immediately, and the Aito M9, Denza N9 and Voyah Taishan were all developed in response. For a customer comparing options, the L9 is the reference point the others are measured against."
+   },
+   {
+    "q": "Which generation should I source?",
+    "a": "The first generation is proven, widely available and cheaper, with 280 km CLTC electric range and 1,412 km CLTC combined on the 52.3 kWh cars. The 2026 second generation offers 420 km electric and 1,650 km combined plus steer-by-wire and four-wheel steering, but has a short field history and is heavier at up to 2,835 kg, which can affect licence categories. For most buyers the first generation is the safer purchase."
+   },
+   {
+    "q": "Is the lack of any overseas support a dealbreaker?",
+    "a": "It is a genuine risk that must be disclosed. Li Auto has no export programme, no overseas dealers and no international warranty — this is a China-only manufacturer. For a vehicle with air suspension, LiDAR-based driver assistance and a complex range-extender drivetrain, service capability has to be arranged independently before you commit. We will not present it as anything other than what it is."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Li_L9",
+   "https://carnewschina.com/2025/05/08/li-auto-launched-updated-l-series-erev-crossovers-in-china/",
+   "https://data.carnewschina.com/database/ideal-vehicle/li-auto-l9/2024/params"
+  ],
+  "official_export_status": "parallel-only"
+ }
+]

@@ -1,0 +1,46 @@
+// Every brand the site publishes a page for — the single list behind /brands/ and behind any
+// template that needs to recognise a brand by name (the news template uses it to bridge an article
+// that mentions "Changan" to /brands/changan/). It used to live inline in brands/index.astro, which
+// meant nothing else could read it.
+export type BrandEntry = { slug: string; name: string; cn: string; type: string; country: string; authorized: boolean };
+
+export const brandList: BrandEntry[] = [
+  { slug: 'aito', name: 'AITO', cn: '问界', type: 'EV+EREV', country: 'China', authorized: false },
+  { slug: 'avatr', name: 'AVATR', cn: '阿维塔', type: 'EV', country: 'China', authorized: false },
+  { slug: 'aion', name: 'Aion', cn: '埃安', type: 'EV', country: 'China', authorized: false },
+  { slug: 'audi', name: 'Audi', cn: '奥迪', type: 'JV', country: 'Germany', authorized: false },
+  { slug: 'bmw', name: 'BMW', cn: '宝马', type: 'JV', country: 'Germany', authorized: false },
+  { slug: 'byd', name: 'BYD', cn: '比亚迪', type: 'EV+PHEV', country: 'China', authorized: false },
+  { slug: 'byd-leopard', name: 'BYD Leopard', cn: '方程豹', type: 'EV+EREV', country: 'China', authorized: false },
+  { slug: 'buick', name: 'Buick', cn: '别克', type: 'JV', country: 'USA', authorized: false },
+  { slug: 'changan', name: 'Changan', cn: '长安', type: 'EV+PHEV+ICE', country: 'China', authorized: true },
+  { slug: 'chery', name: 'Chery', cn: '奇瑞', type: 'EV+PHEV+ICE', country: 'China', authorized: false },
+  { slug: 'chevrolet', name: 'Chevrolet', cn: '雪佛兰', type: 'JV', country: 'USA', authorized: false },
+  { slug: 'deepal', name: 'Deepal', cn: '深蓝', type: 'EV+EREV', country: 'China', authorized: true },
+  { slug: 'denza', name: 'Denza', cn: '腾势', type: 'EV', country: 'China', authorized: false },
+  { slug: 'dongfeng', name: 'Dongfeng', cn: '东风', type: 'EV+ICE', country: 'China', authorized: false },
+  { slug: 'foton', name: 'Foton', cn: '福田', type: 'Commercial+EV', country: 'China', authorized: false },
+  { slug: 'ford', name: 'Ford', cn: '福特', type: 'JV', country: 'USA', authorized: false },
+  { slug: 'gac-mitsubishi', name: 'GAC Mitsubishi', cn: '广汽三菱', type: 'JV', country: 'China', authorized: false },
+  { slug: 'geely', name: 'Geely', cn: '吉利', type: 'EV+PHEV+ICE', country: 'China', authorized: true },
+  { slug: 'haval', name: 'Haval', cn: '哈弗', type: 'SUV+EV', country: 'China', authorized: false },
+  { slug: 'honda', name: 'Honda', cn: '本田', type: 'JV', country: 'Japan', authorized: false },
+  { slug: 'hyundai', name: 'Hyundai', cn: '现代', type: 'JV', country: 'Korea', authorized: false },
+  { slug: 'jetour', name: 'Jetour', cn: '捷途', type: 'SUV', country: 'China', authorized: true },
+  { slug: 'kia', name: 'Kia', cn: '起亚', type: 'JV', country: 'Korea', authorized: false },
+  { slug: 'leapmotor', name: 'Leapmotor', cn: '零跑', type: 'EV', country: 'China', authorized: false },
+  { slug: 'li-auto', name: 'Li Auto', cn: '理想', type: 'EREV', country: 'China', authorized: false },
+  { slug: 'lexus', name: 'Lexus', cn: '雷克萨斯', type: 'Import', country: 'Japan', authorized: false },
+  { slug: 'mazda', name: 'Mazda', cn: '马自达', type: 'JV', country: 'Japan', authorized: false },
+  { slug: 'nissan', name: 'Nissan', cn: '日产', type: 'JV', country: 'Japan', authorized: false },
+  { slug: 'qiyuan', name: 'Qiyuan', cn: '启源', type: 'EV+PHEV', country: 'China', authorized: true },
+  { slug: 'saic', name: 'SAIC', cn: '上汽', type: 'EV+ICE', country: 'China', authorized: false },
+  { slug: 'tesla', name: 'Tesla', cn: '特斯拉', type: 'EV', country: 'USA', authorized: false },
+  { slug: 'toyota', name: 'Toyota', cn: '丰田', type: 'JV', country: 'Japan', authorized: false },
+  { slug: 'volkswagen', name: 'Volkswagen', cn: '大众', type: 'JV', country: 'Germany', authorized: true },
+  { slug: 'voyah', name: 'Voyah', cn: '岚图', type: 'EV+EREV', country: 'China', authorized: false },
+  { slug: 'wuling', name: 'Wuling', cn: '五菱', type: 'EV', country: 'China', authorized: false },
+  { slug: 'xiaomi', name: 'Xiaomi', cn: '小米', type: 'EV', country: 'China', authorized: false },
+  { slug: 'xpeng', name: 'Xpeng', cn: '小鹏', type: 'EV', country: 'China', authorized: false },
+  { slug: 'zeekr', name: 'Zeekr', cn: '极氪', type: 'EV', country: 'China', authorized: false },
+];

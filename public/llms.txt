@@ -6,7 +6,6 @@
 
 - Website: https://evautopro.com/
 - Brand: EV Auto Pro
-- Legal name shown on the website: Shandong Wencai Import & Export Co., Ltd.
 - Primary audience: overseas vehicle importers, dealers, distributors, fleets, and business buyers
 - Primary language: English
 - Business scope presented on the website: Chinese EV and vehicle sourcing, inspection, export documentation, shipping, and after-sales coordination
@@ -15,6 +14,7 @@
 
 - [Vehicle catalogue](https://evautopro.com/cars/)
 - [Brands](https://evautopro.com/brands/)
+- [Ambulances from China (transport, ICU, negative-pressure; electric or diesel; quote on request)](https://evautopro.com/ambulances/)
 - [Export services](https://evautopro.com/services/)
 - [Target markets](https://evautopro.com/markets/)
 - [Buying and import guides](https://evautopro.com/news/)

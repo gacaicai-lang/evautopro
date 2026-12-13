@@ -1,0 +1,471 @@
+[
+ {
+  "brand_slug": "saic",
+  "slug": "mg4-ev",
+  "model": "MG4 EV",
+  "model_cn": "MG4 / 木兰",
+  "years": "2022–present",
+  "generation_note": "Second generation from July 2025 moved to front-wheel drive with smaller LFP and semi-solid-state packs. The first generation (2022–2025) is rear-wheel drive with much larger batteries — a genuinely different car, so confirm which you are quoting.",
+  "body": "Compact hatchback",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Gen 1 — 51 kWh LFP, RWD",
+    "power_kw": 125,
+    "power_ps": 170,
+    "torque_nm": 250,
+    "battery_kwh": 51,
+    "range_km": 350,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.9,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Gen 1 — 77 kWh NMC, RWD long range",
+    "power_kw": 180,
+    "power_ps": 245,
+    "torque_nm": 250,
+    "battery_kwh": 77,
+    "range_km": 520,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.5,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Gen 1 XPower — dual motor AWD",
+    "power_kw": 320,
+    "power_ps": 435,
+    "torque_nm": 600,
+    "battery_kwh": 64,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 3.8,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Gen 2 — 53.9 kWh LFP, FWD",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 250,
+    "battery_kwh": 53.9,
+    "range_km": 416,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4395, "width": 1842, "height": 1551, "wheelbase": 2750 },
+  "curb_weight_kg": 1803,
+  "cargo_l": null,
+  "trims": [
+   "Gen 1 51 kWh LFP RWD — 350 km WLTP",
+   "Gen 1 64 kWh NMC — mid",
+   "Gen 1 77 kWh NMC RWD — 520 km WLTP",
+   "Gen 1 XPower AWD — 320 kW, 3.8 s",
+   "Gen 2 42.8 / 53.9 kWh LFP FWD — 316–416 km WLTP"
+  ],
+  "highlights": [
+   { "title": "Genuinely established in Europe", "desc": "Over 13,000 units sold in Germany alone in 2023. WLTP certification and a real European service network already exist, which no other Chinese hatchback in this class can claim to the same degree." },
+   { "title": "Rear-wheel drive on the first generation", "desc": "Unusual and desirable at this price. It gives better balance and traction than the front-drive rivals, and it is why the MG4 reviewed so well in Europe." },
+   { "title": "MG is a familiar badge", "desc": "SAIC owns MG, and in the UK, Australia, India, Thailand and the Gulf the name carries decades of recognition. That removes the brand obstacle that slows every other Chinese import." },
+   { "title": "Assembled in several countries", "desc": "SAIC builds MG products in China, Thailand, India, Indonesia and elsewhere, so regional homologation and parts networks are established." }
+  ],
+  "equipment": {
+   "exterior": ["Five-door hatchback body", "17\" or 18\" wheels", "Rear spoiler (trim dependent)"],
+   "interior": ["10.25\" infotainment", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["MG Pilot driver assistance", "Six airbags", "LFP or NMC battery options"]
+  },
+  "positioning": "The MG4 is SAIC's compact electric hatchback and one of the genuine success stories of Chinese electric vehicles in Europe — over 13,000 sold in Germany alone in 2023. The first generation (2022–2025) is a 4,287 mm rear-wheel-drive hatchback with LFP and NMC batteries from 51 to 77 kWh giving 350 to 520 km WLTP, plus a 320 kW XPower all-wheel-drive version. The second generation from July 2025 switches to front-wheel drive with smaller 42.8 and 53.9 kWh LFP packs.\n\nThe MG badge is the commercial advantage. SAIC bought the name, and in the UK, Australia, India, Thailand and the Gulf it carries recognition no new Chinese brand can buy. Combined with European WLTP certification and assembly in several countries, this is the most straightforward Chinese electric car to import into an established market — though it also means SAIC's own distributors already cover many of them.",
+  "best_markets": [
+   { "market": "Europe and Eastern Europe", "reason": "WLTP certification exists and the model already sells in volume; eastward markets can reference that approval." },
+   { "market": "Southeast Asia", "reason": "Thai assembly and MG's strong regional brand presence; RHD available in several markets." },
+   { "market": "Middle East", "reason": "MG is a well-established badge across the GCC with existing dealer networks." },
+   { "market": "Latin America", "reason": "Mexico is a confirmed market and MG has been expanding across the region." }
+  ],
+  "export_notes": "Both LHD and RHD available — MG supplies right-hand drive to the UK, Australia, Thailand and other markets. Confirmed markets include Europe, the UK, Australia, several Asian markets, Mexico and the Middle East, with assembly in China, Thailand, India and Indonesia. Because SAIC has its own distributor network in most of these, check whether your destination is covered before committing — factory warranty follows that channel. Critical: the two generations differ fundamentally (RWD with up to 77 kWh versus FWD with up to 53.9 kWh), so state which one every quote covers.",
+  "rivals": ["Volkswagen ID.3", "BYD Dolphin", "Wuling Bingo"],
+  "faqs": [
+   { "q": "Which generation should I be importing?", "a": "It depends on the market. The first generation is rear-wheel drive with batteries up to 77 kWh and 520 km WLTP — the better car, and the one that earned the MG4's reputation in Europe. The second generation from July 2025 is front-wheel drive with smaller packs and lower cost. If your customers value driving quality and range, source first-generation stock; if landed price decides, the second generation is cheaper." },
+   { "q": "Does the MG badge actually help sell the car?", "a": "Considerably, in the right markets. In the UK, Australia, India, Thailand and the Gulf, MG has decades of name recognition, and buyers who would hesitate over an unknown Chinese brand accept MG without question. SAIC has owned the name since 2007 and the cars are entirely Chinese, but the badge does the trust-building work that otherwise takes years." },
+   { "q": "Is MG already selling in my market?", "a": "Very likely. SAIC operates MG distribution across Europe, the UK, Australia, New Zealand, much of Southeast Asia, India, the GCC and Mexico, with local assembly in several. Where an official distributor exists you would compete with them directly and the factory warranty follows their channel. Tell us your destination and we will confirm MG's presence before you order." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MG4_EV",
+   "https://www.mgmotor.eu/"
+  ]
+ },
+ {
+  "brand_slug": "saic",
+  "slug": "mg-zs",
+  "model": "MG ZS",
+  "model_cn": "MG ZS / 名爵ZS",
+  "years": "2017–present",
+  "generation_note": "Second generation from 2024, larger at 4,430 mm with a Hybrid+ powertrain. The ZS EV is the electric version of the first generation. Petrol, hybrid and electric versions all circulate — specify precisely.",
+  "body": "Subcompact crossover",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "Gen 2 — 1.5L petrol",
+    "power_kw": 125,
+    "power_ps": 170,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT / automatic"
+   },
+   {
+    "type": "HEV",
+    "label": "Gen 2 Hybrid+ — 1.5L plus 100 kW motor",
+    "power_kw": 158,
+    "power_ps": 215,
+    "torque_nm": null,
+    "battery_kwh": 1.83,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "3-speed automatic"
+   },
+   {
+    "type": "BEV",
+    "label": "ZS EV — 51.1 kWh LFP",
+    "power_kw": 130,
+    "power_ps": 177,
+    "torque_nm": 350,
+    "battery_kwh": 51.1,
+    "range_km": 320,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "ZS EV — 72.6 kWh NMC long range",
+    "power_kw": 130,
+    "power_ps": 177,
+    "torque_nm": 350,
+    "battery_kwh": 72.6,
+    "range_km": 440,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4430, "width": 1818, "height": 1635, "wheelbase": 2610 },
+  "curb_weight_kg": 1420,
+  "cargo_l": null,
+  "trims": [
+   "Gen 2 1.5L petrol — 110–170 PS",
+   "Gen 2 Hybrid+ — 197–215 PS combined",
+   "ZS EV 51.1 kWh LFP — 320 km WLTP",
+   "ZS EV 72.6 kWh NMC — 440 km WLTP"
+  ],
+  "highlights": [
+   { "title": "Assembled in five countries", "desc": "China, Thailand, India, Taiwan and Indonesia. Very few vehicles of any origin have that breadth of local manufacturing, and it means homologation and parts exist regionally almost everywhere." },
+   { "title": "Petrol, hybrid and electric on one nameplate", "desc": "A dealer can cover every customer type from a single model line, which simplifies stocking and marketing considerably in a market testing electrification." },
+   { "title": "The Hybrid+ needs no charging", "desc": "A 1.83 kWh battery with a 100 kW motor for 215 PS combined — self-charging, so it delivers fuel savings in markets with no charging infrastructure at all." },
+   { "title": "Sold in over twenty markets officially", "desc": "Europe, the UK, Australia, New Zealand, India, Thailand, Indonesia, the Philippines, Vietnam, Singapore, Malaysia, the GCC and Mexico. Certification precedent exists almost everywhere." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "16\" or 17\" wheels", "LED headlights (trim dependent)"],
+   "interior": ["10.1\" infotainment with Zebra 3.0", "Full LCD instrument cluster", "360-degree camera (trim dependent)"],
+   "safety": ["MG Pilot driver assistance", "Six airbags standard", "Level 2 features on facelifted versions"]
+  },
+  "positioning": "The MG ZS is SAIC's subcompact crossover and one of the most widely manufactured vehicles in the world — assembled in China, Thailand, India, Taiwan and Indonesia, and sold officially across Europe, Asia-Pacific, the Middle East and Latin America. The second generation from 2024 runs to 4,430 mm with petrol engines up to 125 kW and a Hybrid+ system producing 215 PS combined, while the ZS EV offers 51.1 kWh LFP and 72.6 kWh NMC packs for 320 to 440 km WLTP.\n\nIts strength is ubiquity. Almost nothing about importing this car is unknown: homologation precedents exist in most markets, parts move through established channels, and the MG badge carries recognition. The corollary is that SAIC's own distributors already cover most territories, so an independent importer needs to find the gaps rather than compete head-on.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Thai and Indonesian assembly with MG among the strongest Chinese brands in the region." },
+   { "market": "Middle East", "reason": "MG has long-established GCC dealer networks and the ZS is a core volume model there." },
+   { "market": "Africa", "reason": "Growing MG presence with the petrol and Hybrid+ versions suiting markets without charging infrastructure." },
+   { "market": "Latin America", "reason": "Mexico is a confirmed market and MG has been expanding across the region." }
+  ],
+  "export_notes": "Both LHD and RHD available — MG supplies right-hand drive to the UK, Australia, India, Thailand and other markets. Assembly runs in China, Thailand, India, Taiwan and Indonesia, so check which origin serves your destination best for duty purposes. Because SAIC has official distribution in most markets for this model, verify whether your destination is already covered — factory warranty follows that channel. Three distinct powertrains circulate under this name (petrol, Hybrid+, ZS EV) across two generations, so be precise in every quote.",
+  "rivals": ["Chery Tiggo 4", "Hyundai Kona", "Geely Coolray"],
+  "faqs": [
+   { "q": "Which version suits a market with no charging infrastructure?", "a": "The Hybrid+ on the second generation. It uses a small 1.83 kWh battery with a 100 kW motor for 215 PS combined and charges itself from the engine and braking — no plug required. Customers get meaningfully lower fuel consumption with no infrastructure change at all. The plain 1.5-litre petrol is cheaper still if fuel economy is not the priority." },
+   { "q": "Where is the best origin to buy from?", "a": "It depends on your destination's trade agreements. Thai-built units often attract lower duty in ASEAN markets, Indian-built cars can be advantageous for South Asia and parts of Africa, and Chinese-built units are usually cheapest ex-works. We compare the landed cost across available origins when the difference is material rather than defaulting to China." },
+   { "q": "Is the ZS EV still current?", "a": "The ZS EV is the electric version of the first generation, with 51.1 kWh LFP and 72.6 kWh NMC packs giving 320 to 440 km WLTP. The second-generation ZS launched in 2024 as petrol and Hybrid+ rather than electric — SAIC positions the MG4 and other models for pure electric. So ZS EV stock is first-generation, which we state clearly on any quote." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MG_ZS_(crossover)",
+   "https://www.mgmotor.eu/"
+  ]
+ },
+ {
+  "brand_slug": "saic",
+  "slug": "mg-hs",
+  "model": "MG HS",
+  "model_cn": "MG HS / 名爵HS",
+  "years": "2018–present",
+  "generation_note": "Second generation from 2024, larger at 4,655 mm with a substantially improved plug-in hybrid offering 103 km of electric range against the first generation's 51 km.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "Gen 2 — 1.5T petrol",
+    "power_kw": 125,
+    "power_ps": 170,
+    "torque_nm": 275,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "Gen 2 — 2.0T petrol",
+    "power_kw": 170,
+    "power_ps": 231,
+    "torque_nm": 370,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 8.1,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "type": "PHEV",
+    "label": "Gen 2 plug-in hybrid — 24.7 kWh",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 24.7,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 103,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "2-speed DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4655, "width": 1890, "height": 1664, "wheelbase": 2765 },
+  "curb_weight_kg": 1775,
+  "cargo_l": null,
+  "trims": [
+   "1.5T petrol — 125 kW, 7-speed DCT",
+   "2.0T petrol — 170 kW, 370 Nm, 9-speed automatic",
+   "PHEV 24.7 kWh — 103 km electric range"
+  ],
+  "highlights": [
+   { "title": "103 km of electric range on the plug-in hybrid", "desc": "Double the first generation's 51 km, and enough for a full week of commuting without fuel. Very few compact SUV plug-in hybrids at any price offer that." },
+   { "title": "170 kW from the 2.0T", "desc": "231 PS and 370 Nm through a 9-speed automatic, with all-wheel drive available. Genuine performance in a family SUV, at a price well below Japanese equivalents." },
+   { "title": "Assembled in four countries", "desc": "China, Thailand, Pakistan and Taiwan. Regional manufacturing means homologation precedent and parts channels already exist across Asia." },
+   { "title": "The MG badge in a mainstream segment", "desc": "Compact SUV is the highest-volume segment in most markets, and MG's name recognition removes the brand hesitation that slows unfamiliar Chinese marques." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "18\" or 19\" wheels", "LED headlights", "Panoramic sunroof (trim dependent)"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Leather-style upholstery (trim dependent)"],
+   "safety": ["MG Pilot driver assistance", "Multiple airbags", "360-degree camera (trim dependent)"]
+  },
+  "positioning": "The MG HS is SAIC's compact SUV, sitting above the ZS. The second generation from 2024 is 4,655 mm on a 2,765 mm wheelbase with a 125 kW 1.5-litre turbo, a 170 kW 2.0-litre turbo producing 370 Nm through a 9-speed automatic, and a plug-in hybrid with a 24.7 kWh battery giving 103 km of electric range.\n\nThe plug-in hybrid is the standout: 103 km of electric-only running is double what the previous generation offered and beyond most rivals, which makes it credible for buyers who want to run mostly on electricity but keep an engine for long trips. Assembly in China, Thailand, Pakistan and Taiwan gives regional homologation precedent. Compact SUV is the largest segment in most markets, and the MG badge means the brand conversation is already won.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Thai assembly and strong MG regional presence; compact SUV is the dominant family segment." },
+   { "market": "Middle East", "reason": "Established MG dealer networks across the GCC and strong demand for well-equipped compact SUVs with the 2.0T engine." },
+   { "market": "South Asia", "reason": "Pakistani assembly gives a regional manufacturing base, and MG has an established Indian operation." },
+   { "market": "Latin America", "reason": "Compact SUV is the volume segment and MG has been expanding its presence across the region." }
+  ],
+  "export_notes": "Both LHD and RHD available given MG's UK, Australian, Thai and Pakistani markets — verify the specific build. Assembly runs in China, Thailand, Pakistan and Taiwan, so compare landed cost across origins for your destination. SAIC has official MG distribution in most markets, so check whether your destination is already covered before ordering. The plug-in hybrid's electric range differs sharply between generations (51 km versus 103 km), so state the generation on every quote — it is the figure customers will hold you to.",
+  "rivals": ["Chery Tiggo 7", "Haval Jolion", "Toyota Corolla Cross"],
+  "faqs": [
+   { "q": "How good is the plug-in hybrid in practice?", "a": "The second-generation HS PHEV carries a 24.7 kWh battery for 103 km of electric range, which covers most people's entire week of commuting without using fuel. It doubles the first generation's 51 km. Customers who charge at home will rarely visit a fuel station, and those who never charge still have a functioning hybrid. It is one of the more genuinely useful plug-in systems in this class." },
+   { "q": "Which engine for a hot-climate market?", "a": "The 2.0T at 170 kW. In markets like the Gulf where air conditioning runs at full load and highway speeds are sustained, the larger engine has the headroom the 1.5T lacks, and its 9-speed automatic suits highway cruising. The 1.5T with the 7-speed DCT is the better choice where fuel cost and duty brackets matter more than performance." },
+   { "q": "Is the HS bigger than the ZS?", "a": "Yes, meaningfully. The HS is 4,655 mm on a 2,765 mm wheelbase against the ZS at 4,430 mm on 2,610 mm, so it is a class larger with correspondingly more rear-seat and boot space. It also offers a 2.0-litre engine and a proper plug-in hybrid, neither of which the ZS has. Many dealers stock both, since they serve genuinely different buyers." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/MG_HS",
+   "https://www.mgmotor.eu/"
+  ]
+ },
+ {
+  "brand_slug": "saic",
+  "slug": "maxus-t60",
+  "model": "Maxus T60 / T90",
+  "model_cn": "上汽大通T60 / T90",
+  "years": "2017–present",
+  "generation_note": "Two related pickups: the T60 and the newer T90. The T60 MAX is the higher-specification version with an 8-speed automatic.",
+  "body": "Double-cab pickup",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "T60 MAX — 2.0L common-rail diesel",
+    "power_kw": 158,
+    "power_ps": 215,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "T90 — 2.0L SAIC D20 biturbo diesel",
+    "power_kw": 130,
+    "power_ps": 177,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 5365, "width": 1900, "height": null, "wheelbase": 3155 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "T60 — base diesel pickup",
+   "T60 MAX — 158 kW, 8-speed automatic, 1,170 kg payload",
+   "T90 — 130 kW biturbo diesel"
+  ],
+  "highlights": [
+   { "title": "1,170 kg payload on the T60 MAX", "desc": "Genuine one-tonne-plus capacity, which is the threshold commercial buyers and government tenders specify. Below it, a pickup is excluded from most fleet purchases." },
+   { "title": "Diesel, not petrol", "desc": "In pickup markets diesel is what buyers expect and what fuel infrastructure supports. Many Chinese pickups arrive petrol-only, which rules them out immediately." },
+   { "title": "8-speed automatic on the MAX", "desc": "A modern automatic transmission in a working pickup is unusual at this price, and it opens the model to buyers who would otherwise dismiss Chinese pickups as crude." },
+   { "title": "Maxus is SAIC's commercial arm", "desc": "The brand descends from LDV and has an established commercial-vehicle presence in the UK, Australia and elsewhere — a stronger footing than most Chinese pickup brands." }
+  ],
+  "equipment": {
+   "exterior": ["Double-cab body", "Side steps", "Bed liner (trim dependent)", "17\" or 18\" wheels"],
+   "interior": ["Touchscreen infotainment", "Five-seat layout", "Hard-wearing trim"],
+   "safety": ["Four-wheel drive with low range", "ABS and stability control", "Multiple airbags (trim dependent)"]
+  },
+  "positioning": "The T60 and T90 are SAIC Maxus's double-cab pickups — 5,365 mm long on a 3,155 mm wheelbase, powered by 2.0-litre diesel engines producing 130 kW on the T90 and 158 kW on the T60 MAX, which pairs with an 8-speed automatic and carries a 1,170 kg payload.\n\nMaxus descends from LDV and is SAIC's commercial-vehicle brand, with established presence in the UK, Australia, New Zealand and parts of Europe and Asia. For pickups the two things that matter are diesel power and payload above one tonne, and these deliver both — which is more than many Chinese pickups manage. They compete with the Ford Ranger and Toyota Hilux on capability at a substantially lower price, targeting fleet, agricultural and government buyers rather than lifestyle purchasers.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Pickups are core commercial and agricultural transport, diesel infrastructure is universal, and price is the deciding factor for fleet buyers." },
+   { "market": "Latin America", "reason": "One of the largest pickup markets in the world, where payload rating and diesel availability determine what sells." },
+   { "market": "Southeast Asia", "reason": "Pickup-dominated markets in Thailand and the Philippines, where Maxus already has regional presence." },
+   { "market": "Middle East", "reason": "Commercial and construction fleet demand, and Maxus has an established GCC dealer footprint." }
+  ],
+  "export_notes": "Both LHD and RHD available — Maxus sells pickups in the UK, Australia and New Zealand, so factory RHD exists. Diesel emissions certification is the main obstacle: engines built to Chinese domestic standards may not satisfy Euro 6 or equivalent regimes, so confirm homologation feasibility for your destination before ordering. Payload and seating configuration affect duty classification in most markets — a five-seat double cab and a two-seat single cab can land at very different rates. Verify which body and payload rating your customer actually needs.",
+  "rivals": ["Ford Ranger", "Toyota Hilux", "GWM Poer"],
+  "faqs": [
+   { "q": "Will the diesel engine certify in my market?", "a": "That is the first thing to settle. These are 2.0-litre diesels built to Chinese domestic emissions standards, which are not aligned with Euro 6 or equivalent regimes. In markets with older or less strict standards they certify without difficulty; in stricter ones they may not be importable at all. We check the specific requirement for your destination before quoting rather than at the port." },
+   { "q": "What is the difference between the T60 and T90?", "a": "The T90 is the newer design with a 130 kW SAIC D20 biturbo diesel. The T60 has been in production since 2017 and the T60 MAX version has more power at 158 kW, an 8-speed automatic and a 1,170 kg payload. For fleet buyers who need maximum payload and a modern transmission, the T60 MAX; for a newer overall design, the T90. Both are diesel four-wheel drive." },
+   { "q": "Is the payload rating enough for commercial tenders?", "a": "The T60 MAX carries 1,170 kg, which clears the one-tonne threshold most government and corporate tenders specify. That matters more than it might appear — a pickup rated below one tonne is automatically excluded from a large share of fleet purchasing regardless of price. Confirm the exact rating for the variant and body configuration you order, since it varies." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maxus_T60",
+   "https://en.wikipedia.org/wiki/Maxus_T90"
+  ]
+ },
+ {
+  "brand_slug": "saic",
+  "slug": "maxus-v80",
+  "model": "Maxus V80 / Deliver 9",
+  "model_cn": "上汽大通V80 / D90",
+  "years": "2011–present",
+  "generation_note": "The V80 is the older van; the Deliver 9 is the current larger model with a 2.0-litre 163 hp diesel. Three body lengths and multiple roof heights are offered.",
+  "body": "Panel van",
+  "seats": 3,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "Deliver 9 — 2.0L turbo diesel",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 375,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "6-speed manual / automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 5940, "width": 1800, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Short — 5,180 mm",
+   "Medium — 5,546 mm",
+   "Long — 5,940 mm",
+   "Load volume 8 to 13 cubic metres"
+  ],
+  "highlights": [
+   { "title": "Up to 13 cubic metres of load space", "desc": "Three body lengths from 5,180 to 5,940 mm with load lengths to 3,413 mm and roof heights to 2,114 mm. It covers the full range of what a delivery operator actually needs." },
+   { "title": "375 Nm from the 2.0-litre diesel", "desc": "163 hp and 375 Nm is competitive with European vans of the same size, and diesel is what commercial fleets in most markets run on." },
+   { "title": "Maxus descends from LDV", "desc": "SAIC bought the British LDV van business, and the brand has real commercial-vehicle credibility in the UK and Australia rather than being a new entrant." },
+   { "title": "Electric versions exist", "desc": "Maxus also builds eDeliver variants, so a dealer can offer both diesel and electric vans from the same brand as fleet customers begin to electrify." }
+  ],
+  "equipment": {
+   "exterior": ["Sliding side door", "Rear barn doors", "Three body lengths", "Multiple roof heights"],
+   "interior": ["Three-seat cab", "Touchscreen infotainment (trim dependent)", "Hard-wearing trim"],
+   "safety": ["ABS and stability control", "Reversing camera (trim dependent)", "Driver airbag"]
+  },
+  "positioning": "The V80 and its successor the Deliver 9 are SAIC Maxus's panel vans. The Deliver 9 uses a 2.0-litre turbo diesel producing 163 hp and 375 Nm, in three body lengths from 5,180 to 5,940 mm with load volumes from 8 to 13 cubic metres and load lengths to 3,413 mm.\n\nMaxus is the former British LDV business, bought by SAIC, and it retains genuine commercial-vehicle credibility in the UK, Australia and parts of Europe — a stronger position than most Chinese van makers. For a fleet buyer the specification is conventional and adequate: rear-wheel drive, a diesel engine with real torque, and the body-length choice that determines whether a van suits a particular operation. Electric eDeliver variants exist alongside, which lets a dealer serve operators beginning to electrify.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Commercial delivery and passenger-transport demand where diesel simplicity and purchase price decide every fleet purchase." },
+   { "market": "Middle East", "reason": "Construction, logistics and hotel fleet demand; Maxus has established GCC commercial dealer networks." },
+   { "market": "Southeast Asia", "reason": "Growing last-mile delivery sector and Maxus regional presence through SAIC's network." },
+   { "market": "Latin America", "reason": "Urban logistics growth where European vans carry a substantial price premium." }
+  ],
+  "export_notes": "Both LHD and RHD available — Maxus sells vans in the UK, Australia and New Zealand. Diesel emissions certification is the main obstacle for stricter markets, so confirm homologation feasibility for your destination early. Body length and seating configuration determine duty classification in most markets: a panel van and a passenger-carrying version of the same vehicle can be taxed very differently, so specify precisely what your customer needs. Electric eDeliver variants are available if the destination has incentives for electric commercial vehicles.",
+  "rivals": ["Ford Transit", "Foton View", "JAC Sunray"],
+  "faqs": [
+   { "q": "Which body length should I order?", "a": "It depends entirely on the operation. The short 5,180 mm version suits urban last-mile delivery where manoeuvrability matters; the long 5,940 mm with 13 cubic metres suits furniture, parcel-consolidation and courier hub work. Load length runs to 3,413 mm on the longest body. Ask your customer what they actually carry — the wrong body length is the most common mistake in van purchasing." },
+   { "q": "Does the LDV connection mean anything today?", "a": "Commercially, yes. SAIC bought the British LDV van business and kept the Maxus name in commercial markets, so in the UK and Australia the brand has a real service history and dealer network rather than arriving cold. The vehicles are Chinese-built and Chinese-engineered now, but the distribution credibility carries over, which matters when selling to fleet buyers who need service backing." },
+   { "q": "Should I consider the electric version instead?", "a": "Worth quoting alongside if your market has incentives for electric commercial vehicles or urban low-emission zones. Maxus builds eDeliver variants of these vans. For most developing markets the diesel is still the practical choice — charging infrastructure for commercial fleets is rarer than for cars, and a van that cannot complete its route is worthless. We can price both for comparison." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.parkers.co.uk/vans-pickups/maxus/deliver-9/2020-deliver-9-dimensions/",
+   "https://en.wikipedia.org/wiki/Maxus_V90"
+  ]
+ }
+]

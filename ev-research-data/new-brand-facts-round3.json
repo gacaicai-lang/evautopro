@@ -1,0 +1,2445 @@
+[
+ {
+  "slug": "aito",
+  "brand_en": "AITO",
+  "brand_cn": "问界",
+  "tagline": "Huawei-Engineered Premium SUVs, Built by Seres",
+  "founded": "2021",
+  "hq": "Chongqing, China",
+  "badges": [
+   "Huawei HarmonyOS cockpit",
+   "EREV + BEV",
+   "Premium SUV focus"
+  ],
+  "positioning": "AITO is a premium SUV brand created jointly by Chinese automaker Seres and Huawei. Seres builds the vehicles; Huawei supplies the HarmonyOS cockpit, the ADS driver-assistance stack and much of the retail channel. The line-up is range-extended electric (EREV) and battery-electric, aimed squarely at the upper end of the Chinese NEV market, and it has been one of the fastest-selling premium nameplates in China.",
+  "export_markets": "AITO's overseas rollout is early-stage and Middle East led, with the flagship M9 taken to Gulf markets first and the UAE as the entry point. Parent company Seres has a long-standing export business across the Middle East, Latin America and Southeast Asia, and AITO volume is being layered onto that existing network rather than launched worldwide at once. Country coverage changes quickly, so confirm availability and homologation for your market with us before you commit to an order.",
+  "ownership": "AITO is a joint brand of Seres Group (Shanghai Exchange: 601127), formerly Sokon, and Huawei. Seres manufactures the vehicles and owns the car business; Huawei supplies technology and retail channel and has repeatedly said it does not build or own cars itself. Huawei transferred the AITO trademarks to Seres in 2024.",
+  "models": [
+   {
+    "name": "AITO M5",
+    "body": "Mid-size SUV",
+    "fuel": "EREV and BEV",
+    "note": "The model that launched the brand. Range-extended and battery-electric versions, with the Huawei HarmonyOS cockpit as the main selling point."
+   },
+   {
+    "name": "AITO M7",
+    "body": "Mid-size 5/6-seat SUV",
+    "fuel": "EREV and BEV",
+    "note": "The volume model of the range and a genuine sales phenomenon in China, offered in five-, six- and seven-seat layouts for family and chauffeur use."
+   },
+   {
+    "name": "AITO M8",
+    "body": "Full-size SUV",
+    "fuel": "EREV and BEV",
+    "note": "Slots between the M7 and the flagship M9, sharing the M9 platform and much of its cabin technology at a lower price point."
+   },
+   {
+    "name": "AITO M9",
+    "body": "Full-size flagship SUV",
+    "fuel": "EREV and BEV",
+    "note": "The brand's flagship and the first model taken overseas. Six-seat premium SUV with Huawei's top ADS driver-assistance hardware."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "📱",
+    "title": "Huawei Technology Stack",
+    "desc": "HarmonyOS cockpit and Huawei ADS driver assistance, the same ecosystem Chinese buyers already use on their phones — a real differentiator in the premium segment."
+   },
+   {
+    "icon": "🔌",
+    "title": "EREV Solves Charging Anxiety",
+    "desc": "Range-extended versions drive as EVs but carry a petrol generator, which matters in export markets where charging infrastructure is still thin."
+   },
+   {
+    "icon": "🏆",
+    "title": "Premium Volume Proven",
+    "desc": "The M7 and M9 have been among the best-selling premium SUVs in China, so the supply chain and parts availability are at real scale, not pilot scale."
+   },
+   {
+    "icon": "🛡️",
+    "title": "Seres Manufacturing Base",
+    "desc": "Built in Seres' Chongqing smart factories, with Seres' existing overseas export and service experience behind the brand."
+   }
+  ],
+  "markets": [
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "M9 Gulf launch market"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "stat": "Gulf rollout via Seres network"
+   },
+   {
+    "code": "QA",
+    "name": "Qatar",
+    "stat": "Reported Gulf presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "avatr",
+  "brand_en": "AVATR",
+  "brand_cn": "阿维塔",
+  "tagline": "Changan, Huawei and CATL in One Premium EV Brand",
+  "founded": "2018",
+  "hq": "Chongqing, China",
+  "badges": [
+   "Changan + Huawei + CATL",
+   "BEV + EREV",
+   "Premium segment"
+  ],
+  "positioning": "Avatr is a premium new-energy brand backed by three heavyweight partners: Changan Automobile builds and controls it, Huawei supplies the intelligent-vehicle stack including the HarmonyOS cockpit and ADS driver assistance, and CATL supplies the batteries. The range covers battery-electric and range-extended crossovers and sedans in the premium price band, with design led from Changan's European studio.",
+  "export_markets": "Avatr has taken a deliberate market-by-market approach overseas rather than a broad launch. The Middle East, led by the UAE, and Southeast Asia, led by Thailand, have been the first destinations, with right-hand-drive engineering following. Parent Changan runs one of China's largest export operations and Avatr is being introduced through that footprint. Country coverage is still thin — confirm availability for your market with us before ordering.",
+  "ownership": "Avatr Technology is controlled by Changan Automobile (Shenzhen Exchange: 000625), a Chinese central state-owned automaker, with battery maker CATL among the significant shareholders. Huawei is a technology partner supplying the cockpit and driver-assistance systems, not an owner of the vehicle business.",
+  "models": [
+   {
+    "name": "Avatr 11",
+    "body": "Mid-size SUV coupe",
+    "fuel": "BEV and EREV",
+    "note": "The brand's first model — a coupe-profile premium SUV built on the Changan/Huawei/CATL CHN platform."
+   },
+   {
+    "name": "Avatr 12",
+    "body": "Full-size sedan",
+    "fuel": "BEV and EREV",
+    "note": "A low-slung executive fastback with a distinctive yoke-style steering wheel and a full Huawei cockpit."
+   },
+   {
+    "name": "Avatr 07",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "A more conventionally shaped family SUV positioned below the 11, and the model most likely to travel well in export markets."
+   },
+   {
+    "name": "Avatr 06",
+    "body": "Mid-size sedan",
+    "fuel": "BEV and EREV",
+    "note": "The entry sedan of the range, aimed at the volume premium segment."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🤝",
+    "title": "Three Strong Parents",
+    "desc": "Changan for manufacturing scale, Huawei for the software and driver-assistance stack, CATL for batteries — an unusually solid backing for a young premium brand."
+   },
+   {
+    "icon": "🔋",
+    "title": "CATL Batteries as Standard",
+    "desc": "Batteries come from the world's largest EV cell maker, which simplifies the technical due diligence importers usually have to do on a new brand."
+   },
+   {
+    "icon": "🔌",
+    "title": "BEV or Range-Extended",
+    "desc": "Most models are offered both ways, so you can match the powertrain to how developed charging is in the destination market."
+   },
+   {
+    "icon": "🌍",
+    "title": "Changan Export Backbone",
+    "desc": "Changan is one of China's largest vehicle exporters, and Avatr rides on that established logistics and service footprint rather than starting from zero."
+   }
+  ],
+  "markets": [
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "First Gulf market"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Southeast Asia entry point"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "stat": "Reported Gulf rollout"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "aion",
+  "brand_en": "Aion",
+  "brand_cn": "埃安",
+  "tagline": "GAC's Volume EV Brand, Hardened by Fleet Duty",
+  "founded": "2017",
+  "hq": "Guangzhou, China",
+  "badges": [
+   "Pure-electric line-up",
+   "BEV",
+   "Fleet and ride-hailing proven"
+  ],
+  "positioning": "Aion is the pure-electric arm of Guangzhou-based state automaker GAC. It built its volume on China's ride-hailing and taxi fleets — the Aion S sedan and Aion Y crossover are among the most common electric cars in Chinese fleet service — which makes it a practical, durability-tested choice for buyers who need vehicles that run all day rather than sit in a driveway. The premium Hyptec sub-brand sits above it.",
+  "export_markets": "Aion runs an active official export programme across Southeast Asia, Latin America and parts of the Middle East and Africa. Thailand is its most developed overseas market and hosts a local assembly plant; Indonesia, Vietnam, the Philippines and Malaysia have followed, and Brazil and Mexico anchor the Latin American push. Model line-up and certification differ by country, so confirm the exact homologation status for your market before ordering.",
+  "ownership": "GAC Aion New Energy Automobile is a subsidiary of GAC Group, Guangzhou Automobile Group (Hong Kong Exchange: 2238; Shanghai Exchange: 601238), a Chinese state-owned automaker headquartered in Guangzhou.",
+  "models": [
+   {
+    "name": "Aion Y / Y Plus",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A boxy, space-efficient compact electric SUV and the brand's main export model — popular with both private buyers and ride-hailing fleets."
+   },
+   {
+    "name": "Aion S / S Plus",
+    "body": "Compact sedan",
+    "fuel": "BEV",
+    "note": "The sedan that made Aion a fleet default in China. Straightforward, hard-wearing and cheap to run — a natural taxi and ride-hailing car."
+   },
+   {
+    "name": "Aion V",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "A larger family SUV positioned above the Y, with longer range options for private buyers."
+   },
+   {
+    "name": "Aion ES",
+    "body": "Compact sedan",
+    "fuel": "BEV",
+    "note": "A stripped-back, fleet-oriented sedan designed around low running cost and high daily mileage."
+   },
+   {
+    "name": "Hyptec HT",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "From Aion's premium Hyptec sub-brand — gull-wing rear doors and a higher-specification interior."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚕",
+    "title": "Fleet-Tested Durability",
+    "desc": "Aion cars accumulate huge mileage in Chinese ride-hailing service. For taxi, rental and fleet buyers that is the most relevant kind of proof there is."
+   },
+   {
+    "icon": "🏭",
+    "title": "Local Assembly in Thailand",
+    "desc": "A working overseas plant means parts channels and service processes already exist in Southeast Asia rather than needing to be invented per order."
+   },
+   {
+    "icon": "💰",
+    "title": "Priced for Volume",
+    "desc": "Aion competes on cost per kilometre, not badge value — which is what makes the numbers work for fleet and rental operators."
+   },
+   {
+    "icon": "🏢",
+    "title": "State-Owned Parent",
+    "desc": "GAC is a listed state automaker with joint ventures alongside Toyota and Honda — a stable counterparty for multi-year fleet supply."
+   }
+  ],
+  "markets": [
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Local assembly plant"
+   },
+   {
+    "code": "ID",
+    "name": "Indonesia",
+    "stat": "Established market"
+   },
+   {
+    "code": "VN",
+    "name": "Vietnam",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "PH",
+    "name": "Philippines",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "BR",
+    "name": "Brazil",
+    "stat": "Latin America entry"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "byd-leopard",
+  "brand_en": "BYD Leopard",
+  "brand_cn": "方程豹",
+  "tagline": "BYD's Off-Road and Personality Vehicle Brand",
+  "founded": "2023",
+  "hq": "Shenzhen, China",
+  "badges": [
+   "BYD sub-brand",
+   "PHEV + BEV",
+   "Off-road and lifestyle"
+  ],
+  "positioning": "Fangchengbao, sold overseas as BYD Leopard, is BYD's personality and off-road brand, sitting between the mainstream BYD line-up and the ultra-premium Yangwang. It uses BYD's DMO super-hybrid off-road platform and Blade batteries, and targets buyers who want rugged styling and genuine off-road capability without giving up plug-in efficiency.",
+  "export_markets": "Overseas sales began in 2025 and are routed through BYD's existing global network rather than a separate one, which is the main practical advantage of the brand abroad. Latin America, the Middle East and Asia-Pacific are the priority regions, with the Titanium 3 compact SUV the first model taken out of China at scale. Because the brand is new outside China, model and market coverage changes quickly — confirm current availability with us.",
+  "ownership": "Fangchengbao is a wholly owned brand of BYD Company Limited (Hong Kong Exchange: 1211; Shenzhen Exchange: 002594), the world's largest new-energy vehicle maker.",
+  "models": [
+   {
+    "name": "Bao 5",
+    "body": "Mid-size off-road SUV",
+    "fuel": "DMO plug-in hybrid",
+    "note": "The brand's first model — a body-on-frame-styled plug-in hybrid off-roader with electric-first driving and a petrol range extender for remote work."
+   },
+   {
+    "name": "Bao 8",
+    "body": "Full-size off-road SUV",
+    "fuel": "DMO plug-in hybrid",
+    "note": "The larger flagship, aimed at buyers cross-shopping traditional large SUVs but wanting plug-in running costs."
+   },
+   {
+    "name": "Titanium 3",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A boxy compact electric SUV and the model leading the brand's export push — the most city-friendly car in the range."
+   },
+   {
+    "name": "Tai 7",
+    "body": "Mid-size SUV",
+    "fuel": "Plug-in hybrid",
+    "note": "A family-oriented plug-in hybrid SUV that widens the brand beyond hardcore off-road styling."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🏔️",
+    "title": "Genuine Off-Road Hardware",
+    "desc": "The DMO platform is engineered for off-road duty rather than being a raised hatchback — relevant for mining, agriculture and rural fleet buyers."
+   },
+   {
+    "icon": "🔋",
+    "title": "BYD Blade Battery",
+    "desc": "Same in-house LFP battery technology as the main BYD range, with BYD's vertical supply chain behind it."
+   },
+   {
+    "icon": "🌐",
+    "title": "Rides on BYD's Network",
+    "desc": "Exports move through BYD's established overseas operation, so this is not a new brand building distribution from scratch."
+   },
+   {
+    "icon": "⛽",
+    "title": "Plug-In, Not Range-Limited",
+    "desc": "Plug-in hybrid drivetrains keep the vehicles usable in markets where charging is sparse or journeys are long."
+   }
+  ],
+  "markets": [
+   {
+    "code": "BR",
+    "name": "Brazil",
+    "stat": "Via BYD's largest overseas market"
+   },
+   {
+    "code": "MX",
+    "name": "Mexico",
+    "stat": "Via BYD network"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Middle East rollout"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Asia-Pacific rollout"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "denza",
+  "brand_en": "Denza",
+  "brand_cn": "腾势",
+  "tagline": "BYD's Premium Brand for MPVs and Executive Cars",
+  "founded": "2010",
+  "hq": "Shenzhen, China",
+  "badges": [
+   "BYD premium tier",
+   "BEV + DM plug-in hybrid",
+   "MPV and executive cars"
+  ],
+  "positioning": "Denza began life in 2010 as a BYD and Daimler joint venture and was relaunched in 2021 as BYD's premium brand after BYD took majority control. The D9 MPV made it a genuine success — repeatedly one of China's best-selling premium MPVs — and the range has since widened into executive SUVs and a performance shooting brake.",
+  "export_markets": "Denza's international rollout started in 2025, led by Europe, where the Z9GT was the launch model, and by Southeast Asia, where Thailand, Singapore and Hong Kong took the D9 MPV early. The Middle East is also on the map. Coverage is still much narrower than the main BYD brand and specification differs by region, so confirm your country and trim with us before ordering.",
+  "ownership": "Denza is majority-owned by BYD Company Limited (Hong Kong Exchange: 1211; Shenzhen Exchange: 002594). Mercedes-Benz Group was the original 50/50 joint-venture partner from 2010 but reduced its holding to 10% in 2021 and exited entirely in 2024, leaving Denza wholly under BYD.",
+  "models": [
+   {
+    "name": "Denza D9",
+    "body": "Full-size MPV",
+    "fuel": "BEV and DM-i plug-in hybrid",
+    "note": "The model that defines the brand — a premium six- and seven-seat MPV that has topped China's luxury MPV charts and travels well to chauffeur and hotel fleets."
+   },
+   {
+    "name": "Denza N7",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "A sleek electric family SUV, the brand's more conventional private-buyer offering."
+   },
+   {
+    "name": "Denza N9",
+    "body": "Full-size SUV",
+    "fuel": "DM-o plug-in hybrid",
+    "note": "A three-row luxury SUV with BYD's advanced chassis technology, positioned as the flagship SUV."
+   },
+   {
+    "name": "Denza Z9GT",
+    "body": "Executive shooting brake",
+    "fuel": "BEV and plug-in hybrid",
+    "note": "The brand's European launch model — a low, wide estate-profile executive car aimed at the German premium segment."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚐",
+    "title": "The Premium MPV Benchmark",
+    "desc": "The D9 is the reference point for chauffeur, hotel, airport-transfer and executive-shuttle fleets across Asia — a proven, specific commercial use case."
+   },
+   {
+    "icon": "🏅",
+    "title": "Mercedes Design Heritage",
+    "desc": "Denza was co-founded with Daimler and retains that engineering and design discipline, now with BYD's cost base and battery technology behind it."
+   },
+   {
+    "icon": "🔋",
+    "title": "BYD Blade Battery",
+    "desc": "Premium positioning but the same in-house LFP battery and vertically integrated supply chain as BYD's mass-market cars."
+   },
+   {
+    "icon": "🔌",
+    "title": "Electric or Plug-In",
+    "desc": "Key models come both ways, so the D9 in particular suits markets where a fully electric MPV would not yet be practical."
+   }
+  ],
+  "markets": [
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Early Southeast Asia market"
+   },
+   {
+    "code": "SG",
+    "name": "Singapore",
+    "stat": "D9 MPV market"
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "stat": "D9 MPV market"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Middle East rollout"
+   },
+   {
+    "code": "EU",
+    "name": "Europe",
+    "stat": "Z9GT launch region"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "dongfeng",
+  "brand_en": "Dongfeng",
+  "brand_cn": "东风",
+  "tagline": "One of China's Big Four State Automakers",
+  "founded": "1969",
+  "hq": "Wuhan, Hubei, China",
+  "badges": [
+   "State-owned Big Four",
+   "EV + ICE",
+   "Passenger and commercial"
+  ],
+  "positioning": "Dongfeng Motor is one of China's four largest state-owned automakers, founded in 1969 in Wuhan. It runs an unusually wide portfolio: its own passenger brands including Aeolus, Forthing and Nammi, the premium Voyah brand, a very large commercial-vehicle business, and long-running joint ventures with Nissan and Honda. For an export buyer that breadth is the point — passenger cars, pickups, vans and trucks come from one counterparty.",
+  "export_markets": "Dongfeng runs a genuine official export programme and is among China's larger vehicle exporters. Reported strengths are Russia and Central Asia, the Middle East, Southeast Asia, Latin America and Africa, with assembly operations or announced assembly in several of those regions. Model availability differs sharply by country because the group sells so many different lines, so confirm the exact model, trim and homologation for your market with us first.",
+  "ownership": "Dongfeng Motor Corporation is a central state-owned enterprise administered by China's SASAC. Its listed arm, Dongfeng Motor Group, trades in Hong Kong (Hong Kong Exchange: 489).",
+  "models": [
+   {
+    "name": "Dongfeng Aeolus (Fengshen)",
+    "body": "Compact sedan and SUV",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The mainstream passenger line — conventional, affordable family cars that suit markets not yet ready for full electrification."
+   },
+   {
+    "name": "Dongfeng Nammi 01",
+    "body": "Compact hatchback",
+    "fuel": "BEV",
+    "note": "A small, low-cost electric hatchback from Dongfeng's dedicated EV brand, aimed at urban buyers and small fleets."
+   },
+   {
+    "name": "Dongfeng Box",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "A compact electric city car built for cost — one of the group's more export-friendly EVs where duty and range requirements are modest."
+   },
+   {
+    "name": "Dongfeng Forthing T5 EVO",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A styling-led compact SUV from the Forthing brand, positioned for value-conscious private buyers."
+   },
+   {
+    "name": "Dongfeng Rich 6",
+    "body": "Pickup",
+    "fuel": "Diesel and petrol",
+    "note": "A working double-cab pickup with a long export history, common in Latin America and the Middle East."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🏛️",
+    "title": "Central State-Owned Scale",
+    "desc": "One of China's Big Four automakers, directly administered by SASAC — the kind of counterparty that survives multi-year fleet and government tenders."
+   },
+   {
+    "icon": "🚚",
+    "title": "Cars and Commercial Together",
+    "desc": "Passenger cars, pickups, vans and heavy trucks under one group, so a mixed fleet order does not need to be split across suppliers."
+   },
+   {
+    "icon": "🌍",
+    "title": "Long Export Track Record",
+    "desc": "Dongfeng has been exporting for decades and is established in Russia, Central Asia, the Middle East, Latin America and Africa."
+   },
+   {
+    "icon": "🤝",
+    "title": "JV Engineering Heritage",
+    "desc": "Decades of joint-venture manufacturing with Nissan and Honda in China left real quality-system discipline in the group's own products."
+   }
+  ],
+  "markets": [
+   {
+    "code": "RU",
+    "name": "Russia",
+    "stat": "Major reported export market"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Central Asia presence"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "CL",
+    "name": "Chile",
+    "stat": "Latin America presence"
+   },
+   {
+    "code": "VN",
+    "name": "Vietnam",
+    "stat": "Southeast Asia presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "foton",
+  "brand_en": "Foton",
+  "brand_cn": "福田",
+  "tagline": "China's Commercial Vehicle Volume Leader",
+  "founded": "1996",
+  "hq": "Beijing, China",
+  "badges": [
+   "Commercial vehicle specialist",
+   "Commercial + EV",
+   "Trucks, vans and pickups"
+  ],
+  "positioning": "Foton Motor is China's largest commercial-vehicle maker by volume — light, medium and heavy trucks, vans, buses and pickups — with a fast-growing battery-electric commercial line-up. For export buyers this is a fleet and work-vehicle brand, not a passenger-car brand: the questions that matter are payload, axle configuration, body type and service parts, and those are the questions we quote against.",
+  "export_markets": "Foton is one of the most export-oriented Chinese vehicle makers, reporting sales in more than 100 countries with assembly operations in several of them. Southeast Asia, the Middle East, Africa, Latin America and Russia and Central Asia are the core regions. Because commercial-vehicle homologation, emissions class and body configuration vary so much by country, we confirm spec, axle layout and certification per order rather than quoting a generic model.",
+  "ownership": "Beijing Foton Motor (Shanghai Exchange: 600166) is a listed Chinese commercial-vehicle maker whose largest shareholder is the state-owned Beijing Automotive Group, BAIC. Daimler Truck has been a long-standing joint-venture partner through the Beijing Foton Daimler heavy-truck business.",
+  "models": [
+   {
+    "name": "Foton Tunland G7 / G9",
+    "body": "Pickup",
+    "fuel": "Diesel and petrol",
+    "note": "Double-cab work pickups aimed at the segment Hilux and Ranger own — the group's most export-relevant light vehicle."
+   },
+   {
+    "name": "Foton Aumark",
+    "body": "Light truck",
+    "fuel": "Diesel and BEV",
+    "note": "The volume light truck for urban distribution, available with a battery-electric drivetrain for city-delivery fleets."
+   },
+   {
+    "name": "Foton View",
+    "body": "Van and minibus",
+    "fuel": "Diesel and BEV",
+    "note": "Panel van and passenger-minibus variants used widely for cargo, shuttle and staff-transport duty."
+   },
+   {
+    "name": "Foton Auman",
+    "body": "Heavy truck / tractor unit",
+    "fuel": "Diesel and LNG",
+    "note": "The heavy line, developed with Daimler Truck involvement — long-haul tractors, tippers and mixers."
+   },
+   {
+    "name": "Foton Toano",
+    "body": "Passenger van",
+    "fuel": "Diesel",
+    "note": "A large passenger van for tourism, hotel-shuttle and staff-transport operators."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚛",
+    "title": "China's Top CV Volume",
+    "desc": "The largest Chinese commercial-vehicle maker by volume, which means parts commonality and supply depth that smaller CV brands cannot match."
+   },
+   {
+    "icon": "🌏",
+    "title": "100+ Countries Reported",
+    "desc": "A genuinely global commercial footprint with overseas assembly — this is a brand used to exporting, not learning to."
+   },
+   {
+    "icon": "⚙️",
+    "title": "Daimler Truck Partnership",
+    "desc": "The Beijing Foton Daimler joint venture put German heavy-truck engineering practice into the Auman line."
+   },
+   {
+    "icon": "🔋",
+    "title": "Electric Commercial Ready",
+    "desc": "Battery-electric light trucks and vans are already in series production, useful where cities are restricting diesel delivery vehicles."
+   }
+  ],
+  "markets": [
+   {
+    "code": "PH",
+    "name": "Philippines",
+    "stat": "Strong commercial presence"
+   },
+   {
+    "code": "RU",
+    "name": "Russia",
+    "stat": "Major truck market"
+   },
+   {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "stat": "Middle East presence"
+   },
+   {
+    "code": "PE",
+    "name": "Peru",
+    "stat": "Latin America presence"
+   },
+   {
+    "code": "ZA",
+    "name": "South Africa",
+    "stat": "Africa presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "saic",
+  "brand_en": "SAIC",
+  "brand_cn": "上汽",
+  "tagline": "China's Largest Automaker and the Owner of MG",
+  "founded": "1955",
+  "hq": "Shanghai, China",
+  "badges": [
+   "China's largest automaker",
+   "EV + ICE",
+   "Owns MG and Maxus"
+  ],
+  "positioning": "SAIC Motor is China's largest automaker by volume and the parent of MG, Maxus, Roewe and Rising Auto, as well as the partner in the country's two biggest passenger-car joint ventures with Volkswagen and General Motors. For export buyers SAIC matters mostly through MG — the revived British marque that has become China's single biggest passenger-vehicle export brand — and through Maxus vans and pickups.",
+  "export_markets": "SAIC is consistently China's number-one vehicle exporter. Europe is the largest destination, driven by MG; Australia and New Zealand, the Middle East, Latin America, Southeast Asia and India through the MG Motor India joint venture are all established, and SAIC operates overseas plants including Thailand and Indonesia. Availability is brand- and model-specific, so tell us whether you need MG, Maxus or another SAIC line and we will confirm from there.",
+  "ownership": "SAIC Motor Corporation (Shanghai Exchange: 600104) is a listed Chinese automaker controlled by the Shanghai municipal state-owned assets commission. It owns the MG and Maxus marques outright.",
+  "models": [
+   {
+    "name": "MG4 EV",
+    "body": "Compact hatchback",
+    "fuel": "BEV",
+    "note": "A rear-wheel-drive electric hatchback that became one of the best-selling Chinese EVs in Europe — the brand's most recognised export model."
+   },
+   {
+    "name": "MG ZS",
+    "body": "Compact SUV",
+    "fuel": "Petrol, hybrid and BEV",
+    "note": "The global volume model. Offered with combustion, hybrid and electric drivetrains, which is why it fits so many different markets."
+   },
+   {
+    "name": "MG HS",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The larger family SUV, positioned against mainstream Japanese and Korean rivals on equipment for the money."
+   },
+   {
+    "name": "Maxus T60 / T90",
+    "body": "Pickup",
+    "fuel": "Diesel and BEV",
+    "note": "Double-cab work pickups, including a battery-electric version — sold as LDV in some markets."
+   },
+   {
+    "name": "Maxus V80 / Deliver 9",
+    "body": "Panel van",
+    "fuel": "Diesel and BEV",
+    "note": "Light commercial vans for distribution fleets, with electric variants already in overseas service."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🥇",
+    "title": "China's #1 Exporter",
+    "desc": "The largest Chinese vehicle exporter year after year — the logistics, homologation and after-sales machinery is fully built out."
+   },
+   {
+    "icon": "🇬🇧",
+    "title": "MG Is a Known Badge",
+    "desc": "In many markets MG is not read as a Chinese brand at all, which removes a real sales objection your customers would otherwise raise."
+   },
+   {
+    "icon": "🏭",
+    "title": "Overseas Plants",
+    "desc": "Manufacturing in Thailand, Indonesia, India and elsewhere means established regional parts supply rather than everything shipping from Shanghai."
+   },
+   {
+    "icon": "🚐",
+    "title": "Cars and LCVs Together",
+    "desc": "MG for passenger volume, Maxus for vans and pickups — a mixed dealer or fleet order can be filled from one group."
+   }
+  ],
+  "markets": [
+   {
+    "code": "GB",
+    "name": "United Kingdom",
+    "stat": "Largest MG market"
+   },
+   {
+    "code": "AU",
+    "name": "Australia",
+    "stat": "Top-selling Chinese brand"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Local manufacturing"
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "stat": "MG Motor India JV"
+   },
+   {
+    "code": "MX",
+    "name": "Mexico",
+    "stat": "Major Latin America market"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "voyah",
+  "brand_en": "Voyah",
+  "brand_cn": "岚图",
+  "tagline": "Dongfeng's Premium New-Energy Brand",
+  "founded": "2018",
+  "hq": "Wuhan, Hubei, China",
+  "badges": [
+   "Dongfeng premium tier",
+   "EV + EREV",
+   "MPV, SUV and sedan"
+  ],
+  "positioning": "Voyah is the premium new-energy brand of state-owned Dongfeng Motor, launched in 2018 and aimed at the upper end of the Chinese market. The range is battery-electric and range-extended across MPVs, SUVs and sedans, and the Dreamer MPV in particular has found a following among executives and chauffeur fleets.",
+  "export_markets": "Voyah runs an official export programme and has been one of the more visible premium Chinese NEV brands abroad. Reported markets include Norway and other parts of Europe, Israel, the Middle East, Central Asia and Southeast Asia. Volumes are modest compared with mass-market Chinese brands and the dealer network is thin in most countries, so confirm current availability, lead time and service arrangements for your market before ordering.",
+  "ownership": "Voyah Automobile is a subsidiary of Dongfeng Motor, a central state-owned enterprise administered by China's SASAC. Dongfeng's listed arm trades in Hong Kong (Hong Kong Exchange: 489).",
+  "models": [
+   {
+    "name": "Voyah Dreamer",
+    "body": "Full-size MPV",
+    "fuel": "BEV and EREV",
+    "note": "The brand's signature model — a premium six- and seven-seat MPV for executive transport, available fully electric or range-extended."
+   },
+   {
+    "name": "Voyah Free",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "The model that launched the brand and the one most often seen in European and Middle Eastern markets."
+   },
+   {
+    "name": "Voyah Courage",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A smaller, more affordable electric SUV that widens the brand below the Free."
+   },
+   {
+    "name": "Voyah Passion",
+    "body": "Mid-size sedan",
+    "fuel": "BEV and EREV",
+    "note": "A premium electric sedan with the option of a range extender for long-distance use."
+   },
+   {
+    "name": "Voyah Taishan",
+    "body": "Full-size SUV",
+    "fuel": "EREV",
+    "note": "The flagship three-row SUV, positioned as the brand's most luxurious model."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚐",
+    "title": "Premium MPV Specialist",
+    "desc": "The Dreamer targets exactly the chauffeur, hotel and corporate-shuttle demand that is hard to fill with electric product in most markets."
+   },
+   {
+    "icon": "🔌",
+    "title": "Range Extender Option",
+    "desc": "Most models offer an EREV drivetrain, which keeps a premium NEV usable where fast charging is still unreliable."
+   },
+   {
+    "icon": "🏛️",
+    "title": "State-Owned Backing",
+    "desc": "Owned by Dongfeng, one of China's Big Four automakers — a stable parent behind a young premium brand."
+   },
+   {
+    "icon": "🇳🇴",
+    "title": "European Beachhead",
+    "desc": "Norway and neighbouring markets have taken Voyah since early on, so the brand has real experience meeting European homologation."
+   }
+  ],
+  "markets": [
+   {
+    "code": "NO",
+    "name": "Norway",
+    "stat": "European entry market"
+   },
+   {
+    "code": "IL",
+    "name": "Israel",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Middle East presence"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Central Asia presence"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Southeast Asia presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "wuling",
+  "brand_en": "Wuling",
+  "brand_cn": "五菱",
+  "tagline": "The People's Car — China's Small EV and Micro-Van Champion",
+  "founded": "2002",
+  "hq": "Liuzhou, Guangxi, China",
+  "badges": [
+   "Hong Guang Mini EV maker",
+   "EV",
+   "Value micro-mobility"
+  ],
+  "positioning": "Wuling is the volume brand of SAIC-GM-Wuling, the joint venture between SAIC, General Motors and Guangxi Automobile. It became globally known with the Hong Guang Mini EV, for a period the best-selling electric car in the world. Its strength is genuinely affordable small EVs, micro-vans and compact MPVs — vehicles priced where mass-market buyers and small businesses actually are.",
+  "export_markets": "Wuling exports both directly and through GM's overseas operations. Indonesia is the flagship market, with a local plant in Cikarang building the Air EV and Almaz; the Air EV has been exported onward to Thailand, Vietnam and other Southeast Asian markets, and Latin America takes Wuling vans and small EVs. Micro-EV homologation varies widely and some markets will not certify the smallest models at all, so confirm yours with us before ordering.",
+  "ownership": "Wuling is a brand of SAIC-GM-Wuling Automobile, a joint venture between SAIC Motor, General Motors and Guangxi Automobile Group, based in Liuzhou, Guangxi.",
+  "models": [
+   {
+    "name": "Wuling Hong Guang Mini EV",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "The car that proved ultra-cheap electric mobility could sell at scale — for a period the world's best-selling EV. Short range by design, very low cost."
+   },
+   {
+    "name": "Wuling Air EV",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "The export-engineered small EV, built in Indonesia as well as China and the model most likely to be certifiable in your market."
+   },
+   {
+    "name": "Wuling Bingo",
+    "body": "Compact hatchback",
+    "fuel": "BEV",
+    "note": "A step up in size and range from the Mini EV, aimed at buyers who need a real everyday car rather than a neighbourhood vehicle."
+   },
+   {
+    "name": "Wuling Hong Guang V / Rongguang",
+    "body": "Micro van",
+    "fuel": "Petrol",
+    "note": "The workhorse micro-van that made the brand — cargo and passenger versions used by small businesses across emerging markets."
+   },
+   {
+    "name": "Wuling Starlight",
+    "body": "Compact sedan",
+    "fuel": "BEV and plug-in hybrid",
+    "note": "A family sedan positioned at value pricing, offered electric and plug-in hybrid."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "💴",
+    "title": "Lowest Entry Price in EV",
+    "desc": "Wuling defines the bottom of the electric market. If your buyers are price-first, no other brand gets you to that number."
+   },
+   {
+    "icon": "🏭",
+    "title": "Indonesian Manufacturing",
+    "desc": "A working ASEAN plant means regional supply, local content and parts channels already exist for Southeast Asian buyers."
+   },
+   {
+    "icon": "🚚",
+    "title": "Micro-Vans for Small Business",
+    "desc": "The Hong Guang V and Rongguang vans serve the market segment that actually generates repeat fleet orders in emerging economies."
+   },
+   {
+    "icon": "🤝",
+    "title": "GM and SAIC Behind It",
+    "desc": "A joint venture of General Motors and China's largest automaker — unusual credibility for a budget brand."
+   }
+  ],
+  "markets": [
+   {
+    "code": "ID",
+    "name": "Indonesia",
+    "stat": "Local plant, flagship market"
+   },
+   {
+    "code": "VN",
+    "name": "Vietnam",
+    "stat": "Air EV market"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "PH",
+    "name": "Philippines",
+    "stat": "Reported market presence"
+   },
+   {
+    "code": "PE",
+    "name": "Peru",
+    "stat": "Latin America presence"
+   }
+  ],
+  "official_export_status": "official",
+  "official_export_note": ""
+ },
+ {
+  "slug": "audi",
+  "brand_en": "Audi",
+  "brand_cn": "奥迪",
+  "tagline": "German Premium, Built in China with Long-Wheelbase Bodies",
+  "founded": "1909",
+  "hq": "Ingolstadt, Germany",
+  "badges": [
+   "German premium marque",
+   "JV-built in China",
+   "Long-wheelbase China models"
+  ],
+  "positioning": "Audi is Volkswagen Group's premium brand and one of the longest-established foreign marques in China, where it has been building cars with FAW since 1988 and more recently with SAIC. The China-built range is not the same as the European one: most sedans and SUVs get a stretched long-wheelbase body for rear-seat space, and several models such as the A7L and the new AUDI E5 Sportback exist only in China.",
+  "export_markets": "Audi sells worldwide, but it supplies its overseas markets from its own plants in Germany, Hungary, Mexico and elsewhere. The cars built in China are engineered and homologated for Chinese buyers, so a China-built Audi is a China-market car — its equipment, emissions certification and infotainment are set up for that market, and those are the details that decide whether it can be registered where you are.",
+  "ownership": "Audi AG is a wholly owned subsidiary of Volkswagen Group, headquartered in Ingolstadt, Germany. In China it manufactures through the FAW-Volkswagen and Audi FAW NEV joint ventures in the north and through SAIC Audi in Shanghai.",
+  "models": [
+   {
+    "name": "Audi A6L",
+    "body": "Executive sedan",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase A6 built by FAW-Audi — for decades the default Chinese executive and government car, with rear legroom no European A6 offers."
+   },
+   {
+    "name": "Audi A4L",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The stretched A4, the volume premium sedan of the Chinese range."
+   },
+   {
+    "name": "Audi Q5L",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase Q5, the brand's highest-volume SUV in China."
+   },
+   {
+    "name": "Audi A7L",
+    "body": "Executive sedan",
+    "fuel": "Petrol",
+    "note": "A China-exclusive four-door built by SAIC Audi — a notchback executive car sold nowhere else in the world."
+   },
+   {
+    "name": "Audi Q6L e-tron",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "The long-wheelbase electric SUV built in Changchun for the Chinese market."
+   },
+   {
+    "name": "AUDI E5 Sportback",
+    "body": "Mid-size sportback",
+    "fuel": "BEV",
+    "note": "From the China-only AUDI sub-brand developed with SAIC — a fully electric sportback that does not exist outside China."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "📏",
+    "title": "Long-Wheelbase Only in China",
+    "desc": "The stretched A4L, A6L and Q5L bodies are built for Chinese buyers and are not sold in Europe — genuine differentiation for chauffeur and executive fleets."
+   },
+   {
+    "icon": "🚗",
+    "title": "China-Exclusive Models",
+    "desc": "The A7L and the AUDI E5 Sportback are built in China and sold nowhere else, so there is no factory alternative source for them."
+   },
+   {
+    "icon": "🏭",
+    "title": "Mature JV Manufacturing",
+    "desc": "Audi has built cars in China since 1988. The FAW and SAIC plants are among the most established premium lines in the country."
+   },
+   {
+    "icon": "📋",
+    "title": "We State the Channel Plainly",
+    "desc": "We tell you up front that these move as parallel-export units and what that means for warranty and after-sales, before you commit money."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "stat": "Brand home, supplied from EU plants"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Audi does not run a China export programme — it supplies its overseas markets from its own European and Mexican plants, and its China-built cars are made for Chinese customers. Units bought in China and shipped abroad therefore move through China's parallel-export channel. That is legal in the right corridors, but the factory warranty, software updates and dealer after-sales support in your country will not necessarily apply, and we tell you exactly where you stand before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "bmw",
+  "brand_en": "BMW",
+  "brand_cn": "宝马",
+  "tagline": "Munich Engineering, Shenyang Production, China-Only Bodies",
+  "founded": "1916",
+  "hq": "Munich, Germany",
+  "badges": [
+   "German premium marque",
+   "JV-built in China",
+   "Long-wheelbase China models"
+  ],
+  "positioning": "BMW builds cars in China through BMW Brilliance Automotive in Shenyang, one of the largest premium car operations in the country. As with Audi, the Chinese range is distinct: the 3 Series, 5 Series, X1, X3 and X5 are all offered in stretched long-wheelbase form for rear-seat comfort, and the i3 electric sedan is a China-only model that shares nothing with the European car of the same name.",
+  "export_markets": "BMW sells worldwide and supplies its markets from its own plants in Germany, the United States, Mexico, South Africa and elsewhere. Its Chinese production is directed at Chinese customers. A China-built BMW is therefore a China-market car — equipment, emissions class and connected services are configured for China, and those are the practical details that decide whether it can be registered and serviced where you are.",
+  "ownership": "Bayerische Motoren Werke AG is an independent listed German automaker (Frankfurt Exchange: BMW), with the Quandt family as long-standing major shareholders. Its Chinese manufacturing runs through BMW Brilliance Automotive, in which BMW holds a 75% controlling stake.",
+  "models": [
+   {
+    "name": "BMW 3 Series Li",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase 3 Series, built only in Shenyang. Noticeably more rear legroom than the European car."
+   },
+   {
+    "name": "BMW 5 Series Li",
+    "body": "Executive sedan",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The stretched 5 Series — the core executive car of BMW's Chinese range and a common chauffeur choice."
+   },
+   {
+    "name": "BMW X1 Li",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase X1, the entry SUV of the Chinese line-up and a high-volume model."
+   },
+   {
+    "name": "BMW X3 Li",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The stretched X3, built in Shenyang for Chinese buyers."
+   },
+   {
+    "name": "BMW i3",
+    "body": "Mid-size electric sedan",
+    "fuel": "BEV",
+    "note": "A China-only electric sedan based on the 3 Series body — unrelated to the earlier European i3 city car."
+   },
+   {
+    "name": "BMW iX3",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "The electric X3, which was built in China and exported by BMW itself to several markets in its first generation."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "📏",
+    "title": "Long-Wheelbase Exclusives",
+    "desc": "The Li-badged 3 Series, 5 Series, X1 and X3 bodies exist only in China — real product differentiation, not just a price play."
+   },
+   {
+    "icon": "⚡",
+    "title": "China-Only Electric i3",
+    "desc": "The i3 electric sedan is built and sold only in China, so there is no alternative factory source for it anywhere."
+   },
+   {
+    "icon": "🏭",
+    "title": "Large-Scale Premium Plant",
+    "desc": "BMW Brilliance in Shenyang is one of BMW's biggest production bases worldwide, with mature quality systems."
+   },
+   {
+    "icon": "📋",
+    "title": "Honest About the Channel",
+    "desc": "We say plainly that these are parallel-export units and walk you through the warranty and service consequences before any money moves."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "DE",
+    "name": "Germany",
+    "stat": "Brand home, supplied from EU plants"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "BMW does not run a general China export programme for third parties — its overseas markets are supplied from its own plants, and China-built cars are made for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but factory warranty, connected services and dealer after-sales in your country will not necessarily apply, and we set that out before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "buick",
+  "brand_en": "Buick",
+  "brand_cn": "别克",
+  "tagline": "An American Badge That Sells Mostly in China",
+  "founded": "1899",
+  "hq": "Detroit, USA",
+  "badges": [
+   "GM premium-mainstream brand",
+   "JV-built in China",
+   "GL8 MPV specialist"
+  ],
+  "positioning": "Buick is an unusual case: an American marque whose centre of gravity moved to China. Built by SAIC-GM in Shanghai, it sells far more cars in China than in North America, and the GL8 MPV has been the default Chinese business and airport-transfer vehicle for two decades. The Chinese range also includes sedans, crossovers and the Electra family of EVs that have no North American equivalent.",
+  "export_markets": "General Motors supplies its own overseas markets from its regional plants, and the Buick range built in China is engineered for Chinese buyers. In practice Buick barely exists as a retail brand outside China and North America. A China-built Buick is a China-market car, with China emissions certification and Chinese-language infotainment, and those are the details that determine registration in your country.",
+  "ownership": "Buick is a brand of General Motors (New York Stock Exchange: GM). In China it is manufactured by SAIC-GM, a joint venture between General Motors and SAIC Motor, headquartered in Shanghai.",
+  "models": [
+   {
+    "name": "Buick GL8",
+    "body": "Full-size MPV",
+    "fuel": "Petrol and plug-in hybrid",
+    "note": "The definitive Chinese business MPV — for years the standard vehicle for corporate transfers and airport shuttles. Almost a category of its own."
+   },
+   {
+    "name": "Buick Envision / Envision S",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The volume SUV of the Chinese range, sold in two distinct body styles that do not both exist elsewhere."
+   },
+   {
+    "name": "Buick Excelle",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "A long-running affordable sedan that has been one of SAIC-GM's highest-volume nameplates."
+   },
+   {
+    "name": "Buick Electra E5",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "An electric SUV on GM's Ultium platform, developed for and sold only in China."
+   },
+   {
+    "name": "Buick Regal",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The China-market Regal, positioned as a sportier alternative to the Excelle."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚐",
+    "title": "The GL8 Is Unique",
+    "desc": "No other MPV owns a business-transfer market the way the GL8 owns China's. For hotel, corporate and airport fleets it is a genuinely specific product."
+   },
+   {
+    "icon": "🇺🇸",
+    "title": "An American Badge",
+    "desc": "In markets where a Chinese brand faces resistance, a Buick badge changes the conversation with your end customers."
+   },
+   {
+    "icon": "🔋",
+    "title": "GM Ultium Electrics",
+    "desc": "The Electra models use GM's global Ultium battery platform, built in China but engineered to GM's worldwide standards."
+   },
+   {
+    "icon": "📋",
+    "title": "We Name the Channel",
+    "desc": "We state up front that these move as parallel-export units, and what it means for warranty and parts, before you commit."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Primary market for the brand"
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "General Motors does not run a China export programme for third-party traders, and the Chinese Buick range is built for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but the factory warranty and dealer support in your market will not necessarily apply, and parts for China-only models like the GL8 need a plan of their own — we set all of that out before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "chevrolet",
+  "brand_en": "Chevrolet",
+  "brand_cn": "雪佛兰",
+  "tagline": "GM's Value Brand in the Chinese Market",
+  "founded": "1911",
+  "hq": "Detroit, USA",
+  "badges": [
+   "GM mainstream brand",
+   "JV-built in China",
+   "Value sedans and SUVs"
+  ],
+  "positioning": "Chevrolet in China is the value end of SAIC-GM's line-up, sitting below Buick and Cadillac. The Chinese range is built around affordable sedans and crossovers — the Monza, Cavalier, Tracker and Equinox — and is quite different from the pickup-and-truck-led Chevrolet that North American buyers know. The brand's Chinese volume has narrowed considerably in recent years as local NEV makers took the value segment.",
+  "export_markets": "General Motors supplies Chevrolet's global markets from its own plants in North America, South America, Korea and elsewhere, and the China-built range is engineered for Chinese buyers. A China-built Chevrolet is a China-market car with China emissions certification and Chinese-language infotainment. Those specifics, not the badge, decide whether it can be registered and serviced in your country.",
+  "ownership": "Chevrolet is a brand of General Motors (New York Stock Exchange: GM). In China it is manufactured by SAIC-GM, the joint venture between General Motors and SAIC Motor.",
+  "models": [
+   {
+    "name": "Chevrolet Monza",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "A China-market compact sedan with fastback styling — one of the brand's higher-volume local nameplates."
+   },
+   {
+    "name": "Chevrolet Cavalier",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "The entry sedan of the Chinese range, built to a price for first-time buyers and fleet use."
+   },
+   {
+    "name": "Chevrolet Tracker",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A small crossover sold in several markets but built in China for Chinese buyers with local specification."
+   },
+   {
+    "name": "Chevrolet Equinox",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The family SUV of the Chinese range, distinct in specification from the North American Equinox."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🇺🇸",
+    "title": "A Globally Known Badge",
+    "desc": "Chevrolet needs no explanation to your end customers, which shortens the sales conversation in markets wary of unfamiliar Chinese brands."
+   },
+   {
+    "icon": "💰",
+    "title": "Value Positioning",
+    "desc": "The Chinese Chevrolet range is built for price-sensitive buyers, which is exactly the segment most export markets are shopping."
+   },
+   {
+    "icon": "🏭",
+    "title": "SAIC-GM Production",
+    "desc": "Built by the joint venture of General Motors and China's largest automaker, with GM's global quality systems applied locally."
+   },
+   {
+    "icon": "📋",
+    "title": "Channel Stated Up Front",
+    "desc": "We tell you these are parallel-export units and what that means for warranty and parts before you commit any money."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "General Motors does not run a China export programme for third-party traders, and the Chinese Chevrolet range is built for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but factory warranty and dealer after-sales in your market will not necessarily apply, and we say exactly where you stand before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "ford",
+  "brand_en": "Ford",
+  "brand_cn": "福特",
+  "tagline": "Changan Ford and JMC Ford Product, Including China-Only Models",
+  "founded": "1903",
+  "hq": "Dearborn, Michigan, USA",
+  "badges": [
+   "American mainstream marque",
+   "JV-built in China",
+   "SUVs, pickups and Mach-E"
+  ],
+  "positioning": "Ford builds in China through two joint ventures: Changan Ford for passenger cars and SUVs, and Jiangling Motors, JMC, for commercial vehicles and pickups. The Chinese range includes models that never reached North America, such as the Territory and the current China-market Mondeo, alongside locally built versions of the Explorer, Kuga and Mustang Mach-E. Ford has publicly described China as an export base for some of its own models.",
+  "export_markets": "Ford does export selected China-built vehicles through its own network to markets in Latin America, Asia-Pacific and elsewhere, but that is Ford shipping to Ford — it is not a channel open to third-party traders. Cars bought on the Chinese domestic market and shipped abroad are a different route, with different documentation and different after-sales consequences, and we treat the two as the separate things they are.",
+  "ownership": "Ford Motor Company (New York Stock Exchange: F) is an American automaker headquartered in Dearborn, Michigan. In China it manufactures through the Changan Ford joint venture with Changan Automobile and through Jiangling Motors Corporation, JMC, in which Ford holds a significant stake.",
+  "models": [
+   {
+    "name": "Ford Territory",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "Developed in China and exported by Ford itself to several markets — a family SUV that never went to North America."
+   },
+   {
+    "name": "Ford Mondeo",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The current Mondeo is a China-market car with a very different design from the European model Ford discontinued."
+   },
+   {
+    "name": "Ford Explorer",
+    "body": "Full-size SUV",
+    "fuel": "Petrol",
+    "note": "Built locally by Changan Ford for Chinese buyers, positioned as the flagship of the range."
+   },
+   {
+    "name": "Ford Mustang Mach-E",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "The electric Mustang crossover, built in China by Changan Ford for the Chinese market."
+   },
+   {
+    "name": "Ford Ranger (JMC)",
+    "body": "Pickup",
+    "fuel": "Diesel",
+    "note": "The China-built Ranger from the Jiangling joint venture — a work pickup with a long history in Chinese commercial fleets."
+   },
+   {
+    "name": "Ford Everest",
+    "body": "Full-size SUV",
+    "fuel": "Diesel and petrol",
+    "note": "The body-on-frame seven-seat SUV built alongside the Ranger, aimed at rural and fleet buyers."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🌏",
+    "title": "China-Only Models",
+    "desc": "The Territory and the current Mondeo were developed for China. If you want them, China is where they come from."
+   },
+   {
+    "icon": "🛻",
+    "title": "JMC Commercial Line",
+    "desc": "The Jiangling joint venture gives access to Ford-badged pickups and work vehicles built for tough commercial duty."
+   },
+   {
+    "icon": "🏭",
+    "title": "Two Manufacturing Partners",
+    "desc": "Changan Ford for passenger product, JMC for commercial — a wide catalogue from a single sourcing conversation."
+   },
+   {
+    "icon": "📋",
+    "title": "Two Channels, Named Clearly",
+    "desc": "Ford's own China exports and third-party parallel export are not the same thing, and we tell you which one your order would use."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "MX",
+    "name": "Mexico",
+    "stat": "Receives some Ford China exports"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Ford exports some China-built models through its own distribution network, but that channel is not open to third-party traders. Units bought on the Chinese domestic market and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but factory warranty and Ford dealer support in your country will not necessarily apply, and we make the distinction explicit before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "gac-mitsubishi",
+  "brand_en": "GAC Mitsubishi",
+  "brand_cn": "广汽三菱",
+  "tagline": "A Joint Venture That Has Wound Down — Read Before You Order",
+  "founded": "2012",
+  "hq": "Changsha, Hunan, China",
+  "badges": [
+   "Former GAC-Mitsubishi JV",
+   "ICE",
+   "Production wound down"
+  ],
+  "positioning": "GAC Mitsubishi was the joint venture between Guangzhou Automobile Group and Mitsubishi Motors, based in Changsha and best known for the Outlander and the China-only Eclipse Cross and Airtrek EV. It is the one brand on this list we will not oversell: Mitsubishi withdrew from local production in China in 2023 and GAC took over the Changsha plant, so the joint venture no longer builds new vehicles.",
+  "export_markets": "Because the joint venture has stopped producing, there is no new-vehicle supply to export and no factory channel behind it. Mitsubishi continues to sell worldwide from its plants in Japan, Thailand and Indonesia, and those are the sources for genuine new Mitsubishi product. If you specifically need GAC Mitsubishi units, talk to us first about what actually exists rather than placing an order against a catalogue that is no longer being built.",
+  "ownership": "GAC Mitsubishi Motors was a joint venture between GAC Group (Hong Kong Exchange: 2238) and Mitsubishi Motors of Japan. Mitsubishi exited local Chinese production in 2023 and GAC took over the Changsha plant for its own use. Mitsubishi Motors itself remains part of the wider Nissan-Renault-Mitsubishi alliance.",
+  "models": [
+   {
+    "name": "Mitsubishi Outlander (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The joint venture's volume model. New local production has ended — availability, if any, is stock-dependent and must be confirmed unit by unit."
+   },
+   {
+    "name": "Mitsubishi Eclipse Cross (China)",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A locally specified crossover from the joint venture. Same caveat: no current local production."
+   },
+   {
+    "name": "Mitsubishi Airtrek / Eupheme EV",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A China-only electric SUV developed with GAC. Very limited volume and no ongoing production."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚠️",
+    "title": "We Will Tell You No",
+    "desc": "GAC Mitsubishi no longer builds new vehicles in China. We would rather say that plainly than take a deposit against supply that does not exist."
+   },
+   {
+    "icon": "🔄",
+    "title": "We Can Redirect You",
+    "desc": "If you wanted a mid-size petrol SUV at this price, the Chinese market has several current alternatives we can quote against your actual requirement."
+   },
+   {
+    "icon": "🌏",
+    "title": "Genuine Mitsubishi Elsewhere",
+    "desc": "Mitsubishi still manufactures in Japan, Thailand and Indonesia. For new Mitsubishi product those are the real sources, and we will say so."
+   },
+   {
+    "icon": "📋",
+    "title": "Stock Checked Unit by Unit",
+    "desc": "If any remaining units exist we verify them individually, with documentation, rather than quoting from a brochure."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Local production ended 2023"
+   },
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Mitsubishi home production"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Mitsubishi manufacturing base"
+   },
+   {
+    "code": "ID",
+    "name": "Indonesia",
+    "stat": "Mitsubishi manufacturing base"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "The joint venture stopped building vehicles in China in 2023, so there is no current factory supply and no official export channel. Anything still available would be residual stock moving through the parallel-export channel, verified unit by unit. Rather than take an order against a catalogue that is no longer produced, we would normally point you at a current alternative — tell us the requirement and we will quote what genuinely exists.",
+  "focus_tag": "ICE"
+ },
+ {
+  "slug": "honda",
+  "brand_en": "Honda",
+  "brand_cn": "本田",
+  "tagline": "Two Chinese Joint Ventures, and Models Japan Never Got",
+  "founded": "1948",
+  "hq": "Tokyo, Japan",
+  "badges": [
+   "Japanese mainstream marque",
+   "JV-built in China",
+   "China-only EV lines"
+  ],
+  "positioning": "Honda builds in China through two joint ventures — Dongfeng Honda in Wuhan and GAC Honda in Guangzhou — which is why many models appear twice under slightly different names. The Chinese range includes locally built Accord, Civic and CR-V alongside genuinely China-only product: the e:NS and e:NP electric crossovers, the Lingpai sedan, and the newer Ye series of electric models developed specifically for Chinese buyers.",
+  "export_markets": "Honda supplies its global markets from its own plants in Japan, North America, Thailand, India and elsewhere, and its Chinese production is aimed at Chinese customers. A China-built Honda is a China-market car: China emissions certification, Chinese-language infotainment, locally specified equipment. Those details, not the badge, decide whether the vehicle can be registered and serviced in your country.",
+  "ownership": "Honda Motor Company (Tokyo Exchange: 7267) is an independent Japanese automaker. In China it manufactures through the Dongfeng Honda joint venture with Dongfeng Motor and the GAC Honda joint venture with Guangzhou Automobile Group.",
+  "models": [
+   {
+    "name": "Honda Accord (China)",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "Built by GAC Honda. The Chinese Accord runs its own specification and equipment levels distinct from the North American car."
+   },
+   {
+    "name": "Honda CR-V (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol, hybrid and plug-in hybrid",
+    "note": "Built by both joint ventures. The Chinese line-up includes a plug-in hybrid variant not offered in every market."
+   },
+   {
+    "name": "Honda e:NS1 / e:NP1",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "Honda's first China-developed electric crossovers, one badge per joint venture, sold only in China."
+   },
+   {
+    "name": "Honda Lingpai",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "A Dongfeng Honda sedan created for the Chinese market with no direct equivalent elsewhere."
+   },
+   {
+    "name": "Honda Ye P7 / S7",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "From Honda's China-only Ye electric series, developed in China for Chinese buyers."
+   },
+   {
+    "name": "Honda Breeze / Haoying",
+    "body": "Compact SUV",
+    "fuel": "Petrol and hybrid",
+    "note": "China-market crossovers positioned around the CR-V, sold under joint-venture-specific names."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🇯🇵",
+    "title": "A Badge Buyers Trust",
+    "desc": "Honda carries reliability associations in almost every export market, which removes the biggest objection your customers raise about Chinese-built cars."
+   },
+   {
+    "icon": "🚗",
+    "title": "China-Only Models Exist",
+    "desc": "The e:NS, e:NP, Lingpai and Ye series are built only in China. If you want them, this is the only source."
+   },
+   {
+    "icon": "🔋",
+    "title": "Hybrid Depth",
+    "desc": "Honda's e:HEV hybrids are widely available in the Chinese range, useful where charging is limited but fuel prices are high."
+   },
+   {
+    "icon": "📋",
+    "title": "We Name the Channel",
+    "desc": "We tell you plainly that these move as parallel-export units and what that means for warranty and parts before you commit."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Honda does not run a China export programme for third-party traders — it supplies overseas markets from its own plants and its Chinese output is built for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but factory warranty and Honda dealer support in your market will not necessarily apply, and we set that out before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "hyundai",
+  "brand_en": "Hyundai",
+  "brand_cn": "现代",
+  "tagline": "Beijing Hyundai Product, Including China-Only Models",
+  "founded": "1967",
+  "hq": "Seoul, South Korea",
+  "badges": [
+   "Korean mainstream marque",
+   "JV-built in China",
+   "Sedans, SUVs and China-only EVs"
+  ],
+  "positioning": "Hyundai builds in China through Beijing Hyundai, its joint venture with BAIC. After several years of shrinking domestic share the venture has restructured around a narrower range and has been repositioned partly as a production base, with models such as the Mufasa SUV and the Elexio electric SUV developed specifically for Chinese buyers.",
+  "export_markets": "Hyundai supplies its global markets from its own plants in Korea, India, the Czech Republic, Turkey, the United States and elsewhere. It has also said it will use spare Chinese capacity to build vehicles for export through its own network — but that is Hyundai shipping to Hyundai, a channel not open to third-party traders. Domestic-market cars bought in China and shipped abroad follow a different route with different consequences, and we treat the two separately.",
+  "ownership": "Hyundai Motor Company (Korea Exchange: 005380) is the automotive arm of South Korea's Hyundai Motor Group. In China it manufactures through Beijing Hyundai, a joint venture with the state-owned Beijing Automotive Group, BAIC.",
+  "models": [
+   {
+    "name": "Hyundai Elantra (China)",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "The long-running volume sedan of the Chinese range, with local specification and trim levels."
+   },
+   {
+    "name": "Hyundai Tucson L",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase Tucson built for Chinese buyers who want more rear-seat space than the global car offers."
+   },
+   {
+    "name": "Hyundai Mufasa",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A crossover developed specifically for China, with boxier styling than the global range."
+   },
+   {
+    "name": "Hyundai Sonata (China)",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The Chinese Sonata, built by Beijing Hyundai with its own equipment specification."
+   },
+   {
+    "name": "Hyundai Elexio",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "An electric SUV developed by Beijing Hyundai for the Chinese market."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🇰🇷",
+    "title": "Korean Brand Perception",
+    "desc": "Hyundai is an established, non-controversial badge in most emerging markets, which makes the retail conversation easier than with a new Chinese name."
+   },
+   {
+    "icon": "📏",
+    "title": "China-Specific Bodies",
+    "desc": "The long-wheelbase Tucson L and the Mufasa exist for Chinese buyers, so they offer something your local Hyundai dealer does not."
+   },
+   {
+    "icon": "🏭",
+    "title": "Spare Capacity",
+    "desc": "Beijing Hyundai has been running well below capacity, which historically means better availability and sharper domestic pricing."
+   },
+   {
+    "icon": "📋",
+    "title": "Two Channels, Kept Separate",
+    "desc": "Hyundai's own China exports and third-party parallel export are different things and we tell you which one your order would actually use."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "KR",
+    "name": "South Korea",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Hyundai has said it will build some China-plant vehicles for export, but through its own distribution network — that channel is not open to third-party traders. Domestic-market units bought in China and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but factory warranty and Hyundai dealer support in your country will not necessarily apply, and we make the distinction explicit before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "kia",
+  "brand_en": "Kia",
+  "brand_cn": "起亚",
+  "tagline": "A Chinese Plant That Really Does Build for Export",
+  "founded": "1944",
+  "hq": "Seoul, South Korea",
+  "badges": [
+   "Korean mainstream marque",
+   "JV-built in China",
+   "Yancheng export base"
+  ],
+  "positioning": "Kia builds in China through its Yancheng joint venture in Jiangsu. Unlike most foreign joint ventures, Kia has deliberately converted that plant into an export base as well as a domestic one — the EV5 electric SUV sold in Australia and several other markets is built there. The Chinese domestic range covers the K3 and K5 sedans, the Sportage and the EV5.",
+  "export_markets": "Kia genuinely exports China-built vehicles to a wide list of countries, but it does so through Kia's own distribution network — dealers appointed by Kia, with Kia warranty behind them. That is a real programme and worth knowing about, but it is not a channel a third-party trader can buy into. Domestic-market cars bought in China and shipped out follow the parallel-export route instead, and the two should not be confused.",
+  "ownership": "Kia Corporation (Korea Exchange: 000270) is part of South Korea's Hyundai Motor Group. In China it manufactures through the Yancheng joint venture in Jiangsu province, in which Kia holds a controlling interest alongside Chinese partner Yueda.",
+  "models": [
+   {
+    "name": "Kia EV5",
+    "body": "Compact electric SUV",
+    "fuel": "BEV",
+    "note": "Built in Yancheng and exported by Kia itself to Australia and other markets — the clearest example of China-built Kia product going global."
+   },
+   {
+    "name": "Kia Sportage (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The Chinese Sportage, built locally with its own equipment specification."
+   },
+   {
+    "name": "Kia K3",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "The volume compact sedan of the Chinese range, aimed at price-led private and fleet buyers."
+   },
+   {
+    "name": "Kia K5",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The larger sedan of the Chinese line-up, styling-led and positioned above the K3."
+   },
+   {
+    "name": "Kia Sonet (China)",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A small crossover in the Chinese range, positioned at the entry point of the SUV line-up."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚢",
+    "title": "A Real Export Plant",
+    "desc": "Yancheng is one of the few foreign joint-venture plants in China deliberately built up as an export base — the manufacturing is already geared to overseas standards."
+   },
+   {
+    "icon": "🇰🇷",
+    "title": "Korean Badge, China Cost",
+    "desc": "Kia carries mainstream brand acceptance in almost every market while the units are built on a Chinese cost base."
+   },
+   {
+    "icon": "🔋",
+    "title": "EV5 Is China-Built",
+    "desc": "The EV5 sold in Australia and elsewhere comes out of Yancheng, so the electric product here is proven against export homologation."
+   },
+   {
+    "icon": "📋",
+    "title": "Channels Kept Distinct",
+    "desc": "Kia's own export programme and third-party parallel export are different routes with different warranty outcomes, and we say which one applies to you."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Domestic market and export base"
+   },
+   {
+    "code": "AU",
+    "name": "Australia",
+    "stat": "Receives China-built EV5"
+   },
+   {
+    "code": "KR",
+    "name": "South Korea",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Kia does export China-built vehicles, but through its own appointed distributors with Kia warranty behind them — that channel is not open to third-party traders. Domestic-market units bought in China and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but the factory warranty and Kia dealer support in your market will not necessarily apply, and we make the distinction explicit before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "leapmotor",
+  "brand_en": "Leapmotor",
+  "brand_cn": "零跑",
+  "tagline": "Affordable EVs, with Stellantis Holding the Export Rights",
+  "founded": "2015",
+  "hq": "Hangzhou, Zhejiang, China",
+  "badges": [
+   "Stellantis partnership",
+   "BEV + EREV",
+   "Value-priced NEV"
+  ],
+  "positioning": "Leapmotor is a Hangzhou EV maker known for building most of its own core components in-house and pricing aggressively — city cars, family SUVs and range-extended models at numbers that undercut most rivals. What makes it unusual commercially is the distribution arrangement with Stellantis, which owns a stake and holds the rights to sell Leapmotor vehicles outside China through the Leapmotor International joint venture.",
+  "export_markets": "Leapmotor's official overseas sales run through Leapmotor International, in which Stellantis holds 51%, giving the brand access to Stellantis dealer networks. Europe came first with the T03 city car and C10 SUV, followed by the Middle East, Southeast Asia, Latin America and other regions. Because official distribution is contractually routed through that joint venture, a trader buying in China and shipping out is not using the official channel — which is a distinction worth understanding before you order.",
+  "ownership": "Zhejiang Leapmotor Technology (Hong Kong Exchange: 9863) is a listed Chinese EV maker founded by Zhu Jiangming, with engineering roots in security-camera maker Dahua Technology. Stellantis took a stake of roughly 20% in 2023 and holds 51% of the Leapmotor International export joint venture.",
+  "models": [
+   {
+    "name": "Leapmotor T03",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "A four-door electric city car at a very low price point — the model that led the brand's European launch."
+   },
+   {
+    "name": "Leapmotor C10",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "The main family SUV, offered fully electric or range-extended, and the volume model of the overseas range."
+   },
+   {
+    "name": "Leapmotor C11",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "A larger, more equipment-heavy SUV positioned above the C10."
+   },
+   {
+    "name": "Leapmotor C16",
+    "body": "Six-seat SUV",
+    "fuel": "BEV and EREV",
+    "note": "A three-row family SUV, aimed at buyers who need seats more than badge."
+   },
+   {
+    "name": "Leapmotor B10",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A newer compact electric SUV built on the brand's own platform, positioned at the value end."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🔧",
+    "title": "Builds Its Own Components",
+    "desc": "Leapmotor makes most of its core electronics and drivetrain in-house, which is unusual for a young EV brand and shows in the pricing."
+   },
+   {
+    "icon": "🔌",
+    "title": "Electric or Range-Extended",
+    "desc": "The core SUVs come both ways, so the drivetrain can be matched to how developed charging is in the destination market."
+   },
+   {
+    "icon": "💰",
+    "title": "Priced to Undercut",
+    "desc": "Leapmotor's whole strategy is being cheaper than the equivalent BYD or Geely product, which is a straightforward argument for price-led markets."
+   },
+   {
+    "icon": "📋",
+    "title": "We Explain the Stellantis Rule",
+    "desc": "Official export rights sit with the Stellantis joint venture. We say that plainly rather than implying we have a factory export appointment we do not have."
+   }
+  ],
+  "markets": [
+   {
+    "code": "IT",
+    "name": "Italy",
+    "stat": "Early European market"
+   },
+   {
+    "code": "FR",
+    "name": "France",
+    "stat": "Stellantis network market"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Southeast Asia presence"
+   },
+   {
+    "code": "MY",
+    "name": "Malaysia",
+    "stat": "Southeast Asia presence"
+   },
+   {
+    "code": "IL",
+    "name": "Israel",
+    "stat": "Reported market presence"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Leapmotor's official overseas distribution is contractually exclusive to the Stellantis-led Leapmotor International joint venture, so units bought in China and shipped by a third party move through the parallel-export channel rather than the factory one. That is legal in the right corridors, but the Stellantis-network warranty and service in your country will not necessarily apply, and we are upfront about that before you commit.",
+  "focus_tag": "NEV"
+ },
+ {
+  "slug": "lexus",
+  "brand_en": "Lexus",
+  "brand_cn": "雷克萨斯",
+  "tagline": "Japan-Built and Imported into China — Which Changes the Maths",
+  "founded": "1989",
+  "hq": "Nagoya, Japan",
+  "badges": [
+   "Toyota premium marque",
+   "Imported into China",
+   "Japan-built product"
+  ],
+  "positioning": "Lexus is Toyota's premium brand and, unusually among the marques on this list, it has had no local Chinese manufacturing — every Lexus sold in China has been imported, mostly from Japan. Toyota has announced a wholly owned Lexus electric-vehicle plant in Shanghai, but until that is producing at scale, a Lexus bought in China is a Japanese-built car that has already paid Chinese import duty.",
+  "export_markets": "Lexus sells worldwide through Toyota's own distribution, supplied from plants in Japan, North America and elsewhere. Because Chinese Lexus stock is imported rather than built locally, buying in China and re-exporting means paying Chinese import duty and then destination duty on the same car — which usually makes no commercial sense compared with sourcing from a market closer to the factory. We would rather tell you that than quote it.",
+  "ownership": "Lexus is the premium division of Toyota Motor Corporation (Tokyo Exchange: 7203). Its Chinese operation has been an import and distribution business; Toyota has announced a wholly owned Lexus electric-vehicle plant in Shanghai for future local production.",
+  "models": [
+   {
+    "name": "Lexus ES",
+    "body": "Executive sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "The brand's volume model in China, imported from Japan. The hybrid is the version most Chinese buyers choose."
+   },
+   {
+    "name": "Lexus RX",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol and hybrid",
+    "note": "The core premium SUV of the range, imported into China."
+   },
+   {
+    "name": "Lexus NX",
+    "body": "Compact SUV",
+    "fuel": "Hybrid and plug-in hybrid",
+    "note": "The entry SUV, offered in China with hybrid and plug-in hybrid drivetrains."
+   },
+   {
+    "name": "Lexus LM",
+    "body": "Full-size luxury MPV",
+    "fuel": "Hybrid",
+    "note": "A four-seat chauffeur MPV that became a status object in Chinese and Hong Kong business circles — the most distinctive model in the range."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚠️",
+    "title": "We Will Talk You Out of It",
+    "desc": "Chinese Lexus stock is imported, so re-exporting means duty paid twice. In most cases sourcing nearer the factory is simply cheaper, and we will say so."
+   },
+   {
+    "icon": "🚐",
+    "title": "The LM Is the Exception",
+    "desc": "If your buyer specifically wants the LM chauffeur MPV, the Chinese and Hong Kong markets are where that demand and that stock concentrate."
+   },
+   {
+    "icon": "🔍",
+    "title": "Honest Alternatives",
+    "desc": "For premium MPV and SUV demand there are China-built options — Denza, Voyah, Zeekr — that we can quote against the same requirement."
+   },
+   {
+    "icon": "📋",
+    "title": "Duty Maths Shown",
+    "desc": "Where we do quote, we show the duty-on-duty problem in the number rather than hiding it in a headline price."
+   }
+  ],
+  "markets": [
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Primary production base"
+   },
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Import market, no local build yet"
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "stat": "Strong LM MPV demand"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Supplied from Toyota network"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Lexus has no local Chinese production at scale, so Chinese stock is imported from Japan and has already paid Chinese import duty. Re-exporting it means paying duty twice, and it moves through the parallel-export channel with no factory warranty support in the destination market. For most requirements sourcing closer to the factory is cheaper, and we will tell you when that is the case rather than quoting a deal that does not serve you.",
+  "focus_tag": "Import"
+ },
+ {
+  "slug": "mazda",
+  "brand_en": "Mazda",
+  "brand_cn": "马自达",
+  "tagline": "Changan Mazda, and the China-Built Electric Mazda 6e",
+  "founded": "1920",
+  "hq": "Hiroshima, Japan",
+  "badges": [
+   "Japanese mainstream marque",
+   "JV-built in China",
+   "China-developed EVs"
+  ],
+  "positioning": "Mazda builds in China through Changan Mazda in Nanjing, after consolidating its two former joint ventures into one. The Chinese range covers the Mazda3 Axela and the CX-5 and CX-50 SUVs, and now includes electric models developed jointly with Changan — the EZ-6 sedan and EZ-60 SUV — which represent Mazda's electric future being engineered in China rather than Japan.",
+  "export_markets": "Mazda supplies its global markets from plants in Japan, Mexico and Thailand. The interesting exception is the EZ-6, which Mazda itself exports from China to Europe badged as the Mazda 6e — a genuine factory export programme, but one that runs through Mazda's own distributors rather than being open to third-party traders. Domestic-market cars bought in China and shipped abroad follow the parallel route instead.",
+  "ownership": "Mazda Motor Corporation (Tokyo Exchange: 7261) is an independent Japanese automaker headquartered in Hiroshima, with Toyota holding a small strategic stake. In China it manufactures through Changan Mazda, its joint venture with Changan Automobile.",
+  "models": [
+   {
+    "name": "Mazda EZ-6 / Mazda 6e",
+    "body": "Mid-size sedan",
+    "fuel": "BEV and EREV",
+    "note": "Developed with Changan and built in China. Mazda exports it to Europe as the 6e — the clearest case of a China-built Mazda going global."
+   },
+   {
+    "name": "Mazda EZ-60",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "The SUV companion to the EZ-6, also China-developed with Changan."
+   },
+   {
+    "name": "Mazda3 Axela",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "The Chinese Mazda3, built by Changan Mazda with local specification."
+   },
+   {
+    "name": "Mazda CX-5 (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The long-running volume SUV of the Chinese range."
+   },
+   {
+    "name": "Mazda CX-50",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol and hybrid",
+    "note": "Built in China for Chinese buyers, including a hybrid version developed with Toyota technology."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚡",
+    "title": "China-Developed Electrics",
+    "desc": "The EZ-6 and EZ-60 exist only because of the Changan partnership. There is no Japanese-built equivalent to source instead."
+   },
+   {
+    "icon": "🇯🇵",
+    "title": "Mazda Brand Equity",
+    "desc": "Mazda's driving-dynamics reputation travels well and gives your retail customers a familiar reference point."
+   },
+   {
+    "icon": "🔌",
+    "title": "Range Extender Versions",
+    "desc": "The China-developed EVs offer range-extended drivetrains, which keeps them practical in markets with thin charging networks."
+   },
+   {
+    "icon": "📋",
+    "title": "Two Channels, Named",
+    "desc": "Mazda's own 6e export programme and third-party parallel export are different routes, and we tell you which one your order uses."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built"
+   },
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "EU",
+    "name": "Europe",
+    "stat": "Receives China-built 6e"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Mazda does export the China-built 6e to Europe, but through its own distributor network — that channel is not open to third-party traders. Domestic-market units bought in China and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but factory warranty and Mazda dealer support in your country will not necessarily apply, and we make the distinction explicit before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "nissan",
+  "brand_en": "Nissan",
+  "brand_cn": "日产",
+  "tagline": "Dongfeng Nissan Product, Including China-Developed EVs",
+  "founded": "1933",
+  "hq": "Yokohama, Japan",
+  "badges": [
+   "Japanese mainstream marque",
+   "JV-built in China",
+   "China-developed EVs"
+  ],
+  "positioning": "Nissan builds in China through Dongfeng Nissan, one of the country's longest-running and highest-volume joint ventures. The Sylphy sedan has been among China's best-selling cars for years. More recently Nissan has pushed China-developed electric product — the N7 sedan and the Frontier Pro pickup — designed in China for Chinese buyers and now being taken to other markets by Nissan itself.",
+  "export_markets": "Nissan supplies its global markets from plants in Japan, Mexico, the United States, the United Kingdom and elsewhere. It has publicly positioned China as an export base for some of its China-developed models, but that runs through Nissan's own distribution. Domestic-market cars bought in China and shipped abroad are a separate route with different documentation and different after-sales consequences, and we treat them as such.",
+  "ownership": "Nissan Motor Corporation (Tokyo Exchange: 7201) is a Japanese automaker and part of the Renault-Nissan-Mitsubishi alliance. In China it manufactures through Dongfeng Nissan, its joint venture with the state-owned Dongfeng Motor.",
+  "models": [
+   {
+    "name": "Nissan Sylphy",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "For years one of the single best-selling cars in China. Simple, durable and cheap to run — a natural fleet and taxi car."
+   },
+   {
+    "name": "Nissan N7",
+    "body": "Mid-size sedan",
+    "fuel": "BEV",
+    "note": "A China-developed electric sedan built by Dongfeng Nissan, and one of the models Nissan has earmarked for export from China."
+   },
+   {
+    "name": "Nissan X-Trail (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol and e-Power hybrid",
+    "note": "The Chinese X-Trail, offered with Nissan's e-Power series-hybrid drivetrain."
+   },
+   {
+    "name": "Nissan Frontier Pro",
+    "body": "Pickup",
+    "fuel": "Plug-in hybrid",
+    "note": "A China-developed plug-in hybrid pickup aimed at both the domestic market and export."
+   },
+   {
+    "name": "Nissan Teana",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The Chinese-market equivalent of the Altima, positioned as the comfortable family sedan of the range."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚕",
+    "title": "Sylphy Fleet Durability",
+    "desc": "Millions of Sylphys in Chinese daily service make it a known quantity for taxi, rental and corporate fleet buyers."
+   },
+   {
+    "icon": "⚡",
+    "title": "China-Developed EVs",
+    "desc": "The N7 and Frontier Pro were engineered in China. They do not exist as Japanese-built alternatives."
+   },
+   {
+    "icon": "🔋",
+    "title": "e-Power Hybrids",
+    "desc": "Nissan's series-hybrid system drives like an EV without needing charging infrastructure — a strong fit for many export markets."
+   },
+   {
+    "icon": "📋",
+    "title": "Channel Stated Clearly",
+    "desc": "Nissan's own China export plans and third-party parallel export are different things, and we tell you which applies to your order."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built"
+   },
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Nissan has said it will export some China-developed models, but through its own distribution network — that channel is not open to third-party traders. Domestic-market units bought in China and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but factory warranty and Nissan dealer support in your country will not necessarily apply, and we set that out before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "tesla",
+  "brand_en": "Tesla",
+  "brand_cn": "特斯拉",
+  "tagline": "Giga Shanghai Product — and the Resale Rules You Must Know",
+  "founded": "2003",
+  "hq": "Austin, Texas, USA",
+  "badges": [
+   "American EV maker",
+   "BEV",
+   "Wholly owned Shanghai plant"
+  ],
+  "positioning": "Tesla is the only foreign automaker with a wholly owned car plant in China rather than a joint venture. Giga Shanghai builds the Model 3 and Model Y, including the long-wheelbase Model Y L, and is Tesla's main export hub for Europe and Asia-Pacific. Tesla also sells direct to customers with no dealer network, which is precisely what makes third-party sourcing complicated.",
+  "export_markets": "Tesla exports large volumes from Shanghai to Europe, Australia, Southeast Asia and other regions — but entirely through its own direct-sales operation. There is no dealer or distributor tier to buy from. Tesla's Chinese purchase terms have also included resale and export restrictions on new vehicles, which is a contractual matter, not just a logistics one. We will not pretend that away, and you should be sceptical of anyone who does.",
+  "ownership": "Tesla, Inc. (Nasdaq: TSLA) is an American electric-vehicle maker headquartered in Austin, Texas, led by Elon Musk. Its Chinese operation, Giga Shanghai, is wholly owned by Tesla rather than being a joint venture.",
+  "models": [
+   {
+    "name": "Tesla Model 3",
+    "body": "Mid-size sedan",
+    "fuel": "BEV",
+    "note": "Built at Giga Shanghai and exported worldwide by Tesla. The most widely recognised electric sedan in the world."
+   },
+   {
+    "name": "Tesla Model Y",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "Tesla's global volume model, also built in Shanghai and exported by Tesla to many markets."
+   },
+   {
+    "name": "Tesla Model Y L",
+    "body": "Six-seat SUV",
+    "fuel": "BEV",
+    "note": "A longer, three-row Model Y developed for the Chinese market — the one genuinely China-specific Tesla body."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚠️",
+    "title": "We Flag the Restrictions",
+    "desc": "Tesla's Chinese purchase terms have carried resale and export conditions. We raise that before you plan an order rather than after you have paid."
+   },
+   {
+    "icon": "🚫",
+    "title": "No Dealer Tier to Buy From",
+    "desc": "Tesla sells direct with no distributor layer, so there is no wholesale channel — anyone promising you volume Tesla allocation should be questioned closely."
+   },
+   {
+    "icon": "🔍",
+    "title": "Alternatives That Do Work",
+    "desc": "If the requirement is a premium electric sedan or SUV, brands like Zeekr, Xpeng and BYD have real export channels and we can quote them properly."
+   },
+   {
+    "icon": "📄",
+    "title": "Documentation Checked First",
+    "desc": "Where a Tesla transaction is genuinely feasible we verify the vehicle documentation and export eligibility unit by unit before quoting."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Giga Shanghai production base"
+   },
+   {
+    "code": "EU",
+    "name": "Europe",
+    "stat": "Supplied by Tesla from Shanghai"
+   },
+   {
+    "code": "AU",
+    "name": "Australia",
+    "stat": "Supplied by Tesla from Shanghai"
+   },
+   {
+    "code": "US",
+    "name": "United States",
+    "stat": "Supplied from US plants"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Tesla exports from Shanghai only through its own direct-sales operation — there is no dealer or wholesale tier a third party can buy from, and Tesla's Chinese purchase terms have included resale and export restrictions on new vehicles. Any third-party route is therefore a parallel one with real contractual and warranty limits. We will tell you honestly when a Tesla request is not worth pursuing and quote you a comparable brand with a working export channel instead.",
+  "focus_tag": "BEV"
+ },
+ {
+  "slug": "toyota",
+  "brand_en": "Toyota",
+  "brand_cn": "丰田",
+  "tagline": "FAW Toyota and GAC Toyota, Plus China-Only Electrics",
+  "founded": "1937",
+  "hq": "Toyota City, Aichi, Japan",
+  "badges": [
+   "Japanese mainstream marque",
+   "JV-built in China",
+   "China-only bZ models"
+  ],
+  "positioning": "Toyota builds in China through two joint ventures — FAW Toyota in the north and GAC Toyota in the south — which is why the same car often appears under two names, such as the RAV4 and the Wildlander. The Chinese range also includes electric models that exist nowhere else: the bZ3 developed with BYD, and the bZ3X, one of the most aggressively priced electric SUVs from a foreign brand in China.",
+  "export_markets": "Toyota is the world's largest automaker and supplies its markets from an extensive global plant network in Japan, Thailand, Indonesia, the United States, Turkey and elsewhere. Its Chinese production is built for Chinese customers. That matters practically: a China-built Toyota carries China emissions certification and Chinese-language systems, and in most regions there is a locally supplied Toyota alternative with full dealer backing.",
+  "ownership": "Toyota Motor Corporation (Tokyo Exchange: 7203) is the world's largest automaker by volume, headquartered in Toyota City, Japan. In China it manufactures through the FAW Toyota and GAC Toyota joint ventures.",
+  "models": [
+   {
+    "name": "Toyota bZ3",
+    "body": "Mid-size sedan",
+    "fuel": "BEV",
+    "note": "An electric sedan developed with BYD and built by FAW Toyota — Toyota badge, BYD Blade battery, sold only in China."
+   },
+   {
+    "name": "Toyota bZ3X",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A GAC Toyota electric SUV priced far below what a Toyota EV costs anywhere else in the world. China-only."
+   },
+   {
+    "name": "Toyota RAV4 / Wildlander",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol and hybrid",
+    "note": "The same vehicle sold by both joint ventures under different names, with hybrid versions widely available."
+   },
+   {
+    "name": "Toyota Corolla / Levin",
+    "body": "Compact sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "The world's best-known compact sedan, built by both Chinese joint ventures with local specification."
+   },
+   {
+    "name": "Toyota Highlander / Crown Kluger",
+    "body": "Full-size SUV",
+    "fuel": "Petrol and hybrid",
+    "note": "The seven-seat family SUV of the Chinese range, again twinned across the two joint ventures."
+   },
+   {
+    "name": "Toyota Camry (China)",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "Built by GAC Toyota, the executive sedan of the Chinese line-up."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚡",
+    "title": "China-Only Electric Toyotas",
+    "desc": "The bZ3 and bZ3X exist only in China, at prices no other market sees from a Toyota badge. That is a genuinely unique proposition."
+   },
+   {
+    "icon": "🔋",
+    "title": "BYD Battery Inside a Toyota",
+    "desc": "The bZ3 pairs Toyota assembly with a BYD Blade battery — an unusual combination that appeals to buyers who want both names."
+   },
+   {
+    "icon": "🏅",
+    "title": "The Most Trusted Badge",
+    "desc": "In most emerging markets Toyota needs no selling at all, which is worth real money at the retail end of your business."
+   },
+   {
+    "icon": "📋",
+    "title": "Honest About Alternatives",
+    "desc": "In most regions there is a locally supplied Toyota with full warranty. We will say when that is the better buy rather than push a parallel unit."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Regional Toyota plant"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Toyota does not run a China export programme for third-party traders — it supplies overseas markets from its own global plant network and its Chinese output is built for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. For the China-only bZ3 and bZ3X there is no alternative source, but for mainstream models a locally supplied Toyota usually serves you better, and we will say so.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "xiaomi",
+  "brand_en": "Xiaomi",
+  "brand_cn": "小米",
+  "tagline": "The Phone Maker's EV — Sold Out at Home, Not Yet Exported",
+  "founded": "2021",
+  "hq": "Beijing, China",
+  "badges": [
+   "Consumer-electronics maker",
+   "BEV",
+   "Domestic sales only so far"
+  ],
+  "positioning": "Xiaomi Auto is the car business of the Chinese smartphone and consumer-electronics giant, launched in 2021 and delivering its first car, the SU7 sedan, in 2024. It became the most talked-about launch in the Chinese market — a fast, well-built electric sedan sold at a price that surprised the industry, followed by the YU7 SUV. Demand has consistently run ahead of production, with waiting lists measured in months.",
+  "export_markets": "Xiaomi has been explicit that it is concentrating on the Chinese market first and has signalled overseas sales only from around 2027. There is no official export channel today, no overseas dealer network, and no factory service backing outside China. On top of that, domestic waiting lists mean any unit that does become available carries a premium rather than an export discount. We would rather tell you that than sell you an expectation.",
+  "ownership": "Xiaomi Corporation (Hong Kong Exchange: 1810) is a Chinese consumer-electronics company founded by Lei Jun. Xiaomi Auto is its wholly owned automotive division, building vehicles at its own plant in Beijing.",
+  "models": [
+   {
+    "name": "Xiaomi SU7",
+    "body": "Mid-size sedan",
+    "fuel": "BEV",
+    "note": "The car that launched the brand — a fast, low-slung electric sedan with the Xiaomi HyperOS ecosystem built in. Long domestic waiting lists."
+   },
+   {
+    "name": "Xiaomi SU7 Ultra",
+    "body": "Performance sedan",
+    "fuel": "BEV",
+    "note": "The high-performance version, built around track credibility. Very limited volume."
+   },
+   {
+    "name": "Xiaomi YU7",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "The SUV that followed the SU7, aimed at the same buyers who cross-shop the Tesla Model Y. Also supply-constrained."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚠️",
+    "title": "We Say Not Yet",
+    "desc": "There is no official Xiaomi export channel and no overseas service network. We will not take a deposit against a supply route that does not exist."
+   },
+   {
+    "icon": "📱",
+    "title": "Real Ecosystem Appeal",
+    "desc": "The draw is genuine — HyperOS ties the car to Xiaomi phones and home devices, and that matters in markets where Xiaomi phones already sell."
+   },
+   {
+    "icon": "⏳",
+    "title": "Demand Exceeds Supply",
+    "desc": "Domestic waiting lists mean units trade at a premium, not a discount. Anyone quoting you cheap Xiaomi volume should be questioned."
+   },
+   {
+    "icon": "🔍",
+    "title": "Comparable Alternatives",
+    "desc": "For the same buyer, Zeekr, Xpeng and BYD have working export channels and real overseas service. We can quote those against your requirement now."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Only market sold in today"
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "stat": "Limited nearby availability"
+   },
+   {
+    "code": "EU",
+    "name": "Europe",
+    "stat": "Signalled for later expansion"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Xiaomi sells only in China today and has signalled overseas sales from around 2027, so there is no official export channel, no overseas dealer network and no factory service outside China. Any unit shipped abroad now moves through the parallel-export channel with no warranty support at destination, and domestic waiting lists mean it costs more, not less. Tell us what you actually need the car to do and we will quote a brand that can genuinely deliver it.",
+  "focus_tag": "BEV"
+ }
+]

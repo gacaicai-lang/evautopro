@@ -1,0 +1,441 @@
+[
+ {
+  "brand_slug": "ford",
+  "slug": "territory",
+  "model": "Ford Territory",
+  "model_cn": "福特领界",
+  "years": "2018–present",
+  "generation_note": "Built at JMC's Fushan plant in Nanchang. Ford also exports a Territory to Latin America and other markets, though specifications differ by region.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 105,
+    "power_ps": 143,
+    "torque_nm": 225,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T petrol — CVT",
+   "Territory / Equator / Equator Sport family"
+  ],
+  "highlights": [
+   { "title": "Ford already exports a Territory", "desc": "Ford sells Territory-badged SUVs in Latin America and other markets, so an export route and homologation precedent exist — check whether official distribution covers your destination first." },
+   { "title": "Built by JMC rather than Changan Ford", "desc": "Ford has two Chinese partnerships. The Territory comes from JMC at Nanchang alongside the Equator and Everest, which matters for parts and documentation channels." },
+   { "title": "Ford's global service networks", "desc": "Parts and workshop familiarity exist across most of the world, which makes independent servicing considerably more practical than for a Chinese-only brand." },
+   { "title": "A recognised Western badge at Chinese pricing", "desc": "Ford's blue oval is known everywhere, which removes the brand hesitation that slows unfamiliar Chinese marques." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights (trim dependent)", "17\" or 18\" wheels"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Synthetic leather trim (trim dependent)"],
+   "safety": ["Ford Co-Pilot (trim dependent)", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Territory is Ford's China-built mid-size SUV, produced at JMC's Fushan plant in Nanchang alongside the Equator and Equator Sport, with a 1.5-litre turbo petrol through a CVT.\n\nA useful commercial point: Ford already exports Territory-badged SUVs to Latin America and other markets, so an export route and homologation precedent exist — worth checking whether official distribution covers your destination before treating this as a parallel import. Ford also has two separate Chinese partnerships, JMC and Changan Ford, with different plants and parts channels. Ford's global service networks make independent servicing practical, which is more than most cars on this site can offer.",
+  "best_markets": [
+   { "market": "Latin America", "reason": "Ford already sells Territory-badged SUVs in the region, so homologation precedent and distribution exist." },
+   { "market": "Middle East", "reason": "Ford has strong Gulf networks and mid-size SUV demand is high." },
+   { "market": "Africa", "reason": "Ford's continental presence supports parts availability and SUV demand continues to grow." },
+   { "market": "Southeast Asia", "reason": "Ford has regional operations and mid-size SUVs serve family and fleet buyers." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Territory is not documented. Important: Ford exports Territory-badged SUVs to some markets officially, though specifications differ by region — check whether official distribution covers your destination, since that brings warranty and you would be competing with Ford. Note the JMC versus Changan Ford distinction: they are separate joint ventures with different plants and parts channels. Published China-specification data is limited, so we obtain the manufacturer build sheet.",
+  "rivals": ["Toyota RAV4", "Chery Tiggo 8", "Haval H6"],
+  "faqs": [
+   { "q": "Is this the same Territory Ford sells elsewhere?", "a": "Related but not identical. Ford uses the Territory name in several markets with regionally different specifications, and the Chinese car is built by JMC at Nanchang. If your destination already receives an official Ford Territory, the specification may differ from the Chinese one — worth confirming so a customer is not surprised by different equipment or engine." },
+   { "q": "What is the difference between JMC Ford and Changan Ford?", "a": "Ford has two Chinese joint ventures. JMC builds the Territory, Equator and Everest at Nanchang; Changan Ford builds the Mondeo, Explorer and Mustang Mach-E at Chongqing and Hangzhou. They have separate production, parts and documentation channels, which matters when arranging service or sourcing components. We identify which venture built the car." },
+   { "q": "Does the Ford badge help in export markets?", "a": "Considerably. Ford has been selling vehicles globally for over a century, with dealer networks and parts channels in nearly every market. Even on a parallel import with no warranty, general mechanical familiarity and component availability are far better than for an unfamiliar Chinese brand — which is a real practical advantage for the end owner." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://corporate.ford.com/operations/locations/global-plants/changan-ford-hangzhou-plant.html",
+   "https://en.wikipedia.org/wiki/Ford_Territory"
+  ]
+ },
+ {
+  "brand_slug": "ford",
+  "slug": "mondeo",
+  "model": "Ford Mondeo",
+  "model_cn": "福特蒙迪欧",
+  "years": "2022–present (China)",
+  "generation_note": "Built by Changan Ford in Chongqing. The Chinese Mondeo continued after Ford discontinued the model in Europe. A related crossover coupé is sold as the Mondeo Sport, formerly the Evos.",
+  "body": "Full-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T EcoBoost petrol",
+    "power_kw": 175,
+    "power_ps": 238,
+    "torque_nm": 376,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4935, "width": 1875, "height": 1500, "wheelbase": 2945 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T EcoBoost — 8-speed automatic",
+   "Mondeo Sport — related crossover coupé"
+  ],
+  "highlights": [
+   { "title": "Discontinued in Europe, alive in China", "desc": "Ford stopped selling the Mondeo in Europe but Changan Ford launched a new generation in 2022. China is now the only source for a current Mondeo, which makes it genuinely exclusive." },
+   { "title": "Nearly five metres long", "desc": "4,935 mm on a 2,945 mm wheelbase gives full-size sedan proportions with rear space to match — larger than the European Mondeo ever was." },
+   { "title": "238 hp EcoBoost", "desc": "175 kW and 376 Nm through an eight-speed automatic gives genuine executive-sedan performance." },
+   { "title": "Massive interior display", "desc": "The Chinese Mondeo carries a dashboard-width screen far beyond anything Ford fitted to the European car, reflecting Chinese buyer expectations." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "18\" or 19\" wheels", "Full-size sedan body"],
+   "interior": ["Dashboard-width display", "Leather upholstery (trim dependent)", "Five-seat layout"],
+   "safety": ["Ford Co-Pilot360", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Mondeo is Changan Ford's full-size sedan, and its situation is unusual: Ford discontinued the Mondeo in Europe, but launched a new Chinese generation in 2022. China is now the only place a current Mondeo is built, at 4,935 mm on a 2,945 mm wheelbase — larger than the European car ever was — with a 175 kW 2.0-litre EcoBoost producing 376 Nm through an eight-speed automatic.\n\nThat exclusivity is the interesting part. For markets where the Mondeo nameplate has history and following, a current-generation car available only from China is a genuinely distinctive proposition. The dashboard-width display is well beyond anything the European car had. Parallel-export applies with no Ford warranty abroad, though Ford's global parts networks ease servicing.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Executive sedan demand across the Gulf with Ford's strong regional networks and the Mondeo name carrying history." },
+   { "market": "Central Asia", "reason": "Large sedans are the status body style and Ford is a recognised badge; no other source for a current Mondeo exists." },
+   { "market": "Eastern Europe", "reason": "The Mondeo has a long following in the region and buyers there will notice a current-generation car being available again." },
+   { "market": "Africa", "reason": "Corporate and government fleet demand where Ford's parts infrastructure supports ownership." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Mondeo is not documented. Changan Ford does not export it officially, so parallel-export applies with no dealer warranty, though Ford's global parts channels ease servicing. Note that Ford discontinued the Mondeo in Europe, so a customer familiar with the old car will find the Chinese one different — larger, differently equipped and a separate generation. Also distinguish the Mondeo sedan from the Mondeo Sport crossover coupé, which is a different vehicle.",
+  "rivals": ["Toyota Camry", "Honda Accord", "Buick Regal"],
+  "faqs": [
+   { "q": "Ford stopped making the Mondeo — how is this available?", "a": "Ford discontinued it in Europe, but Changan Ford launched a new Chinese generation in 2022 and continues to build it. China is now the only source for a current Mondeo anywhere in the world. For markets where the nameplate has a following, that exclusivity is a genuine selling point — you can offer a car nobody else can source." },
+   { "q": "Is it the same as the European Mondeo?", "a": "No. The Chinese car is a separate generation, larger at 4,935 mm on a 2,945 mm wheelbase than the European Mondeo ever was, with different equipment including a dashboard-width display Ford never fitted in Europe. A customer expecting the old European car will find this one bigger and differently specified — set that expectation clearly." },
+   { "q": "What is the Mondeo Sport?", "a": "A related crossover coupé, formerly called the Evos, built by Changan Ford in Chongqing since 2021. It shares underpinnings with the Mondeo sedan but has a raised crossover body. Export listings sometimes conflate the two. We confirm on the invoice which body style is being supplied, as they are genuinely different vehicles serving different buyers." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ford_Mondeo_(fifth_generation)",
+   "https://govt.chinadaily.com.cn/s/202204/14/WS62578d27498e6a12c1229f29/changan-ford-launches-new-mondeo.html"
+  ]
+ },
+ {
+  "brand_slug": "ford",
+  "slug": "explorer",
+  "model": "Ford Explorer",
+  "model_cn": "福特探险者",
+  "years": "2020–present (China)",
+  "generation_note": "Built by Changan Ford at Hangzhou alongside the Edge L, Lincoln Nautilus and Lincoln Aviator. The Chinese Explorer is the same generation as the American car with China-specific equipment.",
+  "body": "Full-size seven-seat SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.3T EcoBoost petrol",
+    "power_kw": 203,
+    "power_ps": 276,
+    "torque_nm": 425,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD or AWD",
+    "transmission": "10-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.3T EcoBoost — 10-speed automatic",
+   "Seven-seat three-row layout",
+   "Rear or all-wheel drive"
+  ],
+  "highlights": [
+   { "title": "Rear-wheel-drive based platform", "desc": "Unlike most seven-seat SUVs in this price range, the Explorer uses a rear-drive architecture with all-wheel drive available. That gives better towing and handling balance than a front-drive crossover." },
+   { "title": "Genuine seven seats", "desc": "A full three-row layout with a usable third row rather than an occasional-use bench, which is what large-family buyers actually need." },
+   { "title": "10-speed automatic", "desc": "Ford's ten-speed torque-converter automatic is durable under load and well suited to towing and highway cruising." },
+   { "title": "The same generation as the American car", "desc": "The Chinese Explorer is not a downgraded regional model — it shares its platform and drivetrain with the North American version." }
+  ],
+  "equipment": {
+   "exterior": ["Full-size SUV body", "LED headlights", "20\" wheels (trim dependent)", "Roof rails"],
+   "interior": ["Large central display", "Three-row seven-seat layout", "Leather upholstery"],
+   "safety": ["Ford Co-Pilot360", "All-wheel drive available", "Multiple airbags"]
+  },
+  "positioning": "The Explorer is Ford's full-size seven-seat SUV, built in China by Changan Ford at Hangzhou. It uses a 203 kW 2.3-litre EcoBoost producing 425 Nm through a ten-speed automatic, on a rear-wheel-drive-based platform with all-wheel drive available.\n\nThe rear-drive architecture matters — most seven-seat SUVs at this price are front-drive crossovers, and the Explorer's layout gives better towing capability and handling balance. It is the same generation as the North American car rather than a downgraded regional variant. For markets where large families and towing both matter, that combination at Chinese pricing is compelling. Parallel-export applies with no Ford warranty abroad, though Ford's global parts networks ease servicing.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Full-size SUV demand in the Gulf is exceptional and Ford has strong regional networks; seven seats suit large families." },
+   { "market": "Central Asia", "reason": "Large SUV demand with all-wheel drive suiting winter roads and long distances." },
+   { "market": "Africa", "reason": "Government and corporate fleet demand where seven seats and towing capability both matter." },
+   { "market": "Latin America", "reason": "Ford's regional presence is extensive and large SUVs serve family and commercial use." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Explorer is not documented. Changan Ford does not export it officially, so parallel-export applies with no dealer warranty. Ford also builds the Explorer in the United States for global markets — compare landed cost and duty, since American-built cars are officially supported in more countries. The 2.3-litre EcoBoost is a relatively highly stressed turbo engine; confirm fuel quality requirements for your destination.",
+  "rivals": ["Toyota Highlander", "Chevrolet Traverse", "Hyundai Palisade"],
+  "faqs": [
+   { "q": "Is the Chinese Explorer the same as the American one?", "a": "Same generation and same rear-drive-based platform with the 2.3-litre EcoBoost and ten-speed automatic — it is not a downgraded regional model. Equipment specification and trim differ for Chinese buyers, and the Chinese car may carry different interior technology. Mechanically a workshop familiar with the American Explorer will know this car." },
+   { "q": "Why does rear-wheel drive matter on an SUV?", "a": "Most seven-seat SUVs at this price are front-drive crossovers. A rear-drive-based platform with all-wheel drive gives better weight distribution, more towing capability and more predictable handling under load. For buyers who tow trailers, boats or equipment, that architectural difference is more significant than any feature comparison." },
+   { "q": "Should I source from China or America?", "a": "Compare both. Ford builds the Explorer in the United States for global markets, and those cars are officially supported with warranty in more countries. Chinese production is usually cheaper ex-works. For fleet buyers where capital cost limits fleet size the Chinese car can work; for customers expecting Ford's warranty, the American car is the honest recommendation." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://corporate.ford.com/operations/locations/global-plants/changan-ford-hangzhou-plant.html",
+   "https://en.wikipedia.org/wiki/Ford_Explorer"
+  ]
+ },
+ {
+  "brand_slug": "ford",
+  "slug": "mustang-mach-e",
+  "model": "Ford Mustang Mach-E",
+  "model_cn": "福特电马",
+  "years": "2021–present (China)",
+  "generation_note": "Built by Changan Ford at Chongqing since October 2021, sold through direct-to-customer EV stores. Ford scaled back its Chinese Mach-E ambitions in 2023 after weak sales, so availability may be limited.",
+  "body": "Electric coupé SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Long Range RWD",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": 619,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "GT — dual motor AWD",
+    "power_kw": 359,
+    "power_ps": 488,
+    "torque_nm": 860,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 3.65,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Long Range RWD — 619 km CLTC",
+   "GT — 359 kW, 860 Nm, 3.65 s"
+  ],
+  "highlights": [
+   { "title": "860 Nm from the GT", "desc": "359 kW and 860 Nm reaching 100 km/h in 3.65 seconds. The Mach-E GT is a genuinely fast car and the Mustang name gives it presence no Chinese electric SUV can match." },
+   { "title": "The Mustang badge on an electric SUV", "desc": "Controversial among purists but commercially powerful — the name carries recognition and emotion in markets where an unfamiliar electric brand would struggle." },
+   { "title": "619 km CLTC on the Long Range", "desc": "Competitive range that removes charging anxiety in most markets." },
+   { "title": "A Ford designed globally, built in China", "desc": "The Mach-E is a global Ford product, not a China-specific model, so the engineering is the same one sold in Europe and America." }
+  ],
+  "equipment": {
+   "exterior": ["Coupé SUV body", "Mustang-derived styling cues", "19\" or 20\" wheels", "Flush door handles"],
+   "interior": ["Large portrait touchscreen", "Digital instrument cluster", "Panoramic roof (trim dependent)"],
+   "safety": ["Ford Co-Pilot360", "All-wheel drive (GT)", "Multi-camera parking"]
+  },
+  "positioning": "The Mustang Mach-E is Ford's global electric SUV, built by Changan Ford at Chongqing since October 2021. The Long Range rear-drive version is rated 619 km CLTC, and the GT produces 359 kW and 860 Nm, reaching 100 km/h in 3.65 seconds.\n\nOne important caveat: Ford scaled back its Chinese Mach-E ambitions in 2023 after disappointing sales, so Chinese availability and ongoing production may be limited. Worth confirming supply before committing to a programme. The commercial strength is the Mustang name, which carries recognition and emotional pull that no Chinese electric SUV can match — genuinely valuable in markets where an unfamiliar brand is a hard sell.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "The Mustang name carries exceptional weight in the Gulf and premium electric interest is growing with charging investment." },
+   { "market": "Latin America", "reason": "Ford's regional presence is strong and the Mustang badge has deep recognition across the region." },
+   { "market": "Central Asia", "reason": "Premium electric demand where a recognised Western performance badge stands out from Chinese alternatives." },
+   { "market": "Southeast Asia", "reason": "Growing electric adoption with Ford regional networks and strong Mustang brand awareness." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Mach-E is not documented, though Ford builds RHD Mach-E elsewhere. Important: Ford scaled back its Chinese Mach-E programme in 2023 after weak sales, so supply from Chinese production may be limited or intermittent — confirm availability before planning a programme. Ford also builds the Mach-E in Mexico for global markets with official support in many countries; for most destinations that is the better route. Charging is GB/T on China-market cars.",
+  "rivals": ["Tesla Model Y", "Xpeng G6", "Zeekr 7X"],
+  "faqs": [
+   { "q": "Is Chinese Mach-E supply reliable?", "a": "Possibly not. Ford scaled back its Chinese Mustang Mach-E ambitions in 2023 after sales disappointed, so production volumes and availability from Changan Ford may be limited or intermittent. Before planning a programme around this model we would confirm actual supply. Ford also builds the Mach-E in Mexico for global markets, which for most destinations is a more dependable source." },
+   { "q": "Does the Mustang name help sell an electric SUV?", "a": "Commercially, considerably — whatever purists think. The Mustang badge carries recognition and emotional pull in almost every market, which is precisely what an unfamiliar electric brand lacks. For a dealer introducing electric vehicles to a conservative market, a Mustang-badged product opens conversations that a Chinese brand cannot." },
+   { "q": "Should I source from China or Mexico?", "a": "Mexico, in most cases. Ford builds the Mach-E there for global markets with official distribution and warranty in many countries, and Chinese supply is uncertain following the 2023 scale-back. The Chinese car may be cheaper ex-works but the combination of supply risk and no warranty makes the Mexican route better for most buyers. We check both." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://cnevpost.com/2023/06/08/ford-scaling-back-mustang-mach-e-china/",
+   "https://media.ford.com/content/fordmedia/fap/cn/en/news/2021/10/18/mustang-mach-e-rolls-off-assembly-line-in-china.html"
+  ]
+ },
+ {
+  "brand_slug": "ford",
+  "slug": "ranger",
+  "model": "Ford Ranger",
+  "model_cn": "福特游骑侠",
+  "years": "2024–present (China, JMC)",
+  "generation_note": "JMC launched the next-generation Ranger in China in December, offered in eight variants. Note that the Ford–JMC joint venture arrangement for Ranger and Bronco was reported as being restructured — confirm current supply.",
+  "body": "Double-cab pickup",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T EcoBlue diesel",
+    "power_kw": 125,
+    "power_ps": 170,
+    "torque_nm": 405,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.3T EcoBoost petrol",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 425,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "10-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Eight variants offered in China",
+   "2.0T diesel and 2.3T petrol",
+   "10-speed automatic"
+  ],
+  "highlights": [
+   { "title": "The global pickup benchmark", "desc": "The Ranger is the vehicle every Chinese pickup is measured against. Buying the real thing rather than an imitation removes the objection a customer would otherwise raise." },
+   { "title": "Diesel available", "desc": "The 2.0-litre EcoBlue diesel with 405 Nm is what pickup markets expect, and Ford's diesel engineering is proven across millions of vehicles." },
+   { "title": "10-speed automatic", "desc": "Ford's ten-speed torque-converter automatic handles towing and load work well, and it is far more refined than the manual gearboxes most Chinese pickups offer." },
+   { "title": "Current-generation product", "desc": "JMC launched the next-generation Ranger in China rather than an older model, so the technology and safety equipment are up to date." }
+  ],
+  "equipment": {
+   "exterior": ["Double-cab body", "Side steps", "17\" or 18\" wheels", "Bed liner (trim dependent)"],
+   "interior": ["Large portrait touchscreen", "Five-seat cab", "Leather upholstery (trim dependent)"],
+   "safety": ["Ford Co-Pilot360", "Four-wheel drive", "Multiple airbags"]
+  },
+  "positioning": "The Ranger is the global pickup benchmark, and JMC launched the current generation in China across eight variants. Engines include a 2.0-litre EcoBlue diesel producing 405 Nm and a 2.3-litre EcoBoost petrol at 200 kW, both through Ford's ten-speed automatic with four-wheel drive.\n\nThe commercial argument is straightforward: this is the actual Ranger rather than a Chinese pickup imitating one, at Chinese production pricing. One caution — reporting indicates the Ford–JMC joint venture arrangement covering Ranger and Bronco has been restructured, so current supply should be confirmed before planning a programme. Ford also builds the Ranger in Thailand, South Africa and elsewhere with official support in most markets, which is often the better route.",
+  "best_markets": [
+   { "market": "Africa", "reason": "The Ranger is a benchmark pickup across the continent and Ford's networks are established; diesel is expected." },
+   { "market": "Latin America", "reason": "Enormous pickup market where the Ranger is already a known and respected product." },
+   { "market": "Middle East", "reason": "Construction and utility fleet demand with strong Ford presence across the Gulf." },
+   { "market": "Central Asia", "reason": "Pickup demand for agricultural and commercial use where the Ranger name carries weight." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Ranger is not documented, though Ford builds RHD Ranger in Thailand and South Africa. Important: reporting indicates the Ford–JMC joint venture covering Ranger and Bronco has been restructured or liquidated, so confirm current Chinese supply before committing. Ford builds the Ranger in Thailand, South Africa and Argentina with official distribution in most markets — for the majority of destinations those routes offer warranty and better parts continuity. Diesel emissions certification should be confirmed.",
+  "rivals": ["Toyota Hilux", "Isuzu D-Max", "Maxus T60"],
+  "faqs": [
+   { "q": "Is Chinese Ranger supply secure?", "a": "Worth verifying. Reporting indicates the Ford–JMC joint venture arrangement covering the Ranger and Bronco in China has been restructured or wound up, which affects whether Chinese production continues. Before planning a programme around China-sourced Rangers we would confirm current supply directly. Ford's Thai and South African plants are established alternative sources with official support." },
+   { "q": "Why buy a Chinese Ranger rather than a Thai one?", "a": "Price, potentially — but the case is weaker than for most models here. Ford builds the Ranger in Thailand and South Africa with official distribution and warranty in most markets, and Thai production often attracts favourable duty in ASEAN and Africa. Given the supply uncertainty around Chinese production, we would usually recommend those routes unless the Chinese price advantage is substantial." },
+   { "q": "Diesel or petrol?", "a": "Diesel in almost every pickup market — the 2.0-litre EcoBlue's 405 Nm is what buyers expect and what fuel infrastructure supports, and it is more economical under load. The 2.3-litre EcoBoost petrol at 200 kW suits markets where diesel is heavily taxed or restricted. Confirm diesel emissions certification for your destination before ordering, as it is the usual obstacle." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.marklines.com/en/news/300392",
+   "https://www.carexpert.com.au/car-news/chinese-joint-venture-to-boost-ford-ranger-bronco-sales-liquidated"
+  ]
+ },
+ {
+  "brand_slug": "ford",
+  "slug": "everest",
+  "model": "Ford Everest",
+  "model_cn": "福特撼路者",
+  "years": "2015–present (China, JMC)",
+  "generation_note": "Built by JMC at Nanchang alongside the Territory and Equator. A body-on-frame SUV based on the Ranger pickup platform.",
+  "body": "Body-on-frame seven-seat SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T EcoBoost petrol",
+    "power_kw": 175,
+    "power_ps": 238,
+    "torque_nm": 360,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.2L Duratorq turbo diesel",
+    "power_kw": 110,
+    "power_ps": 150,
+    "torque_nm": 385,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "manual / automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T EcoBoost petrol — 238 hp, 360 Nm",
+   "2.2L Duratorq diesel — 150 hp, 385 Nm",
+   "3.2L Duratorq diesel (earlier models)",
+   "Seven-seat body-on-frame"
+  ],
+  "highlights": [
+   { "title": "Body-on-frame, Ranger-based", "desc": "A ladder chassis shared with the Ranger pickup rather than a car-based crossover. That means genuine off-road capability, towing capacity and durability on poor roads." },
+   { "title": "Diesel with 385 Nm", "desc": "The 2.2-litre Duratorq diesel is what buyers in Africa, Latin America and Southeast Asia expect in a rugged seven-seat SUV, and Ford's diesel engineering is well proven." },
+   { "title": "Seven seats with genuine capability", "desc": "Most seven-seat SUVs are car-based. The Everest carries seven people and still handles terrain that would stop a crossover." },
+   { "title": "Ford's global service reach", "desc": "The Everest is sold worldwide, so parts and workshop familiarity exist in most markets even for a China-built car." }
+  ],
+  "equipment": {
+   "exterior": ["Body-on-frame chassis", "Roof rails", "17\" or 18\" wheels", "Side steps"],
+   "interior": ["Seven-seat three-row layout", "Central touchscreen", "Leather upholstery (trim dependent)"],
+   "safety": ["Four-wheel drive with low range", "Multiple airbags", "Ford driver assistance (trim dependent)"]
+  },
+  "positioning": "The Everest is Ford's body-on-frame seven-seat SUV, built in China by JMC at Nanchang on the Ranger pickup platform. Engines include a 175 kW 2.0-litre EcoBoost petrol producing 360 Nm and a 2.2-litre Duratorq turbo diesel with 385 Nm, both with four-wheel drive.\n\nThe ladder-frame construction is what distinguishes it. Most seven-seat SUVs at this price are car-based crossovers; the Everest shares its chassis with a pickup, so it tows properly, handles rough terrain and survives poor roads. For markets in Africa, Latin America and Southeast Asia where those capabilities are needed rather than aspirational, that is decisive. Ford also builds the Everest in Thailand and South Africa with official support — compare routes.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Body-on-frame durability, diesel availability and seven seats match exactly what the market needs; Ford's networks are established." },
+   { "market": "Southeast Asia", "reason": "The Everest is a regional staple, though Thai production may be the better source with official support." },
+   { "market": "Latin America", "reason": "Rugged seven-seat SUV demand for agricultural and rural use with strong Ford presence." },
+   { "market": "Middle East", "reason": "Desert capability and seven seats, with Ford's Gulf networks supporting ownership." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Everest is not documented, though Ford builds RHD Everest in Thailand and South Africa. JMC does not export the Chinese Everest officially, so parallel-export applies with no dealer warranty. Ford builds the Everest in Thailand and South Africa with official distribution in most markets — for many destinations those routes are better, with warranty and favourable duty under regional agreements. Diesel emissions certification must be confirmed for your destination.",
+  "rivals": ["Toyota Fortuner", "Mitsubishi Pajero Sport", "Haval H9"],
+  "faqs": [
+   { "q": "Why does body-on-frame construction matter?", "a": "It means a separate ladder chassis rather than a unified body structure, shared here with the Ranger pickup. Practically that gives better towing capacity, more durability on badly maintained roads, and genuine off-road capability including low-range four-wheel drive. Car-based seven-seat crossovers ride better on tarmac but cannot do this work. For rural, agricultural and fleet buyers, it is the deciding factor." },
+   { "q": "Should I source from China or Thailand?", "a": "Thailand is usually better. Ford builds the Everest there for global markets with official distribution, warranty and often favourable duty under ASEAN and African trade agreements. The Chinese car is cheaper ex-works but carries no warranty. Unless the price gap is substantial and the buyer is a fleet operator servicing their own vehicles, we would point you to the Thai route." },
+   { "q": "Diesel or petrol for my market?", "a": "Diesel in most Everest markets — the 2.2-litre Duratorq's 385 Nm suits load carrying and towing, fuel infrastructure supports it, and buyers expect it in this class. The 2.0-litre EcoBoost petrol at 238 hp is the choice where diesel is restricted or heavily taxed. Confirm diesel emissions certification early, as it is the most common obstacle." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ford_Everest",
+   "https://www.chinamobil.ru/eng/cars/ford/ford-everest/props/"
+  ]
+ }
+]

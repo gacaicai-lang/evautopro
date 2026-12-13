@@ -1,0 +1,454 @@
+[
+ {
+  "brand_slug": "zeekr",
+  "slug": "001",
+  "model": "Zeekr 001",
+  "model_cn": "极氪001",
+  "years": "2021–present",
+  "generation_note": "The 2024 model year moved to an 800-volt architecture with substantially faster charging. Earlier cars are 400 V — confirm which model year you are quoting, because charging performance differs sharply.",
+  "body": "Shooting brake",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Single motor RWD",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": 750,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 200,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Dual motor AWD",
+    "power_kw": 400,
+    "power_ps": 544,
+    "torque_nm": 700,
+    "battery_kwh": 100,
+    "range_km": 675,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.8,
+    "top_speed_kmh": 200,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "140 kWh CATL Qilin long range",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 140,
+    "range_km": 1032,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "001 FR quad motor",
+    "power_kw": 930,
+    "power_ps": 1265,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 2.02,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4970, "width": 1990, "height": 1560, "wheelbase": 3000 },
+  "curb_weight_kg": 2350,
+  "cargo_l": null,
+  "trims": [
+   "RWD — 200 kW, 86/100 kWh",
+   "AWD — 400 kW, 700 Nm, 3.8 s",
+   "140 kWh Qilin — up to 1,032 km CLTC",
+   "001 FR — 930 kW quad motor, 2.02 s"
+  ],
+  "highlights": [
+   { "title": "Over 1,000 km on one charge", "desc": "The 140 kWh CATL Qilin version is rated at 1,032 km CLTC — among the longest-range electric cars in production. For markets with sparse charging, that number does the selling on its own." },
+   { "title": "800-volt charging from 2024", "desc": "The 2024-onward car peaks at 546 kW on Zeekr's own V3 chargers, adding roughly 120 km of range in five minutes. Charging speed is where premium EV buyers now compare." },
+   { "title": "Three-metre wheelbase", "desc": "A 3,000 mm wheelbase in a 4,970 mm shooting brake means genuine limousine rear-seat space with an estate car's load area — an unusual combination at any price." },
+   { "title": "Geely-owned, Volvo-adjacent engineering", "desc": "Zeekr sits inside the Geely group alongside Volvo and Polestar and shares its SEA platform. That lineage matters when you are asking a European or Middle Eastern buyer to trust an unfamiliar brand." }
+  ],
+  "equipment": {
+   "exterior": ["Frameless doors", "Air suspension (trim dependent)", "21\" wheels (trim dependent)"],
+   "interior": ["OLED display (2024+)", "Premium audio", "Panoramic glass roof"],
+   "safety": ["Haohan Smart Driving 2.0 with LiDAR (2025+)", "Multiple cameras", "800 V architecture (2024+)"]
+  },
+  "positioning": "The Zeekr 001 is the car that established Geely's premium electric brand — a 4,970 mm shooting brake on a 3,000 mm wheelbase, built on the same SEA platform family that underpins Volvo and Polestar electric cars. It runs from a 200 kW rear-drive version to the 930 kW quad-motor 001 FR that reaches 100 km/h in 2.02 seconds, with battery options up to a 140 kWh CATL Qilin pack rated 1,032 km CLTC.\n\nZeekr entered Europe officially in 2023, so European type approval exists for the model. For an independent importer the opening is outside Zeekr's own distribution: the Middle East, Central Asia and parts of Africa, where buyers who would otherwise consider a Porsche Panamera or Mercedes EQE see a car with comparable presence at a fraction of the money. It is a premium sale, not a value sale, and should be quoted that way.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium EV appetite in the Gulf, long highway distances suited to the 140 kWh pack, and fast-charging build-out that rewards the 800 V architecture." },
+   { "market": "Central Asia", "reason": "No Zeekr distributor in most of the region; buyers compare directly against imported German executive cars." },
+   { "market": "Southeast Asia", "reason": "Zeekr has established regional presence and Singapore, Hong Kong and Malaysia already take Zeekr products officially." },
+   { "market": "Eastern Europe and the CIS", "reason": "Premium demand with limited official Zeekr coverage outside Western Europe." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability is not confirmed for the 001 specifically, though Zeekr does supply RHD for other models in Hong Kong and Australasia — verify before quoting an RHD market. Charging is GB/T on China-market cars and CCS2 on European specification. Zeekr sells officially in Europe from 2023, so in those markets the manufacturer's distributor holds the warranty and you would be competing with it. The headline 546 kW charging rate is achieved on Zeekr's own V3 chargers, which do not exist outside China — set realistic expectations about charging speed on a destination-market network.",
+  "rivals": ["Porsche Panamera Sport Turismo", "Polestar 4", "Nio ET5 Touring"],
+  "faqs": [
+   { "q": "Is the 1,032 km range figure realistic?", "a": "That is the CLTC rating for the 140 kWh CATL Qilin version, and CLTC is an optimistic cycle — expect meaningfully less in real driving, as with any manufacturer's headline figure. What it does tell you accurately is that this is one of the largest battery packs in any production car, so the practical range is genuinely long. We always quote the standard alongside the number so your customers can compare fairly against WLTP-rated rivals." },
+   { "q": "What is the difference between the 2024 car and earlier ones?", "a": "The 2024 model year moved the 001 to an 800-volt electrical architecture, which roughly halves DC charging time compared with the earlier 400 V cars, and added an OLED display. Cars from 2025 add the Haohan 2.0 driver-assistance system with LiDAR. Since both generations circulate in the used and parallel-export market, we state the exact model year and architecture on every quote." },
+   { "q": "Does Zeekr already sell the 001 in my market?", "a": "Zeekr entered Europe officially in 2023 and has distribution in several Asian markets. Where an official Zeekr channel exists, factory warranty and servicing follow that channel and a parallel-imported unit will not be covered. The strongest opportunities for an independent importer are the Middle East, Central Asia and parts of Africa. Send us your destination and we will confirm Zeekr's presence before you commit." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zeekr_001",
+   "https://www.zeekrglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "zeekr",
+  "slug": "x",
+  "model": "Zeekr X",
+  "model_cn": "极氪X",
+  "years": "2023–present",
+  "generation_note": "The facelift changed the battery line-up to a 61 kWh Zeekr Golden LFP and a 66 kWh CATL NCM pack, replacing the earlier 49 kWh and 69 kWh options.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Single motor RWD",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 343,
+    "battery_kwh": 66,
+    "range_km": 560,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.8,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Dual motor AWD",
+    "power_kw": 365,
+    "power_ps": 496,
+    "torque_nm": 543,
+    "battery_kwh": 66,
+    "range_km": 420,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.7,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4450, "width": 1836, "height": 1572, "wheelbase": 2750 },
+  "curb_weight_kg": 1945,
+  "cargo_l": null,
+  "trims": [
+   "RWD — 200 kW, 343 Nm",
+   "AWD — up to 365 kW, 543 Nm, 3.7 s",
+   "Four-seat premium layout or five-seat"
+  ],
+  "highlights": [
+   { "title": "3.7 seconds in a compact SUV", "desc": "The dual-motor version reaches 100 km/h in 3.7 seconds. In a 4,450 mm crossover that is genuinely unusual, and it gives a showroom a halo car that costs far less than the alternatives." },
+   { "title": "Shares its platform with the Volvo EX30", "desc": "Both sit on Geely's SEA architecture. That is a concrete, checkable answer when a customer asks why they should trust an unfamiliar Chinese premium brand." },
+   { "title": "Four-seat premium layout", "desc": "A genuine four-seat configuration with individual rear seats is offered alongside the five-seater — a distinctive proposition in markets where a compact car is a second or urban vehicle rather than a family car." },
+   { "title": "2,750 mm wheelbase on a short body", "desc": "The wheelbase is long relative to the 4,450 mm length, which is why interior space is better than the exterior dimensions suggest." }
+  ],
+  "equipment": {
+   "exterior": ["Frameless mirrors", "Flush door handles", "19\" or 20\" wheels (trim dependent)"],
+   "interior": ["14.6\" floating centre screen", "AR head-up display", "Optional refrigerator", "Four- or five-seat layouts"],
+   "safety": ["Driver assistance suite", "Multiple cameras", "LFP or NCM battery options"]
+  },
+  "positioning": "The Zeekr X is the brand's compact electric SUV, sharing Geely's SEA platform with the Volvo EX30 and Smart #1. At 4,450 mm on a 2,750 mm wheelbase it is a genuinely small car with a long wheelbase, offered in rear-drive form at 200 kW or dual-motor all-wheel drive at up to 365 kW, which reaches 100 km/h in 3.7 seconds.\n\nIt is a premium compact rather than a value one — priced and equipped against the Volvo EX30 and Smart #1 rather than against Chinese volume brands. Zeekr has confirmed Australia and is targeting Europe, so official coverage is expanding. For an importer, the argument that works is the shared Volvo platform: it converts an unfamiliar brand into a known quantity, which is the single biggest obstacle to selling premium Chinese EVs in a new market.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Urban premium buyers in Gulf cities who want a compact second car with performance and equipment rather than size." },
+   { "market": "Southeast Asia", "reason": "Dense cities where the compact footprint is an advantage and Zeekr already has regional distribution presence." },
+   { "market": "Eastern Europe", "reason": "Premium compact demand with buyers who recognise the Volvo platform connection and price it accordingly." },
+   { "market": "Central Asia", "reason": "Growing premium EV interest without an established Zeekr distributor, leaving room for an independent channel." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive is not confirmed for the X specifically, though Zeekr supplies RHD for other models in Australasia and Hong Kong — verify before quoting. Charging is GB/T on China-market cars, CCS2 on export specification. Australia is a confirmed export market and Europe is targeted, so check whether Zeekr has appointed a distributor in your destination before committing, since that determines warranty coverage and whether you would be competing with the manufacturer. Note the facelift changed the battery options entirely, so figures from older material will not match a current car.",
+  "rivals": ["Volvo EX30", "Smart #1", "BYD Atto 3"],
+  "faqs": [
+   { "q": "How does the Zeekr X relate to the Volvo EX30?", "a": "Both are built on Geely's SEA platform — Geely owns Volvo, Polestar, Lynk & Co, Smart and Zeekr, and these compact electric models share their underlying architecture. The bodies, interiors and software are different, and the Zeekr X offers a four-seat premium layout the Volvo does not. For a dealer, the shared platform is the most useful fact in the sales conversation: it makes an unfamiliar brand concrete." },
+   { "q": "Which battery version should I order?", "a": "The line-up changed at the facelift, so specify carefully: current cars use a 61 kWh Zeekr Golden LFP or a 66 kWh CATL NCM pack, while earlier cars had 49 kWh and 69 kWh options. LFP is more durable over many charge cycles and safer in heat, which suits hot markets and fleet use; NCM gives more range for the same weight. We confirm which pack is in the units being quoted before the order." },
+   { "q": "Is the dual-motor version worth importing?", "a": "As a halo product, yes — 365 kW and 3.7 seconds in a compact SUV draws people into a showroom and makes the rear-drive car look like the sensible choice. But note the range trade-off: the AWD version is rated 420 km CLTC against 560 km for the rear-drive car. Order a small number of AWD cars for display and volume in RWD, unless your market specifically rewards performance." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zeekr_X",
+   "https://www.zeekrglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "zeekr",
+  "slug": "007",
+  "model": "Zeekr 007",
+  "model_cn": "极氪007",
+  "years": "2023–present",
+  "generation_note": null,
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "75 kWh 800 V LFP — RWD",
+    "power_kw": 310,
+    "power_ps": 421,
+    "torque_nm": null,
+    "battery_kwh": 75,
+    "range_km": 688,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.4,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "100 kWh NMC — AWD",
+    "power_kw": 475,
+    "power_ps": 646,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": 870,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 2.84,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4865, "width": 1900, "height": 1450, "wheelbase": 2920 },
+  "curb_weight_kg": 2655,
+  "cargo_l": null,
+  "trims": [
+   "75 kWh 800 V LFP RWD — 310 kW, 688 km CLTC",
+   "100 kWh NMC AWD — 475 kW, 870 km CLTC, 2.84 s"
+  ],
+  "highlights": [
+   { "title": "610 km of range in 15 minutes", "desc": "The 800-volt architecture recovers 610 km of CLTC range in a quarter of an hour on a suitable charger. Charging speed is the specification premium EV buyers now compare first." },
+   { "title": "2.84 seconds to 100 km/h", "desc": "The 475 kW all-wheel-drive version is quicker than most supercars of a decade ago, in a full-size sedan with 870 km CLTC range." },
+   { "title": "LiDAR and 12 cameras", "desc": "Driver-assistance hardware built around a LiDAR unit, twelve cameras and an Nvidia Orin-X processor — the specification buyers cross-check against a Tesla Model 3." },
+   { "title": "35.5-inch AR head-up display", "desc": "Paired with a 21-speaker 7.1.4 audio system. The cabin technology is the part of the car that closes sales in showroom demonstrations." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "LED light bar", "19\" or 20\" wheels"],
+   "interior": ["15.05\" display with Kr GPT AI", "35.5\" AR head-up display", "21-speaker 7.1.4 audio", "Panoramic glass roof"],
+   "safety": ["LiDAR sensor", "12 cameras", "Nvidia Orin-X processor", "800 V architecture"]
+  },
+  "positioning": "The Zeekr 007 is Geely's premium electric sedan, a 4,865 mm four-door on a 2,920 mm wheelbase built around an 800-volt electrical architecture. The rear-drive car uses a 75 kWh LFP pack for 688 km CLTC, while the 100 kWh all-wheel-drive version produces 475 kW, reaches 100 km/h in 2.84 seconds and is rated 870 km CLTC.\n\nIt is aimed squarely at the Tesla Model 3 and the BYD Seal, with a technology package — LiDAR, twelve cameras, a 35.5-inch augmented-reality head-up display, a 21-speaker audio system — that outspecifies both. Zeekr's official export footprint for this model is not clearly documented, which cuts both ways: more open territory for an independent importer, but homologation for a new market may have to be established rather than inherited from an existing approval.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium sedan demand, long highway distances and fast-charging investment that rewards the 800 V platform." },
+   { "market": "Central Asia", "reason": "Buyers compare against imported German executive sedans; no established Zeekr channel leaves the field open." },
+   { "market": "Southeast Asia", "reason": "Zeekr has regional distribution presence and premium EV adoption is rising in Singapore, Thailand and Malaysia." },
+   { "market": "Eastern Europe", "reason": "Executive sedan demand with growing charging infrastructure and limited official Zeekr coverage outside Western Europe." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the 007 — verify before quoting an RHD market. Charging is GB/T on China-market cars; export builds for Europe use CCS2. The 800-volt architecture only delivers its headline charging speed on a high-power DC charger, so the 15-minute figure will not be achievable on every destination network — set that expectation with the end customer. Official export presence for this model is not clearly established, so for most destinations it moves through the parallel-export channel with the warranty implications that carries.",
+  "rivals": ["Tesla Model 3", "BYD Seal", "Xpeng P7"],
+  "faqs": [
+   { "q": "How does the 007 compare with a Tesla Model 3?", "a": "The 007 is larger at 4,865 mm on a 2,920 mm wheelbase, and outspecifies the Model 3 substantially — LiDAR-based driver assistance, a 35.5-inch AR head-up display, a 21-speaker audio system and an 800-volt platform that charges faster than Tesla's 400 V architecture. Tesla wins on charging network, brand recognition and service coverage. In markets without Supercharger coverage, that trade-off usually favours the Zeekr." },
+   { "q": "Which battery makes sense for my customers?", "a": "The 75 kWh LFP rear-drive car is the volume choice: 310 kW, 688 km CLTC, 5.4 seconds, and LFP chemistry that tolerates heat and frequent fast charging well. The 100 kWh NMC all-wheel-drive version at 870 km CLTC and 2.84 seconds is the halo car — order a small number for display. Note the AWD car is heavy at up to 2,655 kg, which affects tyre and consumable costs in fleet use." },
+   { "q": "Can I get factory warranty support in my market?", "a": "Only where Zeekr has appointed an official distributor, and the 007's official export footprint is not clearly documented outside China and a few markets. For most destinations these units move through the parallel-export channel, which means warranty and after-sales must be arranged locally rather than inherited. We will tell you plainly what exists for your specific market before you commit to an order." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zeekr_007",
+   "https://www.zeekrglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "zeekr",
+  "slug": "009",
+  "model": "Zeekr 009",
+  "model_cn": "极氪009",
+  "years": "2023–present",
+  "generation_note": null,
+  "body": "Luxury MPV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "108 kWh CATL — single or dual motor",
+    "power_kw": 310,
+    "power_ps": 416,
+    "torque_nm": 440,
+    "battery_kwh": 108,
+    "range_km": 702,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "140 kWh CATL Qilin — dual motor AWD",
+    "power_kw": 580,
+    "power_ps": 789,
+    "torque_nm": 810,
+    "battery_kwh": 140,
+    "range_km": 900,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.5,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5217, "width": 2024, "height": 1858, "wheelbase": 3205 },
+  "curb_weight_kg": 2970,
+  "cargo_l": null,
+  "trims": [
+   "108 kWh — 702 km CLTC",
+   "116 kWh — mid specification",
+   "140 kWh Qilin AWD — 580 kW, 900 km CLTC, 4.5 s",
+   "Four-, six- and seven-seat layouts"
+  ],
+  "highlights": [
+   { "title": "The chauffeur MPV Chinese executives actually use", "desc": "A 5,217 mm MPV on a 3,205 mm wheelbase with air suspension, massage seats, a refrigerator and folding tables. In markets where an Alphard or V-Class is the executive default, this is the electric alternative." },
+   { "title": "900 km CLTC from the Qilin pack", "desc": "The 140 kWh CATL Qilin cell-to-pack battery gives long-distance capability that removes the main objection to an electric MPV for airport and hotel transfer fleets." },
+   { "title": "Right-hand drive available", "desc": "Zeekr already supplies RHD 009 to Hong Kong and select markets, and exports to Malaysia, Singapore, Thailand, Australia and New Zealand — unusually broad official coverage for a model this specialised." },
+   { "title": "Giga Press construction", "desc": "Large-scale aluminium casting removes around 800 welding points, which improves structural rigidity and refinement — the qualities a rear-seat passenger actually notices." }
+  ],
+  "equipment": {
+   "exterior": ["Powered sliding doors", "Air suspension", "20\" or 21\" wheels"],
+   "interior": ["Yamaha 30-speaker audio (six-seat models)", "Massage seats", "Refrigerator", "Foldable tables", "Snapdragon 8155/8295 processor"],
+   "safety": ["Air suspension", "Driver assistance suite", "CATL Qilin cell-to-pack battery"]
+  },
+  "positioning": "The Zeekr 009 is a full-size luxury electric MPV — 5,217 mm long on a 3,205 mm wheelbase, weighing up to 2,970 kg, with battery options from 108 kWh to a 140 kWh CATL Qilin pack rated 900 km CLTC. The dual-motor version produces 580 kW and 810 Nm and reaches 100 km/h in 4.5 seconds despite its size.\n\nIt targets a specific and lucrative buyer: chauffeur services, hotel and airport transfer fleets, and executives who would otherwise run a Toyota Alphard or Mercedes V-Class. Zeekr's official export coverage for this model is unusually good, including Hong Kong, Malaysia, the Philippines, Singapore, Thailand, Australia and New Zealand, with right-hand drive available in some of them. For an importer that means proven homologation in Asia-Pacific and open territory in the Middle East, Central Asia and Africa.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Hotel, airport-transfer and family MPV demand is strong in the Gulf, and long-range capability suits intercity chauffeur work." },
+   { "market": "Southeast Asia", "reason": "Confirmed export market — Malaysia, Singapore, Thailand and the Philippines all take the 009, and MPVs are a core segment across the region." },
+   { "market": "Australia and New Zealand", "reason": "Confirmed RHD export markets with established Zeekr distribution." },
+   { "market": "Central Asia", "reason": "Executive transport demand with no Zeekr channel in place, leaving room for an independent importer." }
+  ],
+  "export_notes": "Both LHD and RHD available — Zeekr supplies right-hand-drive 009 to Hong Kong and select markets. Confirmed export markets include Hong Kong, Malaysia, the Philippines, Singapore, Thailand, Australia and New Zealand, so homologation precedent exists across Asia-Pacific; where Zeekr has a distributor, that channel holds the warranty. Charging is GB/T on China-market cars. Note the kerb weight of up to 2,970 kg — check the driving-licence category and road-tax bracket for vehicles of this weight in your destination, as it occasionally causes problems at registration.",
+  "rivals": ["Toyota Alphard", "Mercedes-Benz EQV", "Denza D9"],
+  "faqs": [
+   { "q": "Who actually buys an electric MPV this size?", "a": "Chauffeur companies, hotels, airport-transfer fleets and corporate car pools, plus private buyers in markets where a large MPV is the family default. The economics work because these vehicles cover high daily mileage — electricity against petrol on 200 km a day pays back the purchase premium quickly. The 900 km CLTC version exists specifically so an operator never has to plan a charging stop mid-shift." },
+   { "q": "Is right-hand drive genuinely available?", "a": "Yes. Zeekr supplies right-hand-drive 009 to Hong Kong and select markets, and exports the model officially to Malaysia, Singapore, Thailand, Australia and New Zealand. That is broader RHD coverage than most Zeekr models have. Confirm your specific destination with us before ordering, since RHD production slots are scheduled separately and lead times are longer than for LHD." },
+   { "q": "How does it compare with a Toyota Alphard?", "a": "The 009 is larger in every dimension, fully electric, and considerably quicker — 580 kW and 4.5 seconds in the top version. It matches the Alphard on the things rear passengers care about: air suspension, massage seats, a refrigerator, folding tables and a 30-speaker audio system. Where Toyota wins is resale value and service coverage in remote areas. For fleet operators calculating cost per kilometre, the electric drivetrain usually decides it." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zeekr_009",
+   "https://www.zeekrglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "zeekr",
+  "slug": "7x",
+  "model": "Zeekr 7X",
+  "model_cn": "极氪7X",
+  "years": "2024–present",
+  "generation_note": "2026 model year raises rear-motor output to 375 kW and AWD to 585 kW, adds a 103 kWh CATL Qilin pack and 800 V charging on long-range variants.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "75 kWh VREMT LFP — RWD",
+    "power_kw": 310,
+    "power_ps": 421,
+    "torque_nm": null,
+    "battery_kwh": 75,
+    "range_km": 605,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.8,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "100 kWh CATL Qilin — RWD long range",
+    "power_kw": 310,
+    "power_ps": 421,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": 802,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "100 kWh CATL Qilin — dual motor AWD",
+    "power_kw": 475,
+    "power_ps": 646,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": 705,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 2.98,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4825, "width": 1930, "height": 1666, "wheelbase": 2925 },
+  "curb_weight_kg": 2475,
+  "cargo_l": null,
+  "trims": [
+   "75 kWh LFP RWD — 605 km CLTC",
+   "100 kWh Qilin RWD — 802 km CLTC",
+   "100 kWh Qilin AWD — 475 kW, 2.98 s",
+   "2026: 103 kWh, 375 kW RWD / 585 kW AWD, 800 V"
+  ],
+  "highlights": [
+   { "title": "Widest official export coverage in the range", "desc": "Malaysia, Hong Kong, Singapore, South Korea, Thailand, Australia, New Zealand, the Netherlands, Sweden and Norway all take the 7X officially. Homologation precedent exists against both European and Asian standards." },
+   { "title": "10 to 80 percent in about 10 minutes", "desc": "The 2026 long-range cars charge from 10 to 80 percent in roughly ten minutes on the 800-volt architecture — the number that decides premium EV purchases now." },
+   { "title": "802 km CLTC without paying for all-wheel drive", "desc": "The rear-drive 100 kWh Qilin version is the range champion of the line-up. Most buyers do not need 475 kW, and the RWD car goes considerably further." },
+   { "title": "Direct Tesla Model Y competitor", "desc": "Same segment, more equipment, LiDAR-based driver assistance and a 36-inch AR head-up display. Where Tesla has no local Supercharger network, the comparison usually favours the Zeekr." }
+  ],
+  "equipment": {
+   "exterior": ["Zeekr Stargate interactive LCD headlights (Asian markets)", "Flush door handles", "20\" or 21\" wheels"],
+   "interior": ["36\" AR head-up display", "Large central touchscreen", "Panoramic glass roof", "Child smart seat with active airbags (optional)"],
+   "safety": ["Haohan 2.0 driver assistance with LiDAR", "800 V architecture (2026 long-range)", "CATL Qilin battery"]
+  },
+  "positioning": "The Zeekr 7X is the brand's mid-size electric SUV and its most exportable product — a 4,825 mm five-seater on a 2,925 mm wheelbase, offered with a 75 kWh LFP pack, a 100 kWh CATL Qilin pack rated 802 km CLTC in rear-drive form, or a 475 kW all-wheel-drive version that reaches 100 km/h in 2.98 seconds. The 2026 model year adds a 103 kWh pack, 585 kW in AWD form and 800-volt charging that fills 10 to 80 percent in about ten minutes.\n\nIts export footprint is the broadest in the Zeekr range: Malaysia, Hong Kong, Singapore, South Korea, Thailand, Australia, New Zealand, the Netherlands, Sweden and Norway are all confirmed markets. That means real type-approval precedent against both European and Asian regimes. It competes with the Tesla Model Y and Xpeng G6, and outspecifies both — the strongest case is in markets where Tesla has no charging network of its own.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Malaysia, Singapore and Thailand are confirmed export markets with established Zeekr distribution and rising premium EV adoption." },
+   { "market": "Middle East", "reason": "No official Zeekr coverage in most Gulf states, strong premium SUV demand, and fast-charging investment that suits the 800 V cars." },
+   { "market": "Central Asia", "reason": "Open territory with buyers comparing against imported German SUVs; the 802 km CLTC range handles long distances between cities." },
+   { "market": "Eastern Europe", "reason": "European type approval already exists via the Netherlands, Sweden and Norway, which shortens the homologation path eastward." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive is not explicitly documented for the 7X, but Australia, New Zealand, Hong Kong, Malaysia, Singapore and Thailand are confirmed export markets and several are RHD — verify the specific build before quoting. Charging is GB/T on China-market cars and CCS2 on European specification. Because Zeekr has official distribution in ten-plus markets for this model, check your destination first: where a distributor exists, the factory warranty follows it and you would be competing with the manufacturer. The 800 V fast-charging figures apply to the 2026 long-range variants only.",
+  "rivals": ["Tesla Model Y", "Xpeng G6", "Nio EC6"],
+  "faqs": [
+   { "q": "Which 7X version should I order for volume?", "a": "The 100 kWh Qilin rear-drive car. It is rated 802 km CLTC — the longest in the range — while the 475 kW all-wheel-drive version drops to 705 km because of the extra motor and weight. Most customers value range over a 2.98-second 0–100 km/h time. Order the AWD in small numbers as a showroom halo, and the 75 kWh LFP car where landed cost is the deciding factor." },
+   { "q": "Is the 7X certified for European import?", "a": "Zeekr sells the 7X officially in the Netherlands, Sweden and Norway, so European type approval exists for the export specification with WLTP ratings of 480 to 615 km. That approval covers the export build, not a China-market car, which has GB/T charging and domestic software. If your destination is in Europe, order the export specification — we confirm which build is on the invoice before production." },
+   { "q": "What changed for the 2026 model year?", "a": "Rear-motor output rises from 310 kW to 375 kW, the all-wheel-drive version from 475 kW to 585 kW, a 103 kWh CATL Qilin pack joins the range, and long-range variants gain the 800-volt architecture that charges 10 to 80 percent in about ten minutes. Both model years are in circulation through export channels, so we state the exact model year and architecture on every quote to avoid a mismatch at delivery." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Zeekr_7X",
+   "https://www.zeekrglobal.com/"
+  ]
+ }
+]

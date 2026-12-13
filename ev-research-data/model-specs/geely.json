@@ -1,0 +1,681 @@
+[
+ {
+  "brand_slug": "geely",
+  "brand": "Geely",
+  "brand_cn": "吉利",
+  "slug": "geely-monjaro",
+  "model": "Geely Monjaro",
+  "model_cn": "吉利星越L",
+  "years": "2021–present",
+  "generation_note": "This entry describes the first-generation Xingyue L / Monjaro (model code KX11), in production since 2021. A second generation, the Xingyue L Plus (KX21), was revealed in September 2026 on a longer 2,900 mm wheelbase — confirm which car is being quoted, because the two share a name but not a body.",
+  "body": "Mid-size SUV",
+  "fuel": "ICE",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T Volvo Drive-E petrol — T4 Evo",
+    "power_kw": 163,
+    "power_ps": 221,
+    "torque_nm": 325,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 7.9,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T Volvo Drive-E petrol — T5",
+    "power_kw": 177,
+    "power_ps": 241,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 7.7,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "8-speed automatic (Aisin)"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4770,
+   "width": 1895,
+   "height": 1689,
+   "wheelbase": 2845
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0TD-T4 Evo — 163 kW, 325 Nm, 7-speed DCT, front-wheel drive",
+   "2.0TD-T5 — 177 kW, 350 Nm, 8-speed automatic, all-wheel drive"
+  ],
+  "highlights": [
+   {
+    "title": "Volvo-derived 2.0-litre engine",
+    "desc": "Geely owns Volvo, and the Monjaro's 2.0T comes from that engineering family. For buyers wary of Chinese powertrains, that provenance is verifiable and reassuring."
+   },
+   {
+    "title": "Sold as Xingyue L in China, Monjaro for export",
+    "desc": "Geely built this specifically as an export product, so specification and equipment were set with overseas buyers in mind rather than adapted afterwards."
+   },
+   {
+    "title": "Torque-converter automatic on the T5",
+    "desc": "The 177 kW T5 pairs its 2.0-litre turbo with an eight-speed Aisin torque-converter automatic and all-wheel drive. The 163 kW T4 Evo uses a seven-speed dual-clutch and front-wheel drive — a real difference in servicing terms, so specify deliberately."
+   },
+   {
+    "title": "Authorized Geely supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "19\" or 20\" wheels",
+    "Roof rails",
+    "Panoramic sunroof (trim dependent)"
+   ],
+   "interior": [
+    "Triple-screen dashboard",
+    "Leather upholstery",
+    "Ventilated seats (trim dependent)"
+   ],
+   "safety": [
+    "Level 2 driver assistance",
+    "All-wheel drive on the T5",
+    "360-degree camera"
+   ]
+  },
+  "positioning": "The Monjaro — sold in China as the Xingyue L — is Geely's mid-size SUV flagship: 4,770 mm on a 2,845 mm wheelbase, built on the Volvo-shared CMA platform and in production since 2021. The 2.0-litre Volvo Drive-E turbo comes in two states of tune. The T4 Evo makes 163 kW and 325 Nm through a seven-speed dual-clutch with front-wheel drive; the T5 makes 177 kW and 350 Nm through an eight-speed Aisin torque-converter automatic with all-wheel drive, reaching 100 km/h in 7.7 seconds against the T4's 7.9.\n\nThe Volvo engine lineage is the strongest sales argument: Geely has owned Volvo since 2010 and this engine family comes from that side of the business. Combined with a conventional automatic on the T5 and a genuinely premium triple-screen interior, the Monjaro competes with Japanese mid-size SUVs on refinement rather than only price. We hold Geely dealer authorization, so supply is factory-invoiced with warranty documentation and allocation priority rather than parallel-sourced.",
+  "best_markets": [
+   {
+    "market": "Russia and the CIS",
+    "reason": "Geely is among the top three Chinese brands there, and the Monjaro is a core model with established service coverage."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Strong Geely presence across the Gulf with mid-size SUV demand and the 2.0T suiting highway heat."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Geely has deep regional networks and all-wheel drive suits winter road conditions."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Geely expanding rapidly with mid-size SUVs as the volume segment."
+   }
+  ],
+  "export_notes": "LHD standard; Geely produces right-hand-drive Monjaro for some markets — confirm availability per batch. Supplied through our Geely dealer authorization with factory-traceable invoicing and warranty documentation. Specify the engine explicitly: the T4 Evo is front-wheel drive with a dual-clutch, the T5 all-wheel drive with a torque-converter automatic, and the two need different servicing support. Because Geely sells the Monjaro officially in many markets, check whether an official distributor already covers your destination, as you would then be competing with the manufacturer's own channel.",
+  "rivals": [
+   "Toyota RAV4",
+   "Haval H6",
+   "Chery Tiggo 8"
+  ],
+  "faqs": [
+   {
+    "q": "Is the Volvo engine connection real?",
+    "a": "Yes, and it is verifiable. Geely has owned Volvo since 2010, and the Monjaro's 2.0-litre turbo comes from that shared engineering family. It is not a marketing claim — the engine architecture, and in some markets the assembly, trace back to Volvo's development work. For buyers hesitant about Chinese powertrains, that is the most useful fact you can give them."
+   },
+   {
+    "q": "Monjaro or Xingyue L — same car?",
+    "a": "The same vehicle. Xingyue L is the Chinese domestic name, Monjaro the export name. Export specification cars carry destination-market equipment and language, so we confirm which build is on the invoice — a domestic-market car sent abroad will have Chinese-language software and different equipment."
+   },
+   {
+    "q": "Why does the transmission matter?",
+    "a": "Because it differs by engine. The 163 kW T4 Evo uses a seven-speed dual-clutch driving the front wheels, while the 177 kW T5 uses an eight-speed Aisin torque-converter automatic with all-wheel drive. Torque-converter units handle heat, towing and hard use better, and workshops in most markets are more familiar with servicing them, so in congested cities or where technical infrastructure is basic the T5 is the safer specification. Confirm which engine is on the build sheet — the two are not interchangeable."
+   }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geely_Xingyue_L",
+   "https://www.geely.com/"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "geely",
+  "brand": "Geely",
+  "brand_cn": "吉利",
+  "slug": "geely-emgrand",
+  "model": "Geely Emgrand",
+  "model_cn": "吉利帝豪",
+  "years": "2021–present",
+  "generation_note": "This entry describes the fourth-generation Emgrand (model code SS11), on sale since 2021 on Geely's BMA platform. Earlier Emgrand generations from 2009 onwards are different cars on different platforms and still circulate in the export market — confirm the generation and model year on the invoice.",
+  "body": "Compact sedan",
+  "fuel": "ICE",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L naturally aspirated petrol",
+    "power_kw": 80,
+    "power_ps": 109,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT / 5-speed manual"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4638,
+   "width": 1820,
+   "height": 1460,
+   "wheelbase": 2650
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5L naturally aspirated — CVT or manual"
+  ],
+  "highlights": [
+   {
+    "title": "Geely's global volume sedan",
+    "desc": "The Emgrand has been Geely's highest-volume export car for over a decade, sold across Russia, the Middle East, Africa and Latin America. Parts are everywhere."
+   },
+   {
+    "title": "Naturally aspirated and simple",
+    "desc": "No turbocharger means fewer failure points and better tolerance of variable fuel quality — practical advantages in markets with inconsistent fuel standards."
+   },
+   {
+    "title": "Manual gearbox available",
+    "desc": "A five-speed manual keeps purchase price down and suits markets where manual transmissions remain preferred and automatic servicing is costly."
+   },
+   {
+    "title": "Authorized Geely supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights (trim dependent)",
+    "16\" wheels",
+    "Compact sedan body"
+   ],
+   "interior": [
+    "Central touchscreen",
+    "Five-seat layout",
+    "Fabric or synthetic leather trim"
+   ],
+   "safety": [
+    "ABS and stability control",
+    "Multiple airbags",
+    "Reversing camera (trim dependent)"
+   ]
+  },
+  "positioning": "The Emgrand is Geely's compact sedan and its longest-running export success. This is the fourth-generation car (SS11), on sale since 2021 on Geely's BMA platform — 4,638 mm on a 2,650 mm wheelbase with a naturally aspirated 1.5-litre petrol engine, available with a CVT or a five-speed manual.\n\nIt is deliberately simple, and that is the point. More than a decade of export production across Russia, the Middle East, Africa and Latin America means parts are cheap and available, workshops already know the car, and the naturally aspirated engine tolerates variable fuel quality. This generation is also built as the Proton S70 in Malaysia and the BelGee S50 in Belarus and assembled in Egypt, so homologation precedent is unusually broad for a Chinese compact sedan. For taxi fleets and entry-level private buyers, that combination matters more than any feature list. Supplied through our Geely dealer authorization with factory invoicing.",
+  "best_markets": [
+   {
+    "market": "Africa",
+    "reason": "One of the most widely sold Chinese sedans on the continent, with established parts channels and taxi fleet demand."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Geely's long-standing volume model there with deep service coverage."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Taxi and entry fleet demand where purchase price and simple servicing decide."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Compact sedans are the volume segment and Geely has been expanding regional presence."
+   }
+  ],
+  "export_notes": "LHD standard; Geely produces right-hand-drive Emgrand for several markets — confirm per batch. Supplied through our Geely authorization with factory-traceable invoicing. Note the Emgrand nameplate has spanned several generations and platforms over more than a decade, so confirm the exact generation and model year on the invoice. The naturally aspirated engine is a genuine advantage where fuel quality is variable.",
+  "rivals": [
+   "Chery Arrizo 5",
+   "Changan Eado",
+   "Toyota Corolla"
+  ],
+  "faqs": [
+   {
+    "q": "Why choose a naturally aspirated engine?",
+    "a": "Fewer components to fail, no turbocharger to damage on poor-quality fuel, and simpler servicing that any workshop can handle. In markets with inconsistent fuel standards or basic technical infrastructure, that reliability advantage usually outweighs the fuel-economy benefit a turbo would bring. It is why the Emgrand has lasted so long as an export product."
+   },
+   {
+    "q": "Is it suitable for taxi fleets?",
+    "a": "It is one of the most proven options in its class. More than a decade of export production means the design is thoroughly debugged, parts cost very little, and mechanics across Africa, Russia and the Middle East already know the car. For an operator calculating cost per kilometre over five years, that maturity is worth more than a longer feature list."
+   },
+   {
+    "q": "Which generation am I buying?",
+    "a": "Worth confirming, because the Emgrand name has covered several generations and platforms since 2009. The car described here is the fourth generation, model code SS11, on sale since 2021 and also built as the Proton S70 and BelGee S50. Export listings often describe every one of them simply as 'Geely Emgrand'. We identify the exact generation, model year, engine and transmission on the invoice so there is no mismatch when the units arrive."
+   }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geely_Emgrand",
+   "https://www.geely.com/"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "geely",
+  "brand": "Geely",
+  "brand_cn": "吉利",
+  "slug": "geely-okavango",
+  "model": "Geely Okavango",
+  "model_cn": "吉利豪越",
+  "years": "2023–present",
+  "generation_note": "Two different vehicles carry the Okavango export name. This entry describes the second-generation car, the Haoyue L, launched in December 2022 and in production from 2023: 4,860 mm on a 2,825 mm wheelbase. The first-generation Haoyue (2020–2025, also sold as the Proton X90) is a separate car at 4,835 mm on a 2,815 mm wheelbase with 1.5T and 1.8T engines. Confirm the generation on the invoice.",
+  "body": "Mid-size seven-seat SUV",
+  "fuel": "ICE",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T Volvo-derived Drive-E petrol",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": 325,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 7.9,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T petrol (BHE15-EFZ)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4860,
+   "width": 1910,
+   "height": 1770,
+   "wheelbase": 2825
+  },
+  "curb_weight_kg": 1710,
+  "cargo_l": null,
+  "trims": [
+   "2.0T — 160 kW, 325 Nm, 7-speed DCT",
+   "1.5T — 7-speed DCT"
+  ],
+  "highlights": [
+   {
+    "title": "Seven seats at mid-size pricing",
+    "desc": "A genuine 2+3+2 three-row layout in a 4,860 mm body, priced against five-seat rivals. In markets where families are large, seat count decides the purchase before anything else."
+   },
+   {
+    "title": "Volvo-derived 2.0T",
+    "desc": "The larger engine comes from the Geely-Volvo Drive-E family, giving 160 kW and 325 Nm through a seven-speed dual-clutch and 0–100 km/h in 7.9 seconds."
+   },
+   {
+    "title": "Sold as Haoyue L in China, Okavango for export",
+    "desc": "Geely developed the export identity deliberately, so the specification was set with overseas markets in mind. The second-generation car reached Vietnam in 2026."
+   },
+   {
+    "title": "Authorized Geely supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Roof rails",
+    "LED headlights",
+    "18\" wheels",
+    "Tall SUV body"
+   ],
+   "interior": [
+    "Seven seats in three rows",
+    "Central touchscreen",
+    "Synthetic leather (trim dependent)"
+   ],
+   "safety": [
+    "Level 2 driver assistance (trim dependent)",
+    "Multiple airbags",
+    "Reversing camera"
+   ]
+  },
+  "positioning": "The Okavango — Haoyue L in China — is Geely's seven-seat SUV. This entry describes the second-generation car launched in December 2022: 4,860 mm on a 2,825 mm wheelbase, 1,710 kg, with a 2+3+2 cabin. The lead engine is a Volvo-derived Drive-E 2.0-litre turbo producing 160 kW and 325 Nm through a seven-speed dual-clutch, reaching 100 km/h in 7.9 seconds. A 1.5-litre turbo is also offered and is the engine used for the Vietnamese-market car.\n\nSeven seats in a mid-size body at this price is the commercial argument. In the Gulf, Central Asia, Africa and Southeast Asia, where large families are the norm, seat count decides purchases before specification does. The 2.0T is the version to lead with: the Volvo engine lineage reassures cautious buyers, and it is the only engine in the range with published output figures. Supplied through our Geely dealer authorization with factory-traceable invoicing.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Large-family demand in the Gulf is exceptional and seven-seat SUVs are the family default."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Multi-generational families and Geely's strong regional dealer presence."
+   },
+   {
+    "market": "Africa",
+    "reason": "Seven seats plus Geely's established parts networks at a price below Japanese equivalents."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Seven-seat vehicles are the standard family purchase across the region."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed per batch. Supplied through our Geely authorization with factory-traceable invoicing and warranty documentation. Both engines drive the front wheels through the same seven-speed dual-clutch — there is no torque-converter automatic on this generation, so plan for DCT servicing wherever the units are going and confirm a local workshop can handle one before a fleet order. Output figures for the 1.5T are not published by our sources; we confirm the exact engine, transmission and generation on the build sheet.",
+  "rivals": [
+   "Chery Tiggo 8",
+   "Toyota Innova",
+   "Haval H6"
+  ],
+  "faqs": [
+   {
+    "q": "Is the third row usable by adults?",
+    "a": "For shorter journeys, yes; for long-distance adult use, it is tighter than a full-size seven-seater like the Highlander. At 4,860 mm the Okavango is a mid-size car with three rows rather than a large SUV, and the cabin is a 2+3+2 layout. That is exactly why it costs what it does. Be straight with customers about the trade-off — space for occasional seven-up use at five-seat money."
+   },
+   {
+    "q": "Which engine and transmission?",
+    "a": "The 2.0T. It is the Volvo-derived Drive-E engine rated 160 kW and 325 Nm, and it is the only engine in the range for which output figures are published. Both engines use the same seven-speed dual-clutch — there is no torque-converter option on this car — so plan for dual-clutch servicing either way. In heavy stop-start traffic that means holding to the correct fluid intervals and confirming a workshop can service a DCT before committing to a fleet order."
+   },
+   {
+    "q": "Okavango or Haoyue L?",
+    "a": "The same vehicle — Haoyue L is the Chinese name, Okavango the export name. Note that the first-generation Haoyue also carried the Okavango badge and is a smaller, different car, so the generation matters more than usual here. Export cars carry destination-market equipment and language packs. We confirm on the invoice which generation and build is being supplied, since a domestic-market car will have Chinese software and different specification."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geely_Haoyue",
+   "https://carnewschina.com/2022/12/13/geely-haoyue-l-launched-in-china-starts-at-18300/",
+   "https://www.geely.com/"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "geely",
+  "brand": "Geely",
+  "brand_cn": "吉利",
+  "slug": "geely-boyue-pro",
+  "model": "Geely Boyue Pro",
+  "model_cn": "吉利博越PRO",
+  "years": "2019–2025",
+  "generation_note": "This entry describes the second-generation Boyue, the Boyue Pro (model code NL-3B), built from 2019; Chinese production ran to 2022, after which the Boyue X facelift and later the Boyue L replaced it. The same car is exported as the Geely Atlas Pro and Azkarra, assembled as the BelGee X70 in Belarus and, since 2024, as the Proton X70 in Malaysia.",
+  "body": "Compact SUV",
+  "fuel": "ICE",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 130,
+    "power_ps": 177,
+    "torque_nm": 255,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.8T petrol",
+    "power_kw": 135,
+    "power_ps": 184,
+    "torque_nm": 300,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4544,
+   "width": 1831,
+   "height": 1694,
+   "wheelbase": 2670
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 130 kW, 255 Nm, 7-speed DCT",
+   "1.8T — 135 kW, 300 Nm, 6-speed automatic"
+  ],
+  "highlights": [
+   {
+    "title": "Geely's long-running compact SUV",
+    "desc": "The Boyue has been in production and export since 2016, so the design is mature, parts are abundant and workshops across the developing world know it."
+   },
+   {
+    "title": "Exported as the Atlas in several markets",
+    "desc": "Geely sells the Boyue family under the Atlas name in Russia and elsewhere, which means established homologation and service infrastructure."
+   },
+   {
+    "title": "Two engine and transmission combinations",
+    "desc": "A 1.5T with a dual-clutch or a 1.8T with a conventional 6-speed automatic — the latter more durable where servicing is basic."
+   },
+   {
+    "title": "Authorized Geely supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "17\" or 18\" wheels",
+    "Roof rails",
+    "Panoramic sunroof (trim dependent)"
+   ],
+   "interior": [
+    "Central touchscreen",
+    "Five-seat layout",
+    "Synthetic leather (trim dependent)"
+   ],
+   "safety": [
+    "Multiple airbags",
+    "Reversing camera",
+    "Level 2 features (trim dependent)"
+   ]
+  },
+  "positioning": "The Boyue Pro is the second-generation Geely Boyue (model code NL-3B), built from 2019 — 4,544 mm on a 2,670 mm wheelbase, with a 1.5-litre turbo through a seven-speed dual-clutch or a 1.8-litre turbo through a conventional six-speed automatic.\n\nIts value is maturity and reach. The Boyue family has been in production and export since 2016, and this generation alone is sold as the Geely Atlas Pro and Azkarra, assembled as the BelGee X70 in Belarus and, since 2024, built as the Proton X70 in Malaysia. Homologation precedent therefore exists across several regions, parts are abundant and mechanics already know the car — which matters more to a fleet buyer than any feature list. The 1.8T with the torque-converter automatic is the more durable combination where servicing is basic. Supplied through our Geely dealer authorization with factory invoicing and warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Russia and the CIS",
+    "reason": "Sold as the Atlas with deep Geely service coverage; one of the brand's core models regionally."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Established Geely networks with compact SUV demand across the Gulf."
+   },
+   {
+    "market": "Africa",
+    "reason": "Geely's growing presence with a mature, well-understood product and abundant parts."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Compact SUV demand where Geely's regional dealers support ownership."
+   }
+  ],
+  "export_notes": "LHD standard; Geely builds right-hand-drive Boyue for some markets — confirm per batch. Supplied through our Geely authorization with factory-traceable invoicing. Note the Boyue family spans several names and generations — Boyue, Boyue Pro, Boyue Cool, and Atlas for export — and listings frequently blur them. We confirm the exact model, generation and model year on the invoice. The 1.5T's dual-clutch needs more careful servicing than the 1.8T's torque-converter automatic.",
+  "rivals": [
+   "Chery Tiggo 7",
+   "Haval Jolion",
+   "Changan CS55 Plus"
+  ],
+  "faqs": [
+   {
+    "q": "How does the Boyue Pro relate to the Atlas?",
+    "a": "Geely sells the Boyue Pro under the Atlas Pro and Azkarra names in export markets, and the same car is assembled as the BelGee X70 in Belarus and the Proton X70 in Malaysia. They are the same vehicle with different badging and some specification differences. Because the naming overlaps across generations — Boyue, Boyue Pro, Boyue X, Boyue Cool, Boyue L, Atlas — we confirm exactly which model, generation and model year is being quoted on the invoice."
+   },
+   {
+    "q": "Which transmission should I specify?",
+    "a": "The 1.8T with the 6-speed torque-converter automatic where servicing infrastructure is basic or the car will work hard in traffic. Dual-clutch gearboxes like the 1.5T's are more efficient but wear faster in stop-start conditions and need specialist servicing that is not universally available. In congested cities the 1.8T is the safer recommendation."
+   },
+   {
+    "q": "Is a 2016-era design a problem?",
+    "a": "For a fleet buyer, generally the opposite. Nearly a decade of continuous production and export means the design faults were resolved long ago, parts are cheap and abundant, and mechanics in most markets have seen the car. Buyers who want the newest technology should look at the Monjaro instead; buyers who want something dependable and cheap to run should look here."
+   }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geely_Boyue",
+   "https://www.geely.com/"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "geely",
+  "brand": "Geely",
+  "brand_cn": "吉利",
+  "slug": "geely-geometry-c",
+  "model": "Geometry C",
+  "model_cn": "几何C",
+  "years": "2020–2024",
+  "generation_note": "The Geometry C was built from 2020 to 2024. A facelifted version, the Geometry M6, launched in September 2022 with restyled front and rear ends and a Huawei HarmonyOS system on the same powertrain, and remains in production. Confirm which of the two is on the invoice.",
+  "body": "Compact electric SUV",
+  "fuel": "BEV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "53 kWh CATL NMC",
+    "power_kw": 149,
+    "power_ps": 203,
+    "torque_nm": 310,
+    "battery_kwh": 53,
+    "range_km": 400,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 150,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "70 kWh CATL NMC — long range",
+    "power_kw": 149,
+    "power_ps": 203,
+    "torque_nm": 310,
+    "battery_kwh": 70,
+    "range_km": 500,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 150,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4432,
+   "width": 1833,
+   "height": 1560,
+   "wheelbase": 2700
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "53 kWh — 400 km NEDC (450 km CLTC)",
+   "70 kWh long range — 500 km NEDC (580 km CLTC)"
+  ],
+  "highlights": [
+   {
+    "title": "Geely's electric sub-brand",
+    "desc": "Geometry is Geely's electric-only marque and the C was its second model, developed from the Emgrand GS. It shares Geely's manufacturing, supply chain and dealer network, so parts and service run through channels a Geely distributor already has."
+   },
+   {
+    "title": "500 km NEDC on the large pack",
+    "desc": "The 70 kWh version is rated 500 km NEDC and 580 km CLTC. Both cycles read considerably higher than WLTP would for the same car — quote the standard alongside the number for your market."
+   },
+   {
+    "title": "CATL cells, Nidec motor",
+    "desc": "Both battery sizes use CATL NMC cells and the same 149 kW Nidec Ni150Ex permanent-magnet motor with 310 Nm. There is no LFP option on this car, so the choice is capacity, not chemistry."
+   },
+   {
+    "title": "Authorized Geely supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Compact SUV body",
+    "LED headlights",
+    "17\" or 18\" wheels",
+    "Flush door handles"
+   ],
+   "interior": [
+    "Central touchscreen",
+    "Digital instrument cluster",
+    "Five-seat layout"
+   ],
+   "safety": [
+    "Level 2 driver assistance (trim dependent)",
+    "CATL NMC battery pack",
+    "Reversing camera"
+   ]
+  },
+  "positioning": "The Geometry C is a compact electric SUV from Geely's electric-only sub-brand, built from 2020 to 2024 and continued as the facelifted Geometry M6 — 4,432 mm on a 2,700 mm wheelbase, with a Nidec front motor rated 149 kW and 310 Nm, a 150 km/h top speed, and CATL NMC battery options of 53 kWh or 70 kWh giving 400 or 500 km NEDC (450 or 580 km CLTC).\n\nIts strength is not novelty but a documented export record: the Geometry C was Israel's best-selling vehicle of any kind in August 2022, and Geely launched it in Egypt in February 2023, its first African market. That gives an importer real homologation and parts precedent rather than a theoretical one. Because Chinese production ran only to 2024, confirm build year and stock position before quoting. Supplied through our Geely dealer authorization with factory invoicing and warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Documented export success: the Geometry C was Israel's best-selling vehicle overall in August 2022, and Geely has established regional dealer networks for service."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Compact footprint suits dense cities and electric incentives are expanding regionally."
+   },
+   {
+    "market": "North Africa",
+    "reason": "Launched officially in Egypt in February 2023, the model's first African market, giving a homologation and parts precedent to build on."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Mexico has taken the model in small documented volumes since 2024, and Geely's expanding regional presence supports parts access."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed per batch. Supplied through our Geely authorization with factory-traceable invoicing. Charging is GB/T on China-market cars. Range is quoted on NEDC and CLTC, both of which read above WLTP for the same car — NEDC by roughly 20 to 30 percent — so use the correct standard when quoting into markets that reference European figures. Note also that Geometry C production ran to 2024 and the facelifted M6 succeeded it, so availability is a stock and build-year question, not an open order book.",
+  "rivals": [
+   "BYD Atto 3",
+   "Aion V",
+   "MG ZS EV"
+  ],
+  "faqs": [
+   {
+    "q": "53 kWh or 70 kWh?",
+    "a": "Both packs use CATL NMC cells — there is no LFP option on this car, so the choice is capacity, not chemistry. The 53 kWh version is rated 400 km NEDC and 450 km CLTC and covers most urban and fleet requirements at the lower landed cost. The 70 kWh is rated 500 km NEDC and 580 km CLTC and earns its premium only where genuinely long distances or sparse charging decide the sale. Motor output is the same 149 kW and 310 Nm either way."
+   },
+   {
+    "q": "Why are the range figures on NEDC?",
+    "a": "Geely quotes both NEDC and CLTC for this model, and both are more optimistic than WLTP — NEDC typically by 20 to 30 percent for the same car. The 53 kWh version is 400 km NEDC and 450 km CLTC; the 70 kWh is 500 km NEDC and 580 km CLTC. When quoting into a market that references European figures, state the standard explicitly or adjust the number. We always attach the standard so your customers can compare fairly."
+   },
+   {
+    "q": "Is Geometry a separate brand from Geely?",
+    "a": "Geometry is Geely's electric-only sub-brand rather than a separate company. The C was developed from the Emgrand GS, and it shares Geely's manufacturing, supply chain and dealer network, which means parts and service go through the same channels — useful for a distributor already handling Geely products. Since Chinese production of the C ended in 2024 and the facelifted M6 continues, confirm which car and which build year your after-sales arrangement covers."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Geometry_C",
+   "https://www.geely.com/"
+  ],
+  "official_export_status": "official"
+ }
+]

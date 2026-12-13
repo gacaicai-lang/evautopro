@@ -4,7 +4,7 @@ import test from "node:test";
 
 const root = new URL("../", import.meta.url);
 
-test("analytics contract covers only the ten continue-operating sites", async () => {
+test("analytics contract covers only the eleven continue-operating sites", async () => {
   const [contract, cockpit] = await Promise.all([
     readFile(new URL("audits/analytics-event-contract.json", root), "utf8").then(JSON.parse),
     readFile(new URL("website-cockpit/app/data.ts", root), "utf8"),

@@ -1,0 +1,374 @@
+[
+ {
+  "brand_slug": "dongfeng",
+  "slug": "aeolus",
+  "model": "Dongfeng Aeolus",
+  "model_cn": "东风风神",
+  "years": "2009–present",
+  "generation_note": "Aeolus (风神) is Dongfeng's mainstream passenger-car sub-brand covering several sedans and crossovers — the A30 and A60 sedans, the AX series crossovers and the Yixuan. Figures below are the A30 compact sedan; specify which Aeolus model you want quoted, as they differ substantially.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L petrol",
+    "power_kw": 105,
+    "power_ps": 143,
+    "torque_nm": 189,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "manual / automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4530, "width": 1730, "height": 1490, "wheelbase": 2620 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "A30 — compact sedan, 1.5L",
+   "A60 — larger sedan",
+   "AX series — crossovers",
+   "Yixuan — newer sedan"
+  ],
+  "highlights": [
+   { "title": "Dongfeng's mainstream volume brand", "desc": "Aeolus is the sub-brand Dongfeng sells ordinary passenger cars under. It carries the scale, parts network and service depth of one of China's four largest state automakers." },
+   { "title": "Conventional and repairable", "desc": "Naturally aspirated and turbocharged petrol engines with conventional transmissions. Any competent workshop can maintain these cars, which matters where dealer networks are thin." },
+   { "title": "Priced to compete on cost", "desc": "Aeolus sits below Dongfeng's premium Voyah brand and undercuts joint-venture equivalents substantially. It is bought on running cost rather than badge." },
+   { "title": "Multiple body styles under one name", "desc": "Sedans, crossovers and hatchbacks all carry Aeolus branding, so a dealer can build a range from one sub-brand and one supply relationship." }
+  ],
+  "equipment": {
+   "exterior": ["Conventional sedan body", "Alloy wheels (trim dependent)", "LED headlights (later models)"],
+   "interior": ["Touchscreen infotainment (trim dependent)", "Five-seat layout"],
+   "safety": ["ABS and stability control", "Driver and passenger airbags"]
+  },
+  "positioning": "Aeolus, written 风神 in Chinese, is Dongfeng's mainstream passenger-car sub-brand. It spans several models rather than being a single vehicle: the A30 and A60 sedans, the AX-series crossovers, and the newer Yixuan. The A30 detailed here is a 4,530 mm compact sedan on a 2,620 mm wheelbase with a 105 kW 1.5-litre petrol engine.\n\nThese are conventional, affordable cars aimed at buyers for whom purchase price and running cost decide everything. Dongfeng is one of China's four largest state automakers with an enormous commercial-vehicle presence internationally, so parts and service depth exist even where the passenger brand is unknown. Because Aeolus covers a family of models, precision matters at order time — we confirm exactly which model, body and engine a quote covers.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Dongfeng's commercial-vehicle network is well established across the continent, and price-led sedan demand is strong." },
+   { "market": "Central Asia", "reason": "Affordable sedan demand where buyers compare against used Japanese and Korean cars." },
+   { "market": "Middle East", "reason": "Fleet and taxi demand for low-cost sedans, supported by Dongfeng's regional commercial presence." },
+   { "market": "Southeast Asia", "reason": "Dongfeng has distribution across the region and entry-price sedans serve ride-hailing fleets." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability varies by model within the Aeolus family and is not documented for all of them — verify for the specific car. Emissions certification is the usual obstacle: engines built to Chinese domestic standards may not meet stricter regimes, so confirm feasibility for your destination. Because Aeolus is a sub-brand rather than one model, always state the exact model, body style, engine and model year on the order — export listings frequently blur them, which causes disputes at delivery.",
+  "rivals": ["Chery Arrizo 5", "Changan Eado", "Geely Emgrand"],
+  "faqs": [
+   { "q": "Is Aeolus one car or a range?", "a": "A range. Aeolus (风神) is Dongfeng's mainstream passenger-car sub-brand covering the A30 and A60 sedans, the AX-series crossovers and the Yixuan, among others. Export listings often describe them all simply as 'Dongfeng Aeolus', which causes confusion at delivery. We identify the exact model, body style, engine and model year on the invoice before production so there is no ambiguity." },
+   { "q": "How strong is Dongfeng's service network overseas?", "a": "Stronger than most Chinese passenger brands, because Dongfeng has decades of commercial-vehicle exports — trucks and vans — across Africa, the Middle East and Southeast Asia. That infrastructure often supports passenger cars too. It is not a full dealer network in most markets, but the parts channels and workshop familiarity exist, which is more than a new entrant offers." },
+   { "q": "Will these engines meet my market's emissions rules?", "a": "Check before ordering. These are conventional petrol engines built to Chinese domestic standards, which are not aligned with Euro 6 or equivalent. Markets with older or less strict regimes certify them without difficulty; stricter ones may refuse entry. We confirm the specific requirement for your destination at the quotation stage rather than leaving it to be discovered at the port." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aeolus_A30",
+   "https://en.wikipedia.org/wiki/Aeolus_A60"
+  ]
+ },
+ {
+  "brand_slug": "dongfeng",
+  "slug": "nammi-01",
+  "model": "Dongfeng Nammi 01",
+  "model_cn": "东风纳米01",
+  "years": "2024–present",
+  "generation_note": "Sold internationally as the Dongfeng Box and under several local badges. The Nammi 01 name is used in China.",
+  "body": "Compact hatchback",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "31.45 kWh LFP",
+    "power_kw": 70,
+    "power_ps": 95,
+    "torque_nm": 160,
+    "battery_kwh": 31.45,
+    "range_km": 330,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "42.3 kWh LFP — long range",
+    "power_kw": 70,
+    "power_ps": 95,
+    "torque_nm": 160,
+    "battery_kwh": 42.3,
+    "range_km": 430,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4030, "width": 1810, "height": 1570, "wheelbase": 2660 },
+  "curb_weight_kg": 1312,
+  "cargo_l": null,
+  "trims": [
+   "31.45 kWh LFP — 330 km CLTC / 230 km WLTP",
+   "42.3 kWh LFP — 430 km CLTC / 310 km WLTP"
+  ],
+  "highlights": [
+   { "title": "Certified for Europe already", "desc": "Sold in Norway, Finland and Switzerland with WLTP ratings of 230 and 310 km. European type approval on a car at this price point is unusual and valuable." },
+   { "title": "Factory right-hand drive", "desc": "RHD production debuted in Nepal in August 2024, and Malaysia, Singapore, South Africa and Hong Kong followed. Genuine factory RHD, not a conversion." },
+   { "title": "Exported to more than ten markets", "desc": "Europe, Hong Kong, Malaysia, Nepal, Singapore, South Africa, Vietnam, Nigeria, Burkina Faso, Pakistan and Angola. Very few entry-price Chinese EVs have that reach." },
+   { "title": "1,312 kg and 2,660 mm wheelbase", "desc": "Light, with a long wheelbase for a 4,030 mm car. Low weight keeps consumption and tyre costs down — what matters most to fleet and urban buyers." }
+  ],
+  "equipment": {
+   "exterior": ["Five-door hatchback body", "LED headlights", "15\" or 16\" wheels"],
+   "interior": ["Touchscreen infotainment", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["LFP battery pack", "ABS and stability control", "Reversing camera"]
+  },
+  "positioning": "The Nammi 01 is Dongfeng's compact electric hatchback — 4,030 mm on a 2,660 mm wheelbase, weighing 1,312 kg, with LFP batteries of 31.45 or 42.3 kWh giving 330 or 430 km CLTC (230 and 310 km WLTP) from a 70 kW front motor.\n\nWhat makes it commercially interesting is reach. Dongfeng already exports it to Norway, Finland, Switzerland, Hong Kong, Malaysia, Nepal, Singapore, South Africa and Vietnam, with factory right-hand drive that debuted in Nepal, plus local rebadges in Nigeria, Burkina Faso, Pakistan and Angola. European WLTP certification on an entry-price electric car is genuinely rare and shortens homologation elsewhere considerably. This is the most export-ready cheap Chinese EV on the market.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Already rebadged for Nigeria, Burkina Faso and Angola, and sold in South Africa — real African market entry rather than aspiration." },
+   { "market": "Southeast Asia", "reason": "Malaysia, Singapore, Vietnam and Nepal are confirmed markets with RHD available." },
+   { "market": "Europe", "reason": "Norway, Finland and Switzerland already take it with WLTP certification, which can be referenced for other European markets." },
+   { "market": "South Asia", "reason": "Nepal was the RHD launch market and Pakistan takes it as the GuGo BOX." }
+  ],
+  "export_notes": "Both LHD and factory RHD available — RHD debuted in Nepal in August 2024. WLTP certification exists via the Norwegian, Finnish and Swiss markets, which is a valuable precedent for other European destinations. Note that the car is sold under several local badges (Innoson EX02 in Nigeria, GuGo BOX in Pakistan, Itaoua Native in Burkina Faso, Opaia Okwa in Angola), so an existing homologation route may already exist near your market under a different name. Charging is GB/T on China-market cars, CCS2 on European specification.",
+  "rivals": ["BYD Seagull", "Wuling Bingo", "Leapmotor T03"],
+  "faqs": [
+   { "q": "Why does European certification matter for an entry-price car?", "a": "Because it is genuinely rare at this price level and it proves the car meets a strict safety and emissions regime. Norway, Finland and Switzerland already sell it with WLTP ratings of 230 and 310 km. Many markets outside Europe accept or reference European type approval, so that certification substantially shortens and cheapens the homologation path elsewhere — a real commercial advantage over rivals certified only in China." },
+   { "q": "Which battery should I order?", "a": "The 42.3 kWh at 430 km CLTC in most cases. The price step over the 31.45 kWh version is usually modest and the range difference is what makes the car usable beyond city limits. Order the smaller pack only for fixed-route urban fleets with depot charging. Note the WLTP figures are 310 and 230 km respectively — quote those in Europe, since customers there compare on WLTP." },
+   { "q": "What are all the different names this car is sold under?", "a": "Nammi 01 in China, Dongfeng Box internationally, and local badges including Innoson EX02 in Nigeria, GuGo BOX in Pakistan, Itaoua Native in Burkina Faso and Opaia Okwa in Angola. They are the same vehicle. For you this is useful: a homologation route may already exist near your destination under one of those names, which is worth checking before starting certification from scratch." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dongfeng_Nammi_01",
+   "https://www.dongfeng-global.com/"
+  ]
+ },
+ {
+  "brand_slug": "dongfeng",
+  "slug": "box",
+  "model": "Dongfeng Box",
+  "model_cn": "东风纳米01（出口名 Box）",
+  "years": "2024–present",
+  "generation_note": "Box is the international name for the Nammi 01. Mechanically the same vehicle — this page covers the export specification and the local badges it carries in different markets.",
+  "body": "Compact hatchback",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "31.45 kWh LFP — export",
+    "power_kw": 70,
+    "power_ps": 95,
+    "torque_nm": 160,
+    "battery_kwh": 31.45,
+    "range_km": 230,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "42.3 kWh LFP — export long range",
+    "power_kw": 70,
+    "power_ps": 95,
+    "torque_nm": 160,
+    "battery_kwh": 42.3,
+    "range_km": 310,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4030, "width": 1810, "height": 1570, "wheelbase": 2660 },
+  "curb_weight_kg": 1312,
+  "cargo_l": null,
+  "trims": [
+   "31.45 kWh — 230 km WLTP / 330 km CLTC",
+   "42.3 kWh — 310 km WLTP / 430 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Built as an export product", "desc": "Unlike most Chinese EVs adapted for export after the fact, the Box was taken abroad immediately, with WLTP certification and factory RHD from the first year of production." },
+   { "title": "Local badges already established", "desc": "Innoson EX02 in Nigeria, GuGo BOX in Pakistan, Itaoua Native in Burkina Faso, Opaia Okwa in Angola. Local partners have already done homologation work you can reference." },
+   { "title": "European WLTP figures published", "desc": "230 and 310 km WLTP rather than only optimistic CLTC numbers. Quoting a WLTP figure to a European or European-referencing buyer avoids the credibility problem that CLTC-only cars have." },
+   { "title": "Dongfeng's global commercial network", "desc": "Dongfeng has exported trucks and vans for decades across Africa, the Middle East and Asia. That existing parts and workshop infrastructure supports this car in a way a startup brand cannot match." }
+  ],
+  "equipment": {
+   "exterior": ["Five-door hatchback body", "LED headlights", "15\" or 16\" wheels"],
+   "interior": ["Touchscreen infotainment", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["LFP battery pack", "ABS and stability control", "Reversing camera"]
+  },
+  "positioning": "The Box is the export name for Dongfeng's Nammi 01 — mechanically identical, but this is the specification and badge under which it reaches international markets. It is a 4,030 mm five-door hatchback weighing 1,312 kg, with 31.45 or 42.3 kWh LFP packs rated 230 and 310 km WLTP from a 70 kW motor.\n\nWhat distinguishes it from most cheap Chinese EVs is that export was the plan from the start rather than an afterthought. WLTP certification exists through Norway, Finland and Switzerland, factory right-hand drive launched in Nepal in 2024, and local partners in Nigeria, Pakistan, Burkina Faso and Angola sell it under their own badges. For a dealer entering electric retail in a developing market, this combination of low cost, real certification and an existing regional badge is hard to match.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Local assembly and badging partnerships already exist in Nigeria, Burkina Faso and Angola, with South Africa taking it directly." },
+   { "market": "South Asia", "reason": "Nepal was the RHD launch market and Pakistan sells it as the GuGo BOX, so regional homologation is established." },
+   { "market": "Southeast Asia", "reason": "Malaysia, Singapore and Vietnam are confirmed markets with RHD availability." },
+   { "market": "Central Asia", "reason": "Entry-price electric demand with no manufacturer channel, and Dongfeng's commercial-vehicle presence supports parts access." }
+  ],
+  "export_notes": "Both LHD and factory RHD available. WLTP figures are 230 and 310 km for the two battery sizes — use these rather than the CLTC numbers when quoting into markets that reference European standards. Check whether a local badge partner already operates in your destination (Innoson, GuGo, Itaoua, Opaia): where one does, you may be competing with an established local channel, but their homologation work may also be referenceable. Charging is GB/T on China-market units and CCS2 on European specification — confirm which your market needs.",
+  "rivals": ["BYD Seagull", "Dacia Spring", "Wuling Bingo"],
+  "faqs": [
+   { "q": "Is the Box different from the Nammi 01?", "a": "Mechanically no — Box is simply the international name for the car sold in China as the Nammi 01. What differs is specification detail: export units carry CCS2 charging for Europe rather than GB/T, destination-language software, and equipment adjusted to local requirements. When you order we confirm which build specification applies to your market rather than assuming the Chinese domestic configuration." },
+   { "q": "Should I worry about competing with the local badge partner?", "a": "Check first. In Nigeria, Pakistan, Burkina Faso and Angola, local partners sell this car under their own names with their own distribution. If your destination is one of those, you would be competing with an established channel that has local service and marketing. Elsewhere the field is open, and their homologation work may even help shorten your approval path. We check this before you commit." },
+   { "q": "Why quote WLTP instead of CLTC range?", "a": "Because CLTC is an optimistic Chinese test cycle and a customer who compares a CLTC figure against a European rival's WLTP figure is being misled. This car has both: 330 and 430 km CLTC, 230 and 310 km WLTP. In any market that references European standards, quote WLTP. It looks less impressive on paper but it is the number the customer will actually experience, which protects the relationship." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dongfeng_Box",
+   "https://www.dongfeng-global.com/"
+  ]
+ },
+ {
+  "brand_slug": "dongfeng",
+  "slug": "forthing-t5-evo",
+  "model": "Dongfeng Forthing T5 EVO",
+  "model_cn": "东风风行T5 EVO",
+  "years": "2021–present",
+  "generation_note": "Forthing (风行) is Dongfeng Liuzhou Motor's own sub-brand, separate from Aeolus.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol (Mitsubishi-sourced)",
+    "power_kw": 145,
+    "power_ps": 197,
+    "torque_nm": 285,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T 197 PS — 7-speed DCT"
+  ],
+  "highlights": [
+   { "title": "197 PS from a 1.5-litre turbo", "desc": "145 kW and 285 Nm is strong output for the displacement, and it puts the T5 EVO ahead of most compact SUVs in its price class on paper." },
+   { "title": "Mitsubishi-sourced engine", "desc": "The 1.5-litre turbo comes from Mitsubishi's engine family rather than being developed in-house. For buyers wary of unfamiliar Chinese engines, that provenance is worth stating." },
+   { "title": "Coupé-influenced styling", "desc": "The T5 EVO is styled more aggressively than most Chinese compact SUVs, which is its main draw in markets where appearance drives the purchase." },
+   { "title": "Backed by Dongfeng's scale", "desc": "Forthing is Dongfeng Liuzhou's brand, sitting inside one of China's four largest state automakers with an extensive international commercial-vehicle network." }
+  ],
+  "equipment": {
+   "exterior": ["Coupé-influenced SUV body", "LED headlights", "18\" wheels (trim dependent)"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["ABS and stability control", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Forthing T5 EVO is a compact SUV from Dongfeng Liuzhou Motor's Forthing sub-brand, powered by a Mitsubishi-derived 1.5-litre turbo producing 145 kW and 285 Nm through a 7-speed dual-clutch transmission. It is styled more aggressively than most Chinese compact SUVs, with a coupé-influenced roofline.\n\nThe engine provenance is worth using in a sales conversation: buyers who hesitate over unfamiliar Chinese powertrains respond to a Mitsubishi-derived unit. Published specification detail for this model is thin outside China, so several figures are unconfirmed and we obtain the manufacturer build sheet before quoting rather than estimating. There is no documented export programme, so this is a parallel-export proposition where the styling and engine output do the selling.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Compact SUV demand with buyers who respond to distinctive styling, and Dongfeng has regional commercial presence." },
+   { "market": "Africa", "reason": "Dongfeng's established African network supports parts access, and price-led compact SUV demand is growing." },
+   { "market": "Central Asia", "reason": "Compact SUVs are the growth segment and buyers compare against used Japanese and Korean models." },
+   { "market": "Southeast Asia", "reason": "Dongfeng has distribution across the region and the segment is the largest by volume." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. No published export programme, so all destinations are parallel-export with warranty arranged locally. Published specification data outside China is limited — dimensions and weight are not consistently available — so we request the manufacturer build sheet for the exact units rather than quoting estimates. Emissions certification for the 1.5-litre turbo should be confirmed for your destination before ordering.",
+  "rivals": ["Chery Tiggo 7", "Haval Jolion", "Changan CS55 Plus"],
+  "faqs": [
+   { "q": "Does the Mitsubishi engine connection matter?", "a": "Commercially, yes. The 1.5-litre turbo is derived from Mitsubishi's engine family rather than developed in-house by Dongfeng, and for buyers who hesitate over unfamiliar Chinese powertrains that provenance provides reassurance. It also means the basic architecture has a long service history. The rest of the car is Dongfeng's own design and engineering." },
+   { "q": "Why is the specification data incomplete?", "a": "The T5 EVO is primarily a China-market model with limited international marketing, so published data outside China is thin — dimensions and kerb weight are not consistently available in English sources. Rather than estimate, we request the manufacturer's build sheet for the exact units being quoted. It means a short delay at the enquiry stage but avoids giving your customer figures the car does not meet." },
+   { "q": "Is Forthing the same as Dongfeng?", "a": "Forthing (风行) is a sub-brand of Dongfeng Liuzhou Motor, which is part of the wider Dongfeng group — one of China's four largest state automakers. So it carries Dongfeng's manufacturing scale and international commercial network, but it is a distinct brand from Aeolus and Voyah. Worth being precise about in marketing material, since export listings often use the names interchangeably." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Forthing_T5_Evo",
+   "https://www.autocango.com/carspecs-detail/DongFeng-Forthing-T5-EVO-47DLK"
+  ]
+ },
+ {
+  "brand_slug": "dongfeng",
+  "slug": "rich-6",
+  "model": "Dongfeng Rich 6",
+  "model_cn": "郑州日产锐骐6",
+  "years": "2018–present",
+  "generation_note": "Also sold as the Ruiqi 6. Built by Zhengzhou Nissan, a Dongfeng joint venture, so it shares engineering heritage with Nissan pickups. An electric version is offered in some markets.",
+  "body": "Double-cab pickup",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.5L turbo diesel",
+    "power_kw": 109,
+    "power_ps": 148,
+    "torque_nm": 305,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "6-speed manual"
+   },
+   {
+    "type": "BEV",
+    "label": "Rich 6 EV — 60.16 kWh LFP",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 420,
+    "battery_kwh": 60.16,
+    "range_km": 350,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5290, "width": 1820, "height": null, "wheelbase": 3150 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.5L diesel — 148 PS, 305 Nm, 6-speed manual, 4WD",
+   "2.0T petrol — 228 hp version offered in some markets",
+   "Rich 6 EV — 60.16 kWh LFP, 120 kW, 420 Nm"
+  ],
+  "highlights": [
+   { "title": "Nissan engineering heritage", "desc": "Built by Zhengzhou Nissan, a Dongfeng joint venture, so the pickup shares design lineage with Nissan's own trucks. For buyers who trust Japanese pickups, that connection is a genuine argument." },
+   { "title": "An electric pickup that actually exists", "desc": "The Rich 6 EV offers 60.16 kWh, 120 kW and 420 Nm — a working electric pickup available now, which very few manufacturers can supply." },
+   { "title": "Diesel with 305 Nm", "desc": "A 2.5-litre turbo diesel with four-wheel drive and a manual gearbox. Simple, repairable and running on the fuel that pickup markets actually use." },
+   { "title": "207 mm ground clearance on the EV", "desc": "Proper pickup ride height rather than a lowered electric conversion, on a 3,150 mm wheelbase with a 5,290 mm body." }
+  ],
+  "equipment": {
+   "exterior": ["Double-cab body", "Side steps (trim dependent)", "16\" or 17\" wheels", "207 mm ground clearance"],
+   "interior": ["Five-seat cab", "Touchscreen infotainment (trim dependent)", "Hard-wearing trim"],
+   "safety": ["Four-wheel drive (diesel)", "ABS", "Driver airbag"]
+  },
+  "positioning": "The Rich 6 — also called the Ruiqi 6 — is a double-cab pickup built by Zhengzhou Nissan, a Dongfeng joint venture. That heritage matters: the truck shares engineering lineage with Nissan's own pickups. It runs a 2.5-litre turbo diesel producing 148 PS and 305 Nm through a six-speed manual with four-wheel drive, with a 2.0-litre turbo petrol offered in some markets.\n\nThere is also a genuine electric version: 60.16 kWh LFP, 120 kW and 420 Nm, on a 5,290 mm body with a 3,150 mm wheelbase and 207 mm ground clearance. Working electric pickups are rare, and for urban delivery fleets or operations with depot charging it is a real option. The Philippines is a documented market for the EV version. For most destinations this is a parallel-export proposition.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "The Philippines is a documented market for the electric version, and pickups dominate commercial transport across the region." },
+   { "market": "Africa", "reason": "Dongfeng's long-established commercial network, and diesel pickups are core agricultural and small-business transport." },
+   { "market": "Latin America", "reason": "One of the world's largest pickup markets where diesel capability and price decide fleet purchases." },
+   { "market": "Middle East", "reason": "Construction and utility fleet demand, with the Nissan engineering connection reassuring buyers familiar with Japanese pickups." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented, though the Philippines market suggests some RHD or regional capability exists — verify for your destination. Diesel emissions certification is the main obstacle for stricter markets: the 2.5-litre engine is built to Chinese domestic standards. Confirm feasibility before ordering. The electric version's range is quoted on NEDC, which reads considerably higher than WLTP. Payload and seating configuration determine duty classification in most markets, so specify the exact body and cab configuration your customer needs.",
+  "rivals": ["Toyota Hilux", "Foton Tunland", "Maxus T60"],
+  "faqs": [
+   { "q": "Does the Zhengzhou Nissan connection mean it is a Nissan?", "a": "Not exactly, but the link is real. Zhengzhou Nissan is a Dongfeng joint venture, and the Rich 6 shares engineering lineage with Nissan's pickup range rather than being an independent Chinese design. For buyers who trust Japanese pickups but cannot afford a Hilux, that heritage is the most useful thing you can tell them — and it is verifiable rather than a marketing claim." },
+   { "q": "Is the electric pickup version practical?", "a": "For the right operation, yes. 60.16 kWh, 120 kW and 420 Nm with 207 mm ground clearance is a genuine working pickup, and electric torque suits low-speed load handling. It suits urban delivery, municipal fleets and estates with depot charging. It does not suit long-distance rural work where charging does not exist. Be honest with the customer about which category they fall into." },
+   { "q": "Will the diesel pass emissions in my market?", "a": "Check before ordering. The 2.5-litre turbo diesel is built to Chinese domestic emissions standards, not Euro 6. Markets with less strict regimes certify it easily; stricter ones may refuse it entirely. This is the single most common obstacle with Chinese diesel pickups and it is far cheaper to resolve at the quotation stage than after the units have shipped." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dongfeng_Rich",
+   "https://www.zigwheels.ph/new-cars/dongfeng/rich-6-ev/specifications"
+  ]
+ }
+]

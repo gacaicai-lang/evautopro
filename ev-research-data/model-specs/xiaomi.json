@@ -1,0 +1,259 @@
+[
+ {
+  "brand_slug": "xiaomi",
+  "slug": "su7",
+  "model": "Xiaomi SU7",
+  "model_cn": "小米SU7",
+  "years": "2023–present",
+  "generation_note": "Facelifted in March 2026. Standard and Pro use a 400-volt architecture; Max and Ultra are 800-volt. Confirm which trim and model year you are quoting — the difference in charging speed is substantial.",
+  "body": "Fastback sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Standard — 73.6 kWh FinDreams LFP, RWD",
+    "power_kw": 220,
+    "power_ps": 299,
+    "torque_nm": 400,
+    "battery_kwh": 73.6,
+    "range_km": 700,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.28,
+    "top_speed_kmh": 210,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Pro — 94.3 kWh CATL LFP, RWD",
+    "power_kw": 220,
+    "power_ps": 299,
+    "torque_nm": 400,
+    "battery_kwh": 94.3,
+    "range_km": 830,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.7,
+    "top_speed_kmh": 210,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Max — 101 kWh CATL Qilin, dual motor AWD, 800 V",
+    "power_kw": 495,
+    "power_ps": 673,
+    "torque_nm": 838,
+    "battery_kwh": 101,
+    "range_km": 800,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 2.78,
+    "top_speed_kmh": 265,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4997, "width": 1963, "height": 1455, "wheelbase": 3000 },
+  "curb_weight_kg": 2205,
+  "cargo_l": null,
+  "trims": [
+   "Standard — 73.6 kWh LFP, 700 km CLTC, 400 V",
+   "Pro — 94.3 kWh LFP, 830 km CLTC, 400 V",
+   "Max — 101 kWh Qilin, 495 kW, 2.78 s, 800 V",
+   "Ultra — 93.7 kWh Qilin 2.0, tri-motor (see separate page)"
+  ],
+  "highlights": [
+   { "title": "381,000 units sold in about two years", "desc": "Xiaomi's first car reached that figure by February 2026, with 242,291 in 2025 alone. Production at that scale means mature quality control and real parts availability — unusual for a manufacturer's debut vehicle." },
+   { "title": "830 km CLTC on the Pro", "desc": "The 94.3 kWh CATL LFP pack delivers the longest range in the line-up, and LFP chemistry holds up better than NMC under frequent fast charging." },
+   { "title": "0.195 drag coefficient", "desc": "Among the lowest of any production car, and the reason the SU7 achieves its range figures without an oversized battery. Aerodynamics, not brute-force capacity." },
+   { "title": "Xiaomi HyperOS cabin", "desc": "Deep integration with Xiaomi phones and home devices. In markets where Xiaomi already has strong consumer brand recognition, that ecosystem connection is a genuine selling point no other automaker can match." }
+  ],
+  "equipment": {
+   "exterior": ["0.195 Cd body", "Flush door handles", "19\" or 20\" wheels", "Adaptive air suspension (trim dependent)"],
+   "interior": ["16.1\" touchscreen with Xiaomi HyperOS", "Phone and smart-home integration", "Premium audio"],
+   "safety": ["Xiaomi HAD driver assistance with LiDAR", "Active dampers", "800 V architecture (Max)"]
+  },
+  "positioning": "The SU7 is Xiaomi's first car and one of the most commercially successful debuts in automotive history — more than 381,000 units by February 2026. It is a 4,997 mm fastback sedan on a 3,000 mm wheelbase with a 0.195 drag coefficient, offered from a 220 kW rear-drive Standard with 700 km CLTC up to a 495 kW dual-motor Max that reaches 100 km/h in 2.78 seconds on an 800-volt platform.\n\nXiaomi has not published an export programme, so for now these move through the parallel-export channel. Demand outside China is nonetheless strong, driven by the brand's consumer-electronics following. The commercial argument is unusual: in markets where Xiaomi phones are already everywhere, the brand needs no introduction, which removes the single biggest obstacle to selling an unfamiliar Chinese car.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Xiaomi has strong consumer brand presence in the Gulf and premium sedan demand is high; parallel imports of desirable models are routine there." },
+   { "market": "Southeast Asia", "reason": "Xiaomi is a leading phone brand across the region, so the automotive brand arrives with recognition already established." },
+   { "market": "Central Asia", "reason": "Strong Xiaomi consumer presence and no official channel, leaving the field entirely to independent importers." },
+   { "market": "Russia and the CIS", "reason": "Active parallel-import market for Chinese vehicles and high Xiaomi brand awareness among consumers." }
+  ],
+  "export_notes": "LHD; right-hand-drive is not available — Xiaomi has not produced an RHD version, so this model cannot serve RHD markets. No official export programme exists, so all destinations are parallel-export: warranty and after-sales must be arranged locally and Xiaomi's own service network will not cover the vehicle. Charging is GB/T. Note that Standard and Pro use 400 V architecture while Max and Ultra use 800 V — charging performance differs substantially, so be precise about trim when quoting.",
+  "rivals": ["Tesla Model 3", "Zeekr 007", "Xpeng P7"],
+  "faqs": [
+   { "q": "Can I get manufacturer warranty on an exported SU7?", "a": "No. Xiaomi has no official export programme and no overseas service network for its vehicles, so every unit leaving China does so through the parallel channel. Warranty and after-sales must be arranged locally, and Xiaomi will not honour claims outside China. For a car at this price level that is a material disclosure — we make sure the end customer understands it before the order rather than after delivery." },
+   { "q": "Which trim should I order?", "a": "The Pro at 830 km CLTC is the sensible volume choice: the longest range in the range, LFP chemistry that tolerates daily fast charging, and no premium for performance most buyers will not use. The Max at 495 kW and 2.78 seconds is the halo car and the only one with the 800-volt platform. The Standard makes sense only where landed cost is the deciding factor." },
+   { "q": "Does the Xiaomi phone integration work outside China?", "a": "Partially, and it varies. HyperOS integration with Xiaomi phones and smart-home devices is built around Chinese app and cloud services, so some functions are degraded or unavailable on international phone firmware. The core car functions work normally. Where the ecosystem is the reason a customer wants the car, this is worth demonstrating on their actual phone before they commit." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xiaomi_SU7",
+   "https://www.xiaomiev.com/"
+  ]
+ },
+ {
+  "brand_slug": "xiaomi",
+  "slug": "su7-ultra",
+  "model": "Xiaomi SU7 Ultra",
+  "model_cn": "小米SU7 Ultra",
+  "years": "2025–present",
+  "generation_note": "The performance flagship of the SU7 range, with a carbon-fibre body, FIA roll cage and carbon-ceramic brakes. 15,728 units sold in 2025.",
+  "body": "Performance fastback sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "93.7 kWh CATL Qilin 2.0 — tri-motor AWD, 800 V",
+    "power_kw": 1138,
+    "power_ps": 1548,
+    "torque_nm": 1770,
+    "battery_kwh": 93.7,
+    "range_km": 620,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 1.98,
+    "top_speed_kmh": 350,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4997, "width": 1963, "height": 1455, "wheelbase": 3000 },
+  "curb_weight_kg": 2360,
+  "cargo_l": null,
+  "trims": [
+   "Ultra — 1,138 kW tri-motor, 1.98 s, 350 km/h"
+  ],
+  "highlights": [
+   { "title": "1,138 kW and 1.98 seconds", "desc": "1,548 horsepower and 1,770 Nm from three motors, reaching 100 km/h in under two seconds and 350 km/h flat out. These are hypercar figures in a four-door sedan." },
+   { "title": "Carbon fibre and an FIA roll cage", "desc": "Not a trim package — a genuine carbon-fibre body with a motorsport-specification roll cage and carbon-ceramic brakes. The engineering is real rather than cosmetic." },
+   { "title": "A showroom magnet", "desc": "For a dealer, one Ultra draws people in to look at the whole range. Its commercial value is mostly in the attention it generates rather than the units sold." },
+   { "title": "CATL Qilin 2.0 with 800 V", "desc": "The battery has to sustain enormous discharge rates, which is why it uses CATL's most advanced cell-to-pack technology on an 800-volt architecture." }
+  ],
+  "equipment": {
+   "exterior": ["Carbon-fibre body panels", "Fixed rear wing", "Carbon-ceramic brakes", "21\" forged wheels"],
+   "interior": ["16.1\" HyperOS touchscreen", "Bucket seats", "FIA-specification roll cage", "Alcantara trim"],
+   "safety": ["FIA roll cage", "Carbon-ceramic braking system", "Xiaomi HAD driver assistance with LiDAR"]
+  },
+  "positioning": "The SU7 Ultra is the performance flagship of Xiaomi's sedan range: 1,138 kW and 1,770 Nm from three motors, 100 km/h in 1.98 seconds, a 350 km/h top speed, a carbon-fibre body, an FIA-specification roll cage and carbon-ceramic brakes, running a 93.7 kWh CATL Qilin 2.0 pack on an 800-volt architecture.\n\nXiaomi sold 15,728 in 2025, which is substantial for a car of this specification. For an importer its value is mostly indirect: it is a showroom draw that legitimises the whole Xiaomi range and generates attention no advertising budget could buy. Like the rest of the range there is no export programme, no right-hand drive and no overseas warranty, and at this price level those facts must be stated plainly to the customer before any order.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "The Gulf has the strongest appetite anywhere for extreme-performance cars, and parallel importing of them is completely routine." },
+   { "market": "Central Asia", "reason": "Wealthy buyers seeking distinctive performance cars, with no official channel competing." },
+   { "market": "Southeast Asia", "reason": "Singapore, Thailand and Malaysia have established markets for performance vehicles among Xiaomi-aware buyers." },
+   { "market": "Russia and the CIS", "reason": "Active parallel-import market for performance vehicles and strong Xiaomi consumer brand recognition." }
+  ],
+  "export_notes": "LHD only; no right-hand-drive version exists. No official export programme and no overseas warranty — Xiaomi will not service the car outside China, which for a vehicle at this price is a serious disclosure that must be made before the order. Charging is GB/T. Carbon-ceramic brakes and the carbon-fibre body mean consumable and repair costs are high and parts come from China only. Some markets restrict vehicles with roll cages or require additional inspection — worth checking before importing.",
+  "rivals": ["Porsche Taycan Turbo GT", "Tesla Model S Plaid", "Zeekr 001 FR"],
+  "faqs": [
+   { "q": "Who is the realistic buyer for this car?", "a": "A collector or enthusiast who wants hypercar performance at a fraction of European prices and accepts that servicing means shipping parts from China. It is not a practical daily vehicle for most markets. For a dealer, its main value is as a showroom halo that brings people in to see the standard SU7 — order one, not a container of them." },
+   { "q": "What are the running costs like?", "a": "High for an electric car. Carbon-ceramic brakes cost far more than conventional discs to replace, tyres wear rapidly at this power level, and every part comes from China with no overseas parts network. Range is also the lowest in the SU7 range at 620 km CLTC because of the weight and gearing. These are normal trade-offs for the performance, but the customer should hear them up front." },
+   { "q": "Will it pass inspection in my market?", "a": "Usually, but the FIA roll cage occasionally triggers additional scrutiny — some markets treat roll-cage-equipped cars as competition vehicles or require specific interior padding standards. The 350 km/h top speed itself is rarely an obstacle. We check the specific rules for your destination before importing, because it is easier to resolve before shipping than at the port." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xiaomi_SU7",
+   "https://www.xiaomiev.com/"
+  ]
+ },
+ {
+  "brand_slug": "xiaomi",
+  "slug": "yu7",
+  "model": "Xiaomi YU7",
+  "model_cn": "小米YU7",
+  "years": "2025–present",
+  "generation_note": null,
+  "body": "Coupé SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "96.3 kWh LFP — RWD",
+    "power_kw": 235,
+    "power_ps": 320,
+    "torque_nm": 528,
+    "battery_kwh": 96.3,
+    "range_km": 835,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.88,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Pro — dual motor AWD",
+    "power_kw": 365,
+    "power_ps": 496,
+    "torque_nm": 690,
+    "battery_kwh": 96.3,
+    "range_km": 770,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.27,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Max — 101.7 kWh CATL Qilin NMC, dual motor AWD",
+    "power_kw": 508,
+    "power_ps": 691,
+    "torque_nm": 866,
+    "battery_kwh": 101.7,
+    "range_km": 760,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.23,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4999, "width": 1996, "height": 1600, "wheelbase": 3000 },
+  "curb_weight_kg": 2405,
+  "cargo_l": null,
+  "trims": [
+   "Base — 96.3 kWh LFP RWD, 835 km CLTC",
+   "Pro — dual motor AWD, 770 km CLTC, 4.27 s",
+   "Max — 101.7 kWh Qilin, 508 kW, 3.23 s"
+  ],
+  "highlights": [
+   { "title": "835 km CLTC on the base model", "desc": "The entry version has the longest range, because it is rear-drive and lighter. Most buyers do not need 508 kW, and the base car goes considerably further." },
+   { "title": "871-volt silicon-carbide architecture", "desc": "Higher voltage than most 800 V systems, with silicon-carbide power electronics. Charging speed is where premium electric buyers now compare, and this is at the front of the field." },
+   { "title": "1.1-metre panoramic head-up display", "desc": "HyperVision projects across the full width of the windscreen base. It is the feature customers remember after a test drive." },
+   { "title": "128-line LiDAR and dual 5G", "desc": "Driver-assistance and connectivity hardware at a level normally reserved for flagship models costing far more." }
+  ],
+  "equipment": {
+   "exterior": ["Coupé SUV roofline", "Flush door handles", "20\" or 21\" wheels", "Panoramic glass roof"],
+   "interior": ["1.1 m HyperVision panoramic head-up display", "HyperOS cabin", "Dual 5G chips", "Premium audio"],
+   "safety": ["128-line LiDAR", "Xiaomi HAD driver assistance", "871 V SiC architecture"]
+  },
+  "positioning": "The YU7 is Xiaomi's second model and its answer to the Tesla Model Y — a 4,999 mm coupé SUV on a 3,000 mm wheelbase, launched in June 2025. Batteries run to 96.3 kWh LFP and 101.7 kWh CATL Qilin NMC, with a rear-drive base version rated 835 km CLTC and dual-motor versions up to 508 kW reaching 100 km/h in 3.23 seconds, all on an 871-volt silicon-carbide architecture.\n\nIt carries the specification that made the SU7 successful — HyperOS cabin, 128-line LiDAR, a 1.1-metre panoramic head-up display — in the body style that sells in the largest volume worldwide. Like the SU7 there is no export programme, no right-hand drive and no overseas warranty, so this is a parallel-export proposition sold on brand recognition and specification.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium SUV demand in the Gulf with strong Xiaomi consumer brand recognition and routine parallel importing." },
+   { "market": "Southeast Asia", "reason": "Xiaomi is a leading consumer brand across the region, and coupé SUVs are the growth segment." },
+   { "market": "Central Asia", "reason": "Long distances suit 835 km CLTC, and there is no official Xiaomi automotive channel competing." },
+   { "market": "Russia and the CIS", "reason": "Established parallel-import infrastructure for Chinese vehicles and high Xiaomi brand awareness." }
+  ],
+  "export_notes": "LHD only; no right-hand-drive version exists, so this cannot serve RHD markets. No official export programme and no overseas warranty — Xiaomi does not service its vehicles outside China. Charging is GB/T; the 871 V architecture only delivers its charging advantage on a high-power DC charger, which most destination networks cannot yet provide. Note the base rear-drive car has the longest range at 835 km CLTC, ahead of both all-wheel-drive versions.",
+  "rivals": ["Tesla Model Y", "Zeekr 7X", "Xpeng G6"],
+  "faqs": [
+   { "q": "Which YU7 version should I order for volume?", "a": "The base rear-drive car. It has the longest range in the range at 835 km CLTC, 235 kW is entirely adequate, and it lands cheapest. The Pro at 4.27 seconds and the Max at 3.23 seconds cost more, weigh more and go less far. Order one Max as a showroom halo if you want the performance story, but sell the base car." },
+   { "q": "How does it compare with a Tesla Model Y?", "a": "The YU7 is longer at 4,999 mm, has a substantially bigger battery, offers 835 km CLTC against the Model Y's rating, and carries far more equipment — LiDAR, a 1.1-metre head-up display, 871 V architecture. Tesla wins on service network, resale value and charging infrastructure. Where Tesla has no Supercharger coverage and Xiaomi has strong consumer brand recognition, the comparison often favours the YU7." },
+   { "q": "Is there any official support outside China?", "a": "None. Xiaomi has no export programme, no overseas dealer network and no international warranty for its vehicles. Every unit outside China is a parallel import, and servicing must be arranged locally with parts shipped from China. Xiaomi's phone business having a local presence does not extend to cars. That gap has to be closed by you or your service partner, and the customer should know it before ordering." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Xiaomi_YU7",
+   "https://www.xiaomiev.com/"
+  ]
+ }
+]

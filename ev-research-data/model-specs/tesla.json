@@ -1,0 +1,262 @@
+[
+ {
+  "brand_slug": "tesla",
+  "slug": "model-3",
+  "model": "Tesla Model 3",
+  "model_cn": "特斯拉Model 3",
+  "years": "2019–present (Giga Shanghai)",
+  "generation_note": "The Highland refresh entered Shanghai production in late 2023 and is the current car. LFP packs come from CATL and NMC packs from LG's China plants.",
+  "body": "Fastback sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "64 kWh CATL LFP — RWD",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 64,
+    "range_km": 606,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "78.1 kWh LG NMC — Long Range RWD",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 78.1,
+    "range_km": 830,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "78.1 kWh — Long Range dual motor AWD",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 78.1,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4720, "width": 1849, "height": 1441, "wheelbase": 2875 },
+  "curb_weight_kg": 1836,
+  "cargo_l": null,
+  "trims": [
+   "RWD — 64 kWh CATL LFP",
+   "Long Range RWD — 78.1 kWh NMC",
+   "Long Range AWD — dual motor",
+   "Performance"
+  ],
+  "highlights": [
+   { "title": "Tesla exports it from Shanghai itself", "desc": "Giga Shanghai supplies Europe, the Middle East, Australia, Japan and Canada directly. Unlike every other car on this site, the manufacturer already runs its own export operation from China." },
+   { "title": "Factory right-hand drive", "desc": "Tesla has built RHD Model 3 since 2019 for the UK, Australia and New Zealand, so right-hand-drive units are a mainstream production variant." },
+   { "title": "The brand needs no introduction", "desc": "In any market you sell into, customers already know what a Tesla is. That removes the single largest obstacle in selling Chinese-built cars — and it is why demand exists even where Tesla has no presence." },
+   { "title": "830 km CLTC on the Long Range", "desc": "The 78.1 kWh NMC pack delivers genuinely long range, and the Highland refresh improved aerodynamics to a 0.219 drag coefficient." }
+  ],
+  "equipment": {
+   "exterior": ["0.219 Cd body", "Flush door handles", "18\" or 19\" wheels"],
+   "interior": ["8-inch rear passenger touchscreen", "Ventilated front seats", "Frequency Selective Damping suspension"],
+   "safety": ["HW4 camera system", "Autopilot with cross-traffic braking", "Structural battery pack"]
+  },
+  "positioning": "The Model 3 built at Giga Shanghai is the car most Chinese electric vehicles are measured against. The Highland refresh, in Shanghai production since late 2023, is 4,720 mm on a 2,875 mm wheelbase with CATL LFP packs of 64 kWh and LG NMC packs of 78.1 kWh, rated up to 830 km CLTC, in rear-drive and dual-motor form.\n\nIt occupies a unique commercial position here. Tesla exports Shanghai-built cars itself to Europe, the Middle East, Australia, Japan and Canada, and builds right-hand drive as standard production. That means the manufacturer is already in most markets you might target, and Tesla actively restricts resale of new vehicles by third parties. Anyone sourcing these needs to understand that constraint before committing — it is not a normal parallel-export situation.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Strong Tesla brand demand with no official Tesla presence, which is where independent sourcing has a legitimate role." },
+   { "market": "Middle East", "reason": "High demand across the Gulf; Tesla sells officially in some states but not all, so coverage varies market by market." },
+   { "market": "Africa", "reason": "Almost no official Tesla presence with genuine demand among affluent buyers in major cities." },
+   { "market": "Southeast Asia", "reason": "Tesla operates in some ASEAN markets but not all, and demand outstrips official supply in several." }
+  ],
+  "export_notes": "Both LHD and factory RHD available. The critical issue is Tesla's own policy: the company restricts resale of new vehicles by third parties, may void warranty on units it identifies as resold, and can disable connectivity or software features on cars outside its supported markets. Tesla also exports from Shanghai itself to Europe, the Middle East, Australia, Japan and Canada, so in those markets you compete with the manufacturer directly. Charging is GB/T on China-market cars; Supercharger access outside supported markets is not guaranteed. We will not misrepresent any of this to a customer.",
+  "rivals": ["BYD Seal", "Zeekr 007", "Xpeng P7"],
+  "faqs": [
+   { "q": "Can I legally resell a new Tesla in my market?", "a": "This needs care. Tesla restricts third-party resale of new vehicles, can decline warranty on units it identifies as resold, and controls software and connectivity remotely. That is different from every other manufacturer on this site. We can source Shanghai-built cars, but we will tell you plainly what Tesla's policy means for warranty, over-the-air updates and Supercharger access rather than letting a customer discover it later." },
+   { "q": "Which markets does Tesla already serve from Shanghai?", "a": "Europe, the Middle East, Australia, Japan and Canada receive Shanghai-built cars directly from Tesla. In those markets you would be competing with the manufacturer's own pricing and service network, which is rarely viable. Independent sourcing makes commercial sense where Tesla has no presence — much of Central Asia, Africa and parts of Southeast Asia — and that is where we would focus." },
+   { "q": "Will Supercharging work on an imported car?", "a": "Not necessarily. Tesla controls Supercharger access through the vehicle account and enables it by market. A Shanghai-built car taken to a country Tesla does not serve may have no Supercharger access at all, and third-party charging depends on the connector — China cars use GB/T, not CCS2. This is a genuine practical limitation the end customer must understand before buying." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tesla_Model_3",
+   "https://www.tesla.cn/"
+  ]
+ },
+ {
+  "brand_slug": "tesla",
+  "slug": "model-y",
+  "model": "Tesla Model Y",
+  "model_cn": "特斯拉Model Y",
+  "years": "2020–present (Giga Shanghai)",
+  "generation_note": "Shanghai-built Model Y uses LFP chemistry on standard-range cars. Tesla began exporting China-built Model Y to Canada in April 2023, alongside Europe, Australia and other markets.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "LFP standard range — RWD",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Long Range — dual motor AWD",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Standard Range RWD — LFP battery",
+   "Long Range RWD",
+   "Long Range AWD",
+   "Performance"
+  ],
+  "highlights": [
+   { "title": "The world's best-selling electric vehicle", "desc": "Production volume at that scale means build consistency, deep parts supply and a car every workshop has seen. Whatever else is true of Tesla, the Model Y is not an unknown quantity." },
+   { "title": "Exported from Shanghai by Tesla itself", "desc": "China-built Model Y goes to Canada, Europe, Australia and other markets directly from Giga Shanghai — a manufacturer-run export operation rather than a parallel channel." },
+   { "title": "Heat pump as standard", "desc": "The Model Y was Tesla's first car with a heat pump, which markedly improves cold-weather efficiency and range. It matters in northern markets where battery cars lose range in winter." },
+   { "title": "LFP on standard-range cars", "desc": "Shanghai-built standard-range Model Y uses lithium iron phosphate, which tolerates daily fast charging and heat far better than NMC — well suited to hot markets and fleet use." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "Panoramic glass roof", "19\" or 20\" wheels"],
+   "interior": ["Central touchscreen", "Minimalist cabin", "Heat pump climate system"],
+   "safety": ["Autopilot", "Structural battery pack", "Single-piece castings"]
+  },
+  "positioning": "The Model Y is the best-selling electric vehicle in the world and the benchmark every Chinese electric SUV is designed against. Giga Shanghai builds it with LFP chemistry on standard-range cars, and Tesla exports those units itself to Canada, Europe, Australia and other markets.\n\nCommercially it sits in the same awkward position as the Model 3: enormous demand, universal brand recognition, and a manufacturer that actively restricts third-party resale and controls the car's software remotely. Sourcing makes sense in markets Tesla does not serve — Central Asia, much of Africa, parts of Southeast Asia — where buyers want the car and have no official route to it. In markets Tesla already covers, competing against the manufacturer is not a realistic proposition.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Strong demand with no official Tesla presence, which is where independent sourcing has a genuine role." },
+   { "market": "Africa", "reason": "Almost no Tesla operations, with real demand among affluent urban buyers who currently have no route to the car." },
+   { "market": "Middle East", "reason": "Tesla covers some Gulf states but not all; demand in the uncovered markets is substantial." },
+   { "market": "Southeast Asia", "reason": "Official presence in some ASEAN markets only, with demand exceeding supply in several others." }
+  ],
+  "export_notes": "Both LHD and factory RHD available. Tesla restricts third-party resale of new vehicles, may decline warranty on resold units, and controls connectivity and software features remotely by market — this is fundamentally different from other manufacturers and must be explained to the customer before any order. Tesla exports from Shanghai to Canada, Europe, Australia and elsewhere directly, so avoid competing in those markets. Charging is GB/T on China cars, and Supercharger access is not guaranteed outside Tesla-supported markets. Detailed China-specification figures are not consistently published, so we obtain the build sheet before quoting.",
+  "rivals": ["BYD Sealion 7", "Xpeng G6", "Zeekr 7X"],
+  "faqs": [
+   { "q": "Why is sourcing a Tesla different from other Chinese-built cars?", "a": "Because Tesla controls the vehicle after sale in ways other manufacturers do not. It restricts third-party resale of new cars, can decline warranty on units it identifies as resold, and manages software, connectivity and Supercharger access remotely per market. A BYD or Chery sold through parallel export simply loses local warranty; a Tesla can lose functionality. We are explicit about this rather than treating it as a normal import." },
+   { "q": "Does the LFP battery matter for my market?", "a": "Yes, positively, in hot climates and fleet use. Shanghai-built standard-range Model Y uses lithium iron phosphate, which handles daily fast charging and high ambient temperatures far better than NMC and lasts longer under high cycle counts. The trade-off is somewhat less range and reduced cold-weather performance, though the standard heat pump offsets the latter substantially." },
+   { "q": "Where does independent sourcing actually make sense?", "a": "Only in markets Tesla does not serve. Where Tesla operates, it sells at its own price with its own warranty and service, and no importer can compete with that. The real opportunity is Central Asia, much of Africa and parts of Southeast Asia, where buyers want the car and there is no official route. We will tell you honestly if your target market is not one of those." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+   "https://www.tesla.cn/"
+  ]
+ },
+ {
+  "brand_slug": "tesla",
+  "slug": "model-y-l",
+  "model": "Tesla Model Y L",
+  "model_cn": "特斯拉Model Y L",
+  "years": "2025–present",
+  "generation_note": "A China-developed six-seat long-wheelbase Model Y, built only at Giga Shanghai. Launched in China in September 2025, with Australia, New Zealand and the Philippines following in March 2026 and the United States in July 2026.",
+  "body": "Mid-size six-seat SUV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "82 kWh NCM — dual motor AWD (China)",
+    "power_kw": 340,
+    "power_ps": 462,
+    "torque_nm": 590,
+    "battery_kwh": 82,
+    "range_km": 751,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 4.5,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "88.2 kWh gross NCM — Australia / New Zealand",
+    "power_kw": 340,
+    "power_ps": 462,
+    "torque_nm": 590,
+    "battery_kwh": 88.2,
+    "range_km": 681,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.0,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4976, "width": 1982, "height": 1668, "wheelbase": 3040 },
+  "curb_weight_kg": 2088,
+  "cargo_l": null,
+  "trims": [
+   "Six-seat 2-2-2 with captain chairs",
+   "China — 82 kWh, 751 km CLTC, 4.5 s",
+   "Australia / New Zealand — 88.2 kWh, 681 km WLTP, 5.0 s"
+  ],
+  "highlights": [
+   { "title": "Built only in China", "desc": "The Model Y L is a China-developed product made exclusively at Giga Shanghai, then exported worldwide including to the United States. It is a genuinely China-origin Tesla." },
+   { "title": "Six seats with captain chairs", "desc": "A 2-2-2 layout on a 3,040 mm wheelbase. Tesla had no six-seat vehicle at this price before, and it addresses the family and chauffeur demand that drove Li Auto's success in China." },
+   { "title": "751 km CLTC", "desc": "The 82 kWh NCM pack delivers long range despite the larger body, helped by a 0.216 drag coefficient — remarkable for a six-seat SUV." },
+   { "title": "Official rollout already scheduled", "desc": "Australia, New Zealand and the Philippines from March 2026, the United States from July 2026. Tesla is exporting this China-built car globally itself." }
+  ],
+  "equipment": {
+   "exterior": ["0.216 Cd body", "Flush door handles", "Panoramic glass roof", "19\" or 20\" wheels"],
+   "interior": ["Six seats in 2-2-2 captain-chair layout", "Central touchscreen", "Rear passenger screen"],
+   "safety": ["Autopilot", "Dual-motor all-wheel drive", "Heat pump climate system"]
+  },
+  "positioning": "The Model Y L is a China-developed, China-built six-seat Model Y — 4,976 mm on a 3,040 mm wheelbase with a 2-2-2 captain-chair layout, an 82 kWh NCM pack rated 751 km CLTC, dual motors producing 340 kW and 590 Nm, and a 4.5-second 0–100 km/h time in Chinese specification.\n\nIt exists because six-seat family SUVs are the fastest-growing premium segment in China, where Li Auto built a business on that formula. Tesla is exporting it globally from Shanghai: Australia, New Zealand and the Philippines from March 2026, the United States from July 2026. Australian cars use a larger 88.2 kWh gross pack rated 681 km WLTP. The same Tesla resale and software constraints apply as to every other model, and demand currently exceeds supply.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Large-family demand in the Gulf where six-seat vehicles are the norm and Tesla coverage is incomplete." },
+   { "market": "Central Asia", "reason": "Multi-generational family transport with no official Tesla presence, so independent sourcing has a legitimate role." },
+   { "market": "Southeast Asia", "reason": "The Philippines is an official launch market from March 2026 and six or seven seats is the regional family standard." },
+   { "market": "Africa", "reason": "Executive and family transport among affluent urban buyers with no Tesla operations at all." }
+  ],
+  "export_notes": "Both LHD and RHD exist — Australia and New Zealand receive right-hand-drive units from March 2026. Note the specification differs by market: China cars have an 82 kWh pack and 4.5-second acceleration while Australian cars use 88.2 kWh gross and 5.0 seconds, so quote the destination figures. Tesla's resale restrictions, warranty policy and remote software control apply exactly as they do to the Model 3 and Model Y, and must be disclosed. Charging is GB/T on China-market cars. Supply is currently tight given the recent launch, so lead times are longer than for established models.",
+  "rivals": ["Li Auto L7", "Denza N9", "Zeekr 009"],
+  "faqs": [
+   { "q": "Is the Model Y L only made in China?", "a": "Yes. It was developed for the Chinese market and is built exclusively at Giga Shanghai, including the units Tesla sells in Australia, New Zealand, the Philippines and the United States. That makes it one of the few genuinely China-origin Teslas sold worldwide, and it is why the six-seat layout exists at all — that configuration is driven by Chinese family buying patterns." },
+   { "q": "How does it differ from a standard Model Y?", "a": "It is 4,976 mm long on a 3,040 mm wheelbase against the standard car's shorter body, with a third row in a 2-2-2 captain-chair layout rather than five seats. Power is 340 kW with 590 Nm, and China-specification range is 751 km CLTC. It is a genuinely different vehicle rather than a stretched trim variant." },
+   { "q": "Can I get it before Tesla launches officially in my market?", "a": "Possibly, but supply is tight because the model is new and Chinese demand is strong, so lead times are longer than for established models. And the same Tesla constraints apply — resale restrictions, warranty policy and remote software control. If Tesla has announced an official launch date for your market, waiting for that is usually the better commercial decision, and we will say so." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+   "https://www.tesla.cn/"
+  ]
+ }
+]

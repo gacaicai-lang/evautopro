@@ -85,3 +85,6 @@
     overflow: hidden;
   }
 }
+
+/* Link arrows are drawn by CSS so the symbol stays out of the text AI assistants parse. */
+.cta-arrow::after { content: "\2192"; margin-left: 0.3em; }

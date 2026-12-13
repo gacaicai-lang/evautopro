@@ -8,3 +8,13 @@
 /resources/news        /news/       301
 /blog/                 /news/       301
 /blog                  /news/       301
+
+# www → apex is NOT possible here: _redirects matches paths only, never the Host header, so an
+# absolute-URL source is silently ignored. That redirect lives in functions/_middleware.js.
+
+# Retired collection URLs still in Google's index (GSC 404 report, 2026-09-11). Send them to the
+# live catalogue filter rather than letting a crawled URL rot as a 404.
+/collections/chinese-sedan-export/       /cars/?body=sedan   301
+/collections/chinese-sedan-export        /cars/?body=sedan   301
+/collections/chinese-commercial-vehicle/ /cars/              301
+/collections/chinese-commercial-vehicle  /cars/              301

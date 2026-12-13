@@ -79,7 +79,7 @@ const brands = [...new Set(cars.map(c => c.brand))].sort();
         <div>
           <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
             {cars.map(c => (
-              <a href={`/cars/${c.slug}/`} data-body={c.body} data-fuel={c.fuel} class="car-card group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-lg rounded-xl overflow-hidden transition-all">
+              <a href={`/cars/${c.slug}/`} data-body={c.body} data-fuel={c.fuel} data-brand={c.brand_slug} class="car-card group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-lg rounded-xl overflow-hidden transition-all">
                 <div class="aspect-[16/10] bg-ink-100 overflow-hidden">
                   <img src={c.hero_image} alt={`${c.brand} ${c.name}`} class="w-full h-full object-cover" loading="lazy" />
                 </div>
@@ -107,28 +107,51 @@ const brands = [...new Set(cars.map(c => c.brand))].sort();
               </a>
             ))}
           </div>
+          <div id="no-matches" hidden class="text-center py-16">
+            <p class="text-base text-ink-600 mb-6">No cars in stock match that filter right now. We source to order across every brand we list.</p>
+            <div class="flex flex-wrap gap-3 justify-center">
+              <a href="/cars/" class="btn-secondary">Clear filters</a>
+              <a href="/contact/quote/" class="btn-primary">Request a quote</a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <script>
-    // Filter cards from ?body= / ?fuel= without a full page model — cards carry
-    // data-body / data-fuel, sidebar links navigate then this re-applies on load.
+    // Filter cards from ?body= / ?fuel= / ?brand= without a full page model — cards carry
+    // data-body / data-fuel / data-brand, sidebar links navigate then this re-applies on load.
+    //
+    // Matching is case-insensitive and substring-based on purpose: links elsewhere on the site
+    // pass "suv" or "phev" while the data holds "Mid SUV" and "PHEV". Exact equality silently
+    // hid every card and rendered an empty page.
+    const norm = (v: string | null | undefined) => (v ?? '').trim().toLowerCase();
     const params = new URLSearchParams(window.location.search);
     const active = {
-      body: params.get('body') ?? '',
-      fuel: params.get('fuel') ?? '',
+      // ?type= is a legacy alias some older links still use.
+      body: norm(params.get('body') ?? params.get('type')),
+      fuel: norm(params.get('fuel')),
+      brand: norm(params.get('brand')),
     };
+    const hit = (value: string | undefined, want: string) => !want || norm(value).includes(want);
+
+    let shown = 0;
     document.querySelectorAll<HTMLElement>('.car-card').forEach(card => {
       const show =
-        (!active.body || card.dataset.body === active.body) &&
-        (!active.fuel || card.dataset.fuel === active.fuel);
-      card.style.display = show ? '' : 'none';
+        hit(card.dataset.body, active.body) &&
+        hit(card.dataset.fuel, active.fuel) &&
+        hit(card.dataset.brand, active.brand);
+      card.hidden = !show;
+      if (show) shown++;
     });
+
+    const empty = document.getElementById('no-matches');
+    if (empty) empty.hidden = shown > 0;
+
     document.querySelectorAll<HTMLElement>('.car-filter').forEach(link => {
       const kind = link.dataset.filter as 'body' | 'fuel';
-      if (link.dataset.value === active[kind]) {
+      if (norm(link.dataset.value) === active[kind]) {
         link.classList.add('text-brand-500', 'font-semibold');
       }
     });

@@ -144,7 +144,7 @@ export const cars: Record<string, Car> = {
     certifications: ['GCC', 'EAC'], payment_terms: ['T/T 30+70', 'L/C at sight'],
     faqs: [
       { q: 'How many seats does the Jetour T2 have?', a: '5 seats — official jetourglobal.com spec sheet, not the 7-seater layout some early listings assumed. Cargo area is generous for the class.' },
-      { q: 'Is the T2 a true PHEV (plug-in)?', a: 'Yes. 26.7 kWh LFP battery, NEDC pure-electric range 139 km. 1.5T engine + dual front motors (165 kW / 390 N·m combined) extend range for long hauls. CCS2 DC fast charge 30%→80% in ~30 min.' },
+      { q: 'Is the T2 a true PHEV (plug-in)?', a: 'Yes. 26.7 kWh LFP battery, NEDC pure-electric range 139 km. 1.5T engine + dual front motors (165 kW / 390 N·m combined) extend range for long hauls. CCS2 DC fast charge 30% to 80% in ~30 min.' },
       { q: 'Best market for Jetour T2?', a: 'Highest search demand of any Jetour model — 33,100/mo in UAE alone. Strong across Uzbekistan, Kazakhstan and Russia interior; adventure / family / off-road buyers respond to the boxy design.' },
       { q: 'MOQ + lead time?', a: 'MOQ 1 unit container. 15-day lead time from PI signing. 30 units in stock.' },
       { q: 'Is 4WD available on the T2 i-DM?', a: 'The export-spec T2 i-DM is front-wheel drive only. A higher-power 4WD variant exists in the China domestic market — contact us if your market needs it and we can check factory availability.' },
@@ -248,7 +248,7 @@ export const cars: Record<string, Car> = {
     shipping_methods: ['RoRo', 'Container'],
     certifications: ['GCC'], payment_terms: ['T/T 30+70', 'L/C at sight'],
     faqs: [
-      { q: 'Why isn\'t the X50 on Jetour\'s main global website?', a: 'It\'s a genuine Jetour model, but export-only and not sold in China — the vehicle is a rebadged Soueast DX5 (Soueast and Jetour are sibling brands under the Chery Holding group, and this platform-sharing arrangement began around 2022). It\'s maintained by regional distributors rather than the main jetourglobal.com team, which is why it doesn\'t appear on the primary site navigation.' },
+      { q: 'Why isn\'t the X50 on Jetour\'s main global website?', a: 'The Jetour X50 is a genuine Jetour model, but export-only and not sold in China — the vehicle is a rebadged Soueast DX5 (Soueast and Jetour are sibling brands under the Chery Holding group, and this platform-sharing arrangement began around 2022). It\'s maintained by regional distributors rather than the main jetourglobal.com team, which is why it doesn\'t appear on the primary site navigation.' },
       { q: 'Is this really in real dealer showrooms?', a: 'Yes — confirmed on-lot in UAE, Saudi Arabia, Kazakhstan, Panama, Chile, the Philippines and Malaysia through regional dealer sites and dealership photos, not just marketing pages.' },
       { q: 'Engine and drivetrain?', a: '1.5T turbo, 115kW/156PS, 230N·m — the same core powertrain family used in the Jetour X70, with a 6-speed wet dual-clutch transmission.' },
       { q: 'Curb weight and top speed?', a: 'Not published by any source we could verify — ask us to confirm with the regional distributor before ordering.' },
@@ -283,7 +283,7 @@ export const cars: Record<string, Car> = {
     certifications: ['GCC'], payment_terms: ['T/T 30+70', 'L/C at sight'],
     faqs: [
       { q: 'What is the Jetour G700?', a: 'Jetour\'s new flagship luxury off-road PHEV, launched October 2025 under the Zongheng/GAIA series. Combined system output 665 kW / 904 PS / 1135 N·m across a 2.0T engine + dual electric motors.' },
-      { q: 'Real-world range?', a: '34.13 kWh LFP battery gives 100 km WLTC pure-electric range; combined range with the engine is rated up to 1000 km. 800V platform DC fast-charges 30%→80% in about 30 minutes.' },
+      { q: 'Real-world range?', a: '34.13 kWh LFP battery gives 100 km WLTC pure-electric range; combined range with the engine is rated up to 1000 km. 800V platform DC fast-charges 30% to 80% in about 30 minutes.' },
       { q: 'Off-road capability?', a: 'Approach/departure/breakover angles of 35°/28°/21°, 230mm ground clearance, 900mm wading depth — built for serious off-road use, not just styling.' },
       { q: 'Where is G700 currently sold?', a: 'UAE (Sep 2025), Qatar (Nov 2025), and expanding into Latin America (Ecuador, Panama, Mexico in 2026). Early-market allocation — contact us for current lead time.' },
       { q: 'Seating configuration?', a: '5 seats on Comfort trim, 6 seats on Luxury and Flagship trim.' },
@@ -650,7 +650,7 @@ export const cars: Record<string, Car> = {
 
   'nevo-q05': {
     brand: 'Changan NEVO', brand_cn: '长安启源', brand_slug: 'qiyuan',
-    model: 'NEVO Q05', slug: 'nevo-q05', year: 2026,
+    model: 'Q05', slug: 'nevo-q05', year: 2026,
     subtitle: 'Compact Electric SUV · China domestic name "Qiyuan Q05"',
     body_type: 'Compact SUV', fuel_type: 'BEV', drive: 'FWD', seats: 5,
     hero_image: '/images/vehicles/evautopro-nevo-q05-01.webp',
@@ -672,7 +672,7 @@ export const cars: Record<string, Car> = {
       { q: 'What is NEVO? Is this the same as "Qiyuan"?', a: 'Yes — Changan Qiyuan (长安启源) is the China domestic brand name; NEVO is the official export-market brand name used on Changan\'s global site and in Thailand, where this exact Q05 launched in May 2026.' },
       { q: 'Is the Q05 a genuine BEV?', a: 'Yes — 51.9 kWh LFP battery (CATL), rated 506 km CLTC / 462 km NEDC, single front motor (120 kW / 163 PS). This is the current-generation electric platform, not the earlier plug-in hybrid Q05 sold in some markets — confirm generation with us before ordering, the two are not interchangeable.' },
       { q: 'Where is this confirmed on official sale today?', a: 'Thailand (launched May 2026, CKD-assembled) and Uzbekistan. Announced for future launch in South Africa (2027), Indonesia/Latin America/Europe (H2 2026) — not yet live in those markets.' },
-      { q: 'Charging?', a: 'AC up to 6.6 kW, DC fast charging up to 162 kW — 30%→80% in about 15 minutes. Ultra trim supports V2L (vehicle-to-load, 6.6 kW discharge).' },
+      { q: 'Charging?', a: 'AC up to 6.6 kW, DC fast charging up to 162 kW — 30% to 80% in about 15 minutes. Ultra trim supports V2L (vehicle-to-load, 6.6 kW discharge).' },
       { q: 'MOQ and lead time?', a: 'Newly catalogued for our export program — made to order, MOQ 1 unit, ~30-day lead time. Contact us for current factory allocation.' },
     ],
     gallery: {
@@ -685,7 +685,7 @@ export const cars: Record<string, Car> = {
 
   'nevo-a07': {
     brand: 'Changan NEVO', brand_cn: '长安启源', brand_slug: 'qiyuan',
-    model: 'NEVO A07', slug: 'nevo-a07', year: 2026,
+    model: 'A07', slug: 'nevo-a07', year: 2026,
     subtitle: 'Mid-Large Sedan · BEV or EREV · China domestic name "Qiyuan A07"',
     body_type: 'Mid-Large Sedan', fuel_type: 'EREV', drive: 'RWD', seats: 5,
     hero_image: '/images/vehicles/evautopro-nevo-a07-01.webp',

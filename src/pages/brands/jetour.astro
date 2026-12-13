@@ -1,5 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { specPath } from '../../data/sourcedModels';
+import BrandQuoteForm from '../../components/BrandQuoteForm.astro';
+
+const BRAND_SLUG = 'jetour';
 
 // Single brand master template — Jetour
 // Reusable for 5 other authorized brands (Deepal/Qiyuan/Geely/VW/Jetour)
@@ -70,9 +74,9 @@ const markets = [
 ];
 
 const cases = [
-  { headline: '50 Units Jetour T2 i-DM → Tashkent, Uzbekistan', client: 'Uzbek Auto Group', stars: 5, quote: 'T2 i-DM PHEV adventure SUV perfect for Central Asia families. Block train via Khorgos in 18 days.' },
-  { headline: '30 Units X70 Plus → Riyadh, Saudi Arabia', client: 'Gulf Family Fleet', stars: 5, quote: 'GCC + SASO complete. 7-seater for large families — desert-tested suspension.' },
-  { headline: '20 Units Dashing → Moscow', client: 'Moscow Adventure Dealer', stars: 5, quote: 'Compact SUV with strong winter performance — Vanguard Technology positioning fits younger CIS buyers.' },
+  { headline: '50 Units Jetour T2 i-DM to Tashkent, Uzbekistan', client: 'Uzbek Auto Group', stars: 5, quote: 'T2 i-DM PHEV adventure SUV perfect for Central Asia families. Block train via Khorgos in 18 days.' },
+  { headline: '30 Units X70 Plus to Riyadh, Saudi Arabia', client: 'Gulf Family Fleet', stars: 5, quote: 'GCC + SASO complete. 7-seater for large families — desert-tested suspension.' },
+  { headline: '20 Units Dashing to Moscow', client: 'Moscow Adventure Dealer', stars: 5, quote: 'Compact SUV with strong winter performance — Vanguard Technology positioning fits younger CIS buyers.' },
 ];
 
 const brandFaqs = [
@@ -186,12 +190,12 @@ const brandFaqs = [
           <p class="text-xs font-semibold text-brand-500 uppercase tracking-wider mb-2">Available Models</p>
           <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">{models.length} Jetour models for export</h2>
         </div>
-        <a href="/cars/?brand=jetour" class="text-sm font-semibold text-brand-500 hover:text-brand-600">All Jetour models →</a>
+        <a href="/cars/?brand=jetour" class="text-sm font-semibold text-brand-500 hover:text-brand-600">All Jetour models<span class="cta-arrow" aria-hidden="true"></span></a>
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {models.map(m => (
-          <a href={m.ready ? `/cars/${m.slug}/` : '/contact/quote/?model=' + m.slug}
+          <a href={m.ready ? `/cars/${m.slug}/` : (specPath(BRAND_SLUG, m.slug) ?? '/contact/quote/?model=' + m.slug)}
              class="group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-lg rounded-xl overflow-hidden transition-all">
             <div class="aspect-[16/10] bg-ink-100 overflow-hidden">
               <img src={['jetour-t2','jetour-dashing','jetour-x70-plus','jetour-t1','jetour-t1-idm','jetour-g700','jetour-x70','jetour-x90-plus','jetour-x50'].includes(m.slug) ? `/images/vehicles/evautopro-${m.slug}-01.webp` : '/images/vehicles/evautopro-jetour-t2-other-01.webp'} alt={m.name} class="w-full h-full object-cover" loading="lazy" />
@@ -323,7 +327,7 @@ const brandFaqs = [
       </div>
       <div class="space-y-3">
         {brandFaqs.map(f => (
-          <details class="group bg-white border border-ink-200 rounded-xl overflow-hidden hover:border-brand-500 transition-colors">
+          <details open class="group bg-white border border-ink-200 rounded-xl overflow-hidden hover:border-brand-500 transition-colors">
             <summary class="flex items-start justify-between gap-4 cursor-pointer p-5 list-none">
               <span class="font-semibold text-base text-ink-900 flex-1 group-open:text-brand-500 transition-colors">{f.q}</span>
               <svg class="flex-shrink-0 w-5 h-5 text-ink-500 group-open:rotate-180 transition-transform mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
@@ -371,4 +375,6 @@ const brandFaqs = [
     foundingDate: '1862',
     url: `https://evautopro.com/brands/${brand.slug}/`,
   })} />
+
+  <BrandQuoteForm brandName={brand.name} brandSlug="jetour" modelOptions={models.map(m => `${brand.name} ${m.name}`)} />
 </BaseLayout>

@@ -1,0 +1,468 @@
+[
+ {
+  "brand_slug": "aion",
+  "slug": "y",
+  "model": "Aion Y / Y Plus",
+  "model_cn": "埃安Y / Y Plus",
+  "years": "2021–present",
+  "generation_note": "The Y Plus is the longer 4,535 mm version of the 4,410 mm Y. Both remain on sale — specify which body you want quoted.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "37.9 kWh LFP — entry",
+    "power_kw": 70,
+    "power_ps": 95,
+    "torque_nm": 176,
+    "battery_kwh": 37.9,
+    "range_km": 410,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "68.2 kWh LFP — long range",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 225,
+    "battery_kwh": 68.2,
+    "range_km": 610,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "76.8 kWh NMC",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 225,
+    "battery_kwh": 76.8,
+    "range_km": 610,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4535, "width": 1870, "height": 1673, "wheelbase": 2775 },
+  "curb_weight_kg": 1765,
+  "cargo_l": null,
+  "trims": [
+   "37.9 kWh LFP — 410 km NEDC",
+   "59 kWh NMC — mid",
+   "68.2 kWh LFP — 610 km NEDC",
+   "76.8 kWh NMC — long range"
+  ],
+  "highlights": [
+   { "title": "Factory right-hand drive for export", "desc": "GAC builds RHD Aion Y for its export markets — a factory production variant, not a conversion, which is why it reached Thailand, Malaysia and Singapore quickly." },
+   { "title": "Assembled in Thailand", "desc": "GAC Aion's Rayong plant means the model is locally built in ASEAN, with the type approval and parts flow that brings for the whole region." },
+   { "title": "Fleet-proven durability", "desc": "Aion built its volume on Chinese ride-hailing and taxi fleets, where cars accumulate enormous mileage. For taxi, rental and fleet buyers that is the most relevant kind of proof available." },
+   { "title": "2,775 mm wheelbase in a 4,535 mm body", "desc": "The boxy shape is deliberate: interior space is well beyond what the exterior length suggests, which is exactly what fleet and family buyers measure." }
+  ],
+  "equipment": {
+   "exterior": ["Boxy high-roof body", "LED headlights", "17\" or 18\" wheels"],
+   "interior": ["14.5\" touchscreen", "5G connectivity", "Five-seat layout"],
+   "safety": ["ADiGO 3.0 driver assistance", "Automatic parking", "LFP or NMC battery options"]
+  },
+  "positioning": "The Aion Y is GAC's compact electric SUV and the model the brand exports hardest. It comes as the 4,410 mm Y or the 4,535 mm Y Plus, both on a wheelbase up to 2,775 mm, with LFP and NMC batteries from 37.9 kWh to 76.8 kWh giving 410 to 610 km NEDC from front motors of 70 to 150 kW.\n\nIts commercial strength is fleet credibility plus real export infrastructure. Aion built its volume supplying Chinese ride-hailing and taxi operators, so the cars are engineered for high mileage rather than showroom appeal. GAC assembles the Y in Rayong, Thailand and sells it officially in Thailand, Indonesia, Malaysia, Singapore, the Philippines and Vietnam, with factory right-hand drive available. For an importer that means proven ASEAN homologation and an opening in the Middle East, Central Asia and Africa where GAC has not yet appointed distributors.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Thai assembly at Rayong plus official sales in Indonesia, Malaysia, Singapore, the Philippines and Vietnam — the most established Chinese EV footprint in the region." },
+   { "market": "Middle East", "reason": "No GAC Aion distributor in most Gulf states; the boxy body and strong air conditioning suit hot-climate fleet use." },
+   { "market": "Central Asia", "reason": "Taxi and ride-hailing fleet demand where the model's high-mileage durability record is directly relevant." },
+   { "market": "Africa", "reason": "Fleet-oriented durability and LFP battery chemistry that tolerates heat, with almost no manufacturer distribution in place." }
+  ],
+  "export_notes": "Both LHD and factory RHD available — GAC produces right-hand-drive Aion Y for export markets. Thailand, Indonesia, Malaysia, Singapore, the Philippines and Vietnam are confirmed markets with local assembly at Rayong, so where your destination is in ASEAN check whether GAC's own distributor already covers it. Charging is GB/T on China-market cars. Range figures are quoted on NEDC, which reads considerably higher than WLTP — use the right standard for the market you are quoting into.",
+  "rivals": ["BYD Atto 3", "MG ZS EV", "Wuling Bingo"],
+  "faqs": [
+   { "q": "Is the Aion Y a good fleet or taxi vehicle?", "a": "It is arguably the best-proven one available. Aion built its production volume supplying Chinese ride-hailing and taxi operators, where vehicles cover 300 km or more every day for years. That real-world duty cycle is far harsher than private ownership, and the cars have held up. For a buyer running taxis, rental or corporate fleets, that track record is more useful evidence than any specification sheet." },
+   { "q": "What is the difference between the Y and the Y Plus?", "a": "Length, mainly: 4,410 mm for the Y against 4,535 mm for the Y Plus, with a slightly longer wheelbase and more rear space on the Plus. Both share the same battery and motor options. The Plus is the version most export markets receive and the one we would normally quote unless you specifically want the shorter car for tight urban conditions." },
+   { "q": "Which battery is right for a fleet order?", "a": "The 68.2 kWh LFP at 610 km NEDC. LFP chemistry tolerates daily fast charging and heat far better than NMC over a long service life, which matters enormously when a car is charged twice a day for five years. The 37.9 kWh entry version only suits fixed urban routes with depot charging. Avoid the NMC packs for high-cycle fleet work unless range is the overriding requirement." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aion_Y",
+   "https://www.gac-aion.com/"
+  ]
+ },
+ {
+  "brand_slug": "aion",
+  "slug": "s",
+  "model": "Aion S / S Plus",
+  "model_cn": "埃安S / S Plus",
+  "years": "2019–present",
+  "generation_note": "The S Plus arrived in 2021 as a longer, more powerful version of the original S. Both remain in production.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "58.8 kWh CATL — Aion S",
+    "power_kw": 135,
+    "power_ps": 184,
+    "torque_nm": 300,
+    "battery_kwh": 58.8,
+    "range_km": 510,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "50.6 kWh LFP — S Plus entry",
+    "power_kw": 100,
+    "power_ps": 136,
+    "torque_nm": 350,
+    "battery_kwh": 50.6,
+    "range_km": 420,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "69.9 kWh — S Plus long range",
+    "power_kw": 165,
+    "power_ps": 224,
+    "torque_nm": 350,
+    "battery_kwh": 69.9,
+    "range_km": 610,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4810, "width": 1890, "height": 1545, "wheelbase": 2760 },
+  "curb_weight_kg": 1630,
+  "cargo_l": null,
+  "trims": [
+   "Aion S — 58.8 kWh CATL, 135 kW",
+   "S Plus 50.6 kWh LFP — 420 km CLTC",
+   "S Plus 69.9 kWh — 610 km CLTC, 165 kW"
+  ],
+  "highlights": [
+   { "title": "The default Chinese electric taxi", "desc": "The Aion S is one of the most common electric cars in Chinese taxi and ride-hailing service. Millions of kilometres of fleet duty is the durability evidence no marketing claim can match." },
+   { "title": "610 km CLTC from a compact sedan", "desc": "The 69.9 kWh S Plus covers a full day of ride-hailing on one charge, which is the specific number a fleet operator calculates before buying." },
+   { "title": "350 Nm from a 100 kW motor", "desc": "Strong low-speed torque matters in stop-start city driving far more than peak power. It is why these cars feel quick in traffic despite modest headline figures." },
+   { "title": "Solar panel sunroof option", "desc": "Trickle-charges the auxiliary system in strong sunlight — a genuinely useful feature in hot markets where the car sits outside all day." }
+  ],
+  "equipment": {
+   "exterior": ["Fastback sedan body", "LED headlights", "Solar panel sunroof (optional)"],
+   "interior": ["12.3\" infotainment", "Voice control", "Five-seat layout"],
+   "safety": ["ADiGO driver assistance (trim dependent)", "Reversing camera", "LFP or NMC battery options"]
+  },
+  "positioning": "The Aion S is the sedan that made GAC's electric brand a volume manufacturer. It is a 4,810 mm fastback on a 2,760 mm wheelbase, with the original S using a 58.8 kWh CATL pack and the S Plus offering 50.6 to 69.9 kWh for 420 to 610 km CLTC from front motors of 100 to 165 kW.\n\nIts identity is fleet transport. The Aion S is among the most common electric cars in Chinese taxi and ride-hailing service, and it is engineered for that duty: durable, cheap to run, with strong low-speed torque and enough range for a full working day. GAC has not published a detailed export list for the S as it has for the Y, so many destinations are parallel-export. For a buyer supplying taxi operators or corporate fleets, it is the most credible electric sedan in its price class.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "GAC's regional presence through Thai assembly supports parts access, and ride-hailing fleets across the region are electrifying." },
+   { "market": "Central Asia", "reason": "Taxi and ride-hailing demand with sedans preferred over hatchbacks, and no GAC distributor in most markets." },
+   { "market": "Middle East", "reason": "Fleet and ride-hailing operators in the Gulf; the solar sunroof and LFP chemistry suit high ambient temperatures." },
+   { "market": "Latin America", "reason": "Taxi fleets electrifying in major cities, where a proven high-mileage electric sedan at low capital cost is exactly the requirement." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the S, though GAC does build RHD Aion Y — verify before quoting an RHD market. GAC has not published a market list for the S as it has for the Y, so most destinations are served through the parallel-export channel with warranty arranged locally. Charging is GB/T on China-market cars. Note the range figures are CLTC; for European comparison a WLTP figure would be meaningfully lower.",
+  "rivals": ["BYD Qin Plus EV", "Wuling Starlight", "Nissan Sylphy Zero Emission"],
+  "faqs": [
+   { "q": "Why is the Aion S so common as a taxi in China?", "a": "It was designed for that role: durable running gear, strong low-speed torque, low energy consumption, and enough range for a full shift. Fleet operators buying in thousands care about cost per kilometre over five years rather than badge or acceleration, and on that measure the Aion S has been hard to beat. For an importer supplying taxi or ride-hailing operators, that operational record is the strongest sales argument available." },
+   { "q": "S or S Plus for a fleet order?", "a": "The S Plus with the 69.9 kWh battery, giving 610 km CLTC and 165 kW. A ride-hailing driver covering 300 km a day needs to finish a shift without a mid-day charge, and that pack delivers it. The 50.6 kWh LFP version at 420 km suits shorter urban shifts with depot charging between them, and costs less to land — worth comparing against your customer's actual daily distances." },
+   { "q": "Can I get this model officially in my market?", "a": "GAC publishes an export market list for the Aion Y but not for the S, so for most destinations the S moves through the parallel-export channel. That means we source the units and handle export and destination documentation, but manufacturer warranty is not automatically available locally. Where GAC has a regional presence — ASEAN in particular — parts access is usually workable. We confirm the position for your specific market first." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aion_S",
+   "https://www.gac-aion.com/"
+  ]
+ },
+ {
+  "brand_slug": "aion",
+  "slug": "v",
+  "model": "Aion V",
+  "model_cn": "埃安V",
+  "years": "2020–present",
+  "generation_note": "Second generation figures shown. A 64.5 kWh battery is specific to the Indonesian market, and European cars add a heat pump and refrigerator.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "62 kWh CATL LFP",
+    "power_kw": 100,
+    "power_ps": 136,
+    "torque_nm": null,
+    "battery_kwh": 62,
+    "range_km": 520,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "75 kWh CATL LFP",
+    "power_kw": 165,
+    "power_ps": 224,
+    "torque_nm": null,
+    "battery_kwh": 75,
+    "range_km": 650,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "90 kWh CATL NMC — long range",
+    "power_kw": 165,
+    "power_ps": 224,
+    "torque_nm": null,
+    "battery_kwh": 90,
+    "range_km": 750,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4605, "width": 1854, "height": 1686, "wheelbase": 2775 },
+  "curb_weight_kg": 1880,
+  "cargo_l": null,
+  "trims": [
+   "62 kWh LFP — 520 km CLTC",
+   "64.5 kWh — Indonesian market",
+   "75 kWh LFP — 650 km CLTC",
+   "90 kWh NMC — 750 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Sold officially in Europe and Australia", "desc": "Indonesia, Singapore, Thailand, Europe and Australia are all confirmed markets. European approval in particular means the car meets a demanding certification regime." },
+   { "title": "750 km CLTC on the 90 kWh pack", "desc": "Long-range capability well beyond what a compact SUV normally offers, which removes the charging objection in markets with thin infrastructure." },
+   { "title": "Nvidia Orin X with LiDAR", "desc": "Driver-assistance hardware at a level usually reserved for premium brands, on a mainstream compact SUV." },
+   { "title": "Heat pump and refrigerator on European cars", "desc": "A heat pump materially improves cold-weather range, which matters in northern markets. It shows GAC engineers export versions rather than simply shipping domestic cars." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Roof rails", "18\" or 19\" wheels"],
+   "interior": ["AI cockpit", "Large central touchscreen", "Built-in refrigerator (Europe)", "Heat pump (Europe)"],
+   "safety": ["Nvidia Orin X processor", "LiDAR", "Advanced driver assistance"]
+  },
+  "positioning": "The Aion V is GAC's compact SUV in its second generation — 4,605 mm on a 2,775 mm wheelbase, with CATL batteries from 62 kWh to 90 kWh delivering 520 to 750 km CLTC (485 to 510 km WLTP) from front motors of 100 to 165 kW.\n\nIt is the most internationally developed car in the Aion range: sold officially in Indonesia, Singapore, Thailand, Europe and Australia, with European versions carrying a heat pump and a built-in refrigerator. European homologation is significant — it means the car satisfies one of the strictest certification regimes, which shortens the approval path in markets that reference European standards. Driver-assistance hardware runs on an Nvidia Orin X processor with LiDAR, specification normally reserved for premium brands.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Indonesia, Singapore and Thailand are confirmed markets with a dedicated 64.5 kWh Indonesian battery variant and regional assembly nearby." },
+   { "market": "Europe and Eastern Europe", "reason": "Official European sales mean type approval exists; the heat pump version suits colder markets and shortens approval eastward." },
+   { "market": "Middle East", "reason": "No GAC distributor in most Gulf states; 750 km CLTC covers the long distances buyers there actually drive." },
+   { "market": "Central Asia", "reason": "Long intercity distances where the 90 kWh pack is genuinely useful, and no manufacturer channel in place." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability is not explicitly documented for the V, though Australia, Singapore and Thailand are confirmed markets and are RHD — verify the specific build before quoting. Charging is GB/T on China-market cars, CCS2 on European specification. European cars include a heat pump and refrigerator not fitted to China-market units, so specify which build you need. Indonesia receives a market-specific 64.5 kWh battery. Where GAC has an official distributor, warranty follows that channel rather than a parallel unit.",
+  "rivals": ["BYD Atto 3", "Toyota bZ3X", "Xpeng G6"],
+  "faqs": [
+   { "q": "Does European certification help me import into another market?", "a": "Often substantially. Many markets outside Europe reference UNECE regulations or accept European type approval as a basis for their own homologation, so a car already certified for Europe usually has a shorter and cheaper approval path than one certified only to Chinese standards. It also carries weight with cautious buyers. We check whether your destination recognises the European approval before planning the homologation route." },
+   { "q": "What is the difference between the European and Chinese versions?", "a": "European cars add a heat pump, which markedly improves cold-weather range and efficiency, plus a built-in refrigerator, and they use CCS2 charging instead of GB/T. Indonesia receives a market-specific 64.5 kWh battery. These are genuine engineering differences, not trim variations, so we confirm which build is on the invoice — a China-market car sent to a CCS2 country needs an adapter and loses the heat-pump benefit." },
+   { "q": "Which battery should I order?", "a": "The 75 kWh LFP at 650 km CLTC is the balanced choice: LFP chemistry lasts well under frequent fast charging and heat, and the range covers almost any use. Step up to the 90 kWh NMC at 750 km only where customers genuinely drive very long distances, since NMC degrades faster under high-cycle use. The 62 kWh version suits urban markets where landed cost matters most." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Aion_V",
+   "https://www.gac-aion.com/"
+  ]
+ },
+ {
+  "brand_slug": "aion",
+  "slug": "es",
+  "model": "Aion ES",
+  "model_cn": "埃安ES",
+  "years": "2023–present",
+  "generation_note": null,
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "53.7 kWh LFP",
+    "power_kw": 100,
+    "power_ps": 136,
+    "torque_nm": null,
+    "battery_kwh": 53.7,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "55.2 kWh",
+    "power_kw": 100,
+    "power_ps": 136,
+    "torque_nm": null,
+    "battery_kwh": 55.2,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4810, "width": null, "height": null, "wheelbase": 2750 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "53.7 kWh LFP",
+   "55.2 kWh"
+  ],
+  "highlights": [
+   { "title": "Built specifically for fleet duty", "desc": "The ES is a stripped-back, fleet-oriented sedan designed around low running cost and high daily mileage rather than private-buyer appeal. Everything about it targets taxi and ride-hailing operators." },
+   { "title": "10 to 80 percent in 24 minutes", "desc": "60 kW DC charging recovers most of the battery over a driver's meal break, which is precisely how ride-hailing operators plan their day." },
+   { "title": "4,810 mm on a 2,750 mm wheelbase", "desc": "Full sedan dimensions with genuine rear-seat space — the passenger comfort a taxi operator needs, in a car engineered down to a fleet price." },
+   { "title": "Already reaching export markets", "desc": "Announced for Pakistan, indicating GAC is positioning it beyond China as an affordable electric fleet sedan." }
+  ],
+  "equipment": {
+   "exterior": ["Sedan body", "Steel or alloy wheels (trim dependent)"],
+   "interior": ["Basic infotainment", "Five-seat layout", "Hard-wearing trim materials"],
+   "safety": ["LFP battery", "6.6 kW AC and 60 kW DC charging"]
+  },
+  "positioning": "The Aion ES is GAC's fleet sedan — a 4,810 mm four-door on a 2,750 mm wheelbase with a 53.7 kWh LFP battery, a 100 kW front motor, 6.6 kW AC charging and 60 kW DC charging that takes it from 10 to 80 percent in 24 minutes.\n\nIt is deliberately plain. Where the Aion S has moved gradually upmarket, the ES is engineered down to a price for taxi, ride-hailing and corporate fleet operators who measure a vehicle purely on cost per kilometre. LFP chemistry, hard-wearing trim and simple electronics are the point rather than a compromise. GAC has begun positioning it for export, with Pakistan among the announced markets. For an importer supplying fleet operators rather than private buyers, this is the most focused product in the Aion range.",
+  "best_markets": [
+   { "market": "South Asia", "reason": "Pakistan is an announced market, and electric taxi fleets there are actively looking for low-cost sedans with LFP durability." },
+   { "market": "Central Asia", "reason": "Taxi and ride-hailing operators need cheap, durable electric sedans; a plain fleet car is exactly the requirement." },
+   { "market": "Southeast Asia", "reason": "Ride-hailing is a dominant transport mode across the region and operators are electrifying on cost grounds." },
+   { "market": "Africa", "reason": "Emerging electric taxi programmes in several cities where capital cost decides whether a fleet converts at all." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented, though the Pakistani market announcement suggests RHD is planned — verify before quoting an RHD destination. Charging is GB/T on China-market cars, with 6.6 kW AC and 60 kW DC. Published specifications for the ES are thinner than for GAC's mainstream models, so several figures are unconfirmed and we obtain the manufacturer's build sheet before quoting rather than estimating. Most destinations are served through the parallel-export channel at present.",
+  "rivals": ["BYD e2", "Aion S", "Nissan Sylphy Zero Emission"],
+  "faqs": [
+   { "q": "How is the ES different from the Aion S?", "a": "The ES is the fleet-focused car: simpler equipment, hard-wearing trim, LFP battery and a specification engineered down to a price for taxi and ride-hailing operators. The Aion S is more of a private-buyer product with a longer range option, more power and better interior fittings. If your customer is a fleet operator counting cost per kilometre, quote the ES. If they are selling to private buyers, quote the S." },
+   { "q": "Is 24-minute DC charging fast enough for taxi work?", "a": "For most operations, yes. 10 to 80 percent in 24 minutes at 60 kW fits a driver's meal break, which is how ride-hailing operators actually plan charging. It is not fast by premium-car standards, but a fleet car charging twice a day at moderate power will also degrade its battery more slowly than one hammered at 200 kW — with LFP chemistry, that combination is well suited to a long service life." },
+   { "q": "Why are the published specifications incomplete?", "a": "The ES is a fleet product sold largely through direct commercial channels rather than retail marketing, so GAC publishes less detail than for its consumer models. Range figures in particular vary by market specification. Rather than estimate, we request the manufacturer's build sheet for the exact units before quoting, so the numbers you give your customer are the ones the cars actually deliver." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.pakwheels.com/blog/gac-aion-es-pakistan-specs-range-warranty/",
+   "https://www.auto-data.net/en/aion-es-55.2-kwh-136hp-55047"
+  ]
+ },
+ {
+  "brand_slug": "aion",
+  "slug": "hyptec-ht",
+  "model": "Hyptec HT",
+  "model_cn": "昊铂HT",
+  "years": "2023–present",
+  "generation_note": "Hyptec (昊铂) is GAC Aion's premium sub-brand. The HT is its mid-size SUV, distinguished by rear gull-wing doors.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "70 kWh LFP",
+    "power_kw": 180,
+    "power_ps": 245,
+    "torque_nm": null,
+    "battery_kwh": 70,
+    "range_km": 550,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "83.3 kWh — export specification",
+    "power_kw": 250,
+    "power_ps": 340,
+    "torque_nm": 430,
+    "battery_kwh": 83.3,
+    "range_km": 620,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.8,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "99.5 kWh NMC — long range",
+    "power_kw": 250,
+    "power_ps": 340,
+    "torque_nm": 430,
+    "battery_kwh": 99.5,
+    "range_km": 825,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4935, "width": 1920, "height": 1700, "wheelbase": 2935 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "70 kWh LFP — 550 km CLTC",
+   "83.3 kWh — 620 km NEDC, export specification",
+   "99.5 kWh NMC — 825 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Rear gull-wing doors", "desc": "Conventional front doors with gull-wing rear doors. It is a genuine showroom draw — the kind of feature that gets a car photographed and talked about in a market where the brand is unknown." },
+   { "title": "280 kW DC charging", "desc": "10 to 70 percent in fifteen minutes. Charging speed at that level is normally found only on cars costing far more." },
+   { "title": "Already launched in Thailand and Indonesia", "desc": "Both markets received the HT officially, which means Southeast Asian homologation exists and the gull-wing doors have passed regional safety approval." },
+   { "title": "825 km CLTC on the largest pack", "desc": "The 99.5 kWh NMC version offers range that removes any practical charging concern, in a premium SUV with a 2,935 mm wheelbase." }
+  ],
+  "equipment": {
+   "exterior": ["Rear gull-wing doors", "Flush front door handles", "20\" or 21\" wheels"],
+   "interior": ["Large central touchscreen", "Premium audio", "Panoramic glass roof"],
+   "safety": ["Advanced driver assistance", "280 kW DC charging capability", "LFP or NMC battery options"]
+  },
+  "positioning": "The Hyptec HT is the mid-size SUV from Hyptec, GAC Aion's premium sub-brand — 4,935 mm on a 2,935 mm wheelbase, with rear gull-wing doors, batteries from 70 kWh LFP to 99.5 kWh NMC giving 550 to 825 km CLTC, and a 250 kW rear motor producing 430 Nm for a 5.8-second 0–100 km/h time in export specification.\n\nThe gull-wing doors are the commercial point. In a market where GAC and Hyptec have no brand recognition, a distinctive feature does the work that a badge would otherwise do — customers photograph it, talk about it and walk into the showroom to see it. The HT launched officially in Thailand and Indonesia, so Southeast Asian homologation exists including approval of the door mechanism. Charging at 280 kW DC puts it ahead of most rivals at any price.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Officially launched in Thailand and Indonesia, so homologation including the gull-wing doors is already established for the region." },
+   { "market": "Middle East", "reason": "Premium SUV demand in the Gulf where a visually distinctive car sells itself, and fast charging suits the infrastructure being built." },
+   { "market": "Central Asia", "reason": "Premium buyers comparing against imported German SUVs; 825 km CLTC covers the region's long distances." },
+   { "market": "South Asia", "reason": "Pakistan has seen the HT presented, and premium electric demand is emerging in major cities." }
+  ],
+  "export_notes": "LHD and RHD both indicated — Thailand and Indonesia are RHD and LHD markets respectively and both received the car officially, so factory builds exist for each. Charging is GB/T on China-market cars, with up to 280 kW DC. Note the gull-wing rear doors: some markets scrutinise unconventional door mechanisms during homologation, though Thai and Indonesian approval sets a useful precedent. Range figures mix CLTC and NEDC depending on the source variant, so we confirm which standard applies to the exact build being quoted.",
+  "rivals": ["Zeekr 7X", "Xpeng G6", "Tesla Model Y"],
+  "faqs": [
+   { "q": "Will the gull-wing doors cause homologation problems?", "a": "They have already passed approval in Thailand and Indonesia, which is a useful precedent, but some markets do examine unconventional door mechanisms closely — particularly for emergency egress and side-impact requirements. It is worth settling this early rather than discovering it during certification. We check the specific requirement for your destination before you commit to an order, because it is the one item on this car that can genuinely stall an approval." },
+   { "q": "Is Hyptec a different brand from Aion?", "a": "Hyptec (昊铂) is GAC Aion's premium sub-brand, positioned above the mainstream Aion models in the same way Denza sits above BYD. It shares GAC's engineering and supply chain but with higher specification, more power and distinctive design. For marketing purposes in a new market, it is usually clearer to present it as Hyptec rather than as an Aion variant, since the positioning is genuinely different." },
+   { "q": "How fast does it actually charge?", "a": "Up to 280 kW DC, taking the battery from 10 to 70 percent in about fifteen minutes, and 11 kW on AC. That is faster than most premium electric SUVs. The caveat is the same as for any high-power car: the destination charger must be able to deliver it, and most public networks outside China and Western Europe cannot yet. Worth setting realistic expectations with the end customer about local conditions." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyptec_HT",
+   "https://paultan.org/2024/09/20/gac-aion-hyptec-ht-launched-in-thailand-83-3-kwh-620-km-gull-wing-doors-from-rm183k-malaysia-soon/"
+  ]
+ }
+]

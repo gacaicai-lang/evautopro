@@ -1,0 +1,4 @@
+- /Users/cai/Documents/ChatGPT/建站自动化/ev-research-data/trust-photos/staging/license/01_山东稳彩营业执照.jpeg：这份营业执照是否仍有效、是否允许作为 EV Auto Pro 信任页的公开资质素材？如公开，需确认应遮盖的法定代表人、地址及登记号码。
+- /Users/cai/Documents/ChatGPT/建站自动化/public/images/about/：现有 loading-1/2/3.webp、team.webp、office.webp、warehouse.webp 是否为企业自有且有授权的真实运营照片？它们已在网站上，未计入新候选。
+- /Users/cai/Pictures/Photos Library.photoslibrary：图库包当前无法读取；若其中有汽车发运、验车、团队或客户交付原照，请导出到可访问文件夹后复查。
+- /Users/cai/Desktop/05_社媒内容与素材/视频与发布素材/汽车视频/：已复制 5 张现成堆场视频静帧作为 yard 候选；请确认原视频是否为公司自有、是否真实拍摄于本公司使用的待发车场，以及 `staging/yard/05_人员在待发车辆旁.jpg` 中出镜人员是否授权公开。

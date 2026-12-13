@@ -10,7 +10,8 @@
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
     "test": "npm run build && node --test test/*.test.js",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "indexnow": "node scripts/indexnow-ping.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",

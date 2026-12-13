@@ -1,80 +1,104 @@
-#!/bin/bash
-# EV Auto Pro · Cloudflare Pages 全自动部署
-# 用法: CF_API_TOKEN=xxx ./cf-pages-deploy.sh
+#!/usr/bin/env bash
+# EV Auto Pro · Cloudflare Pages 安全部署脚本
+#
+# 默认只做本地构建，不会修改 Cloudflare：
+#   ./deploy/cf-pages-deploy.sh
+#
+# 创建独立预览部署（需要明确确认）：
+#   CF_API_TOKEN=... CONFIRM_PREVIEW=YES ./deploy/cf-pages-deploy.sh preview
+#
+# 更新生产部署（需要明确确认）：
+#   CF_API_TOKEN=... CONFIRM_PRODUCTION=YES ./deploy/cf-pages-deploy.sh production
 
-set -e
+set -euo pipefail
+
 PROJECT="evautopro"
 DOMAIN="evautopro.com"
-SITE_DIR="/Users/linlin/sites/evautopro.com"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SITE_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+MODE="${1:-build}"
 
-: "${CF_API_TOKEN:?需要设 CF_API_TOKEN 环境变量}"
+case "$MODE" in
+  build|preview|production) ;;
+  *)
+    echo "Usage: $0 [build|preview|production]" >&2
+    exit 2
+    ;;
+esac
 
-echo "==> 1. 验证 token + 拿 Account ID"
-VERIFY=$(curl -s -H "Authorization: Bearer $CF_API_TOKEN" \
-  "https://api.cloudflare.com/client/v4/user/tokens/verify")
-echo "$VERIFY" | python3 -c "import json,sys; d=json.load(sys.stdin); print('Token status:', d.get('result',{}).get('status'))"
-
-ACCOUNT_ID=$(curl -s -H "Authorization: Bearer $CF_API_TOKEN" \
-  "https://api.cloudflare.com/client/v4/accounts" \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); print(d['result'][0]['id'])")
-echo "Account ID: $ACCOUNT_ID"
-
-echo ""
-echo "==> 2. 创建 Pages 项目"
-CREATE=$(curl -s -X POST -H "Authorization: Bearer $CF_API_TOKEN" \
-  -H "Content-Type: application/json" \
-  "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/pages/projects" \
-  -d "{
-    \"name\": \"$PROJECT\",
-    \"production_branch\": \"main\"
-  }")
-echo "$CREATE" | python3 -c "import json,sys; d=json.load(sys.stdin); r=d.get('result'); e=d.get('errors'); print('Created:' if r else 'Errors:', r.get('name') if r else e)"
-
-echo ""
-echo "==> 3. 部署 dist 到 Pages（先 build 确保最新）"
+echo "==> Building $DOMAIN from $SITE_DIR"
 cd "$SITE_DIR"
-/usr/local/bin/node node_modules/.bin/astro build 2>&1 | tail -5
+ASTRO_TELEMETRY_DISABLED=1 npm run build
 
-# 用 wrangler 部署（如果 wrangler 在）或直接 API direct upload
-if command -v wrangler >/dev/null 2>&1; then
-  echo "使用 wrangler 部署"
-  CLOUDFLARE_API_TOKEN="$CF_API_TOKEN" CLOUDFLARE_ACCOUNT_ID="$ACCOUNT_ID" \
-    wrangler pages deploy "$SITE_DIR/dist" --project-name "$PROJECT" --branch main
-elif [ -x "$SITE_DIR/node_modules/.bin/wrangler" ]; then
-  echo "使用本地 wrangler"
-  cd "$SITE_DIR"
-  CLOUDFLARE_API_TOKEN="$CF_API_TOKEN" CLOUDFLARE_ACCOUNT_ID="$ACCOUNT_ID" \
-    ./node_modules/.bin/wrangler pages deploy dist --project-name "$PROJECT" --branch main
-else
-  echo "wrangler 不在，用 npx 临时跑"
-  cd "$SITE_DIR"
-  CLOUDFLARE_API_TOKEN="$CF_API_TOKEN" CLOUDFLARE_ACCOUNT_ID="$ACCOUNT_ID" \
-    npx --yes wrangler@latest pages deploy dist --project-name "$PROJECT" --branch main
+if [[ "$MODE" == "build" ]]; then
+  echo ""
+  echo "✅ Local build complete: $SITE_DIR/dist"
+  echo "No Cloudflare resources were changed."
+  exit 0
 fi
 
-echo ""
-echo "==> 4. 绑定自定义域名 evautopro.com"
-curl -s -X POST -H "Authorization: Bearer $CF_API_TOKEN" \
-  -H "Content-Type: application/json" \
-  "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/pages/projects/$PROJECT/domains" \
-  -d "{\"name\": \"$DOMAIN\"}" \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); print('Domain:', d.get('result',{}).get('name') or d.get('errors'))"
+: "${CF_API_TOKEN:?Set CF_API_TOKEN for Cloudflare deployment}"
 
-echo ""
-echo "==> 5. 绑定 www.evautopro.com"
-curl -s -X POST -H "Authorization: Bearer $CF_API_TOKEN" \
-  -H "Content-Type: application/json" \
-  "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/pages/projects/$PROJECT/domains" \
-  -d "{\"name\": \"www.$DOMAIN\"}" \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); print('Domain:', d.get('result',{}).get('name') or d.get('errors'))"
+if [[ "$MODE" == "preview" && "${CONFIRM_PREVIEW:-}" != "YES" ]]; then
+  echo "Preview deployment blocked. Set CONFIRM_PREVIEW=YES after reviewing the build." >&2
+  exit 3
+fi
 
-echo ""
-echo "==> 6. 拿部署后 pages.dev URL"
-curl -s -H "Authorization: Bearer $CF_API_TOKEN" \
-  "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/pages/projects/$PROJECT" \
-  | python3 -c "import json,sys; d=json.load(sys.stdin); r=d['result']; print(f'pages.dev URL: {r.get(\"subdomain\")}'); print(f'Custom domains: {r.get(\"domains\")}')"
+if [[ "$MODE" == "production" && "${CONFIRM_PRODUCTION:-}" != "YES" ]]; then
+  echo "Production deployment blocked. Set CONFIRM_PRODUCTION=YES only after backup, preview, tests and approval." >&2
+  exit 4
+fi
 
-echo ""
-echo "✅ 部署完成"
-echo "  https://$DOMAIN  (自定义域名)"
-echo "  https://$PROJECT.pages.dev  (临时 URL)"
+echo "==> Verifying Cloudflare token"
+VERIFY_RESPONSE="$(curl -fsS \
+  -H "Authorization: Bearer $CF_API_TOKEN" \
+  "https://api.cloudflare.com/client/v4/user/tokens/verify")"
+node -e 'const d=JSON.parse(process.argv[1]); if (!d.success || d.result?.status !== "active") process.exit(1)' "$VERIFY_RESPONSE"
+
+if [[ -z "${CF_ACCOUNT_ID:-}" ]]; then
+  echo "==> Resolving Cloudflare account"
+  ACCOUNTS_RESPONSE="$(curl -fsS \
+    -H "Authorization: Bearer $CF_API_TOKEN" \
+    "https://api.cloudflare.com/client/v4/accounts")"
+  CF_ACCOUNT_ID="$(node -e 'const d=JSON.parse(process.argv[1]); if (!d.success || d.result.length !== 1) process.exit(1); process.stdout.write(d.result[0].id)' "$ACCOUNTS_RESPONSE")"
+fi
+
+echo "==> Confirming existing Pages project"
+curl -fsS \
+  -H "Authorization: Bearer $CF_API_TOKEN" \
+  "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/pages/projects/$PROJECT" \
+  >/dev/null
+
+run_wrangler() {
+  if command -v wrangler >/dev/null 2>&1; then
+    wrangler "$@"
+  elif [[ -x "$SITE_DIR/node_modules/.bin/wrangler" ]]; then
+    "$SITE_DIR/node_modules/.bin/wrangler" "$@"
+  else
+    npx --yes wrangler@latest "$@"
+  fi
+}
+
+export CLOUDFLARE_API_TOKEN="$CF_API_TOKEN"
+export CLOUDFLARE_ACCOUNT_ID="$CF_ACCOUNT_ID"
+
+if [[ "$MODE" == "preview" ]]; then
+  PREVIEW_BRANCH="safety-preview-$(date -u +%Y%m%d-%H%M%S)"
+  echo "==> Deploying isolated preview branch: $PREVIEW_BRANCH"
+  run_wrangler pages deploy "$SITE_DIR/dist" \
+    --project-name "$PROJECT" \
+    --branch "$PREVIEW_BRANCH"
+  echo "✅ Preview deployed. Production and custom-domain bindings were not changed."
+  exit 0
+fi
+
+echo "==> Deploying reviewed build to production branch"
+run_wrangler pages deploy "$SITE_DIR/dist" \
+  --project-name "$PROJECT" \
+  --branch main
+
+echo "==> IndexNow: notifying Bing/Yandex of new or changed URLs (non-fatal)"
+node "$SITE_DIR/scripts/indexnow-ping.mjs" || echo "IndexNow ping failed; rerun: npm run indexnow"
+
+echo "✅ Production deployment submitted for $DOMAIN"
+echo "Verify the custom domain, inquiry endpoint and rollback deployment before closing the change."

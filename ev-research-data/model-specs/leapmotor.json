@@ -1,0 +1,469 @@
+[
+ {
+  "brand_slug": "leapmotor",
+  "slug": "t03",
+  "model": "Leapmotor T03",
+  "model_cn": "零跑T03",
+  "years": "2020–present",
+  "generation_note": "Assembled in Poland by Stellantis from June 2024 to March 2025 for the European market; that arrangement has since changed. Confirm the build origin of any units quoted for Europe.",
+  "body": "City hatchback",
+  "seats": 4,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "21.6 kWh Gotion LFP — entry",
+    "power_kw": 40,
+    "power_ps": 54,
+    "torque_nm": null,
+    "battery_kwh": 21.6,
+    "range_km": 200,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "41.3 kWh Gotion LFP — long range",
+    "power_kw": 85,
+    "power_ps": 114,
+    "torque_nm": 155,
+    "battery_kwh": 41.3,
+    "range_km": 403,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 3620, "width": 1652, "height": 1577, "wheelbase": 2400 },
+  "curb_weight_kg": 1122,
+  "cargo_l": null,
+  "trims": [
+   "21.6 kWh — 200 km NEDC, city specification",
+   "31.9 kWh / 36.5 kWh / 37.3 kWh — mid variants",
+   "41.3 kWh — 403 km NEDC, long range"
+  ],
+  "highlights": [
+   { "title": "The cheapest way into an electric line-up", "desc": "At 3,620 mm and 1,122 kg this is a genuine city car, and the landed cost per unit is the lowest of any Leapmotor. It is the model dealers use to test electric demand without committing capital." },
+   { "title": "Stellantis distribution behind it", "desc": "Leapmotor International, the Stellantis joint venture, sells this car through Stellantis dealerships in Europe. That is a level of distribution backing no other Chinese city car has." },
+   { "title": "403 km from a small car", "desc": "The 41.3 kWh version is rated 403 km NEDC — far beyond what the size suggests, and enough for genuine intercity use rather than only urban trips." },
+   { "title": "Level 2 driver assistance at this price", "desc": "Adaptive cruise and lane keeping in a car this cheap is unusual, and it is what separates the T03 from the older generation of Chinese micro EVs." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Compact 3,620 mm body", "14\" or 15\" wheels"],
+   "interior": ["10.1\" touchscreen", "8.0\" instrument cluster", "Four-seat layout"],
+   "safety": ["Level 2 driver assistance", "Gotion LFP battery", "Reversing camera"]
+  },
+  "positioning": "The T03 is Leapmotor's city car — 3,620 mm long, 1,122 kg, four seats, with LFP batteries from 21.6 kWh to 41.3 kWh giving 200 to 403 km on the NEDC cycle. European press describe it as an anti-Dacia Spring: cheaper than most rivals but with Level 2 driver assistance, a 10.1-inch touchscreen and equipment the segment does not usually offer.\n\nThe important commercial fact is Stellantis. Leapmotor International, the Stellantis joint venture, holds distribution in Europe and several other markets and sells the car through Stellantis dealerships. Where that network operates you are competing with a major manufacturer's own retail channel and its warranty. For an independent importer the opening is in markets Leapmotor International has not reached — much of Central Asia, Africa and parts of Latin America and the Middle East.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Dense cities where a 3,620 mm footprint is an advantage, and Leapmotor has regional assembly in Indonesia and Malaysia." },
+   { "market": "Central Asia", "reason": "Entry-price electric demand with no Leapmotor International presence, leaving the channel open to independent importers." },
+   { "market": "Africa", "reason": "Low landed cost and short urban journeys suit the small battery versions; almost no manufacturer distribution in place." },
+   { "market": "Latin America", "reason": "Growing urban EV interest at entry price points where capital cost is the deciding factor." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability is not documented for the T03 — verify before quoting an RHD market. Charging is GB/T on China-market cars. The critical commercial check is Stellantis: Leapmotor International sells this model through Stellantis dealerships in Europe and other appointed markets, so in those territories you would be competing with a major manufacturer's own network and the factory warranty follows that channel. Ask us to confirm Leapmotor International's coverage in your destination before you order. Note range figures are quoted on NEDC, which reads considerably higher than WLTP.",
+  "rivals": ["Dacia Spring", "Wuling Bingo", "BYD Seagull"],
+  "faqs": [
+   { "q": "What does the Stellantis relationship mean for me as an importer?", "a": "Leapmotor International is a joint venture between Stellantis and Leapmotor that holds exclusive distribution rights in Europe and several other markets, selling through Stellantis dealerships. In those territories you would be competing directly with a manufacturer-backed retail network, and factory warranty follows that channel rather than a parallel unit. Outside Leapmotor International's appointed markets the field is open. We confirm which applies to your destination first." },
+   { "q": "Is the T03 big enough for my market?", "a": "It is a four-seat city car at 3,620 mm — shorter than a Volkswagen Polo. That works in dense Asian and European cities, for urban delivery fleets and as a second car. It does not work as a family car or where customers routinely drive long distances on rough roads. If your buyers need space, quote the B10 or C10 instead; the T03's advantage is purely landed cost and manoeuvrability." },
+   { "q": "Which battery should I order?", "a": "The 41.3 kWh version at 403 km NEDC in most cases — the price step over the smaller packs is modest and the range difference is what makes the car usable beyond city limits. The 21.6 kWh entry car at 200 km NEDC only makes sense for fixed-route urban fleets that return to a depot daily. Note NEDC figures read roughly 20 to 30 percent above WLTP, so set expectations accordingly." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leapmotor_T03",
+   "https://www.leapmotor.com/"
+  ]
+ },
+ {
+  "brand_slug": "leapmotor",
+  "slug": "c10",
+  "model": "Leapmotor C10",
+  "model_cn": "零跑C10",
+  "years": "2024–present",
+  "generation_note": "Offered both as a battery-electric car and as an EREV range-extender with a small engine acting as a generator. The two are mechanically different products — specify which one you want.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "69.9 kWh CALB LFP — RWD",
+    "power_kw": 220,
+    "power_ps": 300,
+    "torque_nm": null,
+    "battery_kwh": 69.9,
+    "range_km": 605,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "81.9 kWh CALB LFP — dual motor AWD",
+    "power_kw": 446,
+    "power_ps": 606,
+    "torque_nm": null,
+    "battery_kwh": 81.9,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "REEV — 28.4 kWh LFP plus range extender",
+    "power_kw": 220,
+    "power_ps": 300,
+    "torque_nm": null,
+    "battery_kwh": 28.4,
+    "range_km": 950,
+    "range_standard": "CLTC",
+    "electric_range_km": 170,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4740, "width": 1900, "height": 1680, "wheelbase": 2825 },
+  "curb_weight_kg": 1940,
+  "cargo_l": 435,
+  "trims": [
+   "52.9 kWh — entry battery-electric",
+   "69.9 kWh RWD — 605 km CLTC",
+   "81.9 kWh AWD — 446 kW",
+   "REEV — 28.4 kWh, 170 km electric, 950 km total CLTC"
+  ],
+  "highlights": [
+   { "title": "Sold officially across seven export markets", "desc": "Australia, Europe, Malaysia, New Zealand, Singapore, South Africa and Thailand all take the C10. Type approval exists against European and Asia-Pacific standards, which removes the biggest unknown from an import." },
+   { "title": "Battery-electric or range-extender on one body", "desc": "The REEV version covers 170 km on electricity and 950 km in total. Where charging is unreliable, that is the version that sells — same showroom, no range objection." },
+   { "title": "Backed by Stellantis distribution", "desc": "Leapmotor International sells the C10 through Stellantis dealerships in Europe. A Chinese SUV with a major European manufacturer standing behind the retail network is a rare thing." },
+   { "title": "1,410 litres with seats folded", "desc": "435 litres normally and 1,410 with the rear seats down, in a 4,740 mm body. Practical load capacity is what family and fleet buyers actually check." }
+  ],
+  "equipment": {
+   "exterior": ["Panoramic sunroof", "Flush door handles", "18\" or 20\" wheels (trim dependent)"],
+   "interior": ["14.6\" infotainment display", "10.25\" digital cluster", "12-speaker 840 W audio", "435–1,410 L cargo capacity"],
+   "safety": ["CALB LFP battery", "Driver assistance suite", "Multi-camera parking system"]
+  },
+  "positioning": "The C10 is Leapmotor's mid-size SUV and its most widely exported model — 4,740 mm on a 2,825 mm wheelbase, offered as a battery-electric car with CALB LFP packs up to 81.9 kWh and 605 km CLTC, or as an EREV range-extender with a 28.4 kWh pack giving 170 km on electricity and 950 km in total. The dual-motor electric version produces 446 kW.\n\nIt is sold officially in Australia, Europe, Malaysia, New Zealand, Singapore, South Africa and Thailand, with European distribution handled by Leapmotor International through Stellantis dealerships. That is genuine manufacturer backing, and it means homologation precedent exists against several major standards. It also means the retail channel in those markets is taken. For an independent importer the C10 is best positioned in the Middle East, Central Asia and parts of Africa, where the EREV version in particular answers the charging-infrastructure objection outright.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "No Leapmotor International presence in most Gulf states; the EREV version suits long distances and limited charging." },
+   { "market": "Southeast Asia", "reason": "Malaysia, Singapore and Thailand are confirmed markets with regional assembly in Indonesia and Malaysia." },
+   { "market": "Central Asia", "reason": "Open channel with harsh winters where the EREV's engine backup avoids cold-weather range loss entirely." },
+   { "market": "Africa", "reason": "South Africa is a confirmed market; elsewhere the EREV works without any charging infrastructure at all." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive is not explicitly documented, though Australia, New Zealand, Malaysia, Singapore, Thailand and South Africa are confirmed export markets and several are RHD — verify the specific build. Charging is GB/T on China-market cars, CCS2 on European specification. Leapmotor International, the Stellantis joint venture, holds distribution in Europe and appointed markets — check whether your destination is covered, since that determines both competition and warranty. The EREV version needs no charging infrastructure to function, which is usually the deciding factor in markets without a charging network.",
+  "rivals": ["BYD Sealion 7", "Tesla Model Y", "Chery Tiggo 8"],
+  "faqs": [
+   { "q": "What is the difference between the C10 EV and the C10 REEV?", "a": "The EV is a pure battery car with packs up to 81.9 kWh and 605 km CLTC. The REEV carries a much smaller 28.4 kWh battery plus a petrol engine that acts purely as a generator — it never drives the wheels. That gives 170 km on electricity for daily use and 950 km CLTC in total. In markets with reliable charging, quote the EV. Where charging is unreliable or absent, the REEV removes the objection entirely." },
+   { "q": "Does Stellantis backing help or hurt me as an importer?", "a": "Both. It helps because the model has been homologated to European standards and has real engineering credibility — that is a strong argument with cautious buyers. It hurts where Leapmotor International operates, because you would be competing with Stellantis dealerships and the factory warranty follows their channel. The C10 is a strong independent proposition specifically in markets Leapmotor International has not reached." },
+   { "q": "How much cargo space does it actually have?", "a": "435 litres with the rear seats up and 1,410 litres folded, in a 4,740 mm body on a 2,825 mm wheelbase. That is competitive with the Tesla Model Y and larger than most Chinese rivals in the class. For family buyers and small commercial users comparing on practicality rather than technology, this is often the number that decides the purchase." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leapmotor_C10",
+   "https://www.leapmotor.com/"
+  ]
+ },
+ {
+  "brand_slug": "leapmotor",
+  "slug": "c11",
+  "model": "Leapmotor C11",
+  "model_cn": "零跑C11",
+  "years": "2021–present",
+  "generation_note": "2026 model year switches the electric car to an 81.9 kWh LFP pack (640 km CLTC) and the EREV to a 41.7 kWh LFP pack, replacing the earlier NMC batteries.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "81.9 kWh LFP — RWD (2026)",
+    "power_kw": 220,
+    "power_ps": 300,
+    "torque_nm": 360,
+    "battery_kwh": 81.9,
+    "range_km": 640,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "78.5 kWh NMC — dual motor AWD",
+    "power_kw": 400,
+    "power_ps": 540,
+    "torque_nm": 720,
+    "battery_kwh": 78.5,
+    "range_km": 580,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "REEV — 41.7 kWh LFP plus range extender (2026)",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 360,
+    "battery_kwh": 41.7,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 170,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4780, "width": 1905, "height": 1675, "wheelbase": 2930 },
+  "curb_weight_kg": 2330,
+  "cargo_l": null,
+  "trims": [
+   "81.9 kWh LFP RWD — 640 km CLTC (2026)",
+   "78.5 kWh NMC AWD — 400 kW, 720 Nm",
+   "REEV — 41.7 kWh, 170 km electric"
+  ],
+  "highlights": [
+   { "title": "2,930 mm wheelbase", "desc": "Longer between the axles than the C10 despite a similar overall length. Rear-seat space is the practical result, which matters for family buyers and chauffeur use." },
+   { "title": "720 Nm from the all-wheel-drive version", "desc": "400 kW and 720 Nm places the C11 AWD against performance SUVs costing far more. It is the halo version that makes the rest of the range look reasonable." },
+   { "title": "Self-developed Lingxin 01 chipset", "desc": "Leapmotor designs its own vehicle chipset rather than buying in, alongside a Qualcomm Snapdragon 8155 processor and a twelve-camera system. Vertical integration keeps cost down." },
+   { "title": "Range-extender option", "desc": "The REEV version gives 170 km of electric range with an engine as backup, which removes the charging objection in markets where infrastructure is thin." }
+  ],
+  "equipment": {
+   "exterior": ["Panoramic sunroof", "Flush door handles", "19\" or 20\" wheels"],
+   "interior": ["Qualcomm Snapdragon 8155 processor", "Large central touchscreen", "Digital instrument cluster"],
+   "safety": ["Lingxin 01 self-developed chipset", "12-camera panoramic view", "Advanced driver assistance"]
+  },
+  "positioning": "The C11 is Leapmotor's original mid-size SUV, launched in 2021 and continuously updated — a 4,780 mm five-seater on a notably long 2,930 mm wheelbase. The 2026 electric version uses an 81.9 kWh LFP pack for 640 km CLTC, the dual-motor car produces 400 kW and 720 Nm, and an EREV range-extender version offers 170 km of electric running with an engine as backup.\n\nIt sits alongside the newer C10 rather than below it, with a longer wheelbase and more power at the top of the range. Leapmotor's export documentation is clearer for the C10, so for many destinations the C11 moves through the parallel-export channel. Its distinguishing feature commercially is Leapmotor's vertical integration — the company designs its own chipsets and much of its electronics, which is why the equipment level is high for the price.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Long-wheelbase comfort and 720 Nm suit Gulf highway driving; no Leapmotor International channel in most of the region." },
+   { "market": "Central Asia", "reason": "The EREV version avoids cold-weather range loss entirely, and the long wheelbase suits poor road surfaces." },
+   { "market": "Southeast Asia", "reason": "Leapmotor has regional assembly in Indonesia and Malaysia, and family SUV demand is strong across the region." },
+   { "market": "Latin America", "reason": "Growing mid-size SUV demand with buyers comparing equipment level against Japanese and Korean rivals." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the C11 — verify before quoting an RHD market. Charging is GB/T on China-market cars. Official export coverage is less clearly documented than for the C10, so for most destinations these units move through the parallel-export channel with the warranty implications that carries. The 2026 model year changed both the electric and EREV batteries from NMC to LFP chemistry, so figures from older material will not match a current car — we confirm the pack on the build sheet before the order.",
+  "rivals": ["Tesla Model Y", "Xpeng G6", "Deepal S07"],
+  "faqs": [
+   { "q": "How is the C11 different from the C10?", "a": "The C11 has a longer 2,930 mm wheelbase against the C10's 2,825 mm, more power at the top of the range (400 kW and 720 Nm against 446 kW but different tuning), and it is the older, more established model. The C10 has broader official export coverage and slightly newer platform engineering. For rear-seat space quote the C11; for a car with documented type approval in more markets, quote the C10." },
+   { "q": "Did the batteries change recently?", "a": "Yes, and it matters. The 2026 model year moved the electric car from a 78.5 kWh NMC pack to an 81.9 kWh LFP pack rated 640 km CLTC, and the EREV from 43.74 kWh NMC to 41.7 kWh LFP. LFP is more durable over many cycles and safer in heat, which suits hot markets and fleet use. Specifications quoted from older sources will not match current production — we confirm the pack on the invoice." },
+   { "q": "Is the range-extender version worth importing?", "a": "In markets without reliable public charging, it is usually the easier sale. It gives 170 km of electric range for daily driving, with a petrol engine acting purely as a generator for longer trips — the engine never drives the wheels. Customers get electric running costs on their commute and no range anxiety at all. Where charging is good, the pure electric car is the better product." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leapmotor_C11",
+   "https://www.leapmotor.com/"
+  ]
+ },
+ {
+  "brand_slug": "leapmotor",
+  "slug": "c16",
+  "model": "Leapmotor C16",
+  "model_cn": "零跑C16",
+  "years": "2024–present",
+  "generation_note": "Offered as a battery-electric car and as an EREV range-extender. Six seats in a 2+2+2 layout.",
+  "body": "Full-size six-seat SUV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "74.9 kWh LFP — RWD",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": null,
+    "battery_kwh": 74.9,
+    "range_km": 550,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "81.9 kWh LFP — RWD long range",
+    "power_kw": 170,
+    "power_ps": 231,
+    "torque_nm": null,
+    "battery_kwh": 81.9,
+    "range_km": 630,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "REEV — 28.4 kWh LFP plus range extender",
+    "power_kw": 170,
+    "power_ps": 231,
+    "torque_nm": null,
+    "battery_kwh": 28.4,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4915, "width": 1905, "height": 1770, "wheelbase": 2825 },
+  "curb_weight_kg": 2195,
+  "cargo_l": null,
+  "trims": [
+   "74.9 kWh LFP — 550 km CLTC",
+   "81.9 kWh LFP — 630 km CLTC",
+   "REEV — 28.4 kWh plus range extender"
+  ],
+  "highlights": [
+   { "title": "Six seats in a 2+2+2 layout", "desc": "Individual captain's chairs in the middle row rather than a bench. That is the configuration large families and chauffeur operators specifically ask for, and few Chinese SUVs at this price offer it." },
+   { "title": "A Li Auto alternative at lower cost", "desc": "The C16 is explicitly Leapmotor's answer to Li Auto's six-seat range-extender SUVs, which dominate that segment in China. It offers the same formula considerably cheaper." },
+   { "title": "Range-extender available", "desc": "The REEV version carries a 28.4 kWh pack plus an engine acting as a generator, adding up to 424 km beyond the electric range. No charging infrastructure required." },
+   { "title": "21-speaker audio and a drop-down rear screen", "desc": "A 14.6-inch main touchscreen plus a 15.6-inch drop-down screen for rear passengers. In a six-seat family SUV that is the equipment that closes the sale with the people sitting in the back." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "Flush door handles", "19\" or 20\" wheels"],
+   "interior": ["14.6\" touchscreen", "15.6\" drop-down rear screen", "21-speaker audio system", "2+2+2 six-seat layout"],
+   "safety": ["LFP battery pack", "Driver assistance suite", "Multi-camera system"]
+  },
+  "positioning": "The C16 is Leapmotor's full-size six-seat SUV — 4,915 mm long, seating six in a 2+2+2 layout with individual middle-row seats, offered as a battery-electric car with LFP packs up to 81.9 kWh and 630 km CLTC, or as an EREV range-extender with a 28.4 kWh pack and an engine generator.\n\nIt is a direct response to Li Auto, whose six-seat range-extender SUVs created this segment in China, and it undercuts them substantially. The buyer is a large family or a chauffeur operator who needs three rows without the compromise of a bench middle row. Leapmotor has not documented specific export markets for the C16, so most destinations will be served through the parallel-export channel — worth stating plainly to customers, since warranty and service must then be arranged locally.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Large-family demand in the Gulf and a strong six- and seven-seat SUV market where the 2+2+2 layout is preferred." },
+   { "market": "Central Asia", "reason": "Multi-generational family transport with long distances between cities; the REEV version avoids charging dependency." },
+   { "market": "Southeast Asia", "reason": "Six- and seven-seat vehicles are the default family purchase across much of the region, and Leapmotor has local assembly nearby." },
+   { "market": "Latin America", "reason": "Large-family SUV demand where Japanese three-row alternatives carry a substantial price premium." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the C16 — verify before quoting an RHD market. Charging is GB/T on China-market cars. Leapmotor has not published a specific export market list for this model, so for most destinations it moves through the parallel-export channel: we source the units and handle export and destination documentation, but manufacturer warranty and after-sales must be arranged locally rather than inherited. The REEV version is the one to quote where charging infrastructure is unreliable.",
+  "rivals": ["Li Auto L7", "Denza N9", "Jetour X90 Plus"],
+  "faqs": [
+   { "q": "Why does the 2+2+2 seating layout matter?", "a": "Individual captain's chairs in the middle row instead of a bench give second-row passengers armrests, independent adjustment and easier access to the third row. Large families and chauffeur operators specifically ask for this configuration, and in China it is the reason Li Auto's six-seat SUVs sell in the numbers they do. Few Chinese SUVs at the C16's price point offer it, which is the C16's clearest differentiator." },
+   { "q": "How does the C16 compare with a Li Auto L7?", "a": "Same basic formula — a large six-seat SUV available as a range-extender — at a considerably lower price. Li Auto has stronger brand recognition in China and a more refined product. The C16 offers the same practical package with a 21-speaker audio system and a drop-down rear screen. For an importer whose customers care about space and equipment per unit of cost, the C16 is the easier sale." },
+   { "q": "Can I import the C16 officially?", "a": "Leapmotor has not published a specific export market list for the C16, unlike the C10 which is officially sold in seven markets. For most destinations that means parallel export: we source the vehicles, handle export and destination-market documentation and shipping, but manufacturer warranty is not automatically available in your country. We will tell you plainly what exists for your market before you commit rather than after the units ship." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leapmotor_C16",
+   "https://www.leapmotor.com/"
+  ]
+ },
+ {
+  "brand_slug": "leapmotor",
+  "slug": "b10",
+  "model": "Leapmotor B10",
+  "model_cn": "零跑B10",
+  "years": "2025–present",
+  "generation_note": "2026 model year standardises on a 60.8 kWh LFP pack (540 km CLTC, 180 kW) and a 69.7 kWh pack (610 km CLTC, 185 kW).",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "60.8 kWh LFP — standard (2026)",
+    "power_kw": 180,
+    "power_ps": 245,
+    "torque_nm": null,
+    "battery_kwh": 60.8,
+    "range_km": 540,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "69.7 kWh LFP — long range (2026)",
+    "power_kw": 185,
+    "power_ps": 252,
+    "torque_nm": null,
+    "battery_kwh": 69.7,
+    "range_km": 610,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "56.2 kWh LFP — entry",
+    "power_kw": 132,
+    "power_ps": 179,
+    "torque_nm": null,
+    "battery_kwh": 56.2,
+    "range_km": 510,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4515, "width": 1885, "height": 1655, "wheelbase": 2735 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "56.2 kWh — 510 km CLTC, entry",
+   "60.8 kWh — 540 km CLTC, 180 kW",
+   "67.1 kWh — European specification",
+   "69.7 kWh — 610 km CLTC, 185 kW"
+  ],
+  "highlights": [
+   { "title": "Assembled in four countries", "desc": "China, Spain (Zaragoza, via Stellantis), Indonesia and Malaysia. For a model launched in 2025 that is exceptionally fast international industrialisation, and it means homologation and parts channels already exist regionally." },
+   { "title": "610 km CLTC from a compact SUV", "desc": "The 69.7 kWh version delivers range normally associated with much larger cars. Range per unit of price is the B10's central argument." },
+   { "title": "Stellantis assembly in Europe", "desc": "Built at Zaragoza in Spain through the Stellantis arrangement — a Chinese-designed EV manufactured inside the European Union, which changes both the tariff position and the customer perception." },
+   { "title": "Leapmotor's newest platform", "desc": "The B-series is the company's latest architecture, launched 2025, so the electronics and battery management are the current generation rather than a carry-over." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Flush door handles", "Roof rails (trim dependent)"],
+   "interior": ["Central touchscreen infotainment", "Digital instrument cluster"],
+   "safety": ["LFP battery pack", "Driver assistance suite"]
+  },
+  "positioning": "The B10 is Leapmotor's compact SUV on its newest B-series platform, launched in 2025 — 4,515 mm on a 2,735 mm wheelbase, with LFP battery options from 56.2 kWh to 69.7 kWh giving 510 to 610 km CLTC from front-mounted motors of 132 to 185 kW.\n\nWhat stands out commercially is how quickly it has been industrialised: assembly runs in China, Spain (Zaragoza, through Stellantis), Indonesia and Malaysia. European assembly changes the tariff calculation and, for many buyers, the perception of the brand. Leapmotor International holds distribution in Europe through Stellantis dealerships, so the retail channel there is taken. For an independent importer the openings are the Middle East, Central Asia, Africa and Latin America, where the range-per-price ratio is the argument that works.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Assembly plants in Indonesia and Malaysia mean regional homologation and parts flow already exist for this model." },
+   { "market": "Middle East", "reason": "No Leapmotor International channel in most Gulf states; 610 km CLTC covers the distances buyers there actually drive." },
+   { "market": "Central Asia", "reason": "Entry-to-mid price electric demand with long intercity distances where the larger battery is genuinely useful." },
+   { "market": "Latin America", "reason": "Compact SUV is the volume segment and buyers respond to range per unit of cost rather than badge." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability is not documented — verify before quoting an RHD market, though Malaysian assembly suggests RHD capability exists. Charging is GB/T on China-market cars, CCS2 on European specification. Units assembled at Zaragoza in Spain are EU-built, which may change the duty treatment for some destinations — worth checking against a China-built unit for your specific market. Leapmotor International holds European distribution through Stellantis dealerships, so that channel is taken and factory warranty follows it.",
+  "rivals": ["BYD Atto 3", "MG ZS EV", "Chery Omoda E5"],
+  "faqs": [
+   { "q": "Does it matter that some B10s are built in Spain?", "a": "It can matter a great deal for duty. A unit assembled at Zaragoza is EU-built, which changes its origin for tariff purposes in markets that have trade agreements with the European Union or apply anti-dumping duties to China-built EVs. Depending on your destination, an EU-built car may land cheaper than a China-built one despite a higher factory price. We check both routes when the destination makes it relevant." },
+   { "q": "Which battery version should I order?", "a": "The 60.8 kWh at 540 km CLTC is the volume choice for 2026 — 180 kW and enough range for almost any use. Step up to the 69.7 kWh at 610 km CLTC where customers drive long distances between cities. The 56.2 kWh entry car makes sense only where landed cost is the single deciding factor, since the price step to the mid pack is usually small relative to the range gained." },
+   { "q": "Is the B10 too new to be a safe import?", "a": "It launched in 2025, which is recent, but Leapmotor has industrialised it in four countries already — China, Spain, Indonesia and Malaysia. That level of multi-site production within a year indicates the design is stable and the supply chain is established. It also means parts availability is better than the launch date alone would suggest. For a first order we would still suggest a modest quantity to confirm local service capability." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leapmotor_B10",
+   "https://ev-database.org/car/3233/Leapmotor-B10-671-kWh"
+  ]
+ }
+]

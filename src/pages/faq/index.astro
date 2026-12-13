@@ -374,10 +374,9 @@ const popular = [
                 </div>
                 <div class="space-y-3">
                   {cat.items.map((faq, i) => (
-                    <details
+                    <details open
                       id={faq.id}
                       class="group bg-white border border-ink-200 rounded-xl hover:border-brand-300 transition-colors scroll-mt-24"
-                      open={faq.num === 1 && i === 0 && cat.id === 'vehicles-inventory'}
                     >
                       <summary class="flex items-start gap-4 cursor-pointer p-5 list-none">
                         <span class="flex-shrink-0 text-sm font-bold text-brand-500 tabular-nums pt-0.5 w-7">

@@ -1,0 +1,443 @@
+[
+ {
+  "brand_slug": "audi",
+  "slug": "a6l",
+  "model": "Audi A6L",
+  "model_cn": "奥迪A6L",
+  "years": "1999–present (China long-wheelbase)",
+  "generation_note": "Built by FAW-Volkswagen Audi. The long-wheelbase A6L is a China-specific body that has been the definitive Chinese executive car for two decades. The 2026 model measures 5,142 mm on a 3,066 mm wheelbase.",
+  "body": "Full-size executive sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 400,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or quattro",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": { "length": 5142, "width": null, "height": null, "wheelbase": 3066 },
+  "curb_weight_kg": 2060,
+  "cargo_l": null,
+  "trims": [
+   "2.0T 45 TFSI — 200 kW, 400 Nm",
+   "quattro all-wheel drive available",
+   "Long-wheelbase China-specific body"
+  ],
+  "highlights": [
+   { "title": "A 3,066 mm wheelbase", "desc": "Longer between the axles than a standard A8. The A6L exists because Chinese executive buyers sit in the back, and the rear compartment is genuinely limousine-class." },
+   { "title": "The definitive Chinese executive car", "desc": "The A6L has been the default government and corporate sedan in China for two decades. Nothing carries more institutional status there, and that reputation travels." },
+   { "title": "Built only in China", "desc": "The long-wheelbase body is a China exclusive. No other market produces it, so it is genuinely distinctive in export — and only obtainable this way." },
+   { "title": "200 kW from the 2.0 TFSI", "desc": "272 hp and 400 Nm through a seven-speed dual-clutch, with quattro all-wheel drive available. Adequate performance for a car whose priority is rear-seat comfort." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "Matrix LED headlights (trim dependent)", "18\" or 19\" wheels"],
+   "interior": ["Rear-seat comfort package", "Virtual Cockpit", "Bang & Olufsen audio (trim dependent)", "Leather upholstery"],
+   "safety": ["Audi pre sense", "quattro all-wheel drive available", "Multiple airbags"]
+  },
+  "positioning": "The A6L is FAW-Volkswagen Audi's long-wheelbase executive sedan and one of the most significant cars in China — the default government and corporate vehicle for two decades. At 5,142 mm on a 3,066 mm wheelbase it has more space between the axles than a standard A8, powered by a 200 kW 2.0 TFSI producing 400 Nm.\n\nThe long-wheelbase body exists only in China, which makes it genuinely exclusive in export markets. It is a parallel-export proposition: Audi does not export the A6L, and its dealers abroad will not honour warranty. But for buyers in markets where a large German executive sedan carries institutional weight — Central Asia, the Middle East, parts of Africa — a car with more rear space than a standard A6 at a lower price is a compelling combination.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "German executive sedans carry exceptional status and the long-wheelbase rear compartment suits chauffeur use; Audi dealer coverage is patchy." },
+   { "market": "Middle East", "reason": "Executive and government transport demand where Audi's standing is strong and the extra rear space is valued." },
+   { "market": "Africa", "reason": "Government and corporate fleet demand where a German badge with limousine rear space commands respect." },
+   { "market": "Eastern Europe", "reason": "Strong Audi following with buyers who understand the long-wheelbase advantage and are price-sensitive." }
+  ],
+  "export_notes": "LHD; the A6L long-wheelbase body is built only in China and right-hand-drive is not produced. Audi does not export it officially, so parallel-export applies with no dealer warranty — significant for a premium car where buyers expect factory backing. Audi's global parts networks do exist and many components are shared with the standard A6, which makes independent servicing more feasible than for a Chinese brand. Confirm engine and trim on the invoice, as China specification differs from European A6 equivalents.",
+  "rivals": ["BMW 5 Series Li", "Mercedes-Benz E-Class L", "Hongqi H9"],
+  "faqs": [
+   { "q": "What makes the A6L different from a normal A6?", "a": "The wheelbase, at 3,066 mm against roughly 2,920 mm on the European car — more space between the axles than a standard A8. All of it goes into the rear compartment, because Chinese executive buyers are driven rather than driving. The 2026 car is 5,142 mm long overall. For chauffeur and corporate use that difference is substantial and immediately obvious to a passenger." },
+   { "q": "Can I get warranty support?", "a": "Not from Audi. The A6L is a China-only model Audi does not export, so its dealer networks abroad will not cover it. For a premium car at this price that is a serious consideration and needs to be disclosed clearly. Audi's global parts channels do exist and many mechanical components are shared with the standard A6, so independent servicing is workable — but it must be arranged." },
+   { "q": "Is the 2.0-litre engine enough for a car this size?", "a": "For its intended use, yes. 200 kW and 400 Nm moves a 2,060 kg sedan adequately, and the A6L's purpose is refined rear-seat transport rather than performance. Where customers want more, quattro all-wheel drive is available and improves traction rather than outright speed. If a buyer specifically wants performance, a standard A6 with a larger engine from another market is the better answer." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.autoevolution.com/news/china-s-2026-audi-a6l-spied-looking-massive-259263.html",
+   "https://www.carscoops.com/2026/03/audi-a6l-long-wheelbase-china/"
+  ]
+ },
+ {
+  "brand_slug": "audi",
+  "slug": "a4l",
+  "model": "Audi A4L / A5L",
+  "model_cn": "奥迪A4L / A5L",
+  "years": "2009–present",
+  "generation_note": "The A4L is FAW Audi's long-wheelbase A4. From 2025 Audi renamed the model line the A5L, still with a China-specific extended body roughly 75 mm longer than the standard car.",
+  "body": "Compact executive sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or quattro",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T in multiple output tunes",
+   "quattro all-wheel drive available",
+   "Long-wheelbase China body with 28-degree rear seat recline (A5L)"
+  ],
+  "highlights": [
+   { "title": "Longer than the European A4", "desc": "The China body adds roughly 75 mm, all of it in the rear compartment. For a compact executive sedan that transforms rear-seat usability." },
+   { "title": "28 degrees of rear seat recline on the A5L", "desc": "Audi engineered the Chinese car's rear seats specifically for passengers being driven, which is unusual in this class anywhere else." },
+   { "title": "Audi's volume executive model", "desc": "The A4 family is Audi's highest-volume sedan globally, so parts availability and workshop familiarity are excellent even outside official channels." },
+   { "title": "quattro available", "desc": "All-wheel drive is offered on higher trims, useful in markets with winter conditions or poor road surfaces." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "LED headlights", "17\" or 18\" wheels"],
+   "interior": ["Virtual Cockpit", "Rear-seat comfort features", "Leather upholstery (trim dependent)"],
+   "safety": ["Audi pre sense", "quattro available", "Multiple airbags"]
+  },
+  "positioning": "The A4L is FAW Audi's long-wheelbase compact executive sedan, renamed the A5L from 2025. The Chinese body is roughly 75 mm longer than the European A4, with all of that added to the rear compartment, and the A5L's rear seats recline 28 degrees — engineering done specifically for passengers who are driven.\n\nIt is Audi's volume executive model in China and a China-only body. Parallel-export applies with no dealer warranty, but the A4 family is Audi's highest-volume sedan worldwide, so parts and workshop familiarity are broadly available. For markets where a German compact executive sedan carries status and the extra rear space is valued, it is a stronger product than the standard A4 at a lower price. Published China-specification power figures vary, so we confirm per build.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "German executive sedans carry exceptional status; the longer rear compartment suits both chauffeur and family use." },
+   { "market": "Middle East", "reason": "Strong Audi following in the Gulf with executive sedan demand and price sensitivity among fleet buyers." },
+   { "market": "Eastern Europe", "reason": "Audi's brand strength is high and buyers understand the long-wheelbase advantage." },
+   { "market": "Africa", "reason": "Corporate and government fleet demand where the German badge matters and Audi parts are obtainable." }
+  ],
+  "export_notes": "LHD; the long-wheelbase body is China-only and right-hand drive is not produced. Audi does not export it, so parallel-export applies with no dealer warranty. Note the naming change: the A4L became the A5L in 2025, and export listings use both names for what may be different model years — we confirm the exact model, year and body on the invoice. Published China power figures vary between sources, so we obtain the manufacturer build sheet before quoting.",
+  "rivals": ["BMW 3 Series Li", "Mercedes-Benz C-Class L", "Cadillac CT5"],
+  "faqs": [
+   { "q": "Is the A4L the same as the A5L?", "a": "Effectively the successor. Audi renamed its Chinese long-wheelbase compact executive line from A4L to A5L in 2025, with a new generation of the car. Both are FAW Audi products with China-specific extended bodies. Export listings use the names inconsistently and sometimes interchangeably, so we identify the exact model, generation and model year on the invoice before production." },
+   { "q": "How much bigger is it than a European A4?", "a": "Roughly 75 mm longer, and the A5L adds 28 degrees of rear-seat recline that the European car does not have. All the extra length goes into the rear compartment. In a compact executive sedan, where rear space is normally the weak point, that change is genuinely meaningful — it turns the car from a driver's sedan into one that works for chauffeur use." },
+   { "q": "Will parts be available in my market?", "a": "Generally yes, better than for most cars on this site. The A4 family is Audi's highest-volume sedan worldwide, so engines, transmissions and most mechanical components are shared with cars sold officially in your market. Body panels specific to the long-wheelbase version are the exception and would need to come from China. Warranty is a separate issue — Audi will not provide it on a parallel import." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.motor1.com/news/741197/audi-a5l-long-wheelbase-version-china/",
+   "https://www.carscoops.com/2025/04/audi-goes-long-with-four-new-extended-wheelbase-models/"
+  ]
+ },
+ {
+  "brand_slug": "audi",
+  "slug": "q5l",
+  "model": "Audi Q5L",
+  "model_cn": "奥迪Q5L",
+  "years": "2018–present",
+  "generation_note": "FAW Audi's long-wheelbase Q5, 125 mm longer than the standard car. Uses a 48-volt mild-hybrid petrol powertrain.",
+  "body": "Mid-size luxury SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol with 48V mild hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "quattro",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T 40 TFSI quattro",
+   "2.0T 45 TFSI quattro",
+   "125 mm longer than the standard Q5"
+  ],
+  "highlights": [
+   { "title": "125 mm longer than the standard Q5", "desc": "The extra length goes into rear legroom and cargo capacity. For a family SUV that is a substantial practical gain over the car sold everywhere else." },
+   { "title": "quattro all-wheel drive", "desc": "Audi's permanent all-wheel-drive system is standard on most Q5L trims, which matters in markets with winter conditions, poor roads or sand." },
+   { "title": "48-volt mild hybrid", "desc": "Smooths stop-start operation and recovers braking energy for a modest fuel saving, with no charging requirement and no complexity for the owner." },
+   { "title": "China-only body", "desc": "The long-wheelbase Q5 is produced only in China, so it is genuinely distinctive in export markets and only available through this route." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "Matrix LED headlights (trim dependent)", "19\" or 20\" wheels", "Roof rails"],
+   "interior": ["Virtual Cockpit", "Extended rear legroom", "Leather upholstery", "Panoramic roof (trim dependent)"],
+   "safety": ["Audi pre sense", "quattro all-wheel drive", "Multiple airbags"]
+  },
+  "positioning": "The Q5L is FAW Audi's long-wheelbase Q5, built only in China and 125 mm longer than the standard car, with the additional length going into rear legroom and cargo space. It uses a 2.0-litre turbo petrol with a 48-volt mild-hybrid system and quattro all-wheel drive.\n\nFor an export buyer the combination is attractive: a German premium SUV with more rear space than the version sold anywhere else, at Chinese production pricing. quattro is genuinely useful in markets with winter conditions or poor surfaces. It is a parallel-export proposition with no Audi warranty abroad, but mechanical components are largely shared with the global Q5, so independent servicing is feasible. Published China-specification power figures are inconsistent, so we confirm per build.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Premium SUV demand with quattro suiting winter roads, and the extra rear space valued by family buyers." },
+   { "market": "Middle East", "reason": "Strong Audi standing in the Gulf with premium SUV demand and all-wheel drive useful on sand." },
+   { "market": "Eastern Europe", "reason": "Audi is a strong brand regionally and buyers appreciate the long-wheelbase advantage at a lower price." },
+   { "market": "Africa", "reason": "Executive and corporate SUV demand where the German badge carries weight and quattro handles poor surfaces." }
+  ],
+  "export_notes": "LHD; the long-wheelbase Q5L body is China-only and right-hand drive is not produced. Audi does not export it officially, so parallel-export applies with no dealer warranty. Mechanical components are largely shared with the global Q5, which makes independent servicing feasible, though long-wheelbase-specific body parts come from China only. Published China power figures vary between sources — we obtain the manufacturer build sheet for the exact units before quoting.",
+  "rivals": ["BMW X3 Li", "Mercedes-Benz GLC L", "Volvo XC60"],
+  "faqs": [
+   { "q": "Is 125 mm noticeable in practice?", "a": "Yes, particularly in the rear seats. On a mid-size SUV, 125 mm of extra length translates into rear legroom that is comfortably better than the standard Q5 and closer to a full-size SUV. Cargo capacity also increases. For family buyers or anyone who regularly carries rear passengers, it is the single strongest reason to choose the Chinese car over the global one." },
+   { "q": "What does the 48-volt mild hybrid actually do?", "a": "It adds a small 48-volt battery and starter-generator that smooths stop-start, allows brief engine-off coasting and recovers some braking energy. The fuel saving is modest — typically single-digit percentage — and it cannot drive the car on electricity. It is not a hybrid in the Toyota sense, and it is worth being clear with customers about that so expectations match reality." },
+   { "q": "Is quattro standard?", "a": "It is fitted to most Q5L trims, though specification varies by model year and market configuration. Given that all-wheel drive is one of the main reasons to buy an Audi SUV in markets with winter or poor roads, we confirm it explicitly on the build sheet rather than assuming — some entry configurations in China are front-wheel drive." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.carscoops.com/2025/04/audi-goes-long-with-four-new-extended-wheelbase-models/",
+   "https://en.wikipedia.org/wiki/Audi_Q5"
+  ]
+ },
+ {
+  "brand_slug": "audi",
+  "slug": "a7l",
+  "model": "Audi A7L",
+  "model_cn": "奥迪A7L",
+  "years": "2021–present",
+  "generation_note": "Built by SAIC Audi — a separate joint venture from FAW Audi. The A7L is a four-door notchback sedan sold only in China, unrelated in body style to the European A7 Sportback.",
+  "body": "Full-size executive sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or quattro",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "3.0T V6 petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "quattro",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T — entry",
+   "3.0T V6 quattro — flagship",
+   "China-exclusive notchback body"
+  ],
+  "highlights": [
+   { "title": "A body sold nowhere else", "desc": "The A7L is a four-door notchback, not the hatchback Sportback Europe gets. SAIC Audi built it specifically because Chinese executive buyers prefer a formal sedan silhouette." },
+   { "title": "V6 available", "desc": "The 3.0-litre turbo V6 with quattro gives genuine executive performance, increasingly rare as manufacturers downsize elsewhere." },
+   { "title": "SAIC Audi rather than FAW", "desc": "Audi has two Chinese joint ventures. The A7L comes from the SAIC partnership, which is worth knowing since parts and documentation channels differ from FAW models." },
+   { "title": "Genuinely exclusive in export", "desc": "No other market produces this body, so it is distinctive in a way that a standard A6 or A7 cannot be." }
+  ],
+  "equipment": {
+   "exterior": ["China-exclusive notchback body", "Matrix LED headlights", "19\" or 20\" wheels"],
+   "interior": ["Virtual Cockpit", "Rear-seat comfort package", "Bang & Olufsen audio (trim dependent)", "Leather upholstery"],
+   "safety": ["Audi pre sense", "quattro all-wheel drive", "Multiple airbags"]
+  },
+  "positioning": "The A7L is SAIC Audi's China-exclusive executive sedan — a four-door notchback rather than the hatchback Sportback body Europe receives, built because Chinese executive buyers prefer a formal three-box silhouette. It is offered with 2.0-litre turbo and 3.0-litre turbo V6 engines, the latter with quattro.\n\nIt is worth knowing that Audi has two Chinese joint ventures: FAW Audi builds the A6L and Q5L, SAIC Audi builds the A7L and E5. Parts and documentation channels differ between them. The A7L's appeal in export is genuine exclusivity — no other market has this body — combined with V6 availability that is disappearing elsewhere. Parallel-export applies with no Audi warranty abroad. Published specification detail is limited outside China.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Executive sedan status is high and a distinctive German car with a V6 appeals strongly to buyers there." },
+   { "market": "Middle East", "reason": "Gulf executive buyers value both the German badge and V6 performance, and Audi's regional standing is strong." },
+   { "market": "Eastern Europe", "reason": "Audi following is strong and the exclusive body distinguishes it from the many standard A6 and A7 cars already in those markets." },
+   { "market": "Africa", "reason": "Government and corporate VIP transport where a distinctive premium sedan carries status." }
+  ],
+  "export_notes": "LHD; the A7L is China-only and right-hand drive is not produced. Audi does not export it, so parallel-export applies with no dealer warranty. Note it comes from SAIC Audi rather than FAW Audi — the two joint ventures have separate parts and documentation channels, which matters when arranging service. The body is unique to China so body panels come from there only, though mechanical components are shared with Audi's global range. Published specification data outside China is thin, so we obtain the build sheet.",
+  "rivals": ["BMW 6 Series GT", "Mercedes-Benz CLS", "Audi A6L"],
+  "faqs": [
+   { "q": "Is the A7L the same as a European A7?", "a": "No, and this trips people up. The European A7 Sportback is a five-door hatchback with a sloping tail. The Chinese A7L is a four-door notchback sedan with a conventional boot, built by SAIC Audi because Chinese executive buyers want a formal three-box shape. They share the name and much of the mechanical package but they are visually and practically different cars." },
+   { "q": "What is the difference between SAIC Audi and FAW Audi?", "a": "Audi has two Chinese joint ventures. FAW Audi is the older one and builds the A6L, Q5L and Q6L e-tron; SAIC Audi is newer and builds the A7L and the E5 Sportback. They have separate production, parts and documentation channels, which matters when arranging service or sourcing components. We identify which venture built the car on the invoice." },
+   { "q": "Is the V6 worth ordering?", "a": "In markets where executive buyers still value engine size and smoothness, yes — the 3.0-litre turbo V6 with quattro is increasingly rare as manufacturers downsize, and it gives the car genuine presence. It costs more to buy, run and tax. The 2.0-litre is the pragmatic choice for fleet buyers; the V6 is for private buyers who specifically want it." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Audi_A7",
+   "https://www.saic-audi.cn/"
+  ]
+ },
+ {
+  "brand_slug": "audi",
+  "slug": "q6l-e-tron",
+  "model": "Audi Q6L e-tron",
+  "model_cn": "奥迪Q6L e-tron",
+  "years": "2025–present",
+  "generation_note": "Produced exclusively for China by the Audi FAW NEV Company at a new plant in Changchun. A long-wheelbase version of the global Q6 e-tron with a larger battery option.",
+  "body": "Mid-size electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "107 kWh — long range",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 107,
+    "range_km": 700,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "quattro",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "107 kWh — over 700 km CLTC, 800 V architecture",
+   "quattro all-wheel drive"
+  ],
+  "highlights": [
+   { "title": "800-volt architecture with 270 kW charging", "desc": "Recovers 260 km of range in ten minutes on a suitable charger. That is among the fastest charging available on any electric SUV." },
+   { "title": "107 kWh battery, over 700 km CLTC", "desc": "A larger pack than the global Q6 e-tron receives, developed specifically for Chinese buyers who want maximum range." },
+   { "title": "Built at a purpose-built Changchun plant", "desc": "Audi FAW NEV Company constructed a new facility solely for electric Audi models. This is not a converted line — it is dedicated electric production." },
+   { "title": "China-exclusive long-wheelbase body", "desc": "Only China gets the Q6L. Everywhere else receives the shorter standard Q6 e-tron, so the extra rear space is unavailable through any other route." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "Matrix LED headlights", "20\" or 21\" wheels", "Flush door handles"],
+   "interior": ["Audi digital cockpit", "Extended rear legroom", "Premium audio", "Panoramic roof"],
+   "safety": ["Audi pre sense", "quattro all-wheel drive", "800 V architecture"]
+  },
+  "positioning": "The Q6L e-tron is Audi's China-exclusive long-wheelbase electric SUV, built by the Audi FAW NEV Company at a purpose-built Changchun plant. It offers a 107 kWh battery — larger than the global Q6 e-tron's — rated over 700 km CLTC, on an 800-volt architecture supporting 270 kW charging that recovers 260 km in ten minutes.\n\nIt is the most technically impressive Audi in this list: fast charging, long range, quattro all-wheel drive and a longer body than any other market receives. Parallel-export applies with no Audi warranty abroad, which for a premium electric vehicle with complex systems is a genuine consideration. The 800-volt charging advantage also depends on destination infrastructure that most markets do not yet have.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium electric SUV demand in the Gulf with fast-charging investment that suits the 800 V architecture." },
+   { "market": "Central Asia", "reason": "Over 700 km CLTC covers the region's distances and Audi's status is high; no official Q6L route exists." },
+   { "market": "Eastern Europe", "reason": "Strong Audi following with expanding charging networks that can use the 270 kW capability." },
+   { "market": "Southeast Asia", "reason": "Premium electric demand in Singapore, Thailand and Malaysia where Audi has dealer presence for parts." }
+  ],
+  "export_notes": "LHD; the Q6L long-wheelbase body is China-only and right-hand drive is not produced. Audi does not export it, so parallel-export applies with no dealer warranty — a serious consideration for a premium electric vehicle where diagnostics and battery service need manufacturer tooling. Charging is GB/T on China-market cars, so a CCS2 market needs an adapter and the 270 kW figure requires a compatible high-power charger. Published power figures are limited; we obtain the build sheet.",
+  "rivals": ["BMW iX3", "Mercedes-Benz EQE SUV", "Zeekr 7X"],
+  "faqs": [
+   { "q": "How fast does it actually charge?", "a": "The 800-volt architecture supports up to 270 kW, recovering around 260 km of range in ten minutes. That is genuinely among the fastest available. The caveat matters though: it needs a charger capable of delivering that power, which exists in China and parts of Europe but almost nowhere else yet. On a typical 150 kW charger the car still charges quickly, just not at the headline rate." },
+   { "q": "Why is the Chinese version better than the global Q6 e-tron?", "a": "Longer body with more rear space, and a larger 107 kWh battery than the global car receives, giving over 700 km CLTC. Audi developed both specifically for Chinese buyers. For most export markets the Chinese specification is objectively the more appealing one — more range and more space — which is unusual, since China-market cars are often the compromised version." },
+   { "q": "Is warranty a bigger problem on an electric car?", "a": "Yes, and it should be weighed carefully. Battery diagnostics, software updates and high-voltage service typically require manufacturer tooling and training that independent workshops lack. On a combustion car a parallel import can be serviced almost anywhere; on a premium electric one, less so. We would want to know your service arrangement before recommending this model." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.electrive.com/2025/07/28/audi-faw-launches-pre-sales-of-the-q6l-e-tron-in-china/",
+   "https://en.wikipedia.org/wiki/Audi_Q6_e-tron"
+  ]
+ },
+ {
+  "brand_slug": "audi",
+  "slug": "e5-sportback",
+  "model": "AUDI E5 Sportback",
+  "model_cn": "奥迪E5 Sportback",
+  "years": "2025–present",
+  "generation_note": "Built by SAIC Audi on SAIC underpinnings, launched September 2025. Sold under the AUDI wordmark without the four-ring badge — a separate sub-brand for China. Production began August 2025.",
+  "body": "Electric sportback",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "76 kWh LFP — entry",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 76,
+    "range_km": 618,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "83 kWh CATL NCM",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 83,
+    "range_km": 623,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "100 kWh CATL NCM — quattro",
+    "power_kw": 579,
+    "power_ps": 787,
+    "torque_nm": null,
+    "battery_kwh": 100,
+    "range_km": 773,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.4,
+    "top_speed_kmh": null,
+    "drive": "quattro",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "76 kWh LFP — 618 km CLTC",
+   "83 kWh NCM — 623 km CLTC",
+   "100 kWh NCM — 773 km CLTC",
+   "quattro — 787 hp, 3.4 s"
+  ],
+  "highlights": [
+   { "title": "787 hp and 3.4 seconds", "desc": "The quattro version produces 579 kW. That is supercar performance in a five-door sportback, at a price starting around 32,500 US dollars in China." },
+   { "title": "773 km CLTC on the 100 kWh pack", "desc": "Long range alongside the performance, so the car is not a compromise in either direction." },
+   { "title": "SAIC engineering under an Audi wordmark", "desc": "The E5 uses SAIC underpinnings and is sold as AUDI without the four-ring badge — a deliberate sub-brand for China. Honest to say so, since it is not a German-engineered Audi." },
+   { "title": "10,000 orders in thirty minutes", "desc": "Chinese demand at launch was exceptional, which means production ramped quickly and supply is real rather than theoretical." }
+  ],
+  "equipment": {
+   "exterior": ["Digital side mirrors", "Flush door handles", "20\" or 21\" wheels", "Sportback body"],
+   "interior": ["Large display array", "Premium audio", "Five-seat layout"],
+   "safety": ["Driver assistance suite", "quattro all-wheel drive (top trim)", "CATL battery packs"]
+  },
+  "positioning": "The E5 Sportback is a SAIC Audi product launched in September 2025, sold under the AUDI wordmark without the four-ring badge — a deliberately separate sub-brand for China. It offers a 76 kWh LFP pack at 618 km CLTC, 83 and 100 kWh CATL NCM packs at 623 and 773 km, and a quattro version producing 579 kW that reaches 100 km/h in 3.4 seconds.\n\nIt is important to be straight about what this is: the E5 uses SAIC engineering rather than being a German-developed Audi, which is why Audi separated the branding. That is not a criticism — the specification is genuinely competitive and 10,000 orders arrived in the first thirty minutes. But a customer buying it expecting German engineering under the badge should be told the actual position. Parallel-export applies with no warranty abroad.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium electric performance demand in the Gulf where the 787 hp figure and Audi wordmark both carry weight." },
+   { "market": "Central Asia", "reason": "Premium electric interest with 773 km CLTC covering regional distances and no official channel competing." },
+   { "market": "Eastern Europe", "reason": "Audi brand strength with expanding charging infrastructure and price-sensitive premium buyers." },
+   { "market": "Southeast Asia", "reason": "Premium electric demand in Singapore, Thailand and Malaysia with SAIC's regional presence supporting parts." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Parallel-export applies with no Audi warranty abroad. Important disclosure: the E5 uses SAIC engineering and is branded AUDI in wordmark form without the four-ring badge — it is not a German-developed Audi, and a customer should understand that before buying. Digital side mirrors are fitted, which are prohibited in several markets — specify conventional mirrors if your destination requires them. Charging is GB/T. Published dimensional data is limited given the recent launch.",
+  "rivals": ["Zeekr 001", "Xpeng P7", "BYD Seal"],
+  "faqs": [
+   { "q": "Is this a real Audi?", "a": "It is an Audi-branded product built by SAIC Audi on SAIC underpinnings, sold under the AUDI wordmark deliberately without the four-ring badge — Audi separated the branding precisely because it is not a German-engineered car. The specification is genuinely competitive and it sells extremely well in China. But a customer expecting German engineering should be told the actual position rather than discovering it later." },
+   { "q": "Are the digital side mirrors a problem?", "a": "They can be. Camera-based side mirrors replacing glass are legal in China, Japan and parts of Europe but prohibited in several other markets. If your destination requires conventional mirrors, that must be specified at order time as a factory option — it is not something a workshop can retrofit properly. We check the rule for your market before the order rather than at customs." },
+   { "q": "Which version should I quote?", "a": "The 100 kWh quattro if the customer wants the halo product — 787 hp, 3.4 seconds and 773 km CLTC is a remarkable combination at the price. The 83 kWh rear-drive version at 623 km is the sensible volume choice. The 76 kWh LFP entry car suits hot markets and fleet use, since LFP tolerates heat and frequent fast charging better than the NCM packs." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2025/09/16/saic-audi-launches-e5-sportback-with-up-to-787-hp-and-773-km-range-starting-from-32500-usd/",
+   "https://en.wikipedia.org/wiki/AUDI_E5"
+  ]
+ }
+]

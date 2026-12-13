@@ -1,0 +1,316 @@
+[
+ {
+  "brand_slug": "deepal",
+  "brand": "Deepal",
+  "brand_cn": "深蓝",
+  "slug": "deepal-sl03",
+  "model": "Deepal SL03",
+  "model_cn": "深蓝SL03",
+  "years": "2022–present",
+  "generation_note": "Deepal has reworked the SL03 line-up several times. The February 2022 launch cars were a 58.1 kWh battery-electric version rated 515 km CLTC, an 80 kWh version rated 705 km, a 28.4 kWh range-extender rated 200 km, and a hydrogen fuel-cell version sold in tiny numbers in China only. The powertrains below are the current September 2024 / March 2025 model years. Confirm the model year and pack on the build sheet, because the same body has carried packs from 19.0 to 80 kWh.",
+  "body": "Coupé sedan",
+  "fuel": "BEV and EREV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "56.12 kWh CATL LFP — 530 EV",
+    "power_kw": 190,
+    "power_ps": 258,
+    "torque_nm": 320,
+    "battery_kwh": 56.12,
+    "range_km": 530,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.4,
+    "top_speed_kmh": 170,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "1.5 L range extender with 28.4 kWh LFP — 220 EREV",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": 320,
+    "battery_kwh": 28.4,
+    "range_km": 1200,
+    "range_standard": "CLTC",
+    "electric_range_km": 220,
+    "accel_0_100_s": 7.5,
+    "top_speed_kmh": 170,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "1.5 L range extender with 19.0 kWh CALB LFP — 140 Range Extender",
+    "power_kw": 175,
+    "power_ps": 238,
+    "torque_nm": 320,
+    "battery_kwh": 19.0,
+    "range_km": 1140,
+    "range_standard": "CLTC",
+    "electric_range_km": 140,
+    "accel_0_100_s": 7.2,
+    "top_speed_kmh": 170,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4820,
+   "width": 1890,
+   "height": 1480,
+   "wheelbase": 2900
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "530 EV — 56.12 kWh CATL LFP, 530 km CLTC, 190 kW",
+   "220 EREV — 28.4 kWh LFP, 220 km CLTC electric, 1,200 km combined, 160 kW",
+   "140 Range Extender — 19.0 kWh CALB LFP, 140 km CLTC electric, 1,140 km combined, 175 kW"
+  ],
+  "highlights": [
+   {
+    "title": "Rear-wheel drive at this price",
+    "desc": "Unusual in an affordable electric sedan and a genuine handling advantage over the front-drive rivals it competes against."
+   },
+   {
+    "title": "CATL LFP battery",
+    "desc": "56.12 kWh of lithium iron phosphate from CATL for 530 km CLTC — durable under repeated fast charging and tolerant of heat, which suits hot export markets. Deepal quotes a 30–80 per cent DC charge in about 15 minutes."
+   },
+   {
+    "title": "Battery-electric or range-extender",
+    "desc": "The same body serves markets with charging infrastructure and those without. The range-extender carries a 45-litre fuel tank behind a 1.5-litre generator for 1,200 km of combined range, and needs no charging at all."
+   },
+   {
+    "title": "Authorized Deepal supply",
+    "desc": "We hold dealer authorization for Deepal through the Changan group relationship, so these are factory-invoiced with genuine warranty documentation."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Coupé sedan roofline",
+    "Flush door handles",
+    "18\" or 19\" wheels",
+    "Frameless mirrors (trim dependent)"
+   ],
+   "interior": [
+    "Large rotating central touchscreen",
+    "Digital instrument cluster",
+    "Synthetic leather upholstery"
+   ],
+   "safety": [
+    "CATL LFP battery",
+    "Level 2 driver assistance",
+    "Multi-camera parking"
+   ]
+  },
+  "positioning": "The SL03 is Deepal's rear-drive liftback sedan — 4,820 mm on a 2,900 mm wheelbase, with a 0.23 drag coefficient. The battery-electric car uses a 56.12 kWh CATL LFP pack for 530 km CLTC from a 190 kW rear motor, 6.4 seconds to 100 km/h. Two range-extender versions sit alongside it: a 28.4 kWh pack for 220 km of electric running and 1,200 km combined, and a cheaper 19.0 kWh version rated 140 km and 1,140 km.\n\nRear-wheel drive at this price is unusual and gives it a handling advantage over front-drive rivals. The LFP chemistry matters for export: it tolerates heat and frequent fast charging far better than NMC, which suits Gulf, African and Southeast Asian conditions. Deepal builds the car in Rayong, Thailand as well as Chongqing, so a factory right-hand-drive version exists. Deepal sits under the Changan group and we hold dealer authorization, so supply is factory-invoiced with genuine warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "LFP chemistry handles Gulf heat, and the EREV version removes any dependence on charging infrastructure."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Deepal has established presence there and the range-extender avoids winter battery range loss."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Premium sedan demand with LFP suiting year-round heat and humidity."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Long distances where the range-extender version covers any journey without charging."
+   }
+  ],
+  "export_notes": "LHD standard. Deepal assembles this car in Rayong, Thailand and launched it there in November 2023, so a factory right-hand-drive build exists — confirm availability and lead time for your market before quoting. Note the naming trap: the Thai-market car is badged L07 but is this SL03, not the Huawei-equipped China L07. Supplied through our Deepal authorization with factory-traceable invoicing and warranty documentation. Charging is GB/T on China-market cars. The battery-electric and range-extender versions are mechanically different products — specify which one a quotation covers.",
+  "rivals": [
+   "BYD Seal",
+   "Aion S",
+   "Nissan N7"
+  ],
+  "faqs": [
+   {
+    "q": "Why does rear-wheel drive matter here?",
+    "a": "Most electric sedans at this price are front-drive, which limits handling balance and traction under power. The SL03's rear-drive layout gives better weight distribution and a more composed feel. For customers who notice how a car drives rather than only comparing specification sheets, it is a real differentiator — and it is rare at this price point in any market."
+   },
+   {
+    "q": "Battery-electric or range-extender?",
+    "a": "The range-extender where charging is unreliable: 220 km of CLTC electric range for daily use with a 1.5-litre generator behind it for 1,200 km combined, so the customer never plans around chargers, and a cheaper 19.0 kWh version covers 140 km. The 56.12 kWh battery-electric car at 530 km CLTC is better where charging exists, and its LFP chemistry stands up well to daily fast charging in hot climates. They are mechanically different products, so tell us which one a quotation covers."
+   },
+   {
+    "q": "What does Deepal authorization mean for me?",
+    "a": "Factory-traceable invoicing, genuine warranty documentation and allocation priority, because we hold dealer authorization through the Changan group relationship. That is materially different from a parallel-imported car where the manufacturer has no record of the sale and no obligation. For a dealer building a service business around the brand, it is the difference that matters."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deepal_SL03",
+   "https://data.carnewschina.com/database/deepal/deepal-sl03/2025/params",
+   "https://data.carnewschina.com/database/deepal/deepal-sl03/2022/params"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "deepal",
+  "brand": "Deepal",
+  "brand_cn": "深蓝",
+  "slug": "deepal-l07",
+  "model": "Deepal L07",
+  "model_cn": "深蓝L07",
+  "years": "2024–present",
+  "generation_note": "The L07 is the Huawei-equipped sister model of the SL03, launched in September 2024 and updated for the 2026 model year on 13 August 2025 — Huawei Qiankun ADS SE standard across the range, a 200 kW motor on every version and a new 68.82 kWh pack. Separately, Deepal sells the Thai-built SL03 under the L07 name in Thailand; that car does not carry the Huawei package.",
+  "body": "Mid-size sedan",
+  "fuel": "BEV and EREV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "56.12 kWh LFP",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 290,
+    "battery_kwh": 56.12,
+    "range_km": 550,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.2,
+    "top_speed_kmh": 180,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "68.82 kWh LFP — long range",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 290,
+    "battery_kwh": 68.82,
+    "range_km": 660,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 180,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "1.5 L range extender with 28.39 kWh LFP",
+    "power_kw": 175,
+    "power_ps": 238,
+    "torque_nm": 290,
+    "battery_kwh": 28.39,
+    "range_km": 1500,
+    "range_standard": "CLTC",
+    "electric_range_km": 240,
+    "accel_0_100_s": 7.4,
+    "top_speed_kmh": 185,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4875,
+   "width": 1890,
+   "height": 1480,
+   "wheelbase": 2900
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "56.12 kWh LFP — 550 km CLTC, 200 kW, 6.2 s",
+   "68.82 kWh LFP — 660 km CLTC, 200 kW",
+   "EREV — 28.39 kWh LFP, 240 km CLTC electric, 1,500 km combined"
+  ],
+  "highlights": [
+   {
+    "title": "Huawei technology inside",
+    "desc": "The L07 is the Huawei-equipped sister of the SL03 and comes standard with Huawei's Qiankun ADS SE driver-assistance system on every variant — three mmWave radars, ten cameras and twelve ultrasonic sensors, the stack Chinese buyers rate most highly."
+   },
+   {
+    "title": "660 km CLTC on the large pack",
+    "desc": "The 68.82 kWh LFP battery delivers long range while keeping the durability and heat tolerance that LFP chemistry brings."
+   },
+   {
+    "title": "Updated for the 2026 model year",
+    "desc": "Deepal refreshed the L07 on 13 August 2025 with Huawei's Qiankun ADS SE standard on every variant, a 200 kW motor across the range and the new 68.82 kWh pack, so the technology and the hardware are both current."
+   },
+   {
+    "title": "Authorized Deepal supply",
+    "desc": "Factory-invoiced through our dealer authorization with genuine warranty documentation."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Flush door handles",
+    "LED light bar",
+    "18\" or 19\" wheels",
+    "Sedan body"
+   ],
+   "interior": [
+    "Huawei Qiankun cabin technology",
+    "15.6\" 2.5K central touchscreen",
+    "55\" AR head-up display",
+    "Synthetic leather upholstery"
+   ],
+   "safety": [
+    "Huawei Qiankun ADS SE — standard on all variants",
+    "3 mmWave radars, 10 cameras, 12 ultrasonic sensors",
+    "LFP battery pack",
+    "Multi-camera parking"
+   ]
+  },
+  "positioning": "The L07 is Deepal's Huawei-equipped sister model to the SL03, sold alongside it since September 2024 — 4,875 mm on a 2,900 mm wheelbase. The 2026 update of August 2025 gives every version a 200 kW rear motor with 290 Nm: battery-electric with 56.12 or 68.82 kWh LFP packs for 550 or 660 km CLTC, or a range-extender with a 28.39 kWh pack, 240 km of electric running and over 1,500 km combined behind a 70 kW 1.5-litre generator.\n\nThe split between the two cars is deliberate: the SL03 is positioned on driving dynamics, the L07 on technology. Huawei's Qiankun ADS SE driver-assistance system is standard on every variant, which is the reason to quote the L07 in markets where Huawei carries consumer recognition. LFP chemistry across both battery sizes suits hot markets and high-cycle fleet use, and all packs take a 30–80 per cent DC charge in about 15 minutes. Supplied through our Deepal dealer authorization with factory invoicing.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "LFP handles Gulf heat, and Huawei brand recognition is strong across the region."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Huawei has deep consumer recognition regionally, which transfers usefully to a Huawei-equipped car."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Deepal has established presence and Huawei technology is well regarded there."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "660 km CLTC covers the long distances, and Huawei brand awareness is high."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed before quoting an RHD market — the Thai-built right-hand-drive car sold as the L07 is actually the SL03 without the Huawei package, so do not assume the two are interchangeable. Supplied through our Deepal authorization with factory-traceable invoicing and warranty documentation. Charging is GB/T on China-market cars. Huawei driver-assistance functions may be restricted or disabled outside China depending on local regulation of automated driving — we confirm which functions are active on the destination build rather than promising the full China feature set.",
+  "rivals": [
+   "BYD Seal",
+   "Zeekr 007",
+   "Xpeng P7"
+  ],
+  "faqs": [
+   {
+    "q": "SL03 or L07 — which should I stock?",
+    "a": "They share a platform but target different buyers. The SL03 is positioned on driving dynamics with rear-wheel drive as the highlight; the L07 is the technology car with Huawei's driver-assistance and cabin software. In markets where Huawei carries strong consumer recognition, the L07 is the easier sale. Where customers care about how a car drives, the SL03."
+   },
+   {
+    "q": "Will the Huawei features work in my market?",
+    "a": "The hardware is fitted, but which driver-assistance functions are legally enabled varies by country — several markets restrict hands-off or automated lane-change features regardless of vehicle capability. We confirm the active function list for the destination build rather than promising the full Chinese feature set, so your customer knows exactly what they are getting."
+   },
+   {
+    "q": "Which battery should I order?",
+    "a": "The 68.82 kWh pack at 660 km CLTC where customers drive between cities — the step over the 56.12 kWh car at 550 km is substantial and the price step is usually modest. Both use the same 200 kW motor and LFP chemistry, so both handle heat and frequent fast charging well. Where charging is unreliable, quote the range-extender instead: 28.39 kWh, 240 km of CLTC electric range and over 1,500 km combined, which removes the charging question altogether."
+   }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://cnevpost.com/2025/08/14/changan-deepal-launches-updated-l07-sedan/",
+   "https://en.wikipedia.org/wiki/Deepal_SL03",
+   "https://carnewschina.com/2024/05/18/deepal-l07-official-images-revealed-jointly-built-by-changan-and-huawei/"
+  ],
+  "official_export_status": "official"
+ }
+]

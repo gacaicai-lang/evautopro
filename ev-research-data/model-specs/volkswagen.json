@@ -1,0 +1,527 @@
+[
+ {
+  "brand_slug": "volkswagen",
+  "brand": "Volkswagen",
+  "brand_cn": "大众",
+  "slug": "volkswagen-sagitar",
+  "model": "Volkswagen Sagitar",
+  "model_cn": "大众速腾",
+  "years": "2025–present",
+  "generation_note": "This entry describes the fourth-generation Sagitar L, unveiled at the 2025 Chengdu Auto Show as the 2026 model year car on the MQB Evo platform. Earlier Sagitar generations, built by FAW-Volkswagen since 2006, are different cars — confirm the generation and model year on the invoice.",
+  "body": "Compact sedan",
+  "fuel": "ICE",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T TSI petrol",
+    "power_kw": 118,
+    "power_ps": 160,
+    "torque_nm": 250,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 8.8,
+    "top_speed_kmh": 200,
+    "drive": "FWD",
+    "transmission": "7-speed DSG (DQ380)"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4812,
+   "width": 1813,
+   "height": 1479,
+   "wheelbase": 2731
+  },
+  "curb_weight_kg": null,
+  "cargo_l": 553,
+  "trims": [
+   "1.5T — 118 kW, 250 Nm, 7-speed DSG"
+  ],
+  "highlights": [
+   {
+    "title": "A long-wheelbase Jetta built in China",
+    "desc": "The Sagitar is FAW-Volkswagen's stretched Jetta at 4,812 mm on a 2,731 mm wheelbase — considerably roomier than the European car, and close to Passat size."
+   },
+   {
+    "title": "553-litre boot",
+    "desc": "Exceptional for a compact sedan, and a practical advantage for taxi and family use where luggage capacity matters daily."
+   },
+   {
+    "title": "Volkswagen build quality at Chinese pricing",
+    "desc": "FAW-Volkswagen has built cars to VW standards for four decades. The engineering is German; the cost base is Chinese."
+   },
+   {
+    "title": "Authorized Volkswagen supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "16\" or 17\" wheels",
+    "Long-wheelbase sedan body"
+   ],
+   "interior": [
+    "Central touchscreen",
+    "Digital cockpit (trim dependent)",
+    "553-litre boot"
+   ],
+   "safety": [
+    "Multiple airbags",
+    "Reversing camera",
+    "Driver assistance (trim dependent)"
+   ]
+  },
+  "positioning": "The Sagitar is FAW-Volkswagen's long-wheelbase Jetta for China. This is the fourth-generation Sagitar L, unveiled in 2025 on the MQB Evo platform — 4,812 mm on a 2,731 mm wheelbase, with a 118 kW 1.5-litre TSI producing 250 Nm through a seven-speed DQ380 DSG, 8.8 seconds to 100 km/h, and a 553-litre boot that is exceptional for the class.\n\nThe extra length over the European Jetta goes into rear space and luggage capacity, and for taxi fleets and families those are the dimensions that matter every day. Volkswagen's brand standing removes the hesitation an unfamiliar Chinese marque faces, and FAW-Volkswagen has built to VW standards for four decades. Volkswagen itself began selling this car in the Middle East as the Jetta in November 2025, so check whether the factory already covers your destination. Supplied through our Volkswagen dealer authorization with factory invoicing and warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Volkswagen has strong Gulf standing and compact sedans serve both private and taxi fleet demand."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "VW is a trusted badge regionally and the long-wheelbase rear space suits family and taxi use."
+   },
+   {
+    "market": "Africa",
+    "reason": "Volkswagen's parts networks are established and the large boot suits taxi operation."
+   },
+   {
+    "market": "Latin America",
+    "reason": "VW has deep regional presence and compact sedans are the volume segment."
+   }
+  ],
+  "export_notes": "LHD standard; the long-wheelbase Sagitar body is built only in China and right-hand drive is not produced. Volkswagen began marketing this car in the Middle East as the Jetta in November 2025, so confirm whether an official VW channel already covers your destination before committing. Supplied through our Volkswagen dealer authorization with factory-traceable invoicing. The 7-speed DSG is a dual-clutch — efficient, but it needs more careful servicing than a torque-converter automatic, particularly in heavy stop-start traffic. Confirm servicing capability in your market before a fleet order.",
+  "rivals": [
+   "Toyota Corolla",
+   "Honda Civic",
+   "Chery Arrizo 8"
+  ],
+  "faqs": [
+   {
+    "q": "How is the Sagitar different from a Jetta?",
+    "a": "It is the long-wheelbase Chinese version — 4,812 mm on a 2,731 mm wheelbase against the shorter European Jetta, with the extra length going into rear passenger space and a 553-litre boot. FAW-Volkswagen built it specifically for Chinese buyers who carry passengers and luggage. Volkswagen now sells this same car in the Middle East under the Jetta name, which tells you how it is positioned outside China. For most export markets it is the more practical of the two cars."
+   },
+   {
+    "q": "Is the DSG a concern?",
+    "a": "It depends on the market and use. Dual-clutch gearboxes are efficient and quick, but they wear faster in heavy stop-start traffic and need specialist servicing that is not available everywhere. For a taxi fleet in a congested city, confirm that local workshops can service a DSG before committing — it is the single most common maintenance issue with these cars."
+   },
+   {
+    "q": "What does the VW authorization give me?",
+    "a": "Factory-traceable invoicing, genuine warranty documentation and allocation priority. Volkswagen is one of the six brands we hold direct dealer authorization for, so these units come through the official channel rather than the parallel market. For a dealer building a business around the badge, that supply relationship is what makes it sustainable."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.carscoops.com/2025/03/vw-updates-sagitar-sedan-in-china-sticks-with-1-5-liter-turbo-power/",
+   "https://en.wikipedia.org/wiki/Volkswagen_Sagitar",
+   "https://www.32cars.ru/en/posts/id26163-vw-sagitar-l-passat-pro-magotan-phev-lavida-pro-at-2026-beijing-auto-show"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "volkswagen",
+  "brand": "Volkswagen",
+  "brand_cn": "大众",
+  "slug": "volkswagen-tiguan-l-pro",
+  "model": "Volkswagen Tiguan L Pro",
+  "model_cn": "大众途观L Pro",
+  "years": "2024–present",
+  "generation_note": "The Tiguan L Pro is SAIC Volkswagen's China version of the third-generation Tiguan (CT1), on sale since 2024. It is sold in China alongside the previous-generation Tiguan L, and the global short-wheelbase Tiguan built in Germany and Mexico is a different, shorter car.",
+  "body": "Mid-size SUV",
+  "fuel": "ICE",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T mild-hybrid TSI (300TSI)",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DSG"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T TSI — front-wheel drive",
+    "power_kw": 162,
+    "power_ps": 220,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DSG"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T TSI — 4MOTION all-wheel drive",
+    "power_kw": 162,
+    "power_ps": 220,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "7-speed DSG"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4735,
+   "width": 1859,
+   "height": 1673,
+   "wheelbase": 2791
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "300TSI — 1.5T mild hybrid, 7-speed DSG",
+   "R-Line — 2.0T, 162 kW, 350 Nm, 7-speed DSG"
+  ],
+  "highlights": [
+   {
+    "title": "Longer than the European Tiguan",
+    "desc": "The China-only L body adds rear legroom over the standard car, which is the compromise most buyers notice first in a mid-size SUV."
+   },
+   {
+    "title": "4MOTION all-wheel drive",
+    "desc": "Volkswagen's proven all-wheel-drive system, useful in markets with winter conditions, sand or poor road surfaces."
+   },
+   {
+    "title": "350 Nm from the 2.0 TSI",
+    "desc": "162 kW and 350 Nm gives genuine mid-size SUV performance, well matched to carrying a full load at highway speed."
+   },
+   {
+    "title": "Authorized Volkswagen supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Long-wheelbase body",
+    "LED headlights",
+    "18\" or 19\" wheels",
+    "Roof rails"
+   ],
+   "interior": [
+    "Digital cockpit",
+    "Extended rear legroom",
+    "Leather upholstery (trim dependent)"
+   ],
+   "safety": [
+    "4MOTION all-wheel drive available",
+    "Multiple airbags",
+    "Driver assistance suite"
+   ]
+  },
+  "positioning": "The Tiguan L Pro is SAIC Volkswagen's China version of the third-generation Tiguan, on sale since 2024 — 4,735 mm on a 2,791 mm wheelbase, against 4,551 mm and 2,681 mm for the global car. The range runs from a 1.5-litre mild-hybrid TSI in the 300TSI to a 162 kW 2.0-litre TSI producing 350 Nm in the R-Line, both through a seven-speed DSG, with 4MOTION all-wheel drive available.\n\nThe extra length goes into rear legroom, which is where mid-size SUVs usually compromise. Combined with the 2.0 TSI's genuine performance and Volkswagen's brand standing, it competes with Japanese rivals on refinement rather than only price. Note that Volkswagen builds the standard short-wheelbase Tiguan in Germany and Mexico with official distribution in most markets, so the two routes are worth comparing. Supplied through our Volkswagen dealer authorization with factory-traceable invoicing and warranty documentation rather than parallel sourcing.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Strong VW standing in the Gulf, mid-size SUV demand, and the 2.0 TSI suits sustained highway heat."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "VW is a trusted badge and 4MOTION suits winter roads and long distances."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Volkswagen has deep regional history and the Tiguan is a well-known nameplate."
+   },
+   {
+    "market": "Latin America",
+    "reason": "VW's regional presence is extensive and mid-size SUVs are a growing segment."
+   }
+  ],
+  "export_notes": "LHD standard; the long-wheelbase L body is China-only and right-hand drive is not produced. Supplied through our Volkswagen authorization with factory-traceable invoicing. Volkswagen also builds the standard Tiguan in Mexico, Germany and elsewhere with official support in most markets — compare the routes, as the Chinese long-wheelbase car offers more rear space while the others may carry local warranty. The DSG needs competent local servicing.",
+  "rivals": [
+   "Toyota RAV4",
+   "Honda CR-V",
+   "Geely Monjaro"
+  ],
+  "faqs": [
+   {
+    "q": "How much bigger is the L than a standard Tiguan?",
+    "a": "The Chinese long-wheelbase body adds meaningfully to rear legroom, which in a mid-size SUV is normally the weak point. SAIC Volkswagen stretched it because Chinese buyers carry rear passengers more than European buyers do. For most export markets that makes the Chinese car the more practical choice — we confirm the exact dimensions on the build sheet as they vary by model year."
+   },
+   {
+    "q": "Chinese or German-built Tiguan?",
+    "a": "Compare both. Volkswagen builds the Tiguan in Germany, Mexico and elsewhere with official distribution and warranty in most markets. The Chinese long-wheelbase car has more rear space and comes through our dealer authorization with factory invoicing. Which is better depends on whether your customer values the extra space or the local warranty network more."
+   },
+   {
+    "q": "Is 4MOTION standard?",
+    "a": "No — it is available on higher trims rather than fitted across the range. Since all-wheel drive is often the main reason to choose a VW SUV in markets with winter or poor roads, we confirm it explicitly on the build sheet rather than assuming. Entry configurations in China are front-wheel drive."
+   }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Volkswagen_Tiguan",
+   "https://www.svw-volkswagen.com/"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "volkswagen",
+  "brand": "Volkswagen",
+  "brand_cn": "大众",
+  "slug": "volkswagen-teramont-pro",
+  "model": "Volkswagen Teramont Pro",
+  "model_cn": "大众途昂Pro",
+  "years": "2025–present",
+  "generation_note": "SAIC Volkswagen launched the Teramont Pro in China in March 2025. It previews the redesigned Volkswagen Atlas for North America, which is a related but separately specified car.",
+  "body": "Full-size seven-seat SUV",
+  "fuel": "ICE",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T TSI (fifth-generation EA888)",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": 400,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 7.6,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "7-speed wet DSG (DQ501)"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 5158,
+   "width": 1991,
+   "height": 1788,
+   "wheelbase": 2980
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T EA888 evo5 — 200 kW, 400 Nm, 7-speed wet DSG, 4MOTION"
+  ],
+  "highlights": [
+   {
+    "title": "Over five metres long",
+    "desc": "5,158 mm on a 2,980 mm wheelbase makes this a genuinely full-size SUV, with a third row adults can actually use rather than an occasional bench."
+   },
+   {
+    "title": "272 PS from the fifth-generation EA888",
+    "desc": "200 kW and 400 Nm through a DQ501 seven-speed wet dual-clutch and 4MOTION, with 0–100 km/h in 7.6 seconds — enough to move seven people and luggage without strain."
+   },
+   {
+    "title": "Sold as the Atlas in North America",
+    "desc": "The Teramont is the same vehicle family Volkswagen sells as the Atlas in the United States, so the engineering is proven in a demanding market."
+   },
+   {
+    "title": "Authorized Volkswagen supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Full-size SUV body",
+    "LED headlights",
+    "19\" or 20\" wheels",
+    "Roof rails"
+   ],
+   "interior": [
+    "Seven seats in three rows (2+3+2, five-seat configuration available)",
+    "Digital cockpit",
+    "Leather upholstery",
+    "Panoramic roof (trim dependent)"
+   ],
+   "safety": [
+    "4MOTION all-wheel drive",
+    "Multiple airbags",
+    "IQ.Pilot driver assistance"
+   ]
+  },
+  "positioning": "The Teramont Pro is SAIC Volkswagen's full-size seven-seat SUV for China, launched in March 2025 — 5,158 mm long and 1,991 mm wide on a 2,980 mm wheelbase, with a 2+3+2 cabin that can also be specified as a five-seater. Power comes from the fifth-generation EA888 2.0-litre TSI with a variable-geometry turbocharger, rated 200 kW and 400 Nm, driving through a DQ501 seven-speed wet dual-clutch and 4MOTION all-wheel drive; 0–100 km/h takes 7.6 seconds.\n\nIt is the same vehicle family Volkswagen sells as the Atlas in North America, so the engineering has been validated in a demanding market. At over five metres with a genuinely usable third row, it serves large families and executive transport where a mid-size seven-seater would be a compromise. Supplied through our Volkswagen dealer authorization with factory invoicing and warranty documentation rather than parallel sourcing.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Full-size SUV demand in the Gulf is exceptional and large families are the norm; VW's standing there is strong."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Multi-generational families and long distances, with 4MOTION suiting winter conditions."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Large SUV appetite and Volkswagen has deep regional history and service coverage."
+   },
+   {
+    "market": "Africa",
+    "reason": "Government and corporate fleet demand where size, seven seats and a German badge all carry weight."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive China-built Teramont Pro is not produced. Supplied through our Volkswagen authorization with factory-traceable invoicing. Volkswagen also builds this vehicle family as the Atlas in North America with official support in those markets — compare routes if your destination is served. The DQ501 is a wet-clutch dual-clutch rather than a torque-converter automatic, so confirm local servicing capability before a fleet order, and confirm the drive configuration on the build sheet. Note the 5,158 mm length against local parking and registration rules, which occasionally causes problems in dense urban markets.",
+  "rivals": [
+   "Toyota Highlander",
+   "Ford Explorer",
+   "Chery Tiggo 9"
+  ],
+  "faqs": [
+   {
+    "q": "Is this the same as the VW Atlas?",
+    "a": "The same vehicle family. Volkswagen sells it as the Atlas in North America and the Teramont in China and other markets, with specification differences between them. That means the engineering has been validated for a demanding market, and mechanical parts commonality with globally sold Atlases is good — useful for independent servicing even though warranty follows our dealer channel."
+   },
+   {
+    "q": "Is the third row genuinely usable?",
+    "a": "Yes, in this size class. At 5,158 mm on a 2,980 mm wheelbase, the third row takes adults rather than only children, which is the distinction that separates a real seven-seater from a mid-size SUV with a token bench. The cabin is a 2+3+2 layout and can also be ordered as a five-seater. It is worth demonstrating physically to a customer comparing against a smaller three-row car — the difference is immediately obvious."
+   },
+   {
+    "q": "Will a five-metre SUV work in my market?",
+    "a": "Worth checking parking and registration rules. In dense urban markets a 5,158 mm vehicle can be awkward and occasionally faces restrictions or higher road-tax brackets. In the Gulf, Central Asia and much of Africa it is entirely normal. We flag this early because it is easier to switch to a smaller model at enquiry stage than after the units ship."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.carscoops.com/2024/09/2026-vw-atlas-revealed-early-as-chinas-new-teramont/",
+   "https://carnewschina.com/2025/03/11/saic-volkswagen-teramont-pro-officially-launched-starting-at-37500-usd/"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "volkswagen",
+  "brand": "Volkswagen",
+  "brand_cn": "大众",
+  "slug": "volkswagen-passat-pro",
+  "model": "Volkswagen Passat Pro",
+  "model_cn": "大众帕萨特Pro",
+  "years": "2024–present",
+  "generation_note": "SAIC Volkswagen showed the Passat Pro at the 2024 Chengdu Motor Show. It is a China-only car and is not the European Passat, which is a smaller, separately engineered model.",
+  "body": "Full-size sedan",
+  "fuel": "ICE",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 162,
+    "power_ps": 220,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed wet DSG"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 5006,
+   "width": 1850,
+   "height": 1489,
+   "wheelbase": 2871
+  },
+  "curb_weight_kg": null,
+  "cargo_l": 506,
+  "trims": [
+   "Pioneer Edition — 2.0T, 162 kW, 350 Nm, 7-speed wet DSG",
+   "Starry Sky Edition — 2.0T, 162 kW, 350 Nm, 7-speed wet DSG"
+  ],
+  "highlights": [
+   {
+    "title": "Over five metres of executive sedan",
+    "desc": "5,006 mm on a 2,871 mm wheelbase puts the Passat Pro in full-size territory, with rear space well beyond the European Passat."
+   },
+   {
+    "title": "Wet-clutch DSG",
+    "desc": "The 7-speed wet-clutch DSG is more durable under load and heat than the dry-clutch version, which matters for fleet and hot-market use."
+   },
+   {
+    "title": "350 Nm from the 2.0 TSI",
+    "desc": "162 kW gives genuine executive-sedan performance, comfortably matched to the car's size and weight."
+   },
+   {
+    "title": "Authorized Volkswagen supply",
+    "desc": "We hold direct dealer authorization for this brand, so supply is factory-invoiced with genuine warranty documentation and allocation priority — not parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Full-size sedan body",
+    "LED headlights",
+    "17\" or 18\" wheels"
+   ],
+   "interior": [
+    "Digital cockpit",
+    "Extended rear legroom",
+    "506-litre boot",
+    "Leather upholstery (trim dependent)"
+   ],
+   "safety": [
+    "Multiple airbags",
+    "Driver assistance suite",
+    "Reversing camera"
+   ]
+  },
+  "positioning": "The Passat Pro is SAIC Volkswagen's full-size sedan for China, shown at the 2024 Chengdu Motor Show — 5,006 mm long, 1,850 mm wide and 1,489 mm tall on a 2,871 mm wheelbase, with a 506-litre boot. The 2.0-litre TSI is rated 162 kW (220 PS) and 350 Nm, driving the front wheels through a seven-speed wet-clutch DSG. China gets two trims, the Pioneer Edition and the Starry Sky Edition.\n\nAt over five metres it is considerably larger than the European Passat, with the extra length going into rear-passenger space. The wet-clutch DSG matters: it handles heat and load better than the dry-clutch units Volkswagen fits to smaller cars, which makes it more suitable for executive fleet and hot-market use. Supplied through our Volkswagen dealer authorization with factory-traceable invoicing and warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Executive sedan demand across the Gulf with strong VW standing and the wet DSG suiting the heat."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Large sedans are the status body style and VW is among the most trusted badges regionally."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Volkswagen has deep regional history and the Passat name carries substantial recognition."
+   },
+   {
+    "market": "Africa",
+    "reason": "Government and corporate fleet demand where a German executive sedan carries institutional weight."
+   }
+  ],
+  "export_notes": "LHD standard; the China-market Passat Pro body is not produced in right-hand drive. Supplied through our Volkswagen authorization with factory-traceable invoicing. Note the Chinese Passat is a different, larger car than the European Passat — a customer familiar with the European model will find this one substantially bigger and differently equipped. The wet-clutch DSG is more durable than the dry-clutch units but still benefits from competent local servicing.",
+  "rivals": [
+   "Toyota Camry",
+   "Honda Accord",
+   "Audi A4L"
+  ],
+  "faqs": [
+   {
+    "q": "Is this the same as the European Passat?",
+    "a": "No — the Chinese Passat Pro is a separate, larger car at 5,006 mm on a 2,871 mm wheelbase, developed for buyers who prioritise rear-seat space. The European Passat is smaller, differently engineered and differently equipped. A customer who knows the European car will find this one noticeably bigger, which is usually welcome but should be set out clearly at the enquiry stage."
+   },
+   {
+    "q": "Why does the wet-clutch DSG matter?",
+    "a": "Volkswagen uses dry-clutch DSGs in smaller cars and wet-clutch units in larger, higher-torque applications. Wet clutches run in oil, which handles heat and load far better — important in hot markets, heavy traffic and fleet use where dry-clutch units have a poorer reliability record. It is a genuine durability advantage worth mentioning."
+   },
+   {
+    "q": "How does it compare with the Audi A6L?",
+    "a": "Both are China-only long-wheelbase German executive sedans. The A6L is larger at 5,142 mm on a 3,066 mm wheelbase and positioned above the Passat Pro in status and price. The Passat Pro offers similar practicality for considerably less money. For fleet buyers the Passat Pro usually makes more sense; for status-driven private buyers, the A6L."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.32cars.ru/en/posts/id26163-vw-sagitar-l-passat-pro-magotan-phev-lavida-pro-at-2026-beijing-auto-show",
+   "https://paultan.org/2024/09/03/2024-volkswagen-passat-pro-debuts-in-china/"
+  ],
+  "official_export_status": "official"
+ }
+]

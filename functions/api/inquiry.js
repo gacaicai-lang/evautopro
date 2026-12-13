@@ -323,6 +323,7 @@ export async function onRequestPost(context) {
             '目标市场': destinationCountry,
             '留言': data.message || '',
             '时间': Date.now(),
+            '表单来源': enriched.source,
             '来源页': enriched.source_page,
             '来源渠道': clean(data.last_touch_source || data.first_touch_source, 100),
           },
@@ -352,7 +353,7 @@ export async function onRequestPost(context) {
               ? `<p style="color:#b91c1c;font-weight:bold;">⚠️ ${escapeHtml(data.email)} 的域名 "${escapeHtml(emailCheck.domain)}" 查不到MX记录，这个邮箱大概率是假的/打错的，回信前先跟WhatsApp核实一下</p>`
               : '') +
             Object.entries(data).map(([k, v]) => `<p><b>${escapeHtml(k)}</b>: ${escapeHtml(v)}</p>`).join('') +
-            `<hr/><p style="color:#6b7280;font-size:12px;">Lead ID: ${escapeHtml(leadId)}<br/>来源页: ${escapeHtml(enriched.source_page) || '(direct)'}<br/>` +
+            `<hr/><p style="color:#6b7280;font-size:12px;">Lead ID: ${escapeHtml(leadId)}<br/>表单来源: ${escapeHtml(enriched.source) || '(未标记)'}<br/>来源页: ${escapeHtml(enriched.source_page) || '(referer 为空)'}<br/>` +
             `目标国家: ${escapeHtml(destinationCountry)}<br/>国家(粗粒度定位): ${escapeHtml(visitorIpCountry)}<br/>时间: ${escapeHtml(enriched.ts)}</p>`,
         }),
       }, 'Resend');

@@ -20,7 +20,25 @@ const {
 
 const lang = Astro.currentLocale ?? 'en';
 const dir = lang === 'ar' ? 'rtl' : 'ltr';
-const fullTitle = title.includes('EV Auto Pro') ? title : `${title} | EV Auto Pro`;
+// Google renders roughly 580px of title, about 60 characters, and truncates the rest — so the
+// brand suffix is worth having only when it fits. An audit on 2026-09-11 found 448 of 584 pages
+// over budget, which meant the suffix was pushing real keywords past the cut on hundreds of pages.
+// Append it when there is room; drop it when the page's own title needs the space.
+const SUFFIX = ' | EV Auto Pro';
+const TITLE_BUDGET = 60;
+const fullTitle = title.includes('EV Auto Pro')
+  ? title
+  : title.length + SUFFIX.length <= TITLE_BUDGET
+    ? `${title}${SUFFIX}`
+    : title;
+
+// Same reasoning for the description: Google shows roughly 920px, about 160 characters. Anything
+// past that is invisible, so trim on a word boundary rather than shipping a sentence nobody sees.
+const DESC_BUDGET = 160;
+const metaDescription =
+  description.length <= DESC_BUDGET
+    ? description
+    : description.slice(0, DESC_BUDGET - 1).replace(/[\s,;:—-]+\S*$/, '') + '…';
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 
 const orgSchema = JSON.stringify({
@@ -28,10 +46,9 @@ const orgSchema = JSON.stringify({
   '@type': 'Organization',
   '@id': 'https://evautopro.com/#organization',
   name: 'EV Auto Pro',
-  legalName: 'Shandong Wencai Import & Export Co., Ltd.',
   url: 'https://evautopro.com/',
   logo: new URL('/favicon.svg', Astro.site).href,
-  email: 'gacaicai@gmail.com',
+  email: 'info@evautopro.com',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Guangzhou',
@@ -50,6 +67,7 @@ const orgSchema = JSON.stringify({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="facebook-domain-verification" content="wq3w4ezqrt2alz9a7dm6vfp02fef88" />
     <meta name="google-site-verification" content="6ChWv-nCVrGXM7Eb_ro3ALBGRW3IsRn5VeeD6LJncIU" />
+    <meta name="google-site-verification" content="bfk8ZaxHK1tFk6kJ90l93TA74STAwcxhqHfphoz6K3I" />
 
     <!-- Google Analytics (GA4) -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-KNFGG3VVS3"></script>
@@ -88,6 +106,9 @@ const orgSchema = JSON.stringify({
         var source = params.get('utm_source') || '';
         if (!source && /chatgpt\.com|chat\.openai\.com/i.test(refHost)) source = 'chatgpt';
         if (!source && /perplexity\.ai/i.test(refHost)) source = 'perplexity';
+        if (!source && /copilot\.microsoft\.com/i.test(refHost)) source = 'copilot';
+        if (!source && /gemini\.google\.com/i.test(refHost)) source = 'gemini';
+        if (!source && /claude\.ai/i.test(refHost)) source = 'claude';
         if (!source && /google\./i.test(refHost)) source = 'google';
         if (!source && /bing\.com/i.test(refHost)) source = 'bing';
         if (!source && refHost && refHost !== window.location.hostname) source = refHost;
@@ -160,6 +181,23 @@ const orgSchema = JSON.stringify({
         var href = link.getAttribute('href') || '';
         if (href.indexOf('wa.me/') !== -1 || href.indexOf('api.whatsapp.com/') !== -1) {
           gtag('event', 'whatsapp_click', { page_path: window.location.pathname });
+          // WhatsApp chats happen off-site, so GA4 alone cannot tie a chat to a page. Prefill only a
+          // short reference naming the page the buyer clicked from and how they reached the site.
+          // Any template wording in the link is dropped on purpose: the buyer writes their own
+          // request, so what arrives is what they actually want, not a guess about the model.
+          try {
+            var waUrl = new URL(link.href);
+            var text = waUrl.searchParams.get('text') || '';
+            if (text.indexOf('[ref:') === -1) {
+              var last = null;
+              try { last = JSON.parse(localStorage.getItem('evauto_last_touch') || 'null'); } catch (_) {}
+              var ref = '[ref: ' + window.location.pathname;
+              if (last && last.source) ref += ' | ' + last.source;
+              if (last && last.landing_page && last.landing_page !== window.location.pathname) ref += ' | landed ' + last.landing_page;
+              waUrl.searchParams.set('text', ref + ']\n');
+              link.href = waUrl.toString();
+            }
+          } catch (_) {}
         } else if (href.indexOf('mailto:') === 0) {
           gtag('event', 'email_click', { page_path: window.location.pathname });
         } else if (href.indexOf('/contact/quote') === 0 || href.indexOf('#inquiry-form') === 0) {
@@ -179,14 +217,14 @@ const orgSchema = JSON.stringify({
     <meta name="generator" content={Astro.generator} />
 
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex,nofollow" />}
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:image" content={new URL(ogImage, Astro.site).href} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang} />
@@ -194,7 +232,7 @@ const orgSchema = JSON.stringify({
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={metaDescription} />
 
     <!-- Inter (body) + Instrument Serif (display italic — editorial automotive accent) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -206,11 +244,19 @@ const orgSchema = JSON.stringify({
     <slot name="head" />
   </head>
   <body class="bg-white text-ink-900 antialiased">
+    <!-- Cloudflare Email Obfuscation rewrites addresses into a JS-only placeholder that AI crawlers cannot read. -->
+    <!--email_off-->
     <Nav />
     <main>
       <slot />
     </main>
     <Footer />
+    <!-- Mobile-only sticky inquiry bar: most buyers browse on phones and the page CTAs sit far down. -->
+    <div id="mobile-cta-bar" class="md:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-2 gap-px bg-ink-200 border-t border-ink-200 shadow-[0_-4px_12px_rgba(0,0,0,0.08)]">
+      <a href="https://wa.me/8615964467914" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 py-3 bg-white text-ink-900 text-sm font-semibold">WhatsApp us</a>
+      <a href="/contact/quote/" class="flex items-center justify-center gap-2 py-3 bg-brand-500 text-white text-sm font-semibold">Get a quote</a>
+    </div>
+    <div class="md:hidden h-12" aria-hidden="true"></div>
     <div id="analytics-consent" class="hidden fixed bottom-4 left-4 right-4 z-50 max-w-2xl mx-auto rounded-xl border border-ink-200 bg-white p-4 shadow-xl text-sm text-ink-700">
       <p>We use Google Analytics to understand site usage and improve inquiries. Attribution data contains no form values. See our <a href="/legal/cookies/" class="text-brand-500 underline">Cookie Policy</a>.</p>
       <div class="mt-3 flex gap-2 justify-end">
@@ -236,5 +282,6 @@ const orgSchema = JSON.stringify({
         });
       })();
     </script>
+    <!--/email_off-->
   </body>
 </html>

@@ -1,0 +1,742 @@
+[
+ {
+  "brand_slug": "chery",
+  "slug": "tiggo-8",
+  "model": "Chery Tiggo 8",
+  "model_cn": "瑞虎8",
+  "years": "2017–present",
+  "generation_note": "The powertrain and dimension figures on this page describe the FIRST generation (2017-2024): 1.5T 115 kW, 1.6T 145 kW, 2.0T 187 kW, plus the 1.5T C-DM plug-in hybrid. Chery launched a SECOND generation in 2025 with revised 1.6T and 2.0T engines and a longer 2,800-2,825 mm wheelbase, exported in some markets as the Lepas L8. We have not yet researched second-generation outputs to the standard we publish, so they are not shown here rather than estimated. Confirm which generation is on the invoice before you order - the two are different cars.",
+  "body": "Mid-size SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 115,
+    "power_ps": 156,
+    "torque_nm": 230,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed manual / CVT / DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.6T petrol",
+    "power_kw": 145,
+    "power_ps": 197,
+    "torque_nm": 290,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 187,
+    "power_ps": 254,
+    "torque_nm": 390,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or 4WD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5T C-DM plug-in hybrid — FWD",
+    "power_kw": 255,
+    "power_ps": 347,
+    "torque_nm": null,
+    "battery_kwh": 18.3,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 90,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "3-speed DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5T C-DM plug-in hybrid — AWD",
+    "power_kw": 368,
+    "power_ps": 500,
+    "torque_nm": null,
+    "battery_kwh": 18.3,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 90,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "3-speed DHT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4745,
+   "width": 1860,
+   "height": 1746,
+   "wheelbase": 2710
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — entry petrol, 5 seats",
+   "1.6T — volume petrol, 5/7 seats",
+   "2.0T — 187 kW, FWD or 4WD",
+   "C-DM PHEV — 18.3 kWh, 90 km WLTP electric"
+  ],
+  "highlights": [
+   {
+    "title": "Seven seats at a five-seat price",
+    "desc": "The three-row Tiggo 8 undercuts every Japanese and Korean seven-seater in its class. In markets where families are large and budgets are tight, the seat count alone closes sales."
+   },
+   {
+    "title": "Assembled in seven countries",
+    "desc": "Chery builds the Tiggo 8 in Brazil, Indonesia, Malaysia, Iran, Pakistan and Russia as well as China. Local assembly means the model already carries type approval in those markets and parts channels exist."
+   },
+   {
+    "title": "Petrol or plug-in hybrid on one body",
+    "desc": "The same car is available as a straightforward 1.5T petrol or a 255 kW C-DM plug-in hybrid with 90 km of electric range. One showroom, two very different buyers."
+   },
+   {
+    "title": "Proven in Russia and the CIS",
+    "desc": "Chery is consistently among the top-selling Chinese brands in Russia, and the Tiggo 8 is one of the reasons. Cold-weather durability is established rather than theoretical."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "Roof rails",
+    "18\" or 19\" alloy wheels (trim dependent)",
+    "Panoramic sunroof (trim dependent)"
+   ],
+   "interior": [
+    "Dual 12.3\" displays",
+    "LION 4.0 infotainment",
+    "8-speaker Sony audio (Plus variants)",
+    "Six- or seven-seat layouts"
+   ],
+   "safety": [
+    "Level 2 driver assistance (trim dependent)",
+    "360-degree camera (trim dependent)",
+    "Multiple airbags"
+   ]
+  },
+  "positioning": "The Tiggo 8 is Chery's mid-size family SUV and one of the highest-volume Chinese vehicles in export markets. It has run since 2017 through several revisions — Tiggo 8, 8 Pro, Pro Max and the C-DM plug-in hybrid — with engines from a 115 kW 1.5-litre turbo up to a 187 kW 2.0-litre turbo, plus a 255 kW plug-in hybrid, and five, six or seven seats.\n\nIts strength for an importer is maturity. Chery assembles the Tiggo 8 locally in Brazil, Indonesia, Malaysia, Iran, Pakistan and Russia, and retails it in Australia, the UK, Spain, Mexico, the Philippines, South Africa and Thailand. That means the model already meets several major certification regimes and has established parts flow. It competes against the Honda CR-V, Nissan X-Trail and Mitsubishi Outlander on space and equipment while sitting well below them on price.",
+  "best_markets": [
+   {
+    "market": "Russia and the CIS",
+    "reason": "Chery is a top-selling Chinese brand there, with local assembly in St Petersburg and proven cold-weather service history."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Brazilian assembly at Anápolis and Mexican retail presence mean homologation routes are established for the region."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Local assembly in Indonesia and Malaysia; large-family seven-seat demand is the core of the segment."
+   },
+   {
+    "market": "Middle East and Africa",
+    "reason": "South Africa and Gulf markets take Chery officially; the 2.0T engine suits high-speed highway use in hot climates."
+   }
+  ],
+  "export_notes": "LHD is standard; right-hand-drive availability is not confirmed for every variant, so verify before quoting Australia, South Africa or Southeast Asian RHD markets — Chery does supply RHD in some of them through its own distributors. Because Chery assembles this model locally in several countries, check whether your destination is served by a Chery plant or distributor first: where it is, you are competing with the manufacturer's own channel and factory warranty follows that channel. The plug-in hybrid needs no charging infrastructure to function but delivers its economy benefit only when charged. Generation check: this page documents the first-generation Tiggo 8. A second generation arrived in 2025 and is what current China guide prices refer to, so a price quoted against those figures will not match the car described here. Ask us to confirm the generation, model year and engine on the build sheet.",
+  "rivals": [
+   "Honda CR-V",
+   "Nissan X-Trail",
+   "Mitsubishi Outlander"
+  ],
+  "faqs": [
+   {
+    "q": "Which Tiggo 8 engine should I order for my market?",
+    "a": "The 1.6T at 145 kW is the volume choice and balances performance against fuel cost and duty brackets in most markets. Order the 1.5T where import duty is calculated on engine displacement and the lower bracket matters, and the 2.0T at 187 kW where customers expect highway performance — commonly the Gulf and Russia. The C-DM plug-in hybrid suits markets with fuel-price pressure and at least some charging availability."
+   },
+   {
+    "q": "Can I order the Tiggo 8 with seven seats?",
+    "a": "Yes. The Tiggo 8 is offered in five-, six- and seven-seat configurations, and the seven-seat version is the reason the model sells as well as it does in family-oriented markets. Seat count is a factory build option, not a modification, so it must be specified at order time. Tell us the split you want across a container and we will confirm the production slot for that configuration."
+   },
+   {
+    "q": "Is Chery already selling the Tiggo 8 in my country?",
+    "a": "Chery assembles this model locally in Brazil, Indonesia, Malaysia, Iran, Pakistan and Russia, and retails it officially in Australia, the UK, Spain, Mexico, the Philippines, South Africa and Thailand. Where a Chery plant or distributor exists, you would be competing against the manufacturer's own channel and any factory warranty is tied to it. Send us your destination and we will confirm Chery's presence before you commit."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chery_Tiggo_8",
+   "https://www.cheryinternational.com/"
+  ]
+ },
+ {
+  "brand_slug": "chery",
+  "slug": "tiggo-7",
+  "model": "Chery Tiggo 7",
+  "model_cn": "瑞虎7",
+  "years": "2020–present",
+  "generation_note": "Current generation covers Tiggo 7 Pro and Pro Max plus mild-hybrid and C-DM plug-in hybrid versions. Export markets receive a 1-speed DHT on the plug-in hybrid where China gets a 3-speed unit.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol (230T)",
+    "power_kw": 116,
+    "power_ps": 158,
+    "torque_nm": 230,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed manual / CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.6T petrol (290T)",
+    "power_kw": 147,
+    "power_ps": 200,
+    "torque_nm": 290,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5T C-DM plug-in hybrid",
+    "power_kw": 240,
+    "power_ps": 326,
+    "torque_nm": 545,
+    "battery_kwh": 18.3,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 93,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "3-speed DHT (1-speed DHT on export)"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4500,
+   "width": 1842,
+   "height": 1746,
+   "wheelbase": 2670
+  },
+  "curb_weight_kg": 1465,
+  "cargo_l": null,
+  "trims": [
+   "1.5T 230T — entry petrol, manual or CVT",
+   "1.6T 290T — 147 kW, 7-speed DCT, FWD or AWD",
+   "48V mild hybrid",
+   "C-DM PHEV — 240 kW, 18.3 kWh, 93 km electric"
+  ],
+  "highlights": [
+   {
+    "title": "Chery's global volume model",
+    "desc": "The Tiggo 7 is the compact SUV Chery leads with in most new markets. It is assembled in seven countries and sold across Europe, Latin America, Southeast Asia, Russia and the Middle East."
+   },
+   {
+    "title": "545 Nm from the plug-in hybrid",
+    "desc": "The C-DM version produces 240 kW and 545 Nm with 93 km of electric range — outputs that belong to a much more expensive car and a strong differentiator against Japanese rivals."
+   },
+   {
+    "title": "Four powertrains, one body",
+    "desc": "Petrol, mild hybrid and plug-in hybrid on the same platform. A dealer can cover budget buyers and fuel-conscious buyers from one order."
+   },
+   {
+    "title": "Assembled in Europe",
+    "desc": "Chery builds this model at Barcelona under the Ebro brand as well as in Brazil, Indonesia, Malaysia, Iran and Russia — evidence that it meets European construction standards."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "Roof rails",
+    "17\" or 18\" alloy wheels",
+    "Panoramic sunroof (trim dependent)"
+   ],
+   "interior": [
+    "Chery LION 4.0 infotainment",
+    "Apple CarPlay and Baidu CarLife",
+    "Dual-screen layout (trim dependent)",
+    "Synthetic leather upholstery"
+   ],
+   "safety": [
+    "48V mild-hybrid system (MHEV trims)",
+    "Level 2 driver assistance (trim dependent)",
+    "Multiple airbags",
+    "Reversing camera"
+   ]
+  },
+  "positioning": "The Tiggo 7 is Chery's compact SUV and the model the company uses to enter new markets. At 4,500 mm on a 2,670 mm wheelbase it sits directly against the Haval Jolion, MG HS and Toyota Corolla Cross, with petrol engines of 116 kW and 147 kW, a 48-volt mild hybrid, and a 240 kW C-DM plug-in hybrid producing 545 Nm with 93 km of electric range.\n\nFor an importer it is one of the most established Chinese vehicles available. Chery assembles it in China, Brazil, Indonesia, Malaysia, Iran, Russia and Spain, and sells it in Australia, Poland, Mexico, the Philippines, South Africa and across the Middle East. That breadth means type approval already exists against several standards and spare parts move through real channels — the two things that most often go wrong on a first import programme.",
+  "best_markets": [
+   {
+    "market": "Russia and the CIS",
+    "reason": "Two Russian assembly sites and consistent top-five Chinese brand sales; cold-weather service experience is established."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Brazilian assembly by Caoa Chery and retail presence in Mexico as Chirey give a known homologation route."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Assembled in Indonesia and Malaysia; the compact footprint suits dense urban markets."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Established Chery market where the 1.6T's highway performance and air-conditioning capacity matter in heat."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive is supplied by Chery to some markets through its own distributors but is not confirmed for every variant — verify before quoting an RHD country. Note the plug-in hybrid uses a 3-speed DHT in China and a 1-speed DHT on export builds, so performance figures quoted from Chinese sources may not match the car your customer receives. Chery has local assembly in seven countries; where your destination is one of them, the manufacturer's own channel holds the warranty and you are competing with it.",
+  "rivals": [
+   "Haval Jolion",
+   "MG HS",
+   "Toyota Corolla Cross"
+  ],
+  "faqs": [
+   {
+    "q": "How does the Tiggo 7 differ from the Tiggo 8?",
+    "a": "The Tiggo 7 is the compact car at 4,500 mm with five seats; the Tiggo 8 is the mid-size car at up to 4,745 mm with five, six or seven seats. They share engines and much of the interior technology. Order the Tiggo 7 for urban markets and single buyers, and the Tiggo 8 where families need a third row. Many dealers stock both, since the price gap is smaller than the size difference suggests."
+   },
+   {
+    "q": "Is the plug-in hybrid version the same in export specification?",
+    "a": "Not exactly. The China-market C-DM uses a 3-speed dedicated hybrid transmission while export builds have been supplied with a 1-speed DHT. Combined output is quoted at 240 kW with 545 Nm and 93 km of electric range on the Chinese car. We confirm the exact transmission and output figures on the build sheet for your units before the order, because quoting Chinese figures on an export car creates a problem at delivery."
+   },
+   {
+    "q": "What does the 48-volt mild hybrid actually change?",
+    "a": "The MHEV system adds a small 48-volt battery and starter-generator to the 1.5-litre turbo engine. It smooths stop-start, recovers some braking energy and reduces fuel consumption modestly — typically a single-digit percentage. It is not a plug-in system and cannot drive the car on electricity alone. Where customers want genuine electric running, the C-DM plug-in hybrid with 93 km of electric range is the version to quote."
+   }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chery_Tiggo_7",
+   "https://www.cheryinternational.com/"
+  ]
+ },
+ {
+  "brand_slug": "chery",
+  "slug": "tiggo-9",
+  "model": "Chery Tiggo 9",
+  "model_cn": "瑞虎9",
+  "years": "2023–present (China), 2024–present (export)",
+  "generation_note": "Rebadged as the Jaecoo J8 in some markets. Offered as a five-seater and a three-row seven-seater.",
+  "body": "Large SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 195,
+    "power_ps": 265,
+    "torque_nm": 400,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or 4WD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "PHEV",
+    "label": "C-DM plug-in hybrid — 34.46 kWh CATL LFP",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 34.46,
+    "range_km": 1400,
+    "range_standard": "CLTC",
+    "electric_range_km": 210,
+    "accel_0_100_s": 4.5,
+    "top_speed_kmh": null,
+    "drive": "FWD or 4WD",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4850,
+   "width": 1930,
+   "height": 1712,
+   "wheelbase": 2820
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T petrol — 195 kW, 8-speed automatic",
+   "C-DM PHEV — 34.46 kWh, 210 km CLTC electric, 1,400 km combined"
+  ],
+  "highlights": [
+   {
+    "title": "210 km of electric range in an SUV",
+    "desc": "The 34.46 kWh CATL pack gives the plug-in hybrid version genuine electric-only capability for a full working week of commuting, with 1,400 km CLTC combined range for long trips."
+   },
+   {
+    "title": "4.5 seconds to 100 km/h",
+    "desc": "The plug-in hybrid accelerates like a performance car while carrying seven people. That number sells the car in showrooms against far more expensive rivals."
+   },
+   {
+    "title": "Flagship equipment level",
+    "desc": "Dual curved 12.3-inch screens on a Snapdragon 8155 processor, 14-speaker Sony audio, CDC adaptive damping and 20-inch wheels — specification usually found two price classes higher."
+   },
+   {
+    "title": "18-minute fast charge",
+    "desc": "30 to 80 percent in 18 minutes makes the plug-in hybrid practical to charge during a lunch stop rather than overnight only."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "20\" alloy wheels",
+    "LED headlights",
+    "Roof rails",
+    "Panoramic sunroof"
+   ],
+   "interior": [
+    "Dual curved 12.3\" displays",
+    "Qualcomm Snapdragon 8155 processor",
+    "14-speaker Sony surround audio",
+    "Five- or seven-seat layouts"
+   ],
+   "safety": [
+    "CDC adaptive damping",
+    "CATL LFP battery (PHEV)",
+    "Level 2 driver assistance",
+    "360-degree camera"
+   ]
+  },
+  "positioning": "The Tiggo 9 is Chery's flagship SUV, a 4,850 mm three-row car on a 2,820 mm wheelbase, offered with a 195 kW 2.0-litre turbo petrol engine or a C-DM plug-in hybrid using a 34.46 kWh CATL battery for 210 km of electric range and 1,400 km combined on the CLTC cycle. The plug-in hybrid reaches 100 km/h in 4.5 seconds.\n\nIt is positioned as a budget alternative to a Toyota RAV4 Hybrid or a mid-size premium SUV, and is rebadged as the Jaecoo J8 in some markets. Official export presence so far is narrower than for the Tiggo 7 and 8 — Malaysia, Indonesia and Iran are confirmed — which means there is more open territory for an independent importer than with Chery's older volume models, but also that homologation for a new market may need to be established rather than inherited.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Large-SUV preference, long highway distances and buyers who compare equipment level against premium imports."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Malaysia and Indonesia are confirmed export markets; seven-seat demand is strong across the region."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Sparse Chery flagship coverage leaves an opening, and the plug-in hybrid's 210 km electric range works even with limited charging."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Growing appetite for large Chinese SUVs where Japanese equivalents carry a substantial price premium."
+   }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not confirmed by the manufacturer for this model, so verify before quoting an RHD market. The model is sold as the Jaecoo J8 in some countries — check which badge your market expects, as it affects both marketing and parts ordering. Charging on China-market cars is GB/T. Confirmed export markets so far are Malaysia, Indonesia and Iran, so for other destinations homologation may need to be established from scratch rather than inherited from an existing Chery approval.",
+  "rivals": [
+   "Toyota RAV4 Hybrid",
+   "Haval H9",
+   "Jetour X90 Plus"
+  ],
+  "faqs": [
+   {
+    "q": "Is the Tiggo 9 the same car as the Jaecoo J8?",
+    "a": "Yes. Jaecoo is Chery's separate brand for certain markets, and the J8 is the Tiggo 9 with different badging and front-end styling. Which badge you receive depends on the destination market and how Chery has structured its distribution there. It matters for parts ordering and marketing material, so we confirm the exact badge and specification on the invoice before production starts."
+   },
+   {
+    "q": "How useful is 210 km of electric range in practice?",
+    "a": "It covers a full week of typical commuting on electricity alone, which is the threshold at which a plug-in hybrid genuinely changes a customer's fuel bill rather than just marketing well. Combined CLTC range is 1,400 km, so long trips need no planning at all. Charging 30 to 80 percent takes 18 minutes on DC. For markets with partial charging coverage this is a stronger proposition than a full battery-electric SUV."
+   },
+   {
+    "q": "Which version suits a market with no charging infrastructure?",
+    "a": "The 2.0-litre turbo petrol with the 8-speed automatic. It produces 195 kW and 400 Nm, drives the front or all four wheels, and needs nothing beyond a fuel station. The plug-in hybrid still works without charging — it runs as a hybrid — but the customer pays for a 34.46 kWh battery they never use. Where charging is genuinely absent, quote the petrol car."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chery_Tiggo_9",
+   "https://www.cheryinternational.com/"
+  ]
+ },
+ {
+  "brand_slug": "chery",
+  "slug": "arrizo-8",
+  "model": "Chery Arrizo 8",
+  "model_cn": "艾瑞泽8",
+  "years": "2022–present",
+  "body": "Mid-size sedan",
+  "generation_note": null,
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.6T petrol",
+    "power_kw": 145,
+    "power_ps": 197,
+    "torque_nm": 290,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 186,
+    "power_ps": 253,
+    "torque_nm": 390,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4780,
+   "width": 1843,
+   "height": 1469,
+   "wheelbase": 2790
+  },
+  "curb_weight_kg": 1471,
+  "cargo_l": null,
+  "trims": [
+   "1.6T — 145 kW, volume specification",
+   "2.0T — 186 kW, performance specification"
+  ],
+  "highlights": [
+   {
+    "title": "Camry size, compact-car price",
+    "desc": "At 4,780 mm on a 2,790 mm wheelbase the Arrizo 8 is dimensionally a Toyota Camry rival, and Russian reviewers measure it against the Camry and Kia K5 directly. It lands well below both on price."
+   },
+   {
+    "title": "186 kW from the 2.0T",
+    "desc": "The larger engine produces 186 kW and 390 Nm through a 7-speed dual-clutch — outputs that make it credible as an executive or taxi-fleet sedan rather than an economy car."
+   },
+   {
+    "title": "Light for its size",
+    "desc": "At 1,428–1,471 kg the Arrizo 8 is notably light for a mid-size sedan, which helps fuel consumption and keeps running costs down for fleet operators."
+   },
+   {
+    "title": "Established in Russia and Iran",
+    "desc": "Both are confirmed export markets where Chery sedans already have service coverage — the practical difference between a car that can be maintained locally and one that cannot."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "17\" or 18\" alloy wheels",
+    "Sunroof (trim dependent)"
+   ],
+   "interior": [
+    "Large central touchscreen",
+    "Digital instrument cluster",
+    "Synthetic leather upholstery"
+   ],
+   "safety": [
+    "Multiple airbags",
+    "Reversing camera",
+    "Driver assistance (trim dependent)"
+   ]
+  },
+  "positioning": "The Arrizo 8 is Chery's mid-size sedan, a 4,780 mm four-door on a 2,790 mm wheelbase powered by a 145 kW 1.6-litre turbo or a 186 kW 2.0-litre turbo, both through a 7-speed dual-clutch transmission. Russian press place it against the Toyota Camry and Kia K5 — accurate on size, but the price sits far below either.\n\nIt suits two clear buyer types: private buyers in markets where a large sedan still signals status, and fleet or taxi operators who need space and low running cost. Confirmed export markets are Russia, Iran and Mexico, which is narrower than Chery's SUV range, so availability for other destinations should be confirmed per order. Related to it is the Fulwin A8 plug-in hybrid, which shares much of the body but adds an electrified drivetrain.",
+  "best_markets": [
+   {
+    "market": "Russia and the CIS",
+    "reason": "Confirmed export market with existing Chery service coverage; large sedans remain popular where SUVs dominate elsewhere."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Sedan demand for both private and fleet use, and the 2.0T engine suits sustained highway speeds in heat."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Mexico is a confirmed market; taxi and ride-hailing fleets need mid-size sedans at low capital cost."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Buyers compare against used Japanese and Korean sedans; a new car at similar money is an easy argument."
+   }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not confirmed for this model — verify before quoting an RHD market. Confirmed export markets are Russia, Iran and Mexico, so for other destinations homologation may need to be established rather than inherited. If your customer wants an electrified sedan of similar size, the Fulwin A8 and A8L plug-in hybrids share much of this car's body and are worth quoting alongside it.",
+  "rivals": [
+   "Toyota Camry",
+   "Kia K5",
+   "MG7"
+  ],
+  "faqs": [
+   {
+    "q": "Is the Arrizo 8 big enough to compete with a Camry?",
+    "a": "Dimensionally yes. At 4,780 mm long, 1,843 mm wide and on a 2,790 mm wheelbase it sits in the same class, and Russian reviewers benchmark it directly against the Camry and Kia K5. Rear-seat space is competitive. What differs is brand perception and resale value, which is why the price gap exists — and why it works well for fleet buyers who care about capital cost and running cost rather than residuals."
+   },
+   {
+    "q": "Which engine is right for taxi or fleet use?",
+    "a": "The 1.6T at 145 kW. It provides adequate performance for city and intercity work with lower fuel consumption and, in many markets, a lower duty bracket than the 2.0T. Reserve the 186 kW 2.0T for private buyers who want performance, or for markets like the Gulf where sustained high-speed highway driving with air conditioning at full load makes the larger engine worth its running cost."
+   },
+   {
+    "q": "What is the difference between the Arrizo 8 and the Fulwin A8?",
+    "a": "The Arrizo 8 is the conventional petrol sedan with 1.6T and 2.0T engines. The Fulwin A8 and longer A8L are the plug-in hybrid versions built on closely related architecture, using Chery's C-DM system with a 1.5-litre engine and an 18.67 kWh battery. If your customers want a large sedan with low fuel cost and some electric running, quote the Fulwin. If they want simplicity and no charging dependency at all, quote the Arrizo 8."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chery_Arrizo_8",
+   "https://www.cheryinternational.com/"
+  ]
+ },
+ {
+  "brand_slug": "chery",
+  "slug": "fulwin-a8l",
+  "model": "Chery Fulwin A8L",
+  "model_cn": "风云A8L",
+  "years": "2024–present",
+  "generation_note": "The A8L is the long-wheelbase version of the Fulwin A8. Chery markets it as one of the longest-range plug-in hybrids available; verify the exact battery and range for the specific build being quoted, as two battery sizes are offered.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "C-DM 5.0 with 9.53 kWh LFP — entry",
+    "power_kw": 225,
+    "power_ps": 306,
+    "torque_nm": null,
+    "battery_kwh": 9.53,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 70,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "1-speed DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "C-DM 5.0 with 18.67 kWh LFP — long range",
+    "power_kw": 265,
+    "power_ps": 360,
+    "torque_nm": null,
+    "battery_kwh": 18.67,
+    "range_km": 2100,
+    "range_standard": "CLTC",
+    "electric_range_km": 145,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "1-speed DHT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4790,
+   "width": 1843,
+   "height": 1487,
+   "wheelbase": 2790
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "9.53 kWh — 70 km CLTC electric",
+   "18.67 kWh — 145 km CLTC electric, 2,100 km+ combined"
+  ],
+  "highlights": [
+   {
+    "title": "Over 2,000 km of combined range",
+    "desc": "Chery claims more than 2,100 km CLTC from the 18.67 kWh version — among the longest of any plug-in hybrid on sale. For markets with long distances between fuel stops, that is a concrete selling point rather than a specification-sheet number."
+   },
+   {
+    "title": "145 km on electricity alone",
+    "desc": "Enough for a full week of urban commuting without using fuel, while the engine removes any range anxiety for intercity trips."
+   },
+   {
+    "title": "No charging infrastructure required",
+    "desc": "The C-DM 5.0 system runs as a conventional hybrid when the battery is depleted. Customers in markets with no public charging still get a working, efficient car."
+   },
+   {
+    "title": "Long-wheelbase sedan comfort",
+    "desc": "At 4,790 mm on a 2,790 mm wheelbase, rear-seat space is competitive with mid-size Japanese sedans — relevant for chauffeur and executive fleet use."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED headlights",
+    "Alloy wheels",
+    "Long-wheelbase body"
+   ],
+   "interior": [
+    "Central touchscreen infotainment",
+    "Digital instrument cluster"
+   ],
+   "safety": [
+    "LFP battery pack",
+    "Driver assistance (trim dependent)"
+   ]
+  },
+  "positioning": "The Fulwin A8L is the long-wheelbase plug-in hybrid sedan in Chery's Fulwin line, using the C-DM 5.0 hybrid system with a 1.5-litre engine and a choice of 9.53 kWh or 18.67 kWh LFP battery. The larger pack delivers 145 km of electric-only range on the CLTC cycle and a claimed combined range of more than 2,100 km, which Chery promotes as among the longest of any plug-in hybrid.\n\nFor export it occupies a specific and useful niche: markets that want low running cost and modern electrified technology but have little or no charging infrastructure. The car works perfectly well without ever being plugged in, and works better when it is. It is a China-market model with limited confirmed export presence so far, so homologation for a new destination will usually need to be established rather than inherited.",
+  "best_markets": [
+   {
+    "market": "Central Asia",
+    "reason": "Long distances between cities and minimal charging infrastructure — exactly the conditions a long-range plug-in hybrid is built for."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Fuel is cheap but sedan buyers increasingly want electrified technology; the car delivers it without depending on chargers."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Cold weather degrades battery-electric range badly; a plug-in hybrid avoids the problem entirely while still offering electric running."
+   },
+   {
+    "market": "Southeast Asia",
+    "reason": "Fuel-price sensitivity and urban commuting patterns suit 145 km of electric range with petrol backup for longer trips."
+   }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not confirmed for this model. This is a China-market car with limited confirmed official export presence, so it moves through the parallel-export channel for most destinations — homologation, warranty and after-sales all need to be arranged rather than inherited from a manufacturer distributor, and we will be explicit about that before you order. Charging is GB/T. Two battery sizes exist with very different electric ranges (70 km versus 145 km), so specify which one you are quoting.",
+  "rivals": [
+   "BYD Qin L",
+   "Toyota Camry Hybrid",
+   "Geely Galaxy Star 8"
+  ],
+  "faqs": [
+   {
+    "q": "Is 2,100 km of combined range a realistic figure?",
+    "a": "It is the manufacturer's CLTC figure for the 18.67 kWh version, and CLTC is an optimistic cycle — real-world results will be lower, as they are for every manufacturer. What the number does tell you accurately is that this car is designed for very long intervals between fuel stops, with a large tank and an efficient hybrid system. We quote the manufacturer figure with its standard attached so your customers can compare it fairly against other CLTC-rated cars."
+   },
+   {
+    "q": "Which battery version should I order?",
+    "a": "The 18.67 kWh version in almost every case: 145 km of electric range against 70 km, more power at 265 kW versus 225 kW, and the headline combined range that makes the car interesting. The 9.53 kWh entry version only makes sense where landed cost is the single deciding factor and the customer has no intention of charging the car at all — in which case a conventional petrol sedan is usually the better recommendation."
+   },
+   {
+    "q": "Can this car be exported to my market officially?",
+    "a": "The Fulwin A8L is primarily a China-market model, and confirmed official export presence is limited. In practice that means units move through China's parallel-export channel for most destinations: we source the vehicles, handle export and destination documentation and shipping, but manufacturer warranty and after-sales support are not automatically available in your country. We will say plainly whether official channels exist for your market before you commit to an order."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2024/12/17/chery-fulwin-a8l-worlds-longest-ranged-phev-launches/",
+   "https://data.carnewschina.com/database/chery/fengyun-a8l/2025/params"
+  ]
+ }
+]

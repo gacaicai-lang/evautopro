@@ -1,0 +1,452 @@
+[
+ {
+  "brand_slug": "byd",
+  "slug": "atto-3",
+  "model": "BYD Atto 3",
+  "model_cn": "元PLUS",
+  "years": "2022–present",
+  "generation_note": "Figures below are the first-generation Atto 3 (Yuan Plus) that BYD exports today. A redesigned China-market Yuan Plus launched in April 2026 with a 68.5 kWh pack and 630 km CLTC, and a European Atto 3 Evo uses a 74.8 kWh pack — confirm which version is being offered before ordering.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "49.92 kWh Blade LFP — Standard Range",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 310,
+    "battery_kwh": 49.92,
+    "range_km": 430,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.9,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "60.48 kWh Blade LFP — Extended Range",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 310,
+    "battery_kwh": 60.48,
+    "range_km": 510,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.3,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4455, "width": 1875, "height": 1615, "wheelbase": 2720 },
+  "curb_weight_kg": 1750,
+  "cargo_l": 440,
+  "trims": [
+   "Standard Range — 49.92 kWh, 430 km CLTC (345 km WLTP)",
+   "Extended Range — 60.48 kWh, 510 km CLTC (420 km WLTP)"
+  ],
+  "highlights": [
+   { "title": "The most widely homologated Chinese EV", "desc": "BYD sells the Atto 3 officially in more than 20 countries across Europe, Asia-Pacific, Latin America and Africa. Type approval and parts channels already exist in most markets, which removes the biggest unknown from an import programme." },
+   { "title": "Blade LFP battery", "desc": "The cell-to-body Blade pack uses lithium iron phosphate chemistry — no nickel or cobalt, strong thermal stability and a long cycle life. It is the same pack family BYD supplies to other automakers." },
+   { "title": "Purpose-built RHD line", "desc": "BYD committed a dedicated right-hand-drive production line for the Atto 3 at launch, which is why it reached Australia, Japan, Thailand and the UK early. RHD units are a factory product, not a conversion." },
+   { "title": "3.6 kW vehicle-to-load", "desc": "V2L output turns the car into a mobile power source — a genuine selling point in markets with unstable grid supply, and a feature buyers notice in a showroom demonstration." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "17\" or 18\" alloy wheels", "Roof rails", "Panoramic glass roof (trim dependent)"],
+   "interior": ["12.8\" rotating Android infotainment (15.6\" optional)", "5\" digital instrument cluster", "Synthetic leather upholstery", "3.6 kW V2L outlet"],
+   "safety": ["Blade LFP battery pack", "MacPherson front / multi-link rear suspension", "Level 2 driver assistance (market dependent)", "360-degree camera (trim dependent)"]
+  },
+  "positioning": "The Atto 3 is the car that made BYD a global brand. Sold in China as the Yuan Plus, it is a compact five-door electric SUV built on BYD's e-Platform 3.0 with the Blade LFP battery, and it competes directly with the MG ZS EV, Chery Omoda E5 and Hyundai Kona Electric. Two battery sizes cover most use cases: 49.92 kWh for city fleets and 60.48 kWh where longer legs matter.\n\nFor an importer it is the lowest-risk Chinese EV on the market. BYD already retails it officially in Europe, the UK, Japan, Australia, Brazil, Thailand, Indonesia, Malaysia, Singapore, South Africa, India, Pakistan and more, so the model has been homologated to a wide range of standards and has a real service network in many countries. That also means you are quoting against BYD's own local distributor in those markets — the opportunity is strongest where BYD has no official presence yet.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Thailand, Indonesia, Malaysia, Vietnam and the Philippines are established Atto 3 markets with local assembly in Thailand and existing parts flow." },
+   { "market": "Latin America", "reason": "Brazil, Ecuador and Costa Rica are official markets; Brazilian INMETRO homologation already exists for the model." },
+   { "market": "Africa", "reason": "South Africa takes RHD units officially. Neighbouring RHD markets can be served from the same factory specification." },
+   { "market": "Central Asia and the CIS", "reason": "No official BYD retail presence in several of these markets, so an independent importer is not competing with the manufacturer's own distributor." }
+  ],
+  "export_notes": "LHD and factory RHD both available — BYD runs a dedicated RHD line for this model. Charging is GB/T on China-market units and CCS2 on European/Australian specification; confirm which connector your market requires before the order is placed, as it is a factory build option, not a retrofit. DC fast charging is 70–88 kW on standard cars. Note that BYD sells this model officially in over 20 countries; where an official distributor exists, warranty and after-sales are tied to that channel and will not follow a parallel-imported unit.",
+  "rivals": ["MG ZS EV", "Chery Omoda E5", "Hyundai Kona Electric"],
+  "faqs": [
+   { "q": "Is the Atto 3 available in right-hand drive from the factory?", "a": "Yes. BYD dedicated a production line to right-hand-drive Atto 3 output when the model launched for export, and it is sold in RHD form in Australia, New Zealand, Japan, Thailand, Malaysia, Singapore, South Africa, India, Pakistan, Nepal and Sri Lanka. RHD is a factory build, not an aftermarket conversion, so quality and homologation match the LHD car. Lead times for RHD batches are usually longer than LHD — tell us your market early so we can confirm the production slot." },
+   { "q": "What is the difference between the Yuan Plus and the Atto 3?", "a": "They are the same vehicle. Yuan Plus (元PLUS) is the China domestic name and Atto 3 is the export name. Domestic units carry GB/T charging ports and Chinese-language software by default; export-specification cars have the connector and language pack for their destination. When you order through us we confirm which build the units are, because a domestic-market car sent to a CCS2 country needs a charging adapter." },
+   { "q": "Which battery should I order for my market?", "a": "The 49.92 kWh Standard Range gives 430 km CLTC and suits urban fleets, taxi work and dense markets with good charging. The 60.48 kWh Extended Range gives 510 km CLTC and is the safer choice where charging is sparse or distances between cities are long. On WLTP, the same two cars rate 345 km and 420 km respectively — quote the WLTP figure in Europe and the CLTC figure in Asia, since customers compare against local norms." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BYD_Atto_3",
+   "https://carnewschina.com/2026/04/24/all-new-byd-atto-3-debuts-in-china-with-326-hp-630-km-range-and-flash-charging/"
+  ]
+ },
+ {
+  "brand_slug": "byd",
+  "slug": "dolphin",
+  "model": "BYD Dolphin",
+  "model_cn": "海豚",
+  "years": "2021–present",
+  "generation_note": "A facelifted China-market car arrived in 2025 with a longer 4,280 mm body and BYD's God's Eye C driver-assistance package. Export cars have historically used the 4,290 mm global body.",
+  "body": "Compact hatchback",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "30.72 kWh Blade LFP — entry",
+    "power_kw": 70,
+    "power_ps": 95,
+    "torque_nm": 180,
+    "battery_kwh": 30.72,
+    "range_km": 301,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": 12.3,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "44.9 kWh Blade LFP — mid",
+    "power_kw": 130,
+    "power_ps": 177,
+    "torque_nm": 290,
+    "battery_kwh": 44.9,
+    "range_km": 405,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.5,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "60.48 kWh Blade LFP — long range (export)",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 310,
+    "battery_kwh": 60.48,
+    "range_km": 427,
+    "range_standard": "WLTP",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.0,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4290, "width": 1770, "height": 1570, "wheelbase": 2700 },
+  "curb_weight_kg": 1658,
+  "cargo_l": null,
+  "trims": [
+   "30.72 kWh — 301 km NEDC, city specification",
+   "44.9 kWh — 401–405 km NEDC",
+   "60.48 kWh — 427 km WLTP, export long range"
+  ],
+  "highlights": [
+   { "title": "The volume entry-price EV", "desc": "The Dolphin is BYD's cheapest widely exported car and the model most often used to open a new market. Low landed cost per unit makes it the easiest first container for a dealer testing electric demand." },
+   { "title": "Four battery sizes", "desc": "From 30.72 kWh to 60.48 kWh, so the same body covers a low-cost city car and a genuine 400 km-plus commuter. You can mix specifications inside one order." },
+   { "title": "Factory RHD", "desc": "Right-hand-drive Dolphins are sold officially in Australia, Thailand, Malaysia and Japan, so the RHD build is proven rather than experimental." },
+   { "title": "Hatchback footprint", "desc": "At 4,290 mm long it fits dense cities and tight parking where a compact SUV is awkward — relevant in Southeast Asian and European urban markets." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "16\" or 17\" alloy wheels", "Two-tone roof (trim dependent)"],
+   "interior": ["12.8\" rotating touchscreen", "5\" LCD instrument cluster", "V2L capability"],
+   "safety": ["Blade LFP battery pack", "DiPilot driver assistance", "God's Eye C package on 2025 China facelift"]
+  },
+  "positioning": "The Dolphin is BYD's compact electric hatchback and the entry point to the brand for most export markets. It sits below the Atto 3 on price and size, uses the same Blade LFP battery technology, and is offered with four different pack sizes so the same car can be specified as a cheap city runabout or a 400 km commuter.\n\nBYD retails it officially across Europe, Australia, Southeast Asia, Latin America, Japan, South Africa and several smaller markets. For a dealer, its appeal is straightforward: it is the least expensive way to put a credible, factory-warranted Chinese EV in a showroom, and it competes with the MG4, Dongfeng Nammi and Wuling Bingo rather than with premium models. Where BYD has an official distributor the retail channel is already taken, so the opening for an independent importer is in markets BYD has not entered directly.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Thailand and Malaysia take RHD units officially; urban density and short daily distances suit the smaller battery cars." },
+   { "market": "Latin America", "reason": "An established BYD export region where entry-price EVs move fastest and INMETRO/NOM homologation routes are known." },
+   { "market": "Central Asia", "reason": "Price-sensitive buyers and growing EV interest, with no BYD factory distributor in several markets." },
+   { "market": "Africa", "reason": "South Africa is an official RHD market; neighbouring RHD countries can take the same factory specification." }
+  ],
+  "export_notes": "LHD and factory RHD available. Charging connector is GB/T on China-market cars and CCS2 on European and Australian specification — confirm before ordering. The 30.72 kWh entry car is a China-market specification and is not homologated everywhere; for European destinations the 60.48 kWh version is the one with WLTP certification. DC charging rates vary by market between roughly 7 kW and 88 kW, so verify the figure for the exact build you are quoting.",
+  "rivals": ["MG4", "Wuling Bingo", "Dongfeng Nammi 01"],
+  "faqs": [
+   { "q": "Which Dolphin battery is right for a first container?", "a": "For a dealer testing electric demand, the 44.9 kWh car is the usual choice: around 400 km NEDC, a real motorway-capable 130 kW motor, and a landed cost well below a compact SUV. The 30.72 kWh entry car is cheaper but is a China-market specification with limited homologation outside Asia. If your customers drive between cities, quote the 60.48 kWh version instead, which is the one certified to 427 km WLTP in Europe." },
+   { "q": "Is the Dolphin sold officially in my market already?", "a": "BYD retails the Dolphin directly in much of Europe, Australia, Japan, Thailand, Malaysia, Indonesia, Brazil, South Africa and several other countries. Where an official distributor exists, you would be competing with the manufacturer's own channel and the factory warranty follows that channel, not a parallel unit. Tell us your destination and we will confirm whether BYD is present there before you commit to an order." },
+   { "q": "Does the Dolphin support vehicle-to-load?", "a": "Yes, V2L is available on the Dolphin, letting the car power external equipment from its traction battery. Output and availability vary by trim and market specification, so we confirm the exact figure on the build sheet for the units being quoted rather than promising a number up front. It is a strong demonstration feature in markets with unreliable grid supply." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BYD_Dolphin",
+   "https://www.byd.com/eu/car/dolphin"
+  ]
+ },
+ {
+  "brand_slug": "byd",
+  "slug": "seal",
+  "model": "BYD Seal",
+  "model_cn": "海豹",
+  "years": "2022–present",
+  "generation_note": "China-market production of the first-generation Seal ran to 2026; export production continues. Confirm model year at order time.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "61.4 kWh Blade LFP — Standard RWD",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 310,
+    "battery_kwh": 61.4,
+    "range_km": 550,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.5,
+    "top_speed_kmh": 180,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "82.5 kWh Blade LFP — Extended RWD",
+    "power_kw": 230,
+    "power_ps": 313,
+    "torque_nm": 360,
+    "battery_kwh": 82.5,
+    "range_km": 700,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 180,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "82.5 kWh Blade LFP — Performance AWD",
+    "power_kw": 390,
+    "power_ps": 530,
+    "torque_nm": 670,
+    "battery_kwh": 82.5,
+    "range_km": 650,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.8,
+    "top_speed_kmh": 180,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4800, "width": 1875, "height": 1460, "wheelbase": 2920 },
+  "curb_weight_kg": 2185,
+  "cargo_l": null,
+  "trims": [
+   "Standard RWD — 61.4 kWh, 550 km CLTC (460 km WLTP)",
+   "Extended RWD — 82.5 kWh, up to 700 km CLTC (570 km WLTP)",
+   "Performance AWD — 82.5 kWh, 3.8 s 0–100 km/h"
+  ],
+  "highlights": [
+   { "title": "800-volt architecture", "desc": "The Seal runs an 800 V electrical platform, which shortens DC charging times materially compared with 400 V rivals — the specification buyers compare directly against a Tesla Model 3." },
+   { "title": "Cell-to-body construction", "desc": "The Blade pack is structural, integrated into the body rather than bolted underneath. That raises torsional rigidity and lowers the centre of gravity, which is why the car drives better than most Chinese sedans of its price." },
+   { "title": "Rear- and all-wheel drive", "desc": "Unusual at this price. The 390 kW AWD Performance reaches 100 km/h in 3.8 seconds — a halo specification that sells the rest of the range." },
+   { "title": "Wide official homologation", "desc": "Sold officially across Europe, Australia, Brazil, Mexico, Thailand, Singapore, Indonesia, Malaysia and more, so type approval exists against several major standards." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Frameless mirrors (market dependent)", "53-litre front luggage compartment", "19\" alloy wheels (trim dependent)"],
+   "interior": ["Rotating central touchscreen", "Digital instrument cluster", "Panoramic glass roof", "Premium audio (trim dependent)"],
+   "safety": ["Structural Blade LFP battery (CTB)", "800 V electrical platform", "Level 2 driver assistance", "Multi-camera parking system"]
+  },
+  "positioning": "The Seal is BYD's mid-size electric sedan and its most direct answer to the Tesla Model 3. It uses e-Platform 3.0 with an 800-volt electrical system and cell-to-body Blade battery integration, in rear-wheel-drive or dual-motor all-wheel-drive form, with 61.4 kWh and 82.5 kWh pack options rated up to 700 km CLTC.\n\nIt is a genuinely competitive car rather than a value proposition, which changes how it should be sold: buyers cross-shop it against the Model 3 and the Hyundai Ioniq 6 on performance and charging speed, not on price alone. BYD retails it officially in Europe, Latin America, Southeast Asia and Australia, so an independent importer's opening is in markets without a BYD distributor — commonly Central Asia, parts of the Middle East and Africa.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Long highway distances and fast-charging build-out favour the 800 V platform; premium sedan demand is strong in the Gulf." },
+   { "market": "Central Asia", "reason": "No official BYD retail channel in several markets, and buyers there compare directly against imported German sedans." },
+   { "market": "Latin America", "reason": "Brazil and Mexico are official Seal markets, so INMETRO and NOM homologation routes are established." },
+   { "market": "Southeast Asia", "reason": "Thailand, Singapore, Malaysia, Indonesia, Brunei, Vietnam and the Philippines all take the Seal officially." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability is not stated by the manufacturer for every market, so confirm before quoting an RHD country. Charging is GB/T on China-market cars and CCS2 on European and Australian specification. The 800 V architecture means DC charging performance depends heavily on the destination charger — worth setting expectations with the end customer. Where BYD has an official distributor, factory warranty follows that channel and not a parallel-imported unit.",
+  "rivals": ["Tesla Model 3", "Hyundai Ioniq 6", "Xpeng P7"],
+  "faqs": [
+   { "q": "How does the Seal compare with a Tesla Model 3 for my customers?", "a": "The Seal undercuts the Model 3 on price in most markets while offering an 800-volt platform, a structural LFP battery and, in Performance trim, 390 kW and 3.8 seconds to 100 km/h. Tesla wins on charging network and brand recognition; the Seal wins on equipment level and price. In markets where Tesla has no Supercharger coverage, that trade-off usually favours the Seal — which is where we see the strongest dealer interest." },
+   { "q": "Which Seal version should I order first?", "a": "The Extended Range RWD with the 82.5 kWh pack is the volume choice: up to 700 km CLTC, 570 km WLTP, and the price gap to the Standard car is small relative to the range gained. Order the 390 kW Performance AWD in small numbers as a showroom halo. The 61.4 kWh Standard makes sense only where landed cost is the deciding factor." },
+   { "q": "Is the Seal certified for European import?", "a": "BYD sells the Seal officially in Europe with WLTP ratings of 460 km and 570 km for the two battery sizes, so European type approval exists for the export specification. That does not automatically transfer to a China-market unit, which is built with GB/T charging and domestic software. If your destination is in Europe, order the export build — we confirm the specification on the invoice before production." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BYD_Seal",
+   "https://www.byd.com/eu/car/seal"
+  ]
+ },
+ {
+  "brand_slug": "byd",
+  "slug": "han",
+  "model": "BYD Han",
+  "model_cn": "汉",
+  "years": "2020–present",
+  "generation_note": "Continuously updated; 2025 and later cars add the DiPilot 300 assistance package with LiDAR and DiSus-C damping.",
+  "body": "Full-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Han EV single motor — 60.48 to 85.44 kWh Blade LFP",
+    "power_kw": 180,
+    "power_ps": 241,
+    "torque_nm": 350,
+    "battery_kwh": 85.44,
+    "range_km": 715,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 7.9,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Han EV dual motor AWD",
+    "power_kw": 380,
+    "power_ps": 510,
+    "torque_nm": 700,
+    "battery_kwh": 85.44,
+    "range_km": 610,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "PHEV",
+    "label": "Han DM-i — 1.5T petrol plus 18.32–30.77 kWh LFP",
+    "power_kw": 160,
+    "power_ps": 215,
+    "torque_nm": null,
+    "battery_kwh": 30.77,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 200,
+    "accel_0_100_s": 7.9,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 4995, "width": 1910, "height": 1495, "wheelbase": 2920 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Han EV single motor — up to 715 km CLTC",
+   "Han EV AWD — 380 kW, 3.9 s 0–100 km/h",
+   "Han DM-i plug-in hybrid — 101–200 km electric range",
+   "Han DM-p performance plug-in hybrid — AWD, 3.7 s"
+  ],
+  "highlights": [
+   { "title": "Executive size at a mid-size price", "desc": "At 4,995 mm long on a 2,920 mm wheelbase, the Han is a genuine E-segment car. In markets where a German executive sedan is aspirational, it lands as a serious alternative rather than a compromise." },
+   { "title": "Both electric and plug-in hybrid", "desc": "The Han EV and the Han DM-i share a body. Where charging infrastructure is thin, the DM-i gives 101–200 km of electric range plus a 1.5-litre turbo engine — the same showroom, two very different customers." },
+   { "title": "715 km CLTC on the big pack", "desc": "The 85.44 kWh Blade battery delivers class-leading range on the CLTC cycle, which matters in large countries where intercity driving is the norm." },
+   { "title": "LiDAR-based driver assistance", "desc": "Newer cars carry DiPilot 300 with LiDAR on an Nvidia Orin-X processor plus DiSus-C adaptive damping — specification that reads well against imported premium rivals." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Frameless doors (trim dependent)", "19\" alloy wheels"],
+   "interior": ["Rotating central touchscreen", "Digital instrument cluster", "Ventilated and heated front seats (trim dependent)", "Premium audio"],
+   "safety": ["Blade LFP battery", "DiPilot 300 with LiDAR (2025+)", "DiSus-C adaptive damping (2025+)", "Multi-camera parking system"]
+  },
+  "positioning": "The Han is BYD's flagship sedan, a full-size car at 4,995 mm on a 2,920 mm wheelbase, offered as the battery-electric Han EV and the Han DM-i plug-in hybrid. The electric version reaches 715 km CLTC on its 85.44 kWh Blade pack, and the dual-motor version produces 380 kW for a 3.9-second 0–100 km/h time.\n\nIt is aimed squarely at buyers who would otherwise consider an imported German executive sedan, and it is priced far below one. BYD's own export focus for the Han has been narrower than for the Atto 3 or Dolphin, so availability by market varies and should be confirmed per order. The plug-in hybrid version is the more practical proposition for markets where public charging is limited, since it removes range anxiety entirely while still offering meaningful electric-only running.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Executive sedan demand is strong and highway distances suit the large battery; the DM-i suits buyers not ready for full electric." },
+   { "market": "Central Asia", "reason": "Buyers compare directly against used German executive sedans; the Han undercuts them heavily while being new." },
+   { "market": "Russia and the CIS", "reason": "Large-sedan preference and cold-weather driving where the DM-i plug-in hybrid avoids winter range loss problems." },
+   { "market": "Southeast Asia", "reason": "Chauffeur and corporate fleet use, where rear-seat space and running cost both matter." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability for the Han is not confirmed by the manufacturer and should be verified before quoting an RHD market. Charging on China-market cars is GB/T. The DM-i plug-in hybrid needs no charging infrastructure at all to function, which often makes it the easier sale in markets with limited public chargers. Official export presence for the Han is narrower than for BYD's volume models, so this is more often a parallel-export unit — warranty implications should be explained to the end customer before the order.",
+  "rivals": ["Tesla Model S", "Hongqi H9", "Zeekr 007"],
+  "faqs": [
+   { "q": "Should I order the Han EV or the Han DM-i for my market?", "a": "It depends entirely on charging infrastructure. In a market with reliable public DC charging, the Han EV with the 85.44 kWh pack and 715 km CLTC is the stronger product and the better margin. Where charging is thin or unreliable, the Han DM-i is the easier sale: 101–200 km of electric range for daily use plus a 1.5-litre turbocharged engine for everything else, with no charging dependency at all." },
+   { "q": "How big is the Han compared with a European executive sedan?", "a": "At 4,995 mm long, 1,910 mm wide and on a 2,920 mm wheelbase, the Han is dimensionally in the same class as a long-wheelbase BMW 5 Series or Mercedes E-Class. Rear-seat space is one of its selling points, which makes it credible for chauffeur and corporate fleet work as well as private buyers. It is priced far below the German cars it is measured against." },
+   { "q": "What driver-assistance hardware does the current Han have?", "a": "Cars from 2025 onward carry BYD's DiPilot 300 system built around a LiDAR unit and an Nvidia Orin-X processor, together with DiSus-C adaptive damping. Function availability varies by market because driver-assistance features are regulated differently in each country, so we confirm which functions are active on the destination-market build rather than promising the full China-market feature set." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BYD_Han",
+   "https://www.bydglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "byd",
+  "slug": "shark",
+  "model": "BYD Shark",
+  "model_cn": "BYD Shark 6",
+  "years": "2024–present",
+  "generation_note": "Sold as Shark 6 in most markets. A cab-chassis variant is offered in Australia.",
+  "body": "Double-cab pickup",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "DMO — 1.5T petrol plus dual motors, 29.58 kWh Blade LFP",
+    "power_kw": 321,
+    "power_ps": 436,
+    "torque_nm": 650,
+    "battery_kwh": 29.58,
+    "range_km": 670,
+    "range_standard": "WLTP",
+    "electric_range_km": 85,
+    "accel_0_100_s": 5.7,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "DMO Performance — 2.0T petrol plus dual motors",
+    "power_kw": 350,
+    "power_ps": 476,
+    "torque_nm": 700,
+    "battery_kwh": 29.58,
+    "range_km": 640,
+    "range_standard": "WLTP",
+    "electric_range_km": 80,
+    "accel_0_100_s": 5.5,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 5457, "width": 1971, "height": 1925, "wheelbase": 3260 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Shark 6 — 1.5T DMO, 321 kW, 2,500 kg towing",
+   "Shark 6 Performance — 2.0T DMO, 350 kW, 3,500 kg towing",
+   "Cab chassis (Australia)"
+  ],
+  "highlights": [
+   { "title": "Pickup performance without a diesel", "desc": "321 kW and 650 Nm from a plug-in hybrid drivetrain, reaching 100 km/h in 5.7 seconds. It out-accelerates every conventional diesel pickup in its class by a wide margin." },
+   { "title": "85 km of electric-only running", "desc": "The 29.58 kWh Blade pack covers a normal working day on electricity alone, then the petrol engine handles long hauls — 670 km combined WLTP. Fleet fuel bills drop without any range compromise." },
+   { "title": "Dual-motor four-wheel drive", "desc": "Torque is delivered electrically to both axles rather than through a transfer case, which gives precise low-speed traction control off-road." },
+   { "title": "3,500 kg towing on Performance", "desc": "The 2.0T Performance variant tows 3,500 kg, matching the benchmark that pickup buyers in Australia and Latin America check first." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "Alloy wheels", "Bed lighting and tie-downs", "Cab chassis body option (Australia)"],
+   "interior": ["12.8\" or 15.6\" rotating touchscreen", "10.25\" digital cluster", "Dynaudio audio system", "Synthetic leather upholstery"],
+   "safety": ["Blade LFP battery pack", "Dual-motor four-wheel drive", "Driver assistance suite (market dependent)"]
+  },
+  "positioning": "The Shark is BYD's plug-in hybrid double-cab pickup, sold as the Shark 6 in most markets. It pairs a turbocharged petrol engine with two electric motors in BYD's DMO off-road configuration for 321 kW and 650 Nm — figures no conventional diesel pickup in the class matches — with 85 km of electric-only running from a 29.58 kWh Blade pack and 670 km combined on WLTP.\n\nIt is a deliberate attack on the Ford Ranger and Toyota Hilux, and BYD has launched it officially in Mexico, Brazil, Australia, New Zealand, South Africa, Laos, the Philippines, Brunei and Pakistan — including right-hand-drive markets. For fleet buyers the appeal is running cost: a working day on battery power, with the engine available for long distances or heavy towing. The Performance version tows 3,500 kg, which is the number Australian and Latin American buyers check before anything else.",
+  "best_markets": [
+   { "market": "Latin America", "reason": "Mexico and Brazil are official launch markets; pickups are a core segment and fuel cost is a live purchase factor." },
+   { "market": "Australia and New Zealand", "reason": "Official RHD markets where the 3,500 kg towing rating and dual-cab format match established buyer expectations." },
+   { "market": "Southeast Asia", "reason": "Laos, the Philippines and Brunei already take the model; pickups dominate rural and commercial use." },
+   { "market": "Africa", "reason": "South Africa is an official market, and the plug-in drivetrain suits operators facing unstable fuel supply." }
+  ],
+  "export_notes": "Available in both LHD and factory RHD — BYD sells RHD Shark units officially in Australia, New Zealand, South Africa, Laos, the Philippines, Brunei and Pakistan. The plug-in hybrid drivetrain needs no charging infrastructure to work: it runs as a hybrid when the battery is depleted, which removes the main objection in markets with no public charging. Towing rating differs by variant — 2,500 kg on the 1.5T, 3,500 kg on the 2.0T Performance — so specify the variant carefully when a customer's requirement is towing.",
+  "rivals": ["Ford Ranger", "Toyota Hilux", "GWM Poer"],
+  "faqs": [
+   { "q": "Does the Shark need charging infrastructure to be usable?", "a": "No. It is a plug-in hybrid: with a charged battery it runs up to 85 km on electricity alone, and once the battery is depleted the turbocharged petrol engine takes over as a conventional hybrid. Combined WLTP range is 670 km. Customers who never plug it in still get a working pickup — they simply lose the fuel saving. That makes it a straightforward sale in markets where public charging does not yet exist." },
+   { "q": "What is the towing capacity?", "a": "2,500 kg on the standard 1.5T Shark 6 and 3,500 kg on the 2.0T Performance variant. Payload is quoted at 790 kg or 835 kg depending on the build. If your customers tow trailers, boats or equipment, order the Performance variant — the 3,500 kg figure is the benchmark buyers in Australia and Latin America check against the Ford Ranger and Toyota Hilux before they consider anything else." },
+   { "q": "Is the Shark available in right-hand drive?", "a": "Yes, from the factory. BYD sells right-hand-drive Shark units officially in Australia, New Zealand, South Africa, Laos, the Philippines, Brunei and Pakistan, so the RHD build is a mainstream production variant rather than a special order. Australia also gets a cab-chassis body for operators fitting their own trays or service bodies. Confirm your destination early, as RHD production slots are scheduled separately from LHD." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/BYD_Shark",
+   "https://www.bydglobal.com/"
+  ]
+ }
+]

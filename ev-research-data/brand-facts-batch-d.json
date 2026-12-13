@@ -1,0 +1,482 @@
+[
+ {
+  "slug": "honda",
+  "brand_en": "Honda",
+  "brand_cn": "本田",
+  "tagline": "Two Chinese Joint Ventures, and Models Japan Never Got",
+  "founded": "1948",
+  "hq": "Tokyo, Japan",
+  "badges": [
+   "Japanese mainstream marque",
+   "JV-built in China",
+   "China-only EV lines"
+  ],
+  "positioning": "Honda builds in China through two joint ventures — Dongfeng Honda in Wuhan and GAC Honda in Guangzhou — which is why many models appear twice under slightly different names. The Chinese range includes locally built Accord, Civic and CR-V alongside genuinely China-only product: the e:NS and e:NP electric crossovers, the Lingpai sedan, and the newer Ye series of electric models developed specifically for Chinese buyers.",
+  "export_markets": "Honda supplies its global markets from its own plants in Japan, North America, Thailand, India and elsewhere, and its Chinese production is aimed at Chinese customers. A China-built Honda is a China-market car: China emissions certification, Chinese-language infotainment, locally specified equipment. Those details, not the badge, decide whether the vehicle can be registered and serviced in your country.",
+  "ownership": "Honda Motor Company (Tokyo Exchange: 7267) is an independent Japanese automaker. In China it manufactures through the Dongfeng Honda joint venture with Dongfeng Motor and the GAC Honda joint venture with Guangzhou Automobile Group.",
+  "models": [
+   {
+    "name": "Honda Accord (China)",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "Built by GAC Honda. The Chinese Accord runs its own specification and equipment levels distinct from the North American car."
+   },
+   {
+    "name": "Honda CR-V (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol, hybrid and plug-in hybrid",
+    "note": "Built by both joint ventures. The Chinese line-up includes a plug-in hybrid variant not offered in every market."
+   },
+   {
+    "name": "Honda e:NS1 / e:NP1",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "Honda's first China-developed electric crossovers, one badge per joint venture, sold only in China."
+   },
+   {
+    "name": "Honda Lingpai",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "A Dongfeng Honda sedan created for the Chinese market with no direct equivalent elsewhere."
+   },
+   {
+    "name": "Honda Ye P7 / S7",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "From Honda's China-only Ye electric series, developed in China for Chinese buyers."
+   },
+   {
+    "name": "Honda Breeze / Haoying",
+    "body": "Compact SUV",
+    "fuel": "Petrol and hybrid",
+    "note": "China-market crossovers positioned around the CR-V, sold under joint-venture-specific names."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🇯🇵",
+    "title": "A Badge Buyers Trust",
+    "desc": "Honda carries reliability associations in almost every export market, which removes the biggest objection your customers raise about Chinese-built cars."
+   },
+   {
+    "icon": "🚗",
+    "title": "China-Only Models Exist",
+    "desc": "The e:NS, e:NP, Lingpai and Ye series are built only in China. If you want them, this is the only source."
+   },
+   {
+    "icon": "🔋",
+    "title": "Hybrid Depth",
+    "desc": "Honda's e:HEV hybrids are widely available in the Chinese range, useful where charging is limited but fuel prices are high."
+   },
+   {
+    "icon": "📋",
+    "title": "We Name the Channel",
+    "desc": "We tell you plainly that these move as parallel-export units and what that means for warranty and parts before you commit."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Honda does not run a China export programme for third-party traders — it supplies overseas markets from its own plants and its Chinese output is built for Chinese customers. Units bought in China and shipped abroad move through China's parallel-export channel. That is legal in the right corridors, but factory warranty and Honda dealer support in your market will not necessarily apply, and we set that out before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "hyundai",
+  "brand_en": "Hyundai",
+  "brand_cn": "现代",
+  "tagline": "Beijing Hyundai Product, Including China-Only Models",
+  "founded": "1967",
+  "hq": "Seoul, South Korea",
+  "badges": [
+   "Korean mainstream marque",
+   "JV-built in China",
+   "Sedans, SUVs and China-only EVs"
+  ],
+  "positioning": "Hyundai builds in China through Beijing Hyundai, its joint venture with BAIC. After several years of shrinking domestic share the venture has restructured around a narrower range and has been repositioned partly as a production base, with models such as the Mufasa SUV and the Elexio electric SUV developed specifically for Chinese buyers.",
+  "export_markets": "Hyundai supplies its global markets from its own plants in Korea, India, the Czech Republic, Turkey, the United States and elsewhere. It has also said it will use spare Chinese capacity to build vehicles for export through its own network — but that is Hyundai shipping to Hyundai, a channel not open to third-party traders. Domestic-market cars bought in China and shipped abroad follow a different route with different consequences, and we treat the two separately.",
+  "ownership": "Hyundai Motor Company (Korea Exchange: 005380) is the automotive arm of South Korea's Hyundai Motor Group. In China it manufactures through Beijing Hyundai, a joint venture with the state-owned Beijing Automotive Group, BAIC.",
+  "models": [
+   {
+    "name": "Hyundai Elantra (China)",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "The long-running volume sedan of the Chinese range, with local specification and trim levels."
+   },
+   {
+    "name": "Hyundai Tucson L",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The long-wheelbase Tucson built for Chinese buyers who want more rear-seat space than the global car offers."
+   },
+   {
+    "name": "Hyundai Mufasa",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A crossover developed specifically for China, with boxier styling than the global range."
+   },
+   {
+    "name": "Hyundai Sonata (China)",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The Chinese Sonata, built by Beijing Hyundai with its own equipment specification."
+   },
+   {
+    "name": "Hyundai Elexio",
+    "body": "Mid-size SUV",
+    "fuel": "BEV",
+    "note": "An electric SUV developed by Beijing Hyundai for the Chinese market."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🇰🇷",
+    "title": "Korean Brand Perception",
+    "desc": "Hyundai is an established, non-controversial badge in most emerging markets, which makes the retail conversation easier than with a new Chinese name."
+   },
+   {
+    "icon": "📏",
+    "title": "China-Specific Bodies",
+    "desc": "The long-wheelbase Tucson L and the Mufasa exist for Chinese buyers, so they offer something your local Hyundai dealer does not."
+   },
+   {
+    "icon": "🏭",
+    "title": "Spare Capacity",
+    "desc": "Beijing Hyundai has been running well below capacity, which historically means better availability and sharper domestic pricing."
+   },
+   {
+    "icon": "📋",
+    "title": "Two Channels, Kept Separate",
+    "desc": "Hyundai's own China exports and third-party parallel export are different things and we tell you which one your order would actually use."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Where these cars are built and sold"
+   },
+   {
+    "code": "KR",
+    "name": "South Korea",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "stat": "Common parallel-import destination"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Hyundai has said it will build some China-plant vehicles for export, but through its own distribution network — that channel is not open to third-party traders. Domestic-market units bought in China and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but factory warranty and Hyundai dealer support in your country will not necessarily apply, and we make the distinction explicit before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "kia",
+  "brand_en": "Kia",
+  "brand_cn": "起亚",
+  "tagline": "A Chinese Plant That Really Does Build for Export",
+  "founded": "1944",
+  "hq": "Seoul, South Korea",
+  "badges": [
+   "Korean mainstream marque",
+   "JV-built in China",
+   "Yancheng export base"
+  ],
+  "positioning": "Kia builds in China through its Yancheng joint venture in Jiangsu. Unlike most foreign joint ventures, Kia has deliberately converted that plant into an export base as well as a domestic one — the EV5 electric SUV sold in Australia and several other markets is built there. The Chinese domestic range covers the K3 and K5 sedans, the Sportage and the EV5.",
+  "export_markets": "Kia genuinely exports China-built vehicles to a wide list of countries, but it does so through Kia's own distribution network — dealers appointed by Kia, with Kia warranty behind them. That is a real programme and worth knowing about, but it is not a channel a third-party trader can buy into. Domestic-market cars bought in China and shipped out follow the parallel-export route instead, and the two should not be confused.",
+  "ownership": "Kia Corporation (Korea Exchange: 000270) is part of South Korea's Hyundai Motor Group. In China it manufactures through the Yancheng joint venture in Jiangsu province, in which Kia holds a controlling interest alongside Chinese partner Yueda.",
+  "models": [
+   {
+    "name": "Kia EV5",
+    "body": "Compact electric SUV",
+    "fuel": "BEV",
+    "note": "Built in Yancheng and exported by Kia itself to Australia and other markets — the clearest example of China-built Kia product going global."
+   },
+   {
+    "name": "Kia Sportage (China)",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol",
+    "note": "The Chinese Sportage, built locally with its own equipment specification."
+   },
+   {
+    "name": "Kia K3",
+    "body": "Compact sedan",
+    "fuel": "Petrol",
+    "note": "The volume compact sedan of the Chinese range, aimed at price-led private and fleet buyers."
+   },
+   {
+    "name": "Kia K5",
+    "body": "Mid-size sedan",
+    "fuel": "Petrol",
+    "note": "The larger sedan of the Chinese line-up, styling-led and positioned above the K3."
+   },
+   {
+    "name": "Kia Sonet (China)",
+    "body": "Compact SUV",
+    "fuel": "Petrol",
+    "note": "A small crossover in the Chinese range, positioned at the entry point of the SUV line-up."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🚢",
+    "title": "A Real Export Plant",
+    "desc": "Yancheng is one of the few foreign joint-venture plants in China deliberately built up as an export base — the manufacturing is already geared to overseas standards."
+   },
+   {
+    "icon": "🇰🇷",
+    "title": "Korean Badge, China Cost",
+    "desc": "Kia carries mainstream brand acceptance in almost every market while the units are built on a Chinese cost base."
+   },
+   {
+    "icon": "🔋",
+    "title": "EV5 Is China-Built",
+    "desc": "The EV5 sold in Australia and elsewhere comes out of Yancheng, so the electric product here is proven against export homologation."
+   },
+   {
+    "icon": "📋",
+    "title": "Channels Kept Distinct",
+    "desc": "Kia's own export programme and third-party parallel export are different routes with different warranty outcomes, and we say which one applies to you."
+   }
+  ],
+  "markets": [
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Domestic market and export base"
+   },
+   {
+    "code": "AU",
+    "name": "Australia",
+    "stat": "Receives China-built EV5"
+   },
+   {
+    "code": "KR",
+    "name": "South Korea",
+    "stat": "Home market, supplied locally"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Common parallel-import destination"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Kia does export China-built vehicles, but through its own appointed distributors with Kia warranty behind them — that channel is not open to third-party traders. Domestic-market units bought in China and shipped abroad move through China's parallel-export channel instead. That is legal in the right corridors, but the factory warranty and Kia dealer support in your market will not necessarily apply, and we make the distinction explicit before you commit.",
+  "focus_tag": "JV"
+ },
+ {
+  "slug": "leapmotor",
+  "brand_en": "Leapmotor",
+  "brand_cn": "零跑",
+  "tagline": "Affordable EVs, with Stellantis Holding the Export Rights",
+  "founded": "2015",
+  "hq": "Hangzhou, Zhejiang, China",
+  "badges": [
+   "Stellantis partnership",
+   "BEV + EREV",
+   "Value-priced NEV"
+  ],
+  "positioning": "Leapmotor is a Hangzhou EV maker known for building most of its own core components in-house and pricing aggressively — city cars, family SUVs and range-extended models at numbers that undercut most rivals. What makes it unusual commercially is the distribution arrangement with Stellantis, which owns a stake and holds the rights to sell Leapmotor vehicles outside China through the Leapmotor International joint venture.",
+  "export_markets": "Leapmotor's official overseas sales run through Leapmotor International, in which Stellantis holds 51%, giving the brand access to Stellantis dealer networks. Europe came first with the T03 city car and C10 SUV, followed by the Middle East, Southeast Asia, Latin America and other regions. Because official distribution is contractually routed through that joint venture, a trader buying in China and shipping out is not using the official channel — which is a distinction worth understanding before you order.",
+  "ownership": "Zhejiang Leapmotor Technology (Hong Kong Exchange: 9863) is a listed Chinese EV maker founded by Zhu Jiangming, with engineering roots in security-camera maker Dahua Technology. Stellantis took a stake of roughly 20% in 2023 and holds 51% of the Leapmotor International export joint venture.",
+  "models": [
+   {
+    "name": "Leapmotor T03",
+    "body": "City car",
+    "fuel": "BEV",
+    "note": "A four-door electric city car at a very low price point — the model that led the brand's European launch."
+   },
+   {
+    "name": "Leapmotor C10",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "The main family SUV, offered fully electric or range-extended, and the volume model of the overseas range."
+   },
+   {
+    "name": "Leapmotor C11",
+    "body": "Mid-size SUV",
+    "fuel": "BEV and EREV",
+    "note": "A larger, more equipment-heavy SUV positioned above the C10."
+   },
+   {
+    "name": "Leapmotor C16",
+    "body": "Six-seat SUV",
+    "fuel": "BEV and EREV",
+    "note": "A three-row family SUV, aimed at buyers who need seats more than badge."
+   },
+   {
+    "name": "Leapmotor B10",
+    "body": "Compact SUV",
+    "fuel": "BEV",
+    "note": "A newer compact electric SUV built on the brand's own platform, positioned at the value end."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "🔧",
+    "title": "Builds Its Own Components",
+    "desc": "Leapmotor makes most of its core electronics and drivetrain in-house, which is unusual for a young EV brand and shows in the pricing."
+   },
+   {
+    "icon": "🔌",
+    "title": "Electric or Range-Extended",
+    "desc": "The core SUVs come both ways, so the drivetrain can be matched to how developed charging is in the destination market."
+   },
+   {
+    "icon": "💰",
+    "title": "Priced to Undercut",
+    "desc": "Leapmotor's whole strategy is being cheaper than the equivalent BYD or Geely product, which is a straightforward argument for price-led markets."
+   },
+   {
+    "icon": "📋",
+    "title": "We Explain the Stellantis Rule",
+    "desc": "Official export rights sit with the Stellantis joint venture. We say that plainly rather than implying we have a factory export appointment we do not have."
+   }
+  ],
+  "markets": [
+   {
+    "code": "IT",
+    "name": "Italy",
+    "stat": "Early European market"
+   },
+   {
+    "code": "FR",
+    "name": "France",
+    "stat": "Stellantis network market"
+   },
+   {
+    "code": "TH",
+    "name": "Thailand",
+    "stat": "Southeast Asia presence"
+   },
+   {
+    "code": "MY",
+    "name": "Malaysia",
+    "stat": "Southeast Asia presence"
+   },
+   {
+    "code": "IL",
+    "name": "Israel",
+    "stat": "Reported market presence"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Leapmotor's official overseas distribution is contractually exclusive to the Stellantis-led Leapmotor International joint venture, so units bought in China and shipped by a third party move through the parallel-export channel rather than the factory one. That is legal in the right corridors, but the Stellantis-network warranty and service in your country will not necessarily apply, and we are upfront about that before you commit.",
+  "focus_tag": "NEV"
+ },
+ {
+  "slug": "lexus",
+  "brand_en": "Lexus",
+  "brand_cn": "雷克萨斯",
+  "tagline": "Japan-Built and Imported into China — Which Changes the Maths",
+  "founded": "1989",
+  "hq": "Nagoya, Japan",
+  "badges": [
+   "Toyota premium marque",
+   "Imported into China",
+   "Japan-built product"
+  ],
+  "positioning": "Lexus is Toyota's premium brand and, unusually among the marques on this list, it has had no local Chinese manufacturing — every Lexus sold in China has been imported, mostly from Japan. Toyota has announced a wholly owned Lexus electric-vehicle plant in Shanghai, but until that is producing at scale, a Lexus bought in China is a Japanese-built car that has already paid Chinese import duty.",
+  "export_markets": "Lexus sells worldwide through Toyota's own distribution, supplied from plants in Japan, North America and elsewhere. Because Chinese Lexus stock is imported rather than built locally, buying in China and re-exporting means paying Chinese import duty and then destination duty on the same car — which usually makes no commercial sense compared with sourcing from a market closer to the factory. We would rather tell you that than quote it.",
+  "ownership": "Lexus is the premium division of Toyota Motor Corporation (Tokyo Exchange: 7203). Its Chinese operation has been an import and distribution business; Toyota has announced a wholly owned Lexus electric-vehicle plant in Shanghai for future local production.",
+  "models": [
+   {
+    "name": "Lexus ES",
+    "body": "Executive sedan",
+    "fuel": "Petrol and hybrid",
+    "note": "The brand's volume model in China, imported from Japan. The hybrid is the version most Chinese buyers choose."
+   },
+   {
+    "name": "Lexus RX",
+    "body": "Mid-size SUV",
+    "fuel": "Petrol and hybrid",
+    "note": "The core premium SUV of the range, imported into China."
+   },
+   {
+    "name": "Lexus NX",
+    "body": "Compact SUV",
+    "fuel": "Hybrid and plug-in hybrid",
+    "note": "The entry SUV, offered in China with hybrid and plug-in hybrid drivetrains."
+   },
+   {
+    "name": "Lexus LM",
+    "body": "Full-size luxury MPV",
+    "fuel": "Hybrid",
+    "note": "A four-seat chauffeur MPV that became a status object in Chinese and Hong Kong business circles — the most distinctive model in the range."
+   }
+  ],
+  "adv": [
+   {
+    "icon": "⚠️",
+    "title": "We Will Talk You Out of It",
+    "desc": "Chinese Lexus stock is imported, so re-exporting means duty paid twice. In most cases sourcing nearer the factory is simply cheaper, and we will say so."
+   },
+   {
+    "icon": "🚐",
+    "title": "The LM Is the Exception",
+    "desc": "If your buyer specifically wants the LM chauffeur MPV, the Chinese and Hong Kong markets are where that demand and that stock concentrate."
+   },
+   {
+    "icon": "🔍",
+    "title": "Honest Alternatives",
+    "desc": "For premium MPV and SUV demand there are China-built options — Denza, Voyah, Zeekr — that we can quote against the same requirement."
+   },
+   {
+    "icon": "📋",
+    "title": "Duty Maths Shown",
+    "desc": "Where we do quote, we show the duty-on-duty problem in the number rather than hiding it in a headline price."
+   }
+  ],
+  "markets": [
+   {
+    "code": "JP",
+    "name": "Japan",
+    "stat": "Primary production base"
+   },
+   {
+    "code": "CN",
+    "name": "China",
+    "stat": "Import market, no local build yet"
+   },
+   {
+    "code": "HK",
+    "name": "Hong Kong",
+    "stat": "Strong LM MPV demand"
+   },
+   {
+    "code": "AE",
+    "name": "UAE",
+    "stat": "Supplied from Toyota network"
+   }
+  ],
+  "official_export_status": "parallel-only",
+  "official_export_note": "Lexus has no local Chinese production at scale, so Chinese stock is imported from Japan and has already paid Chinese import duty. Re-exporting it means paying duty twice, and it moves through the parallel-export channel with no factory warranty support in the destination market. For most requirements sourcing closer to the factory is cheaper, and we will tell you when that is the case rather than quoting a deal that does not serve you.",
+  "focus_tag": "Import"
+ }
+]

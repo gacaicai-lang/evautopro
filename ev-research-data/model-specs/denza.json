@@ -1,0 +1,371 @@
+[
+ {
+  "brand_slug": "denza",
+  "slug": "d9",
+  "model": "Denza D9",
+  "model_cn": "腾势D9",
+  "years": "2022–present",
+  "generation_note": "2025-onward cars add LiDAR-based driver assistance. Offered as a DM-i plug-in hybrid or a battery-electric car — mechanically different products.",
+  "body": "Luxury MPV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "DM-i FWD — 20.39 or 40.06 kWh",
+    "power_kw": 170,
+    "power_ps": 231,
+    "torque_nm": 571,
+    "battery_kwh": 40.06,
+    "range_km": 1040,
+    "range_standard": "CLTC",
+    "electric_range_km": 190,
+    "accel_0_100_s": 9.5,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "DM-i AWD",
+    "power_kw": 299,
+    "power_ps": 407,
+    "torque_nm": 681,
+    "battery_kwh": 40.06,
+    "range_km": 1040,
+    "range_standard": "CLTC",
+    "electric_range_km": 190,
+    "accel_0_100_s": 7.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "BEV",
+    "label": "103.36 kWh BYD Blade LFP — FWD",
+    "power_kw": 230,
+    "power_ps": 313,
+    "torque_nm": 360,
+    "battery_kwh": 103.36,
+    "range_km": 620,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 9.5,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "103.36 kWh Blade LFP — AWD",
+    "power_kw": 275,
+    "power_ps": 374,
+    "torque_nm": 470,
+    "battery_kwh": 103.36,
+    "range_km": 620,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5250, "width": 1960, "height": 1920, "wheelbase": 3110 },
+  "curb_weight_kg": 2325,
+  "cargo_l": null,
+  "trims": [
+   "DM-i FWD — 190 km electric, 1,040 km CLTC total",
+   "DM-i AWD — 299 kW, 7.9 s",
+   "EV FWD — 103.36 kWh Blade, 620 km CLTC",
+   "EV AWD — 275 kW, 6.9 s",
+   "Four-seat Premier and seven-seat layouts"
+  ],
+  "highlights": [
+   { "title": "Right-hand drive across nine markets", "desc": "Hong Kong was the first RHD market, followed by Australia, Cambodia, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Brunei. That is the broadest official export coverage of any Chinese luxury MPV." },
+   { "title": "1,040 km on the plug-in hybrid", "desc": "190 km of electric range plus a petrol engine for a combined 1,040 km CLTC. A chauffeur operator can run a full day on electricity and still take an airport run to another city without planning." },
+   { "title": "BYD Blade battery in the electric version", "desc": "103.36 kWh of LFP Blade cells — the same chemistry BYD supplies to other automakers. Thermally stable and long-lived, which matters for a vehicle covering high daily mileage." },
+   { "title": "Seven screens and massage captain's chairs", "desc": "A 15.6-inch central display among seven screens, reclining captain's chairs with massage, and a refrigerator. This is the specification that wins hotel and chauffeur contracts." }
+  ],
+  "equipment": {
+   "exterior": ["Powered sliding doors", "LED light bar", "19\" or 20\" wheels"],
+   "interior": ["Seven infotainment screens including 15.6\" central display", "Massage captain's chairs", "Refrigerator", "Four- or seven-seat layouts"],
+   "safety": ["LiDAR-based driver assistance (2025+)", "BYD Blade LFP battery", "Multi-camera parking system"]
+  },
+  "positioning": "The Denza D9 is BYD's luxury MPV and the vehicle that established Denza as a premium brand — 5,250 mm long on a 3,110 mm wheelbase, seating seven, offered as a DM-i plug-in hybrid with 190 km of electric range and 1,040 km CLTC combined, or as a battery-electric car with a 103.36 kWh BYD Blade pack rated 620 km CLTC.\n\nIt is the most exportable Chinese luxury MPV: officially sold in Hong Kong, Australia, Cambodia, Indonesia, Malaysia, the Philippines, Singapore, Thailand and Brunei, with right-hand drive available across most of them. The buyer is a chauffeur company, hotel, airport-transfer fleet or a family that would otherwise buy a Toyota Alphard. Where Denza has appointed a distributor the retail channel is taken, so the strongest independent openings are the Middle East, Central Asia and Africa.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Indonesia, Malaysia, the Philippines, Singapore, Thailand, Cambodia and Brunei are all confirmed markets; MPVs dominate family and business transport across the region." },
+   { "market": "Middle East", "reason": "Hotel and airport-transfer demand in the Gulf with no Denza channel in most states; the DM-i version suits long intercity runs." },
+   { "market": "Australia and New Zealand", "reason": "Confirmed RHD export market with premium MPV demand for chauffeur and private use." },
+   { "market": "Central Asia", "reason": "Executive transport demand where the plug-in hybrid avoids cold-weather range loss and needs no charging network." }
+  ],
+  "export_notes": "Both LHD and factory RHD available — Hong Kong was the first RHD market, and Australia, Indonesia, Malaysia, the Philippines, Singapore, Thailand, Cambodia and Brunei follow. Where Denza has an official distributor, factory warranty follows that channel and not a parallel-imported unit, so confirm your destination with us first. Charging is GB/T on China-market cars. The DM-i plug-in hybrid needs no charging infrastructure to function, which usually makes it the easier sale outside major cities. Note the 5,250 mm length and 2,325 kg weight against local registration and licence categories.",
+  "rivals": ["Toyota Alphard", "Zeekr 009", "Xpeng X9"],
+  "faqs": [
+   { "q": "Should I quote the DM-i or the electric D9?", "a": "The DM-i in most markets. It gives 190 km of electric range for daily city work plus a petrol engine for a combined 1,040 km CLTC, so an operator never plans around charging. The battery-electric version with its 103.36 kWh Blade pack and 620 km CLTC is the better product where depot charging exists and running cost is the priority — typically hotel and corporate fleets with their own facilities." },
+   { "q": "Is right-hand drive genuinely available from the factory?", "a": "Yes. Hong Kong was Denza's first right-hand-drive market and the D9 is now officially sold in RHD form across Australia, Indonesia, Malaysia, the Philippines, Singapore, Thailand, Cambodia and Brunei. These are factory builds, not conversions. RHD production is scheduled separately from LHD so lead times differ — tell us your destination early and we will confirm the slot before you commit to a delivery date." },
+   { "q": "How does it compare with a Toyota Alphard?", "a": "The D9 is longer at 5,250 mm on a 3,110 mm wheelbase, offers a plug-in hybrid or fully electric drivetrain against the Alphard's petrol and hybrid options, and carries more cabin technology — seven screens, massage captain's chairs and a refrigerator. Toyota wins on resale value and service coverage in remote areas. For fleet operators calculating running cost per kilometre, the electrified drivetrain usually decides it." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denza_D9",
+   "https://www.bydglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "denza",
+  "slug": "n7",
+  "model": "Denza N7",
+  "model_cn": "腾势N7",
+  "years": "2023–2026",
+  "generation_note": "Production ran from June 2023 to 2026. Units available for export are from that production window — confirm build date and warranty position before ordering.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "91.4 kWh — RWD",
+    "power_kw": 230,
+    "power_ps": 313,
+    "torque_nm": null,
+    "battery_kwh": 91.392,
+    "range_km": 702,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "91.4 kWh — dual motor AWD",
+    "power_kw": 390,
+    "power_ps": 530,
+    "torque_nm": null,
+    "battery_kwh": 91.392,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4860, "width": 1935, "height": 1602, "wheelbase": 2940 },
+  "curb_weight_kg": 2815,
+  "cargo_l": null,
+  "trims": [
+   "RWD — 230 kW, 702 km CLTC",
+   "AWD — 390 kW dual motor"
+  ],
+  "highlights": [
+   { "title": "Two DC charging ports", "desc": "150 kW and 230 kW inlets on the same car. Unusual engineering, and it means charging flexibility that no rival in the class offers." },
+   { "title": "702 km from a 91.4 kWh pack", "desc": "Efficient for a 2.8-tonne SUV, and enough range that intercity driving needs no planning in most markets." },
+   { "title": "Devialet audio and LiDAR", "desc": "French Devialet sound systems and LiDAR-based semi-autonomous driving — the specification level buyers expect from a European premium brand rather than a Chinese one." },
+   { "title": "2,940 mm wheelbase", "desc": "Long between the axles for a 4,860 mm SUV, which is why the rear-seat space reads as a class above what the exterior suggests." }
+  ],
+  "equipment": {
+   "exterior": ["Retractable door handles", "Dual DC charging ports (150 kW and 230 kW)", "20\" wheels"],
+   "interior": ["Devialet sound system", "Large central touchscreen", "Panoramic glass roof"],
+   "safety": ["LiDAR sensors for semi-autonomous driving", "Multi-camera system"]
+  },
+  "positioning": "The N7 was Denza's mid-size electric SUV, built from June 2023 to 2026 — a 4,860 mm five-seater on a 2,940 mm wheelbase with a 91.4 kWh battery rated 702 km CLTC, in rear-drive form at 230 kW or dual-motor all-wheel drive at 390 kW. It carried premium equipment: a Devialet audio system, LiDAR-based driver assistance, retractable door handles and two DC charging inlets rated 150 kW and 230 kW.\n\nProduction has now ended, which changes how it should be sold. Units available for export come from that production window, so build date, warranty position and parts commitment all need to be confirmed before an order rather than assumed. Denza's own documentation describes limited sales outside China. For a buyer who wants a heavily equipped premium electric SUV at an end-of-production price, it can be a strong proposition — provided the after-sales position is explained honestly.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium SUV demand in the Gulf where equipment level and price matter more than a current production run." },
+   { "market": "Central Asia", "reason": "Buyers compare against imported German SUVs; an end-of-production premium car at a keen price is an attractive proposition." },
+   { "market": "Southeast Asia", "reason": "Denza has regional distribution presence through BYD's network, which helps with parts access." },
+   { "market": "Eastern Europe", "reason": "Premium electric demand with buyers sensitive to price who will accept a superseded model for the specification." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the N7 — verify before quoting an RHD market. Charging is GB/T on China-market cars, with two DC inlets at 150 kW and 230 kW. Important: production ended in 2026, so any units are from the existing build. We confirm build date, remaining manufacturer warranty and parts availability in writing before an order — an end-of-production model needs that clarity more than a current one, and we will not let a customer discover it after delivery.",
+  "rivals": ["Tesla Model Y", "Zeekr 7X", "Nio ES6"],
+  "faqs": [
+   { "q": "Production has ended — is this still worth importing?", "a": "It can be, for the right buyer. The specification is genuinely premium — Devialet audio, LiDAR driver assistance, 702 km CLTC, dual DC charging ports — and end-of-production pricing reflects the model's status rather than its quality. What must be handled carefully is after-sales: we confirm remaining manufacturer warranty, parts availability and service support in writing before the order, and we would not recommend it to a customer who needs long-term dealer backing." },
+   { "q": "Why does it have two DC charging ports?", "a": "The N7 has separate 150 kW and 230 kW DC inlets, which is unusual engineering. In practice it gives flexibility across different charger types and allows higher peak charging on a suitable unit. For an importer it is a useful demonstration point, though the real-world benefit depends entirely on what chargers exist in your destination market." },
+   { "q": "How heavy is it and does that matter?", "a": "Kerb weight runs from 2,655 to 2,815 kg, which is substantial for a mid-size SUV. That affects tyre wear, brake consumables and, in some markets, the road-tax bracket or driving-licence category. Worth checking against local rules before ordering a batch — it occasionally causes problems at registration that are much easier to solve before the units ship than after." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denza_N7",
+   "https://www.bydglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "denza",
+  "slug": "n9",
+  "model": "Denza N9",
+  "model_cn": "腾势N9",
+  "years": "2025–present",
+  "generation_note": null,
+  "body": "Full-size six-seat SUV",
+  "seats": 6,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Tri-motor electric",
+    "power_kw": 710,
+    "power_ps": 965,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "PHEV",
+    "label": "DM plug-in hybrid — 46.9 kWh BYD Blade LFP",
+    "power_kw": 680,
+    "power_ps": 920,
+    "torque_nm": null,
+    "battery_kwh": 46.9,
+    "range_km": 1300,
+    "range_standard": "CLTC",
+    "electric_range_km": 165,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 5258, "width": 2030, "height": 1830, "wheelbase": 3125 },
+  "curb_weight_kg": 3245,
+  "cargo_l": null,
+  "trims": [
+   "Tri-motor EV — 710 kW",
+   "DM plug-in hybrid — 680 kW, 165 km electric, 1,300 km CLTC total"
+  ],
+  "highlights": [
+   { "title": "710 kW from three motors", "desc": "965 horsepower in a six-seat family SUV. The tri-motor layout also allows torque vectoring that a conventional all-wheel-drive system cannot match." },
+   { "title": "DiSus-A air suspension", "desc": "BYD's active air suspension system, which can adjust each wheel independently. On poor road surfaces the difference to rear-seat passengers is immediately obvious." },
+   { "title": "1,300 km combined on the plug-in hybrid", "desc": "165 km of electric range from a 46.9 kWh Blade pack plus an engine, for 1,300 km CLTC total. A six-seat SUV that crosses a country without stopping." },
+   { "title": "God's Eye B driver assistance", "desc": "BYD's DiPilot 300 system with the God's Eye B sensor package — the company's most capable assistance hardware, on its flagship SUV." }
+  ],
+  "equipment": {
+   "exterior": ["DiSus-A active air suspension", "Flush door handles", "21\" wheels"],
+   "interior": ["Six seats in three rows", "Large central touchscreen", "Premium audio"],
+   "safety": ["God's Eye B DiPilot 300 driver assistance", "BYD Blade LFP battery (PHEV)", "Air suspension"]
+  },
+  "positioning": "The N9 is Denza's flagship SUV, launched in February 2025 — 5,258 mm long, 2,030 mm wide, seating six in three rows, weighing up to 3,245 kg. The electric version uses three motors for 710 kW, and the plug-in hybrid produces 680 kW with a 46.9 kWh BYD Blade pack giving 165 km of electric range and 1,300 km CLTC combined. DiSus-A active air suspension and BYD's God's Eye B driver-assistance package are standard on the specification.\n\nThis is a statement vehicle aimed at buyers who would otherwise consider a Range Rover or BMW X7. Denza has not documented export markets for the N9, so it moves through the parallel-export channel for most destinations. That means the sale depends on being straight about warranty and service, which for a vehicle at this level and weight is not a minor consideration for the customer.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Full-size luxury SUV demand in the Gulf is the strongest anywhere, and buyers there routinely import premium vehicles through independent channels." },
+   { "market": "Central Asia", "reason": "Flagship SUV buyers comparing against Range Rover and BMW X7 at a fraction of the price." },
+   { "market": "Southeast Asia", "reason": "BYD's regional network provides some parts access, and six-seat luxury SUVs suit large families in the region." },
+   { "market": "Russia and the CIS", "reason": "Established appetite for large luxury SUVs, and the plug-in hybrid avoids cold-weather electric range loss." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the N9. Denza has not published export markets for this model, so for most destinations it moves through the parallel-export channel — manufacturer warranty and after-sales are not automatically available and must be arranged locally. Charging is GB/T. Note the kerb weight of up to 3,245 kg: this exceeds the limit for a standard driving licence in some countries and changes the road-tax bracket in others. Check that before ordering, as it is a genuine registration obstacle in several markets.",
+  "rivals": ["Range Rover", "BMW X7", "Li Auto L9"],
+  "faqs": [
+   { "q": "Is 3,245 kg going to cause a registration problem?", "a": "It might. In several markets a vehicle over three tonnes falls outside the standard driving-licence category or into a higher road-tax bracket, and in a few it triggers commercial-vehicle rules. This is worth checking with your local registration authority before you order, not after the units arrive at port. We will look into it with you for your specific destination — it is the most common obstacle with vehicles in this weight class." },
+   { "q": "Electric or plug-in hybrid for a market like mine?", "a": "The plug-in hybrid in almost every case outside major cities. It offers 165 km of electric range from the 46.9 kWh Blade pack plus 1,300 km CLTC combined, so the customer never depends on a charging network. The tri-motor electric version at 710 kW is the halo car — spectacular, but it needs charging infrastructure that most of the markets buying vehicles at this level do not yet have." },
+   { "q": "Can I get manufacturer warranty support?", "a": "Denza has not published export markets for the N9, so for most destinations these units move through the parallel-export channel and manufacturer warranty is not automatically available in your country. For a vehicle at this price point that is a serious consideration and we will not gloss over it. Where BYD has a regional presence, parts access is often workable — we confirm the actual position for your market before you commit." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Denza_N9",
+   "https://www.bydglobal.com/"
+  ]
+ },
+ {
+  "brand_slug": "denza",
+  "slug": "z9gt",
+  "model": "Denza Z9GT",
+  "model_cn": "腾势Z9GT",
+  "years": "2024–present",
+  "generation_note": "The 2026 update raised range substantially, with CLTC figures up to 1,036 km on the electric version — BYD promotes it as the longest-range EV it builds.",
+  "body": "Shooting brake",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "102.33 kWh — RWD",
+    "power_kw": 370,
+    "power_ps": 503,
+    "torque_nm": null,
+    "battery_kwh": 102.33,
+    "range_km": 880,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "122.5 kWh tri-motor AWD",
+    "power_kw": 850,
+    "power_ps": 1156,
+    "torque_nm": null,
+    "battery_kwh": 122.496,
+    "range_km": 1036,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "PHEV",
+    "label": "DM plug-in hybrid — 63.82 kWh, tri-motor",
+    "power_kw": 640,
+    "power_ps": 870,
+    "torque_nm": null,
+    "battery_kwh": 63.82,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 400,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": 5195, "width": 1990, "height": 1500, "wheelbase": 3125 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "102.33 kWh RWD — 370 kW, up to 880 km CLTC",
+   "122.5 kWh tri-motor AWD — 850 kW, 1,036 km CLTC",
+   "DM PHEV — 63.82 kWh, 400 km electric"
+  ],
+  "highlights": [
+   { "title": "1,036 km CLTC — BYD's longest-range car", "desc": "The 122.5 kWh tri-motor version is the longest-range electric vehicle BYD builds. In markets where charging is the main objection to going electric, this number answers it directly." },
+   { "title": "400 km of electric range on the plug-in hybrid", "desc": "The DM version's 63.82 kWh pack gives 400 km CLTC on electricity alone — more than many full battery-electric cars — with an engine still available beyond that." },
+   { "title": "850 kW from three motors", "desc": "1,156 horsepower in a shooting brake. Tri-motor layout also enables the party tricks BYD demonstrates, including crab-walking and three-wheel driving." },
+   { "title": "3,125 mm wheelbase", "desc": "Limousine proportions in an estate body — 5,195 mm long with a 3,125 mm wheelbase. Rear-seat space and load capacity in the same car." }
+  ],
+  "equipment": {
+   "exterior": ["Shooting brake body", "Flush door handles", "21\" wheels"],
+   "interior": ["Large central touchscreen", "Premium audio system", "Panoramic glass roof"],
+   "safety": ["Tri-motor torque vectoring", "BYD driver assistance suite", "Air suspension"]
+  },
+  "positioning": "The Z9GT is Denza's shooting brake flagship — 5,195 mm on a 3,125 mm wheelbase, offered as a rear-drive electric car at 370 kW, a tri-motor all-wheel-drive version producing 850 kW and rated 1,036 km CLTC on a 122.5 kWh pack, or a plug-in hybrid with a 63.82 kWh battery giving 400 km of electric range alone.\n\nBYD promotes the electric version as the longest-range car it builds, and the tri-motor layout enables genuine engineering novelties — crab-walking, driving on three wheels. It is aimed at buyers who would otherwise consider a Porsche Panamera Sport Turismo or a Mercedes AMG estate. Export documentation for the Z9GT is not published, so most destinations are served through the parallel-export channel, and the warranty position needs to be explained plainly at a price point this high.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium performance demand in the Gulf, and long highway distances where 1,036 km CLTC genuinely changes how the car is used." },
+   { "market": "Central Asia", "reason": "Flagship buyers comparing directly against imported German performance estates at a fraction of the price." },
+   { "market": "Eastern Europe", "reason": "Shooting brake and estate body styles have a following there that they lack in most other regions." },
+   { "market": "Southeast Asia", "reason": "BYD's regional network provides parts access, and premium electric adoption is rising in Singapore, Thailand and Malaysia." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for the Z9GT. Export markets are not published by the manufacturer, so for most destinations these units move through the parallel-export channel with warranty and after-sales arranged locally rather than inherited — at this price level we make sure the end customer understands that before the order. Charging is GB/T on China-market cars. Note the 2026 update changed range figures substantially, so confirm which model year you are quoting: 880 km and 1,036 km CLTC are current figures, earlier cars are lower.",
+  "rivals": ["Porsche Panamera Sport Turismo", "Zeekr 001", "Mercedes-AMG estate"],
+  "faqs": [
+   { "q": "Is the 1,036 km range figure real?", "a": "It is BYD's CLTC rating for the 122.5 kWh tri-motor version, and CLTC is an optimistic test cycle — expect meaningfully less in real driving. What the number does tell you accurately is that this car carries one of the largest battery packs in production, so practical range genuinely is long. We always state the standard alongside the figure so your customers can compare fairly against WLTP-rated European rivals rather than being surprised later." },
+   { "q": "Why would a customer choose the plug-in hybrid over the electric?", "a": "The DM version's 63.82 kWh pack gives 400 km of electric range on its own — more than many full electric cars — and still has an engine beyond that. In a market with partial charging coverage that combination is often more useful than a pure battery car, because the customer gets full electric running for daily use with zero range planning for long trips. It is the pragmatic choice outside major cities." },
+   { "q": "What are the three-wheel driving and crab-walking features?", "a": "The tri-motor layout allows independent torque control at each driven wheel, which enables demonstrations like moving diagonally into a parking space and continuing to drive with a wheel off the ground. They are genuine capabilities rather than marketing claims, and they demonstrate well in a showroom. In everyday use their practical value is limited — the real benefit of tri-motor torque vectoring is stability and traction control." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2026/02/27/byds-updated-denza-z9-gt-is-worlds-longest-range-ev/",
+   "https://en.wikipedia.org/wiki/Denza_Z9"
+  ]
+ }
+]

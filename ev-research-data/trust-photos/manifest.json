@@ -1,0 +1,62 @@
+[
+  {
+    "category": "yard",
+    "staged_path": "staging/yard/01_车辆堆场横向实拍.jpg",
+    "source_path": "/Users/cai/Desktop/05_社媒内容与素材/视频与发布素材/汽车视频/_icloud_photos_scan/01_IMG_8175.jpg",
+    "shows": "多辆新车在露天碎石堆场整齐停放的横向画面。",
+    "quality": "差",
+    "has_private_info": false,
+    "private_info": "",
+    "notes": "现成视频静帧，分辨率 360×203；真实性强但不适合大幅展示。"
+  },
+  {
+    "category": "yard",
+    "staged_path": "staging/yard/02_车辆堆场双排.jpg",
+    "source_path": "/Users/cai/Desktop/05_社媒内容与素材/视频与发布素材/汽车视频/_icloud_photos_scan/05_DJI_20260422_110011_940_video.jpg",
+    "shows": "堆场通道两侧停满成排白色新车。",
+    "quality": "一般",
+    "has_private_info": false,
+    "private_info": "",
+    "notes": "现成视频静帧，竖图 360×640，可用于移动端小图。"
+  },
+  {
+    "category": "yard",
+    "staged_path": "staging/yard/03_大规模车辆堆场航拍.jpg",
+    "source_path": "/Users/cai/Desktop/05_社媒内容与素材/视频与发布素材/汽车视频/_analysis_frames/02_37997e2fccf15e68ad50328baa17.jpg",
+    "shows": "高位俯拍大规模待发车辆堆场，画面中有数百辆车。",
+    "quality": "差",
+    "has_private_info": false,
+    "private_info": "",
+    "notes": "现成视频静帧，分辨率 360×203；规模感好，但清晰度有限。"
+  },
+  {
+    "category": "yard",
+    "staged_path": "staging/yard/04_大规模车辆堆场高位视角.jpg",
+    "source_path": "/Users/cai/Desktop/05_社媒内容与素材/视频与发布素材/汽车视频/_analysis_frames/13_dd0f23e5a911ee925857773370e8.jpg",
+    "shows": "从车辆后方高位观看密集的待发车队和堆场。",
+    "quality": "差",
+    "has_private_info": false,
+    "private_info": "",
+    "notes": "现成视频静帧，分辨率 360×203；可作为小图或备选。"
+  },
+  {
+    "category": "yard",
+    "staged_path": "staging/yard/05_人员在待发车辆旁.jpg",
+    "source_path": "/Users/cai/Desktop/05_社媒内容与素材/视频与发布素材/汽车视频/_icloud_photos_scan/19_DJI_20260422_113040_316_video.jpg",
+    "shows": "一名出镜人员在成排待发新车旁现场介绍车辆。",
+    "quality": "一般",
+    "has_private_info": true,
+    "private_info": "可识别的人员面部",
+    "notes": "现成视频静帧，竖图 360×640；用于公开网站前应确认出镜授权。"
+  },
+  {
+    "category": "license",
+    "staged_path": "staging/license/01_山东稳彩营业执照.jpeg",
+    "source_path": "/Users/cai/Desktop/08_财务行政与个人/公司主体资料/山东稳彩/稳彩公司资料_营业执照和发票/01_山东稳彩进出口有限公司_营业执照.jpeg",
+    "shows": "山东稳彩进出口有限公司营业执照正面，显示企业名称、登记地址、法定代表人及经营范围。",
+    "quality": "一般",
+    "has_private_info": true,
+    "private_info": "法定代表人姓名、注册地址、统一社会信用代码",
+    "notes": "网站法律页面列明同一主体；这是营业执照，不是汽车出口资质或品牌授权书。原照有折痕，公开使用前需核对证照现行状态并决定脱敏范围。"
+  }
+]

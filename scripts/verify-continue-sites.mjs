@@ -10,7 +10,14 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 const sites = [
   { domain: "auroquartz.com", workdir: "repairs/auroquartz-preview", commands: [["npm", ["test"]]] },
-  { domain: "caimind.com", workdir: "repairs/caimind-preview", commands: [["npm", ["test"]]] },
+  {
+    domain: "caimind.com",
+    workdir: "repairs/caimind-preview",
+    commands: [
+      ["npm", ["test"]],
+      ["node", ["--test", "../../test/caimind-deployment-recovery.test.js"]],
+    ],
+  },
   { domain: "caimind.pro", workdir: ".", commands: [["node", ["--test", "repairs/caimind-pro-preview/test/preview.test.mjs"]]] },
   { domain: "evautopro.com", workdir: ".", commands: [["npm", ["test"]]] },
   {
@@ -22,6 +29,7 @@ const sites = [
     ],
   },
   { domain: "grandcoatings.com", workdir: ".", commands: [["node", ["--test", "repairs/grandcoatings-staging-safety/test/safety-gate.test.mjs"]]] },
+  { domain: "horse-stall-systems-index.caiops.workers.dev", workdir: ".", commands: [["node", ["--test", "test/horse-stall-go-live-gate.test.js"]]] },
   {
     domain: "seajoycandle.com",
     workdir: ".",
@@ -33,7 +41,14 @@ const sites = [
     commands: [["node", ["--test", "repairs/seajoysourcing-release-gate/test/release-gate.test.mjs", "repairs/seajoysourcing-release-gate/test/staging-safety.test.mjs"]]],
   },
   { domain: "verdascapes.com", workdir: "repairs/verdascapes-rfq-preview", commands: [["npm", ["test"]]] },
-  { domain: "vestajewelry.com", workdir: "repairs/vestajewelry-rfq-preview", commands: [["npm", ["test"]]] },
+  {
+    domain: "vestajewelry.com",
+    workdir: "repairs/vestajewelry-rfq-preview",
+    commands: [
+      ["npm", ["test"]],
+      ["node", ["--test", "../../test/vestajewelry-deployment-recovery.test.js"]],
+    ],
+  },
 ];
 
 function executionQueueFromCockpit() {
@@ -41,7 +56,7 @@ function executionQueueFromCockpit() {
   const lines = data.split("\n").filter((line) => line.includes('businessUse:"继续运营"'));
   const domains = lines.map((line) => line.match(/domain:"([^"]+)"/)?.[1]).filter(Boolean).sort();
 
-  assert.equal(lines.length, 10, "cockpit must contain exactly 10 continue-operating sites");
+  assert.equal(lines.length, 11, "cockpit must contain exactly 11 continue-operating sites");
   assert.ok(lines.every((line) => line.includes("productionAuthorized:false")), "every continue-operating site must remain production-unauthorized");
   return domains;
 }

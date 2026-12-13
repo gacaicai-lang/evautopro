@@ -25,8 +25,8 @@ export const services: Record<string, Service> = {
     heroBadges: ['8-Step Process', 'Founder-Led Review', '24h Reply Guarantee'],
     intro: 'Our 8-step export process is designed for transparency. Every milestone is tracked, every fee disclosed up-front. Founder Cai personally reviews each order.',
     phases: [
-      { num: 1, label: 'Inquiry', icon: '💬', desc: 'Send spec → Quote', days: '< 1 day' },
-      { num: 2, label: 'Order', icon: '📋', desc: 'PI signed → Deposit', days: '1-2 days' },
+      { num: 1, label: 'Inquiry', icon: '💬', desc: 'Send spec, receive quote', days: '< 1 day' },
+      { num: 2, label: 'Order', icon: '📋', desc: 'PI signed, deposit paid', days: '1-2 days' },
       { num: 3, label: 'Production', icon: '🏭', desc: 'Sourcing + QC', days: '5-15 days' },
       { num: 4, label: 'Shipping', icon: '🚢', desc: 'RoRo / Container / Block Train', days: '18-45 days' },
       { num: 5, label: 'After-Sales', icon: '🛠', desc: 'Parts + Warranty', days: 'Ongoing' },
@@ -92,8 +92,8 @@ export const services: Record<string, Service> = {
       { q: 'How long does shipping take?', a: 'Russia (SPB): 30-45 days RoRo. UAE (Jebel Ali): 18-25 days. Kazakhstan (via Khorgos rail): 18-22 days. Brazil (Santos): 35-50 days.' },
       { q: 'Is marine cargo insurance included?', a: 'Yes for CIF quotes (we pay). For FOB, you can buy separately OR we coordinate on your behalf (1.5-2% cargo value).' },
       { q: 'Can I track my shipment in real-time?', a: 'Yes. GPS tracking link sent on B/L issue. Daily WhatsApp updates. Final 7 days: hourly updates.' },
-      { q: 'What if container is damaged in transit?', a: 'Marine insurance covers ALL RISKS. Photo evidence + B/L → claim resolved within 14 days. We handle entire claim process for CIF orders.' },
-      { q: 'Block Train route to Russia?', a: 'Khorgos border → Astana (KZ) → Yekaterinburg → Moscow. 18-22 days. Best for inland Russia destinations. 30% cheaper than RoRo SPB.' },
+      { q: 'What if container is damaged in transit?', a: 'Marine insurance covers ALL RISKS. With photo evidence and the B/L, the claim is resolved within 14 days. We handle entire claim process for CIF orders.' },
+      { q: 'Block Train route to Russia?', a: 'Khorgos border to Astana (KZ) to Yekaterinburg to Moscow. 18-22 days. Best for inland Russia destinations. 30% cheaper than RoRo SPB.' },
     ],
     trustStats: [
       { num: '4', label: 'Shipping modes' }, { num: '60+', label: 'Destinations' },
@@ -206,7 +206,7 @@ export const services: Record<string, Service> = {
     },
     faqs: [
       { q: 'What is the standard warranty?', a: 'Vehicle: 5-year / 100,000 km. Battery (BEV/PHEV/EREV): 8-year / 160,000 km. Powertrain: 5-year / 100,000 km. Varies slightly by brand.' },
-      { q: 'How do warranty claims work?', a: 'Photo + video evidence of issue + VIN + date → we submit to factory → factory approves parts replacement → we ship parts from nearest depot → local authorized partner installs (or you self-install with our remote guidance).' },
+      { q: 'How do warranty claims work?', a: 'Photo + video evidence of issue + VIN + date. We submit it to the factory, the factory approves parts replacement, we ship parts from the nearest depot, and a local authorized partner installs (or you self-install with our remote guidance).' },
       { q: 'Where can my customer claim warranty service?', a: 'For markets with depots (Moscow/Almaty/Dubai): local authorized Changan/Geely/Jetour partners. Other markets: we coordinate remote diagnosis + parts shipment.' },
       { q: 'How fast do parts arrive?', a: 'Russia/CIS (Moscow depot): 3-7 days. Central Asia (Almaty): 5-10 days. Gulf (Dubai): 3-7 days. Other markets (Shanghai): 7-14 days.' },
       { q: 'Do you provide diagnostic tools?', a: 'Yes. OEM diagnostic tool packages available for distributor partners. Includes software updates + scan tool + technical hotline access.' },

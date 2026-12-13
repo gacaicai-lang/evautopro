@@ -1,0 +1,404 @@
+[
+ {
+  "brand_slug": "avatr",
+  "slug": "11",
+  "model": "Avatr 11",
+  "model_cn": "阿维塔11",
+  "years": "2022–present",
+  "generation_note": null,
+  "body": "Mid-size coupé SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "90.38 kWh CATL NMC — RWD",
+    "power_kw": 230,
+    "power_ps": 313,
+    "torque_nm": null,
+    "battery_kwh": 90.38,
+    "range_km": 555,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 200,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "116.79 kWh CATL NMC — long range",
+    "power_kw": 230,
+    "power_ps": 313,
+    "torque_nm": null,
+    "battery_kwh": 116.79,
+    "range_km": 680,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 200,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Dual motor AWD",
+    "power_kw": 425,
+    "power_ps": 578,
+    "torque_nm": 650,
+    "battery_kwh": 116.79,
+    "range_km": 680,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.98,
+    "top_speed_kmh": 200,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4880, "width": 1970, "height": 1601, "wheelbase": 2975 },
+  "curb_weight_kg": 2365,
+  "cargo_l": null,
+  "trims": [
+   "90.38 kWh RWD — 555 km CLTC",
+   "116.79 kWh RWD — 680 km CLTC",
+   "AWD — 425 kW, 650 Nm, under 4 seconds",
+   "Four-seat or five-seat layouts"
+  ],
+  "highlights": [
+   { "title": "Changan, Huawei and CATL together", "desc": "Changan holds 40.99 percent and CATL 17.1 percent, with Huawei supplying motors and software. Three of China's strongest automotive players behind one brand — a genuine credibility argument in an unfamiliar market." },
+   { "title": "Three LiDAR units and 34 sensors", "desc": "400 TOPS of processing for driver assistance. Sensor count at this level is normally reserved for cars costing far more, and it is checkable specification rather than marketing." },
+   { "title": "Already exported to six markets", "desc": "Thailand, Nepal, Qatar, Brunei and Pakistan alongside China. Homologation precedent exists across Asia and the Gulf, which shortens certification elsewhere." },
+   { "title": "116.79 kWh CATL cell-to-pack battery", "desc": "One of the largest packs in a mid-size SUV, giving 680 km CLTC. CATL is a shareholder, which is why Avatr gets battery technology ahead of most rivals." }
+  ],
+  "equipment": {
+   "exterior": ["Coupé SUV roofline", "Flush door handles", "20\" or 21\" wheels"],
+   "interior": ["HarmonyOS infotainment", "Four- or five-seat layouts", "Premium audio", "Panoramic glass roof"],
+   "safety": ["3 LiDAR units", "34 sensors total", "400 TOPS processor", "Huawei driver assistance"]
+  },
+  "positioning": "The Avatr 11 is the founding model of a brand jointly created by Changan, Huawei and CATL — a 4,880 mm coupé SUV on a 2,975 mm wheelbase with CATL cell-to-pack batteries of 90.38 or 116.79 kWh giving 555 to 680 km CLTC, and a dual-motor version producing 425 kW and 650 Nm that reaches 100 km/h in under four seconds.\n\nThe ownership structure is the sales argument. Changan is one of China's oldest state automakers, CATL is the world's largest battery manufacturer and a shareholder, and Huawei supplies the motors and software. For a buyer who is wary of an unknown Chinese brand, that combination is concrete reassurance. The car is already exported to Thailand, Nepal, Qatar, Brunei and Pakistan, so certification precedent exists in both Asia and the Gulf.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Qatar is a confirmed export market, giving Gulf certification precedent; premium coupé SUV demand is strong across the region." },
+   { "market": "Southeast Asia", "reason": "Thailand and Brunei are confirmed markets with Changan's regional manufacturing presence supporting parts access." },
+   { "market": "South Asia", "reason": "Pakistan and Nepal are confirmed markets where Changan already has an established distribution footprint." },
+   { "market": "Central Asia", "reason": "Premium buyers comparing against German imports, with no Avatr channel currently in place." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented, though Thailand, Nepal, Brunei and Pakistan are confirmed markets and several are RHD — verify the specific build before quoting. Charging is GB/T on China-market cars. Confirmed export markets are Thailand, Nepal, Qatar, Brunei and Pakistan, so where your destination is nearby the homologation path is usually shorter. Note the 116.79 kWh NMC pack: NMC chemistry degrades faster than LFP under frequent fast charging, which matters for fleet use in hot climates.",
+  "rivals": ["Tesla Model Y", "Zeekr 001", "Nio EC6"],
+  "faqs": [
+   { "q": "Who actually owns Avatr?", "a": "Changan Automobile holds 40.99 percent and CATL holds 17.1 percent, with Huawei supplying the electric motors and software but holding no equity. That structure matters commercially: Changan brings manufacturing scale and a global service footprint, CATL brings battery technology ahead of what most rivals can buy, and Huawei brings the cabin software and driver assistance. For a customer nervous about an unfamiliar brand, all three are verifiable." },
+   { "q": "Which battery version should I order?", "a": "The 90.38 kWh at 555 km CLTC covers most requirements and lands cheaper. Step up to 116.79 kWh at 680 km where customers genuinely drive long distances. Both use NMC chemistry, which gives more range per kilogram than LFP but degrades faster under daily fast charging — worth flagging to fleet buyers, for whom an LFP-equipped alternative may serve better over five years." },
+   { "q": "Is the three-LiDAR system usable in my market?", "a": "The hardware is fitted, but which driver-assistance functions are legally enabled varies by country — several markets restrict hands-off or automated lane-change features regardless of what the car can do. We confirm the active function list for the destination build rather than promising the full China-market capability. The sensor hardware itself is a genuine specification advantage when comparing against European rivals." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avatr_11",
+   "https://www.avatr.com/"
+  ]
+ },
+ {
+  "brand_slug": "avatr",
+  "slug": "12",
+  "model": "Avatr 12",
+  "model_cn": "阿维塔12",
+  "years": "2023–present",
+  "generation_note": "The 2026 update adds a 98.07 kWh battery, a 52.01 kWh range-extender pack, a 712 kW tri-motor version and magnetorheological dampers.",
+  "body": "Full-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "94.53 kWh NMC — RWD",
+    "power_kw": 233,
+    "power_ps": 317,
+    "torque_nm": null,
+    "battery_kwh": 94.53,
+    "range_km": 700,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.7,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Dual motor AWD",
+    "power_kw": 431,
+    "power_ps": 586,
+    "torque_nm": null,
+    "battery_kwh": 94.53,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "39.05 kWh LFP range-extender",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": 367,
+    "battery_kwh": 39.05,
+    "range_km": 1155,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "2026 tri-motor",
+    "power_kw": 712,
+    "power_ps": 968,
+    "torque_nm": 996,
+    "battery_kwh": 98.07,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 2.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5020, "width": 1999, "height": 1460, "wheelbase": 3020 },
+  "curb_weight_kg": 2430,
+  "cargo_l": null,
+  "trims": [
+   "94.53 kWh RWD — 700 km CLTC, 6.7 s",
+   "Dual motor AWD — 431 kW",
+   "EREV 39.05 kWh — 1,155 km CLTC combined",
+   "2026 tri-motor — 712 kW, 996 Nm, 2.9 s"
+  ],
+  "highlights": [
+   { "title": "Camera side mirrors as an option", "desc": "Digital mirrors replacing conventional glass — legal in China and parts of Europe but banned in several markets. A distinctive feature, but check local rules before ordering." },
+   { "title": "996 Nm from the 2026 tri-motor", "desc": "712 kW and 2.9 seconds to 100 km/h in a full-size sedan. It competes with Porsche Taycan performance figures at a fraction of the money." },
+   { "title": "Range-extender option in an executive sedan", "desc": "Unusual in this class. The 39.05 kWh pack plus a generator gives 1,155 km CLTC combined, which suits markets with no charging network but demand for a large sedan." },
+   { "title": "Three-metre wheelbase", "desc": "5,020 mm long on a 3,020 mm wheelbase — genuine limousine rear-seat space, the dimension that decides corporate and chauffeur purchases." }
+  ],
+  "equipment": {
+   "exterior": ["Optional camera side mirrors", "Flush door handles", "20\" or 21\" wheels"],
+   "interior": ["Up to 15.6\" touchscreen", "HarmonyOS cockpit", "Premium audio", "Four- or five-seat layouts"],
+   "safety": ["Huawei DriveONE motors", "Magnetorheological dampers (2026)", "LiDAR-based driver assistance"]
+  },
+  "positioning": "The Avatr 12 is the brand's executive sedan — 5,020 mm on a 3,020 mm wheelbase, with a 94.53 kWh CATL pack giving 700 km CLTC in rear-drive form, a 431 kW dual-motor version, a range-extender using a 39.05 kWh LFP pack for 1,155 km CLTC combined, and from 2026 a tri-motor version producing 712 kW and 996 Nm that reaches 100 km/h in 2.9 seconds.\n\nIt uses Huawei DriveONE motors and CATL batteries, with optional camera side mirrors that are distinctive but legally restricted in several markets. Export presence is narrower than the Avatr 11: Qatar launched in February 2025 and China otherwise. That means more open territory for an independent importer, but homologation for a new market will usually need to be established rather than inherited.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Qatar is a confirmed market; executive sedan demand in the Gulf is strong and buyers there import premium vehicles through independent channels routinely." },
+   { "market": "Central Asia", "reason": "Large sedans remain the status body style, and the range-extender version works without any charging network." },
+   { "market": "Russia and the CIS", "reason": "Changan has a strong Russian position, and executive sedan demand there favours large, well-equipped cars." },
+   { "market": "Southeast Asia", "reason": "Premium sedan demand in Singapore, Thailand and Malaysia, supported by Changan's regional presence." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Only Qatar is confirmed as an export market outside China, so for most destinations homologation must be established rather than inherited and units move through the parallel-export channel. Charging is GB/T on China-market cars. Important: the optional camera side mirrors are prohibited in a number of markets — if your destination requires conventional glass mirrors, specify that at order time, since it is a factory build option and cannot be retrofitted easily.",
+  "rivals": ["Porsche Taycan", "Zeekr 007", "Voyah Passion"],
+  "faqs": [
+   { "q": "Are the camera side mirrors a problem for import?", "a": "They can be. Digital camera mirrors replacing conventional glass are legal in China, Japan and parts of Europe but prohibited in several other markets including some in the Middle East and Latin America. If your destination requires glass mirrors, specify the conventional-mirror build at order time — it is a factory option, not something a workshop can retrofit properly. We check this before the order rather than at customs." },
+   { "q": "Why would an executive sedan need a range-extender?", "a": "Because in many markets a buyer who wants a large luxury sedan has no reliable charging at home or at the office. The 39.05 kWh pack plus a generator gives 1,155 km CLTC combined, so the car always drives as an electric vehicle but never depends on infrastructure. For Central Asia, the Gulf outside major cities and much of Africa, that is the version that actually sells." },
+   { "q": "Is the tri-motor version worth importing?", "a": "As a halo car in small numbers. 712 kW, 996 Nm and 2.9 seconds to 100 km/h in a full-size sedan is a genuine showroom draw and legitimises the rest of the range. But it is a 2026 model with limited production history, higher consumable costs and considerably more weight. Volume should be the rear-drive 94.53 kWh car at 700 km CLTC, which is the version most customers actually want." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avatr_12",
+   "https://www.avatr.com/"
+  ]
+ },
+ {
+  "brand_slug": "avatr",
+  "slug": "07",
+  "model": "Avatr 07",
+  "model_cn": "阿维塔07",
+  "years": "2024–present",
+  "generation_note": "An extended 07L version on a 2,990 mm wheelbase with an 89.33 kWh pack is also offered.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "82.16 kWh CATL Shenxing LFP — RWD",
+    "power_kw": 252,
+    "power_ps": 343,
+    "torque_nm": 365,
+    "battery_kwh": 82.16,
+    "range_km": 650,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.6,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "82.16 kWh — dual motor AWD",
+    "power_kw": 440,
+    "power_ps": 598,
+    "torque_nm": 435,
+    "battery_kwh": 82.16,
+    "range_km": 610,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 3.9,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "39.05 kWh CATL Freevoy range-extender — RWD",
+    "power_kw": 231,
+    "power_ps": 314,
+    "torque_nm": 367,
+    "battery_kwh": 39.05,
+    "range_km": 1152,
+    "range_standard": "CLTC",
+    "electric_range_km": 230,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4825, "width": 1980, "height": 1620, "wheelbase": 2940 },
+  "curb_weight_kg": 2434,
+  "cargo_l": null,
+  "trims": [
+   "BEV 82.16 kWh Shenxing LFP RWD — 650 km CLTC",
+   "BEV AWD — 590 hp combined, 3.9 s",
+   "EREV 39.05 kWh Freevoy — 230 km electric, 1,152 km CLTC",
+   "07L — 89.33 kWh, 2,990 mm wheelbase"
+  ],
+  "highlights": [
+   { "title": "CATL Shenxing LFP battery", "desc": "Shenxing is CATL's fast-charging LFP technology — the durability and heat tolerance of LFP with charging speeds that used to require NMC. Ideal for hot markets and high-mileage use." },
+   { "title": "CATL Freevoy hybrid-chemistry pack", "desc": "The range-extender uses a mixed LFP and sodium-ion pack. Sodium-ion performs far better in cold weather than lithium, which makes this version genuinely interesting for northern markets." },
+   { "title": "35.4-inch 4K display", "desc": "Paired with HarmonyOS 4.0, Huawei's Qiankun ADS 3.0 driver assistance and a Meridian audio system. The cabin is the strongest part of the car in a showroom." },
+   { "title": "1,152 km on the range-extender", "desc": "230 km of electric range plus a generator. Removes the charging objection entirely while keeping electric driving for daily use." }
+  ],
+  "equipment": {
+   "exterior": ["Panoramic glass roof", "Flush door handles", "20\" or 21\" wheels"],
+   "interior": ["35.4\" 4K upper display", "HarmonyOS 4.0", "Meridian audio", "Heated, ventilated and massaging seats"],
+   "safety": ["Huawei Qiankun ADS 3.0", "CATL Shenxing and Freevoy batteries", "LiDAR"]
+  },
+  "positioning": "The Avatr 07 is the brand's mid-size SUV — 4,825 mm on a 2,940 mm wheelbase, with a battery-electric version using CATL's Shenxing fast-charging LFP pack at 82.16 kWh for 650 km CLTC, a 590 hp dual-motor version reaching 100 km/h in 3.9 seconds, and a range-extender using CATL's Freevoy hybrid LFP and sodium-ion pack for 230 km electric and 1,152 km CLTC combined.\n\nThe battery technology is the story: CATL is an Avatr shareholder, so the brand gets Shenxing and Freevoy packs ahead of most competitors. Freevoy's sodium-ion content specifically improves cold-weather performance, which is a real advantage in northern markets where lithium packs lose substantial range. Export markets are not documented for the 07, so this is a parallel-export proposition where the technology and Huawei cabin do the selling.",
+  "best_markets": [
+   { "market": "Russia and the CIS", "reason": "The Freevoy sodium-ion hybrid pack performs markedly better in cold weather than conventional lithium, which is a genuine technical advantage there." },
+   { "market": "Middle East", "reason": "Shenxing LFP tolerates heat and fast charging far better than NMC, and Changan has an established Gulf presence." },
+   { "market": "Central Asia", "reason": "Cold winters plus long distances — both the sodium-ion range-extender and the 650 km battery version address the region's conditions." },
+   { "market": "Southeast Asia", "reason": "Premium SUV demand rising, and LFP chemistry suits the year-round heat." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. No export markets are documented for the 07 specifically, so all destinations are parallel-export at present with warranty arranged locally. Charging is GB/T on China-market cars. Two distinct battery technologies are used — Shenxing LFP on the battery-electric car and Freevoy hybrid LFP/sodium-ion on the range-extender — and they behave differently in cold and heat, so specify which one suits your market's climate rather than choosing on range alone.",
+  "rivals": ["Tesla Model Y", "Zeekr 7X", "Aito M7"],
+  "faqs": [
+   { "q": "What is a sodium-ion hybrid battery and why does it matter?", "a": "CATL's Freevoy pack combines lithium iron phosphate cells with sodium-ion cells. Sodium-ion holds its capacity far better in cold weather, where conventional lithium packs can lose 30 percent or more of their range. For markets with real winters — Russia, Central Asia, northern China — that is a substantive advantage rather than a specification detail, and it is currently rare in production cars." },
+   { "q": "How is Shenxing different from a normal LFP battery?", "a": "Shenxing is CATL's fast-charging LFP technology. Ordinary LFP is durable and heat-tolerant but historically charged slowly; Shenxing closes most of that gap while keeping the chemistry's longevity and safety. For a fleet buyer in a hot market, it means a battery that will survive daily fast charging for years — the combination that used to force a choice between durability and speed." },
+   { "q": "Should I quote the 07 or the longer 07L?", "a": "The 07L runs a 2,990 mm wheelbase against the standard car's 2,940 mm and carries a larger 89.33 kWh pack. If your customers value rear-seat space or maximum range, quote the 07L. For most markets the standard 07 at 650 km CLTC is sufficient and lands cheaper. We confirm which variant is on the invoice, as the two are easily confused in export listings." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Avatr_07",
+   "https://www.avatr.com/"
+  ]
+ },
+ {
+  "brand_slug": "avatr",
+  "slug": "06",
+  "model": "Avatr 06",
+  "model_cn": "阿维塔06",
+  "years": "2025–present",
+  "generation_note": null,
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "72.88 kWh CATL Shenxing LFP — RWD",
+    "power_kw": 252,
+    "power_ps": 343,
+    "torque_nm": 365,
+    "battery_kwh": 72.88,
+    "range_km": 650,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 6.1,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "72.88 kWh — AWD",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 72.88,
+    "range_km": 600,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "EREV",
+    "label": "31.7 kWh CATL Freevoy range-extender — RWD",
+    "power_kw": 231,
+    "power_ps": 314,
+    "torque_nm": 367,
+    "battery_kwh": 31.7,
+    "range_km": 1190,
+    "range_standard": "CLTC",
+    "electric_range_km": 230,
+    "accel_0_100_s": 6.6,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4855, "width": 1960, "height": 1450, "wheelbase": 2940 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "BEV 72.88 kWh Shenxing RWD — 650 km CLTC, 6.1 s",
+   "BEV AWD — 600 km CLTC",
+   "EREV 31.7 kWh Freevoy — 230 km electric, 1,190 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Avatr's accessible entry point", "desc": "The 06 opens the brand at a price well below the 11 and 12 while keeping the Huawei cabin software and CATL battery technology. It is the volume model of the range." },
+   { "title": "230 km of electric range in the range-extender", "desc": "From a 31.7 kWh Freevoy pack, with 1,190 km CLTC combined. Most range-extenders in this class offer half that electric range." },
+   { "title": "650 km CLTC from 72.88 kWh", "desc": "Efficient use of a moderately sized battery, which keeps both landed cost and weight down while delivering range that removes charging anxiety." },
+   { "title": "Same technology stack as the flagships", "desc": "CATL Shenxing and Freevoy batteries, Huawei software — the 06 does not use cheaper components to hit its price, it uses a smaller car." }
+  ],
+  "equipment": {
+   "exterior": ["Fastback sedan body", "Flush door handles", "19\" or 20\" wheels"],
+   "interior": ["HarmonyOS cockpit", "Large central touchscreen", "Premium audio"],
+   "safety": ["Huawei driver assistance", "CATL Shenxing LFP / Freevoy batteries"]
+  },
+  "positioning": "The Avatr 06 is the brand's entry sedan, launched in early 2025 — 4,855 mm on a 2,940 mm wheelbase, with a battery-electric version using a 72.88 kWh CATL Shenxing LFP pack for 650 km CLTC and 252 kW, or a range-extender with a 31.7 kWh Freevoy pack giving 230 km electric and 1,190 km CLTC combined.\n\nIt matters because it brings the Changan-Huawei-CATL technology package to a substantially lower price point without substituting cheaper components — the same Shenxing and Freevoy battery technology and the same Huawei cabin software as the flagship models, in a smaller car. For an importer, it is the Avatr to start with: the brand's proposition is easiest to demonstrate when the price is not the obstacle. No export markets are documented yet, so it is a parallel-export proposition.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "The Freevoy sodium-ion hybrid pack handles cold weather well, and long distances suit the 1,190 km combined range." },
+   { "market": "Middle East", "reason": "Shenxing LFP tolerates heat and fast charging; sedan demand is strong and Changan has an established Gulf presence." },
+   { "market": "Southeast Asia", "reason": "Premium sedan demand at an accessible price, with LFP chemistry suited to year-round heat." },
+   { "market": "Russia and the CIS", "reason": "Changan's strong regional position and cold-weather battery technology that addresses the market's main electric-vehicle objection." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Launched in early 2025 with no documented export markets, so all destinations are parallel-export and parts availability outside China is limited — state that plainly to customers. Charging is GB/T. The battery-electric car uses CATL Shenxing LFP and the range-extender uses the Freevoy hybrid LFP/sodium-ion pack; the two behave differently in cold weather, so choose based on your market's climate rather than range figures alone.",
+  "rivals": ["Tesla Model 3", "Zeekr 007", "Xpeng P7"],
+  "faqs": [
+   { "q": "Is the 06 a cheaper car or just a smaller one?", "a": "Smaller and simpler, but not cheapened. It carries the same CATL Shenxing and Freevoy battery technology and the same Huawei cabin software as the Avatr 11 and 12 — the price difference comes from size, power and equipment level rather than substituted components. For an importer that is a useful sales point: the customer gets the brand's actual technology, not a decontented version of it." },
+   { "q": "Battery-electric or range-extender?", "a": "The range-extender for markets without dependable charging: 230 km of electric range from the Freevoy pack covers daily driving and 1,190 km CLTC combined removes any planning. The 72.88 kWh battery-electric version at 650 km CLTC is better where charging is reliable, and its Shenxing LFP chemistry stands up well to frequent fast charging in hot climates." },
+   { "q": "How established is this model?", "a": "It launched in early 2025, so field history is short and there is no export programme yet, which means parallel export and locally arranged warranty. Production volume is reasonable since it is Avatr's accessible model, so parts should follow. For a first order we would suggest a modest quantity to confirm local service capability before scaling up — the same advice we would give on any model this new." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://cnevpost.com/2025/04/20/avatr-launches-06/",
+   "https://en.wikipedia.org/wiki/Avatr_06"
+  ]
+ }
+]

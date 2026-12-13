@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { specPath } from '../../data/sourcedModels';
+import BrandQuoteForm from '../../components/BrandQuoteForm.astro';
 
 // Li Auto (理想) brand page — export-sourcing framing.
 // Presents evautopro as sourcing Li Auto L-series for export; does NOT raise
@@ -47,9 +49,9 @@ EV Auto Pro sources Li Auto L-series vehicles from China for export. For dealers
 //             never passed off as a real product photo; house rule 宁可缺图不货不对板)
 // Leave image empty ⇒ clean text card (current state).
 const models = [
-  { name: 'Li L6', body: 'Mid-size SUV', fuel: 'EREV', note: 'Entry L-series, 5-seat family EREV', image: '', imageType: '' },
-  { name: 'Li L7', body: 'Mid-large SUV', fuel: 'EREV', note: '5-seat EREV, larger cabin than L6', image: '', imageType: '' },
-  { name: 'Li L9', body: 'Full-size Flagship SUV', fuel: 'EREV', note: '6-seat flagship; International Exclusive Version announced for overseas markets', image: '', imageType: '' },
+  { name: 'Li L6', slug: 'li-l6', body: 'Mid-size SUV', fuel: 'EREV', note: 'Entry L-series, 5-seat family EREV', image: '', imageType: '' },
+  { name: 'Li L7', slug: 'li-l7', body: 'Mid-large SUV', fuel: 'EREV', note: '5-seat EREV, larger cabin than L6', image: '', imageType: '' },
+  { name: 'Li L9', slug: 'li-l9', body: 'Full-size Flagship SUV', fuel: 'EREV', note: '6-seat flagship; International Exclusive Version announced for overseas markets', image: '', imageType: '' },
 ];
 
 const advantages = [
@@ -90,7 +92,8 @@ const brandFaqs = [
     </div>
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-28 lg:py-40">
       <p class="text-brand-500 font-bold text-sm uppercase tracking-widest mb-4">{brand.cn} · Li Auto</p>
-      <h1 class="text-4xl lg:text-6xl font-bold text-white leading-tight max-w-4xl mb-6">{brand.tagline}</h1>
+      <h1 class="text-4xl lg:text-6xl font-bold text-white leading-tight max-w-4xl mb-4">{brand.name} Export Sourcing from China</h1>
+      <p class="text-xl lg:text-2xl text-ink-200 leading-snug max-w-4xl mb-6">{brand.tagline}</p>
       <div class="flex flex-wrap gap-3 mb-10">
         {heroBadges.map(b => (
           <span class="px-4 py-2 bg-white/10 border border-white/20 text-white text-sm rounded-full">{b}</span>
@@ -161,7 +164,7 @@ const brandFaqs = [
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {models.map(m => (
-          <a href={`/contact/quote/?brand=Li%20Auto&model=${encodeURIComponent(m.name)}`}
+          <a href={specPath('li-auto', m.slug) ?? `/contact/quote/?brand=Li%20Auto&model=${encodeURIComponent(m.name)}`}
              class="group block bg-white border border-ink-200 hover:border-brand-500 hover:shadow-lg rounded-xl overflow-hidden transition-all">
             {m.image && (
               <div class="relative aspect-[3/2] bg-ink-100 overflow-hidden">
@@ -181,7 +184,7 @@ const brandFaqs = [
             </div>
             <h3 class="text-xl font-semibold text-ink-900 group-hover:text-brand-500 transition-colors mb-2">{m.name}</h3>
             <p class="text-sm text-ink-600 leading-relaxed mb-4">{m.note}</p>
-            <span class="inline-flex items-center text-sm font-semibold text-brand-500">Request a quote →</span>
+            <span class="inline-flex items-center text-sm font-semibold text-brand-500">{specPath('li-auto', m.slug) ? 'View specifications' : 'Request a quote'}<span class="cta-arrow" aria-hidden="true"></span></span>
           </div>
           </a>
         ))}
@@ -237,7 +240,7 @@ const brandFaqs = [
       </div>
       <div class="space-y-3">
         {brandFaqs.map(f => (
-          <details class="group bg-white border border-ink-200 rounded-xl overflow-hidden hover:border-brand-500 transition-colors">
+          <details open class="group bg-white border border-ink-200 rounded-xl overflow-hidden hover:border-brand-500 transition-colors">
             <summary class="flex items-start justify-between gap-4 cursor-pointer p-5 list-none">
               <span class="font-semibold text-base text-ink-900 flex-1 group-open:text-brand-500 transition-colors">{f.q}</span>
               <svg class="flex-shrink-0 w-5 h-5 text-ink-500 group-open:rotate-180 transition-transform mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
@@ -282,4 +285,6 @@ const brandFaqs = [
     foundingDate: '2015',
     url: `https://evautopro.com/brands/${brand.slug}/`,
   })} />
+
+  <BrandQuoteForm brandName={brand.name} brandSlug="li-auto" modelOptions={models.map(m => m.name)} />
 </BaseLayout>

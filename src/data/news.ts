@@ -3,6 +3,7 @@ export type NewsArticle = {
   category: 'industry' | 'product' | 'guide' | 'market' | 'company';
   categoryLabel: string;
   title: string;
+  seoTitle?: string;  // <title> tag when the headline is too long for search results (~60 chars); H1 keeps `title`.
   excerpt: string;
   hero: string;
   date: string;
@@ -14,6 +15,637 @@ export type NewsArticle = {
 };
 
 export const news: Record<string, NewsArticle> = {
+
+  'new-chery-geely-changan-jetour-models-2026-export': {
+    slug: 'new-chery-geely-changan-jetour-models-2026-export', category: 'industry', categoryLabel: 'Industry & Policy',
+    title: 'New Chery, Geely, Changan and Jetour Models (Jun–Sep 2026): What Export Dealers Should Watch',
+    seoTitle: 'New Chery, Geely, Changan & Jetour Models 2026 for Export',
+    excerpt: 'Nine new or refreshed Chery, Jetour, Geely and Changan Deepal models appeared in China between June and September 2026. Here is which are on sale, which are only revealed, what powers them, and where an export version has actually been announced.',
+    expertInsight: 'Of the new Chery, Geely, Changan and Jetour models from summer 2026, only a few come with an official export plan. The Chery Fulwin T7 BEV has a stated rollout to Indonesia, the EU, the UK, Malaysia and Australia, and the Geely Monjaro EM-i PHEV started its global launch in Egypt. For the Galaxy TT, the new Deepal S05, the Jetour Shanhai L7 PLUS and the Zongheng F700 pickup, no export version had been announced as of September 2026, so dealers should treat China-market specifications as provisional until a homologated export spec sheet exists.',
+    hero: '/images/news/powertrain-1.webp',
+    date: '2026-09-18 09:00:00', readMin: 9,
+    body: `Between June and September 2026, Chery, Jetour, Geely and Changan's Deepal brand put a large number of new or refreshed models in front of Chinese buyers. For an importer, the useful question is not which of them is newest. It is which ones you can actually source, in what powertrain, and whether the manufacturer has said anything about an export version.
+
+This briefing covers nine models whose existence we confirmed on the manufacturer's own Chinese website. Each one is labelled with its status:
+
+- **On sale**: formally launched in China, with a price list and deliveries.
+- **Pre-sale**: orders open, but the formal launch has not happened yet.
+- **Revealed**: shown officially, not on sale.
+
+We did not include any model that we could only find in secondary media or that had only appeared in a regulatory filing. One Geely model launched abroad first, and it gets its own section below.
+
+## At a Glance
+
+| Model | Brand | Status (China) | Powertrain | Segment | Export version announced? |
+| --- | --- | --- | --- | --- | --- |
+| Fulwin T7 | Chery | On sale, 26 Aug | BEV | Compact SUV | Yes, Chery named target markets |
+| Arrizo 8 PRO (2027 MY) | Chery | On sale, 10 Aug | Petrol 1.6T / 2.0T | Mid-size sedan | Not for this update |
+| Zongheng F700 | Chery Group (Zongheng) | On sale, 6 Aug | PHEV, 4WD | Full-size pickup | No |
+| Shanhai L7 PLUS (new generation) | Jetour | On sale, 19 Aug | PHEV | Mid-size SUV | No |
+| S05 (refresh) | Changan Deepal | On sale, 6 Aug | BEV | Compact SUV | Not for this refresh |
+| Galaxy TT | Geely | On sale, 10 Sep | BEV, 800V | C-segment sedan | No |
+| Galaxy Battleship 700 | Geely | Pre-sale from 15 Sep | PHEV, 3-motor AWD | Off-road SUV | English name only, no market |
+| Xingyue L PLUS | Geely | Revealed 5 Sep | Petrol 2.0T / 2.0T HEV | Mid-large SUV | No |
+| Monjaro EM-i | Geely | Launched abroad (Egypt), late Aug | PHEV | D-segment SUV | Yes, it is the export model |
+
+"No" means that as of September 2026 we found no official statement from the brand about an export version. It does not mean one will never exist.
+
+## Chery
+
+### Fulwin T7: the one with a stated export plan
+
+Chery's Fulwin (风云) new-energy line launched the Fulwin T7 in China on 26 August 2026. It is a battery-electric compact SUV. According to Chery's official product page, every version has a 65.05 kWh battery rated at 600 km CLTC, and the front motor is rated at 178 kW. It measures 4,570 / 1,852 / 1,694 mm on a 2,700 mm wheelbase. The page also lists 30–80% DC charging in about 20 minutes and a 6.6 kW vehicle-to-load outlet.
+
+This is the only model in this group with a named export schedule. Chery executive vice president Li Xueyong called the T7 a car developed for global markets from day one. As reported by NBD, the plan was China and Indonesia in August, EU markets in September, and the UK, Malaysia and Australia in October. The same report says the model was already on sale in South Africa and Thailand.
+
+One caution. Overseas, the T7 may carry a different badge and a different rating. In Thailand it has been reported as the Lepas L6, with a 218 PS (about 160 kW) motor. That is not the 178 kW figure on the Chinese page. Get the market-specific spec sheet before you quote a customer. See our [Chery brand page](/brands/chery/) for the models we currently cover.
+
+### Arrizo 8 PRO (2027 model year): a petrol refresh
+
+Chery launched the 2027 Arrizo 8 PRO on 10 August 2026. It is a mid-life update of a petrol sedan, not a new car. It keeps the 1.6T engine (147 kW / 310 N·m) and the 2.0T engine (187 kW / 390 N·m), both with a 7-speed dual-clutch gearbox. The upgrades are a Snapdragon 8255 cockpit chip and Chery's Falcon 500 driver-assistance package. Body size is reported at 4,800 / 1,843 / 1,469 mm on a 2,790 mm wheelbase.
+
+The Arrizo 8 already sells in export markets (see our [Arrizo 8 page](/brands/chery/arrizo-8/)). Chery has not said when, or whether, this 2027 PRO specification will replace the current export car. Don't assume the new cockpit and driver-assistance hardware come with it.
+
+### Zongheng F700: a PHEV pickup
+
+Zongheng is the premium off-road brand of Chery Group. Its official site describes it as "Chery's luxury off-road brand", and its G700 SUV is sold abroad under the Jetour name (see our [Jetour G700 page](/cars/jetour-g700/)). The F700 pickup launched on 6 August 2026. According to launch reports, it combines a 2.0TD hybrid engine with front and rear motors, 665 kW and 1,135 N·m combined, and a 2-speed DHT. It has a 34.13 kWh battery rated at 150 km CLTC on electricity alone and about 1,300 km CLTC combined. It is 5,495 mm long on a 3,350 mm wheelbase. Zongheng's own page confirms the 1,300 L load bed, the XWD intelligent four-wheel drive and a 220V 6.6 kW power outlet in the bed.
+
+Some foreign media expect the truck to be sold abroad as a "Jetour F700". Neither Chery nor Jetour has confirmed that. **No export version announced as of September 2026.**
+
+## Jetour
+
+### Shanhai L7 PLUS, new generation
+
+Jetour's official site lists the all-new Shanhai (山海) L7 PLUS. Its launch-offer window opens on 19 August 2026, which matches the launch date in media reports. It is a plug-in hybrid mid-size SUV using Jetour's Kunpeng C-DM 6.0 system, with two engine choices. The 1.5TGDI makes 115 kW / 220 N·m. The new 1.5L naturally aspirated hybrid engine makes 82 kW / 137 N·m. Every version gets a 32.66 kWh battery and 220 km of electric range. Jetour's page does not name the test standard, but launch reports give it as CLTC. Dimensions are 4,810 / 1,930 / 1,705 mm on a 2,820 mm wheelbase. The official page describes a 7-seat layout.
+
+Jetour exports heavily. Our [Jetour brand page](/brands/jetour/) and the [Jetour X70 PLUS](/cars/jetour-x70-plus/) show what is already offered. We found no announcement of an export version of this new L7 PLUS. **No export version announced as of September 2026.**
+
+## Changan (Deepal)
+
+### Deepal S05 refresh
+
+Deepal's official site now promotes the "all-new Deepal S05". The listed changes are a lidar sensor, a one-stage end-to-end driver-assistance algorithm, FSD + HRS adaptive suspension and new interior colours. Chinese media report the launch on 6 August 2026. The versions launched are battery-electric, with a single rear motor of 272 PS and CATL LFP packs of 56.12 kWh or 68.82 kWh, rated at 520 km and 620 km CLTC.
+
+The outgoing S05 is already an export model (see our [Deepal S05 page](/cars/deepal-s05/) and the [Deepal brand page](/brands/deepal/)). Deepal has not said when the refreshed car, with its lidar hardware, will replace it in export markets. When you order, confirm which generation the supplier is quoting.
+
+## Geely
+
+### Galaxy TT: an 800V electric sedan
+
+Geely's Galaxy site lists the Galaxy TT as launched ("全球上市"). Media reports date the launch to 10 September 2026. It is a C-segment electric sedan on Geely's GEA Evo architecture, 4,999 mm long on a 2,920 mm wheelbase. Every version uses an 800V platform. Single-motor rear-drive versions are rated at 640 km or 725 km CLTC with a 245 kW motor. The dual-motor Ultra has 180 kW front and 245 kW rear motors, a 75.2 kWh LFP battery and 650 km CLTC. **No export version announced as of September 2026.**
+
+### Galaxy Battleship 700: pre-sale only
+
+This off-road plug-in hybrid (战舰700, Zhanjian 700) opened pre-sales on 15 September 2026. It is not launched yet. Geely's official page lists 1.5TD and 2.0TD hybrid engines, a 47.14 kWh CATL-cell battery and electric ranges of 305, 280 and 270 km depending on the version. The top version produces 830 kW combined from three motors. In March 2026 Geely announced "Galaxy Cruiser 700" as the production name, but we found no official export market or date.
+
+### Xingyue L PLUS: revealed, not launched
+
+Geely revealed the Xingyue L PLUS in Xi'an on 5 September 2026. Geely positions it as a mid-large flagship hybrid SUV, and says it will go on sale "in the near term". Reported specifications are 4,955 / 1,960 / 1,769 mm on a 2,900 mm wheelbase. There is a 2.0T petrol version (213 kW) and a 2.0T hybrid (160 kW engine, 230 kW motor, 3-speed DHT). **No export version announced as of September 2026.**
+
+### Monjaro EM-i: launched abroad first
+
+Here the export model came first. Geely's own press release announced the global launch of the Monjaro EM-i in Egypt at the end of August 2026. It is a D-segment plug-in hybrid on GEA Evo, with a 1.5TD engine, a length of about 4.8 m and a 2,845 mm wheelbase, in FWD and AWD versions. The UAE, Mexico and Kazakhstan are next, followed by Europe.
+
+Do not confuse it with the Xingyue L PLUS. They are different sizes and use different powertrains, so a supplier offering "the new Monjaro" should state which car it means. Our current [Geely Monjaro page](/brands/geely/geely-monjaro/) covers the existing petrol car.
+
+## What This Means for Your Sourcing Plan
+
+1. **Separate launch from availability.** A China launch date is not an export date. Only the Fulwin T7 and the Monjaro EM-i have manufacturer-stated export rollouts.
+2. **Expect spec drift.** The Fulwin T7 is already reported with different motor ratings in China and Thailand. Ask for the spec sheet that belongs to your market, not the Chinese brochure.
+3. **Check the range standard.** Every range figure above is CLTC. CLTC figures are usually higher than WLTP or EPA. Recalculate before you advertise.
+4. **Pre-sale and revealed models cannot be ordered yet.** The Battleship 700 and the Xingyue L PLUS can change specification before launch.
+5. **Refreshes change parts and software.** New lidar, chips and suspension on the S05 and Arrizo 8 PRO mean different spare parts and different software support. See our [guide to spare parts and warranty](/news/chinese-car-spare-parts-warranty-export-guide/).
+
+For wider context, see the [Geely brand page](/brands/geely/) and the [Changan brand page](/brands/changan/). Changan's Qiyuan (NEVO) Q06 was also in pre-sale in September. We left it out because we could not confirm its details on an official Changan page. We will add it once we can.`,
+    faqs: [
+      { q: 'Which new Chinese models from summer 2026 have an official export plan?', a: 'Two, as of September 2026. For the Chery Fulwin T7 BEV, Chery executive Li Xueyong described a rollout to Indonesia (August), the EU (September), and the UK, Malaysia and Australia (October). Geely launched the Monjaro EM-i PHEV in Egypt in late August and named the UAE, Mexico, Kazakhstan and Europe as next. For the Galaxy TT, Deepal S05 refresh, Jetour Shanhai L7 PLUS and Zongheng F700, no export version had been announced.' },
+      { q: 'Is the Geely Monjaro EM-i the export version of the Xingyue L PLUS?', a: 'Treat them as different cars. The Monjaro EM-i is a 1.5TD plug-in hybrid on the GEA Evo platform, about 4.8 m long with a 2,845 mm wheelbase. The Xingyue L PLUS revealed in China on 5 September 2026 is 4,955 mm long with a 2,900 mm wheelbase and comes as a 2.0T petrol or 2.0T hybrid. Geely has not announced an export version of the Xingyue L PLUS.' },
+      { q: 'Can I order the Geely Galaxy Battleship 700 for export now?', a: 'It opened pre-sales in China on 15 September 2026 and has not been formally launched. Geely announced "Galaxy Cruiser 700" as its English name in March 2026, but we found no official export market or date. Wait for the launch specification and an export homologation plan before you commit.' },
+      { q: 'What range figures do these new models have, and on which standard?', a: 'All figures here are CLTC. Examples: Fulwin T7 600 km, Deepal S05 520 or 620 km, Galaxy TT 640 or 725 km (650 km for the Ultra), and Zongheng F700 150 km electric-only with about 1,300 km combined. CLTC is usually higher than WLTP or EPA, so recalculate before you advertise range in your market.' },
+      { q: 'Is the refreshed Deepal S05 the same car already sold abroad?', a: 'No. The refresh launched in China on 6 August 2026 adds lidar, a new driver-assistance algorithm and FSD + HRS adaptive suspension. The S05 already sold in export markets is the earlier version. Deepal has not said when the refresh will reach export markets, so confirm which generation your supplier is quoting.' },
+    ],
+    related: ['how-to-choose-jetour-lineup', 'how-to-choose-geely', 'deepal-s05-vs-s07-vs-s09-which-to-import', 'jetour-g700-luxury-off-road-phev-deep-dive'],
+  },
+
+  'import-cars-from-china-to-algeria-2026': {
+    slug: 'import-cars-from-china-to-algeria-2026',
+    category: 'market', categoryLabel: 'Market & Import',
+    title: 'Import Cars from China to Algeria (2026): Who May Import What, and on Which Terms',
+    seoTitle: 'Import Cars from China to Algeria (2026): Who May Import',
+    excerpt: 'Algeria has three separate legal channels for passenger cars in 2026: approved new-vehicle dealers, resident individuals importing used cars under three years old, and returning nationals under the CCR regime. Each has its own buyer, age rule, powertrain rule and tax treatment. Here is what the current texts actually say.',
+    expertInsight: 'To import cars from China to Algeria in 2026 you first have to identify the legal channel: new passenger cars for resale may only be imported by an Algerian company holding a Ministry of Industry dealer agrément (Executive Decree 22-383), while resident individuals may import one used car under three years old every three years, for personal use and paid from their own foreign currency (Article 110 of the 2020 Finance Law, Executive Decree 23-74). Diesel passenger cars are excluded from both channels, and electric vehicles get the deepest relief on the used-car route: an 80% reduction of duties and taxes, plus exemption from the annual vignette for electric and hybrid vehicles under the 2026 Finance Law.',
+    hero: '/images/vehicles/evautopro-jetour-dashing-appearance-01.webp',
+    date: '2026-09-18 09:00:00', readMin: 10,
+    body: `Algeria organises vehicle imports around a few tightly defined legal channels. Each one decides who can sign the purchase contract, what age and engine the car may have, and how much of the tax bill applies.
+
+This guide works from the texts themselves: the 2026 Finance Law (Law 25-17, Journal Officiel No. 88 of 31 December 2025), the finance laws that built the used-car regime, and the two executive decrees that govern dealers and individual imports. Where the texts are silent or the market is ahead of them, we say so.
+
+## The Three Legal Channels in 2026
+
+| Channel | Who may import | What | Age rule | Powertrain rule | Legal basis |
+| --- | --- | --- | --- | --- | --- |
+| Approved dealer (concessionnaire) | Algerian commercial company holding a Ministry of Industry agrément | New vehicles for resale | New: never registered, within 12 months of manufacture, max 100 km | Passenger cars: petrol, electric, hydrogen, petrol hybrids, LPG/CNG. No diesel | Executive Decree 22-383 of 17 Nov 2022 |
+| Resident individual | A natural person resident in Algeria, for personal use | Used passenger cars and light utility vehicles | Under 3 years from first registration | Electric, petrol, petrol-electric hybrid. No diesel | Art. 110, 2020 Finance Law (as amended); Executive Decree 23-74 |
+| Returning national (CCR) | Algerians registered at a consulate, returning definitively; also diplomats at end of posting | One passenger car, light utility or two-wheeler | New or under 5 years at entry | Electric, petrol, petrol-electric hybrid; passenger cars max 1,800 cm³ | Art. 127 and 134, 2026 Finance Law |
+
+There is no general open-import channel for companies that are not approved dealers. A trading company without an agrément cannot legally bring in new passenger cars for resale.
+
+## Channel 1: Approved Dealers and the Manufacturer Rule
+
+Executive Decree 22-383 reserves the import of new vehicles for resale to commercial companies holding two documents: a dealer agrément issued by the Minister of Industry, and a certificate from the Ministry of Commerce confirming the conditions for import-for-resale activity. The agrément is valid for five years and is renewable.
+
+The decree and its annexed specification (cahier des charges) require showroom, after-sales and storage infrastructure, a network in at least 28 wilayas by the end of the first year, adequate original spare parts, and a manufacturer commitment to supply parts for five years. Passenger cars need ABS, two front airbags, ISOFIX and, above 1,200 cm³, electronic stability control. The warranty is at least 100,000 km within 60 months.
+
+Two clauses matter most to a Chinese supplier:
+
+- **Article 31:** the approved dealer must source from the manufacturer that granted the concession, or one of its affiliates, and may import only the brands and models it is approved for.
+- **Article 32:** the invoice for imported new vehicles must be issued by that manufacturer or one of its affiliates.
+
+In plain terms, an Algerian dealer approved for a Chinese brand such as [Chery](/brands/chery/) or [Geely](/brands/geely/) buys from the brand's own export organisation, not from an independent trading exporter. An independent exporter can support that chain with logistics, inspection or parts, but it cannot be the invoicing party for the dealer's new-car imports. Anyone offering to supply an approved Algerian dealer with new cars on a third-party invoice is describing a transaction that does not match the decree.
+
+Customs guidance also lists the documents needed to clear dealer imports: the definitive agrément, an import licence, the specification listing authorised brands and models, the concession contract, and proof of conformity inspection by the Mines service before clearance. That customs page still cites the 2015 dealer decree, which was replaced; confirm the current file with a licensed Algerian customs broker (commissionnaire en douane) before shipment.
+
+**What we could not confirm from a primary source:** how many dealers hold a valid agrément in 2026, which brands are covered, and what import volumes have been authorised for 2026. Media reports describe allocations decided jointly by several ministries; the decree itself does not publish them. Some articles also claim an engine-size ceiling or a mandatory electric-vehicle share for dealer imports. Neither appears in the text of Decree 22-383, so do not assume them until an official text is produced.
+
+![Vehicle inspection before shipment](/images/services/inspection.webp)
+
+## Channel 2: Resident Individuals and Used Cars Under Three Years
+
+Media reports link much of the recent growth in Chinese car arrivals to this channel. Article 110 of the 2020 Finance Law, as amended in 2023, 2024 and 2025, allows resident individuals to clear used passenger cars and light utility vehicles under three years old, **once every three years, for personal use, paid with their own foreign currency**. Executive Decree 23-74 sets the details:
+
+- **Eligible vehicles:** electric, petrol, or petrol-electric hybrid passenger cars with up to nine seats, and light utility vehicles up to 3.5 tonnes (van, small van, pick-up). Diesel is not in the definition.
+- **Age:** under three years between the date of first registration and the date of the customs declaration.
+- **Condition:** good working order, no major or critical defect, and compliance with safety and environmental rules. If the Mines-approved expert finds the car non-compliant, it must be re-exported at the importer's cost.
+- **Documents:** ID and residence certificate, the foreign registration certificate, proof of ownership transfer (invoice or sale contract), a roadworthiness document less than three months old from an authorised body in the country of registration, and the conformity expert's report.
+- **Temporary entry:** the car enters on a one-month customs pass that cannot be extended while clearance is completed.
+
+### What changed in 2025
+
+The 2025 Finance Law added a resale lock. Cars cleared under this regime cannot be sold for 36 months after clearance unless the owner repays the tax advantage: 100% if sold within 12 months, 66% between 12 and 24 months, 33% between 24 and 36 months, and nothing after 36 months.
+
+Registration was also disrupted. Media reports say registration of these cars was suspended from October 2024; the Ministry of the Interior then reopened it in two phases, from 12 May 2025 for older files and from 22 June 2025 for cars cleared from 1 January 2025.
+
+### What this means for an exporter
+
+The regime is built for a private person buying one car. A B2B seller has to be careful on three points:
+
+1. **The car must already have been registered.** The decree defines a used vehicle by its date of first registration. How customs treats a never-registered new car bought by an individual is not settled by the texts we reviewed. Get a written answer from a customs broker before quoting one.
+2. **The buyer is the individual, paid from his or her own currency.** Showrooms that bundle orders in the names of individuals take on the resale lock and the tax clawback. Confirm the structure with Algerian counsel. The supplier's documents must match the named buyer.
+3. **Diesel units are excluded.** A diesel Chinese SUV cannot use this route.
+
+## Channel 3: The CCR Regime for Returning Nationals
+
+From 1 January 2026, Article 127 of the 2026 Finance Law lets Algerians registered at a consulate abroad, on their definitive return, import a vehicle new or under five years old at the date of entry, without paying duties within the regime's value ceiling. Passenger cars must be electric, petrol or petrol-electric hybrid and no larger than 1,800 cm³. Article 134 gives diplomatic and consular staff the same age and engine rule at the end of a posting. This is a personal, one-time entitlement. It is not a commercial channel, but Chinese-built cars that meet the rule are eligible.
+
+## How Electric and Hybrid Vehicles Are Treated
+
+Algeria does favour electrified powertrains, but the benefit depends on the channel:
+
+- **Used cars under three years (individuals):** clearance pays the ordinary duties and taxes with a reduction of **80% for electric vehicles**, **50% for petrol or hybrid cars up to 1,800 cm³**, and **20% above 1,800 cm³** (2023 Finance Law, Article 66, amending Article 110).
+- **Annual vignette:** the 2026 Finance Law (Article 50, amending Article 302 of the Code du timbre) exempts electric and/or hybrid vehicles, and CNG vehicles, from the vehicle vignette.
+- **Dealers:** electric, hydrogen and petrol-hybrid passenger cars are on the permitted list, but we found no primary text giving dealer imports of EVs a lower duty rate.
+- **Buses:** separately, Article 135 of the 2026 Finance Law exempts buses for ten or more people (heading 87.02), built-up or in kit form, from all duties and taxes within a quota of 10,000 units, subject to a Ministry of Industry authorisation, effective from 1 October 2025. Media coverage of the implementing order says it targets transport operators and local authorities, not individuals.
+
+For range-extender (EREV) and diesel-hybrid vehicles, the texts list "hybrid (petrol and electric)"; they do not name range extenders. Confirm the classification of a specific EREV with customs before relying on the hybrid treatment.
+
+## The Tax Lines to Budget
+
+| Line | What the texts say | Confirm before pricing |
+| --- | --- | --- |
+| Customs duty | Set by the Algerian customs tariff for the exact 8703 sub-heading | Current rate for the tariff line and engine size |
+| TIC (internal consumption tax) | Article 25 of the turnover-tax code lists certain 8703 lines | Whether your tariff line is listed, and at what rate |
+| VAT | Standard rate 19% (DGI) | Taxable base with the broker |
+| New-vehicle tax (Code du timbre) | Dealer-imported vehicles are never exempt. From 1 Jan 2026, when a user imports, it is paid at the tax office after clearance and before registration (2026 Finance Law, Art. 49) | Amount for the vehicle category |
+| Conformity inspection | Individual inspection of an imported vehicle: capped at 8,000 DA (2026 Finance Law, Art. 48) | Additional expert or port fees |
+| Used-car reduction | 80% / 50% / 20% off duties and taxes by powertrain and engine size | Applies only to the individual under-3-year route |
+
+We do not publish a single "Algeria landed-cost percentage": duty and TIC vary by tariff line and engine size, and several of the rates quoted online are not traceable to a current official text. Use our [import cost calculator](/tools/import-cost-calculator/) to structure the worksheet, then have the broker fill in the Algerian rates for the exact HS code.
+
+## Choosing Models for Algeria
+
+The powertrain rules narrow the catalogue before price does: petrol, electric or petrol hybrid only, no diesel. On the used and CCR routes, 1,800 cm³ is the key threshold, setting the used-car reduction band and the CCR ceiling. Petrol SUVs from [Jetour](/brands/jetour/), [Chery](/brands/chery/) and [Geely](/brands/geely/) fit this profile when the engine size is checked against the exact VIN.
+
+![Vehicles loading for export shipment](/images/services/shipping.webp)
+
+## Before You Sign Anything
+
+1. Name the channel: dealer, resident individual, or CCR. Each needs a different buyer and a different document set.
+2. For dealer business, confirm the buyer's agrément covers the brand, and that the invoice will come from the manufacturer or its affiliate.
+3. For individual imports, check the first-registration date, powertrain and engine size for each VIN, and confirm the buyer's eligibility (one import every three years).
+4. Get the duty, TIC and new-vehicle-tax figures in writing from a licensed Algerian broker for the exact tariff line.
+5. Check [how to verify a Chinese exporter](/news/how-to-verify-a-chinese-car-exporter-before-you-pay/) and agree [payment terms](/news/how-to-pay-chinese-car-exporter-tt-lc-guide/) that match the channel.
+
+Send us the model, VIN-level specification and the import channel your buyer will use. We will tell you which of our units fit the Algerian powertrain and age rules and prepare the China-side export and inspection documents. The Algerian importer and its broker remain responsible for the local declaration.
+
+**Official references:** [2026 Finance Law, JO No. 88 of 31 Dec 2025 (Ministry of Finance)](https://www.mf.gov.dz/images/pdf/loidefinance/Loi_de_Finances_2026_FR.pdf) · [2025 Finance Law (Ministry of Finance)](https://www.mf.gov.dz/images/pdf/loidefinance/Loi_de_finance_2025_FR.pdf) · [Executive Decree 22-383 on new-vehicle dealers (Ministry of Industry)](https://www.industrie.gov.dz/wp-content/uploads/documents/pdf/fr/dec22-383fr.pdf) · [Executive Decree 23-74 on used vehicles imported by residents (Customs)](https://www.douane.gov.dz/IMG/pdf/decret_executif_no_23-74_du_29_rajab_1444_correspondant_au_20_fevrier_2023-2.pdf) · [Customs: new vehicles for resale](https://www.douane.gov.dz/spip.php?article130) · [DGI: VAT rates](https://www.mfdgi.gov.dz/fr/professionnels/services-pro/regime-reel/la-taxe-sur-la-valeur-ajoutee).
+
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20quote%20for%20vehicles%20to%20Algeria) or email [info@evautopro.com](mailto:info@evautopro.com).`,
+    faqs: [
+      { q: 'Can a company import new cars from China into Algeria in 2026?', a: 'Only if it is an Algerian commercial company holding a dealer agrément from the Minister of Industry and the Ministry of Commerce certificate for import-for-resale, under Executive Decree 22-383. The dealer must buy from, and be invoiced by, the manufacturer that granted its concession or one of that manufacturer\'s affiliates. There is no open channel for unapproved trading companies.' },
+      { q: 'Can individuals in Algeria import used cars from China?', a: 'Yes. A resident individual may import one used passenger car or light utility vehicle under three years old, every three years, for personal use, paid from their own foreign currency (Article 110 of the 2020 Finance Law and Executive Decree 23-74). The car must be electric, petrol or a petrol hybrid, pass a conformity inspection, and since 2025 it cannot be resold for 36 months without repaying part or all of the tax advantage.' },
+      { q: 'Are diesel cars allowed into Algeria?', a: 'Not as passenger cars through the main channels. Decree 22-383 limits dealer passenger-car imports to petrol, electric, hydrogen, petrol-hybrid and LPG/CNG vehicles. Decree 23-74 defines eligible used vehicles as electric, petrol or petrol-hybrid, and the 2026 CCR rules use the same list.' },
+      { q: 'Do electric cars get tax relief in Algeria?', a: 'On the individual used-car route, electric vehicles clear with an 80% reduction of duties and taxes, compared with 50% for petrol or hybrid cars up to 1,800 cm³ and 20% above that. The 2026 Finance Law also exempts electric and hybrid vehicles from the annual vignette. We found no primary text giving dealer-imported EVs a lower duty rate.' },
+      { q: 'What taxes apply to a car imported into Algeria?', a: 'Customs duty by tariff line, the internal consumption tax (TIC) on listed 8703 lines, VAT at the standard 19% rate, the new-vehicle tax under the Code du timbre (from 2026 paid at the tax office after clearance and before registration when a user imports), and the conformity inspection fee. Get the exact duty and TIC rates for your HS code from a licensed Algerian customs broker.' },
+    ],
+    related: ['how-to-verify-a-chinese-car-exporter-before-you-pay', '2026-china-nev-export-rules-guide', 'how-to-pay-chinese-car-exporter-tt-lc-guide', 'roro-vs-container-shipping-cars-from-china'],
+  },
+
+  'import-cars-from-china-to-oman-2026': {
+    slug: 'import-cars-from-china-to-oman-2026',
+    category: 'market', categoryLabel: 'Market & Import',
+    title: 'Import Cars from China to Oman (2026 Guide): Sohar Direct vs Jebel Ali Transit',
+    seoTitle: 'Import Cars from China to Oman (2026): Sohar vs Jebel Ali',
+    excerpt: 'How dealers and fleet buyers import new Chinese cars into Oman in 2026: the 5% GCC duty, 5% VAT, the BEV exemption and its expiry question, GSO conformity by VIN, and what changes on paper when the cars come through Jebel Ali.',
+    expertInsight: 'To import cars from China to Oman in 2026, budget the 5% GCC common external tariff plus 5% Oman import VAT, and decide the route before you book freight: direct to Sohar, or through Jebel Ali under a UAE transit declaration. Duty-paid clearance in Dubai followed by a truck to Oman changes who collects the duty and adds paperwork. The BEV customs, VAT and registration-fee exemption was granted for three years from 1 July 2023, so confirm in writing whether it has been extended before pricing a BEV order.',
+    hero: '/images/vehicles/evautopro-deepal-s05-appearance-02.webp',
+    date: '2026-09-18 09:00:00', readMin: 9,
+    body: `To import cars from China to Oman in 2026, a dealer or fleet buyer needs three things settled before the deposit: the landed-tax budget (the 5% GCC common external tariff plus 5% Oman import VAT), GSO conformity for the exact VINs, and the route. The route question is specific to Oman: a common alternative to sailing direct to Sohar is shipping to Jebel Ali and trucking across the border. Both routes work, but they need different paperwork and one of them can leave you paying duty twice.
+
+## Oman Import Rules at a Glance
+
+| Item | What applies in Oman | Status |
+| --- | --- | --- |
+| Customs duty | GCC common external tariff, 5% on most foreign goods, collected at the first GCC point of entry | Confirm the 12-digit tariff line with your broker |
+| VAT on import | 5% standard rate, collected by the Directorate General of Customs with duty via the Bayan system | Confirmed (Oman Tax Authority guide) |
+| Pure electric / hydrogen cars | 100% customs duty exemption, 0% VAT, ROP registration fee waived, from 1 July 2023 for 3 years "subject to extension" | Extension after June 2026 not confirmed, see below |
+| PHEV / EREV / hybrid | Not covered by the EV exemption. Standard duty and VAT apply | Confirmed (conditions require a fully electric or hydrogen drive) |
+| Steering | Left-hand drive only | ROP Decision 26/94 plus customs guidance |
+| Age limit | Used cars only: private vehicles under 7 years, trucks and buses under 10 | New units are not subject to this rule |
+| Technical conformity | Must meet the standards in force in Oman. In practice this means GSO motor-vehicle regulations, checked by VIN | Confirm Oman is a target country on the VIN |
+
+## Customs Duty: the GCC Common External Tariff
+
+Oman is a member of the GCC Customs Union. The union charges a common external tariff of 5% on foreign goods, with a list of exempted items and higher rates for a few protected products such as tobacco. Duty is collected **once, at the first GCC point of entry**, and the goods then move within the union.
+
+For passenger cars under HS heading 8703, Omani practice and broker guidance put the rate at 5% of the customs (CIF) value, and PwC's Oman tax summary gives the same standard rate and basis. We could not reach Oman Customs' public tariff lookup, because it sits behind a CAPTCHA. Ask your Omani broker to confirm the full 12-digit line for each model before you sign. Since 2025 the GCC countries have used a unified 12-digit tariff, and EV, PHEV and ICE cars sit on different subheadings.
+
+## VAT: 5%, Collected at the Border
+
+Oman's VAT rate is 5%. The Oman Tax Authority's *VAT Taxpayer Guide (Imports & Exports)* says that import VAT is collected by the Directorate General of Customs together with duty through the Bayan declaration. A VAT-registered importer can apply to the Tax Authority to **defer** import VAT to its VAT return. The application has to be filed a month before the goods arrive, and the Authority may ask for a guarantee.
+
+Most secondary guides say import VAT is calculated on CIF value plus customs duty. We did not find that formula stated in an Oman primary source, so have your broker confirm the base.
+
+One line in the same Tax Authority guide matters for the UAE route: **until every GCC state runs VAT with an electronic tracking system, goods arriving from another GCC state are treated as imports from outside the GCC.** Oman import VAT is therefore due at the Omani border even if the car was already cleared in Dubai.
+
+## The EV Exemption: Check the Expiry Before You Price
+
+In 2023 Oman introduced a 100% customs duty exemption, a 0% VAT rate and a waiver of the ROP registration fee for electric vehicles. It applies from **1 July 2023 for three years, subject to extension**. The published conditions:
+
+- The vehicle must be driven entirely by an electric motor or a hydrogen engine.
+- It must be registered in Oman as an electric or zero-emission vehicle.
+- It must meet the specifications approved in Oman.
+
+Read literally, the first three-year period ran to the end of June 2026. **We found no published extension as of September 2026.** Until you have the current position in writing from the Tax Authority, Oman Customs or your broker, do not build a BEV quotation on the assumption that duty and VAT are zero.
+
+Plug-in hybrids and range-extender EVs such as the [Deepal S07](/cars/deepal-s07/) EREV or the [Jetour T2](/cars/jetour-t2/) PHEV have a combustion engine, so they fall outside the exemption and pay standard duty and VAT. The [Deepal S05](/cars/deepal-s05/) BEV is the model in our range to which the exemption would apply, if it has been extended.
+
+![Deepal S05 pure-electric SUV, front three-quarter view](/images/vehicles/evautopro-deepal-s05-appearance-01.webp)
+
+## Conformity: GSO, Checked by VIN
+
+Oman Customs requires imported vehicles to "comply with the standard specifications in force in the Sultanate". Oman generally applies GSO standards through the Directorate General for Specifications and Measurements at the Ministry of Commerce, Industry and Investment Promotion. For motor vehicles, the manufacturer submits a GCC conformity certificate to GSO for each vehicle type. GSO's **Mutabiq** platform lets importers and authorities check a VIN's **target country**, the certificate linked to it and any open recalls.
+
+1. Before paying, run the VINs (or ask the exporter for Mutabiq screenshots) and confirm that **Oman** appears as a target country. A car certified only for another GCC market is not automatically cleared for Oman.
+2. Know the Oman-specific notes. GSO's model-year 2027 regulation list sets **Euro 4** gasoline emission limits for Oman, while the UAE is at Euro 6b. The UAE also requires its own Emirates conformity certificate for EVs. Do not assume a UAE-spec unit is certified for Oman, or the reverse: check the certificate.
+3. For electrified models, GSO's new *Technical Regulation for Electric Vehicles* covers BEV, PHEV and EREV vehicles in categories M and N that go faster than 25 km/h. Its effective date is set by the GSO ministerial committee, and member states then adopt it nationally. Check whether Oman has implemented it before your cars arrive.
+
+## Route 1: Direct to Sohar
+
+Port Sultan Qaboos in Muscat stopped commercial cargo operations in 2014 when it was converted into a cruise and tourism port, and container and RoRo cargo moved to **Sohar**. A "direct to Muscat" booking today will normally discharge at Sohar, followed by a road leg to the capital.
+
+On this route Oman is the first GCC point of entry: one Bayan declaration collects duty and VAT, with no UAE paperwork. The trade-off is sailing frequency. Compare ocean freight, free days, port handling and the road leg to your yard as one delivered cost. Our [RoRo vs container guide](/news/roro-vs-container-shipping-cars-from-china/) explains how to compare the two.
+
+## Route 2: Through Jebel Ali, and What Changes on Paper
+
+Buyers use Jebel Ali when the sailing schedule suits better, when stock is consolidated with UAE orders, or when the cars are bought from a UAE trader. There are two ways to move the cars on to Oman, and the documents differ.
+
+### 2a. UAE transit (duty suspended in the UAE)
+
+The cars stay under customs control in the UAE and move on a **transit declaration**. Under the GCC *Unified Guide for Customs Procedures at First Points of Entry*:
+
+- A customs-acceptable financial, bank or documentary **guarantee** is lodged for the suspended duty and taxes.
+- The goods are sealed and move to the exit point, and the exit customs office endorses the declaration.
+- The guarantee is released against proof of exit: the transit declaration stamped at the exit office, or a clearance certificate from the destination country confirming entry.
+- Refund or release claims generally have to be filed within 90 days of the declaration.
+
+Oman then collects duty and VAT on its own Bayan declaration, just as on the Sohar route. **The paperwork you must keep:** the UAE transit declaration with the exit endorsement, and the Omani import declaration. Without them your UAE agent cannot recover the guarantee.
+
+### 2b. Cleared duty-paid in the UAE, then re-exported
+
+If the cars were cleared for home use in the UAE (for example, bought from a UAE trader's stock), the UAE was the first point of entry and collected the 5% duty. Under the customs-union principle, goods then move to another member state accompanied by a copy of the import declaration, and exit is endorsed at the border. Dubai handles this through its **Makasa** procedure on the export declaration. Oman still collects **import VAT** (see the Tax Authority rule above). **The risk:** if the duty-paid evidence is missing or does not match the VINs, Oman may charge duty again. Also ask for the Dubai Customs **Vehicle Clearance Certificate (VCC)**. It records each car's VIN, specification (GCC or non-GCC) and driver side.
+
+For **registered** (used) vehicles, since 1 July 2025 Oman no longer accepts a UAE "clearance certificate". It requires an **export certificate issued in the vehicle's country of registration**. This does not normally apply to new, unregistered trade stock. If a UAE trader's "new" car has already been registered, however, this rule and the used-car age limits apply.
+
+**How UAE VAT is handled on a UAE-cleared unit** (recovery, or zero-rating on export) is a UAE matter that depends on the trader's VAT position. Settle it with a UAE tax adviser before accepting a duty-paid price.
+
+## Documents for an Oman Shipment
+
+- Commercial invoice and packing list with VINs, model year and powertrain
+- Bill of lading (sea) or cargo manifest (land)
+- Certificate of origin and China export declaration
+- GSO conformity evidence showing Oman as a target country for each VIN
+- Omani importer's commercial registration and customs code, and the Bayan declaration
+- UAE route only: transit declaration with exit endorsement (2a), or the import declaration, Makasa and VCC (2b)
+- Arabic translations if customs asks for them
+
+ROP Decision 110/2026 (August 2026) extends acceptance of certified electronic documents, but customs can still ask for originals.
+
+## Registration with the Royal Oman Police
+
+After clearance, the Royal Oman Police registers the vehicle. For a new vehicle the ROP service lists a sale contract from the dealership, a registration form from the insurer, owner ID (or the commercial register for a company) and valid insurance. Fees are tiered by engine capacity or vehicle type, and commercial vehicles need an inspection first.
+
+![Jetour T2 PHEV exterior, a combustion-backed option outside the Oman EV exemption](/images/vehicles/evautopro-jetour-t2-appearance-02.webp)
+
+## Which Route Fits Which Buyer?
+
+| Buyer situation | Usually compare first | Watch-out |
+| --- | --- | --- |
+| Full container or RoRo lot for Oman only | Direct to Sohar | Sailing frequency, road leg to Muscat |
+| Mixed UAE + Oman order, one sailing | Jebel Ali, then UAE transit (2a) | Guarantee recovery needs the exit endorsement |
+| Buying from UAE trader stock | Duty-paid re-export (2b) | Duty-paid proof, VCC, UAE VAT, registration status |
+| BEV fleet | Either route | EV exemption status after June 2026 |
+
+For UAE-side specifications and model pages, see [Jetour T2 export to the UAE](/export/jetour-t2-to-uae/) and [Deepal S07 export to the UAE](/export/deepal-s07-to-uae/). For the UAE market itself, see [best Chinese cars for the UAE in 2026](/news/best-chinese-cars-uae-2026/) and [UAE dealers vs direct import](/news/chinese-car-dealers-uae-vs-direct-import-2026/). You can model duty and VAT on your own CIF numbers with the [import cost calculator](/tools/import-cost-calculator/).
+
+## Confirm Before You Pay a Deposit
+
+Three items must be confirmed in writing: the 12-digit tariff line (the VAT base itself is set by VAT Law Art. 34 as customs value plus import duties and charges), whether Oman has extended the BEV exemption, and Mutabiq showing Oman as a target country for every VIN. EV Auto Pro prepares the China-side documents, VIN lists and [pre-shipment inspection](/services/inspection/) photos. Your Omani importer of record and licensed broker remain responsible for the Bayan declaration and the final duty and VAT figures.
+
+**Official references:** [Oman Customs: used vehicle import conditions](https://www.customs.gov.om/en/import-of-used-vehicles-motorcycles-and-classic-vehicles/) · [Oman Tax Authority: VAT Guide, Imports & Exports](https://tms.taxoman.gov.om/portal/documents/20126/1414820/VAT+Taxpayer+Guide+(Imports+&+Exports).pdf/916a98dd-a618-f764-69b6-c8305ce8a8cd?t=1733169615601) · [GSO Mutabiq](https://www.gso.org.sa/cc/) · [GSO Technical Regulation for Electric Vehicles](https://www.gso.org.sa/wp-content/uploads/2025/12/MC-250905-Technical-Regulation-for-Electric-Vehicles-En.pdf) · [ICP: GCC Customs Union](https://icp.gov.ae/en/customs-union-for-gcc/) · [ROP: Register New Vehicle](https://gov.om/en/w/register-new-vehicle).
+
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20an%20Oman%20vehicle%20import%20quote%20via%20Sohar%20or%20Jebel%20Ali) or email [info@evautopro.com](mailto:info@evautopro.com).`,
+    faqs: [
+      { q: 'What is the customs duty on cars imported into Oman from China?', a: 'Oman applies the GCC common external tariff, which is 5% on most foreign goods. Broker guidance and PwC\'s Oman tax summary put passenger cars at 5% of CIF value. Duty is collected once, at the first GCC point of entry. Confirm the exact 12-digit tariff line for each model with your Omani broker, because EV, PHEV and ICE cars are classified separately.' },
+      { q: 'Are electric cars exempt from duty and VAT in Oman in 2026?', a: 'From 1 July 2023 Oman exempted fully electric and hydrogen vehicles from customs duty, applied 0% VAT and waived the ROP registration fee, for three years subject to extension. That period ran to the end of June 2026, and we found no published extension as of September 2026. Get the current position in writing before pricing a BEV order. PHEVs and EREVs were never covered.' },
+      { q: 'Is it better to ship to Sohar or through Jebel Ali for Oman?', a: 'Direct to Sohar is simplest on paper, with one Omani declaration for duty and VAT. Jebel Ali suits mixed UAE and Oman orders or a better sailing date, but the cars should move to Oman under a UAE transit declaration with a guarantee. If they are cleared duty-paid in the UAE first, you need the import declaration, Makasa proof and VCC, and Oman still collects import VAT.' },
+      { q: 'Does Oman accept right-hand-drive or older cars?', a: 'No right-hand-drive vehicles: Oman only accepts left-hand-drive imports (ROP Decision 26/94 and customs guidance). Age limits apply to used vehicles only: private cars must be under 7 years old and trucks and buses under 10. Since 1 July 2025, registered vehicles coming from another GCC country need an export certificate from the country of registration.' },
+      { q: 'What conformity proof does Oman need for Chinese cars?', a: 'Vehicles must meet the standards in force in Oman, which in practice are the GSO motor-vehicle regulations. Use GSO\'s Mutabiq VIN check to confirm that Oman is a listed target country and that a conformity certificate is linked. Note that GSO sets Euro 4 gasoline emission limits for Oman, and the UAE\'s EV certificate is a separate national requirement.' },
+    ],
+    related: ['chinese-car-dealers-uae-vs-direct-import-2026', 'import-cars-from-china-to-saudi-arabia-2026', 'best-chinese-cars-uae-2026', 'roro-vs-container-shipping-cars-from-china'],
+  },
+
+  'import-cars-from-china-to-cote-divoire-2026': {
+    slug: 'import-cars-from-china-to-cote-divoire-2026', category: 'market', categoryLabel: 'Market & Import',
+    title: 'Import Cars from China to Côte d\'Ivoire (2026): Age Limit, Tariff Stack and Clearance Steps',
+    seoTitle: 'Import Cars from China to Côte d\'Ivoire (2026 Guide)',
+    excerpt: 'Côte d\'Ivoire caps used passenger-car imports at five years, charges 20% duty on built-up cars under the ECOWAS common external tariff, then adds community levies, 18% VAT and a 10% special tax on cars of 13 fiscal horsepower and above. Here is the stack as the Ivorian customs tariff shows it, plus the Cotonou and Lomé question.',
+    expertInsight: 'To import cars from China to Côte d\'Ivoire in 2026, start with the age rule: under Decree 2017-792, a used passenger car must be no more than five years from its first registration abroad, so most dealers are better served by new Chinese stock. A new built-up passenger car, petrol, hybrid or battery-electric, carries 20% customs duty in the current Ivorian tariff, plus RS 1%, PCS 0.8%, PCC 0.5%, the 0.2% African Union levy and 18% VAT, with a 10% special tax on cars of 13 fiscal horsepower or more. No electric-vehicle duty relief appears in the March 2026 tariff or the 2026 fiscal annex.',
+    hero: '/images/vehicles/evautopro-geely-emgrand-01.webp',
+    date: '2026-09-18 09:00:00', readMin: 9,
+    body: `Côte d'Ivoire is one of the more predictable West African markets for a Chinese-car dealer, because the rules are written down and the customs tariff is published line by line. Two numbers decide most deals. **Five years** is the maximum age for a used passenger car. **20%** is the customs duty on a built-up passenger car, whatever the powertrain. Everything else is levies and taxes layered on top.
+
+This guide covers the rules for Abidjan, based on the Ivorian customs tariff updated on 27 March 2026, the tax authority's 2025 summary of taxes, and the 2026 fiscal annex. A short section at the end covers Cotonou and Lomé, the two ports many West African dealers also look at.
+
+## The Five-Year Rule for Used Cars
+
+Decree No. 2017-792 of 6 December 2017 limits the age of used vehicles imported into Côte d'Ivoire. It took effect on 1 July 2018. The Ministry of Transport summarised the limits when the decree was adopted:
+
+| Vehicle type (used) | Maximum age at import |
+| --- | --- |
+| Passenger cars ("tourisme", private vehicles) | 5 years |
+| Taxis | 5 years |
+| Minibuses, 9 to 34 seats | 7 years |
+| Vans up to 5 tonnes | 7 years |
+| Buses over 34 seats | 10 years |
+| Trucks over 5 tonnes | 10 years |
+
+Age is counted from the date of **first registration abroad** ("première mise en circulation"), not from the model year. A car built in late 2021 and first registered in early 2022 is judged on the 2022 date.
+
+What this means in practice:
+
+- **Most Chinese stock should be sold as new.** A five-year window leaves little room for used-car arbitrage. Because the clock starts at first registration abroad, a "zero-kilometre" unit already registered in China has its age running. Check the first-registration date on the Chinese certificate before you quote.
+- **Buy with margin.** A unit that is four years and ten months old at purchase can be over the limit by the time it lands. Allow for sea transit and port time.
+- **Commercial vehicles get more room.** Vans and minibuses for transport use have seven years. Trucks and large buses have ten.
+
+Côte d'Ivoire also charges an **environmental tax** under Article 1137 of the General Tax Code (CGI) on used vehicles over five years old. It is 50,000 FCFA per used passenger-transport vehicle aged over five and up to ten years, with separate rates for goods vehicles. Used vehicles under five years are exempt. Passenger cars cannot be imported past five years anyway, so this tax affects the minibus, van and truck categories, not car dealers.
+
+## Which Tariff Applies: ECOWAS, Not the Old UEMOA TEC
+
+Many guides still refer to the "UEMOA TEC". Côte d'Ivoire is a UEMOA member, but its customs now apply the **ECOWAS common external tariff (TEC CEDEAO)**. The Ivorian customs website publishes the ECOWAS tariff and the circulars implementing it. Its concordance note says the old national codes stayed live in the SYDAM World clearance system only until 31 December 2014.
+
+The ECOWAS tariff has five duty bands. The Director of Regulations and Disputes of the Ivorian customs set them out publicly in February 2022: 0%, 5%, 10%, 20% and 35%. The 20% band (category 3) covers final consumer goods, and vehicles are the example he gave.
+
+## The Duty Stack for Passenger Cars (Heading 87.03)
+
+The customs "enriched tariff", updated on 27 March 2026, lists every 10-digit line with its duties. For passenger cars (vehicles carrying fewer than 10 people), the pattern is the same across every powertrain:
+
+| Line | Customs duty (DD) | VAT (TVA) | RS | PCS | PCC | PUA |
+| --- | --- | --- | --- | --- | --- | --- |
+| New, built-up, petrol or diesel (8703.21 to 8703.33, "autres que pour industrie du montage") | 20% | 18% | 1% | 0.8% | 0.5% | 0.2% |
+| New, built-up, hybrid (8703.40 / 8703.50) | 20% | 18% | 1% | 0.8% | 0.5% | 0.2% |
+| New, built-up, plug-in hybrid (8703.60 / 8703.70) | 20% | 18% | 1% | 0.8% | 0.5% | 0.2% |
+| New, built-up, battery-electric (8703.80.19) | 20% | 18% | 1% | 0.8% | 0.5% | 0.2% |
+| New, for the assembly industry (lines ending ...11) | 5% | 18% | 1% | 0.8% | 0.5% | 0.2% |
+| Used (lines ending ...20) | 20% | 18% | 1% | 0.8% | 0.5% | 0.2% |
+
+The abbreviations:
+
+- **DD** is the customs duty.
+- **RS** is the statistical fee (redevance statistique). The tariff labels the column RST.
+- **PCS** is the UEMOA community solidarity levy.
+- **PCC** is the ECOWAS community levy.
+- **PUA** is the African Union levy.
+
+The 5% lines are only for vehicles imported for local assembly. A dealer importing finished cars pays 20%.
+
+### The special tax on higher-powered cars
+
+Article 418 of the CGI adds a **special tax of 10%** on passenger cars rated at **13 fiscal horsepower or more**. According to the tax authority's 2025 summary, it is charged at import on the customs value **plus all duties and taxes except VAT**. It does not appear as a separate column in the customs tariff, so it is easy to leave out of a quote. It does not depend on powertrain. Ask your broker how the fiscal horsepower of your specific model, including an electric one, is rated before you price a larger SUV.
+
+### A percentage walk-through
+
+This example uses a CIF value of 100 to show how the lines add up, not what a car costs:
+
+1. Customs duty, 20% of CIF: 20
+2. RS 1% + PCS 0.8% + PCC 0.5% + PUA 0.2%: 2.5
+3. Subtotal before VAT: 122.5
+4. VAT at 18%, if charged on customs value plus duties and levies: about 22.1
+5. Indicative total: about 144.6, or roughly 45% above CIF
+
+For a car of 13 fiscal horsepower or more, add the 10% special tax on the pre-VAT base. VAT then likely applies to a higher base. **Confirm the exact VAT base with your licensed customs broker before you quote.** The calculation also leaves out the file fee, port handling, the cargo tracking note (BSC) and broker fees. Enter your own CIF in our [import cost calculator](/tools/import-cost-calculator/) and replace its default rates with these.
+
+## Paperwork: What Has to Exist Before the Car Ships
+
+The Ivorian customs guide to sea-freight imports sets out the order of steps. Several of them have to happen **before the goods are ordered or loaded**:
+
+1. **Importer status.** You need a taxpayer account (compte contribuable), an importer code from the Ministry of Commerce, and a GUCE single-window account with both registered.
+2. **At order.** Domiciliate the pro-forma invoice with your bank and obtain the **Fiche de Déclaration à l'Importation (FDI)**.
+3. **At loading.** The **BSC** (bordereau de suivi des cargaisons, or cargo tracking note) must be issued and validated through the Office Ivoirien des Chargeurs (OIC). Your Chinese exporter will need the FDI details to complete it.
+4. **Valuation.** A **Final Classification and Value Report (RFCV)** is issued, and the detailed declaration is lodged on the RFCV value.
+5. **Declaration.** In Côte d'Ivoire, **only a licensed customs broker (commissionnaire agréé en douane) can lodge the detailed declaration.**
+6. **Control.** SYDAM World sends the declaration to one of several channels: green, scanner, yellow, or red (physical inspection at the quay or on site).
+
+Customs also runs a separate vehicle clearance system, **SYDAM AUTO**. Ask your broker whether your units go through it and what documents it needs. For used vehicles, the first-registration date on the export documents is what the five-year check relies on. Make sure the Chinese registration certificate and deregistration papers are consistent before loading.
+
+## Electric Vehicles: Policy Yes, Import Relief Not Yet
+
+Côte d'Ivoire has an EV policy. Decree No. 2024-326 of 22 May 2024 promotes electric transport and charging infrastructure. The Ministry of Energy has said its implementing orders ("arrêtés d'application") will allow the first approvals once adopted, and it states a goal of 10% electric vehicles in the national fleet by 2030.
+
+That has **not yet reached the import tariff**:
+
+- The March 2026 customs tariff charges a new built-up battery-electric car (8703.80.19) the same 20% duty and 18% VAT as a petrol car.
+- The 2026 fiscal annex (Finance Law No. 2025-987 of 19 December 2025) contains no EV-specific import measure.
+
+Do not quote a customer an EV exemption unless your broker can point to the text that grants it for your HS line and your arrival date.
+
+The main EV advantage in Côte d'Ivoire is therefore operating cost, not duty. Plug-in hybrids and range-extender models let buyers avoid depending on public charging, which the government is still building out.
+
+## What Sells Through Abidjan
+
+For a five-year market that favours new stock, compact and mid-size petrol SUVs and sedans are the easiest to place. They also stay under the 13-horsepower threshold more often than large SUVs, but check each model's rating. The [Chery](/brands/chery/), [Geely](/brands/geely/) and [Changan](/brands/changan/) lines cover that segment. For shipping method, compare our [RoRo vs container guide](/news/roro-vs-container-shipping-cars-from-china/). If you are weighing Abidjan against English-speaking West Africa, see our [Ghana](/news/import-chinese-cars-to-ghana/) and [Nigeria](/news/import-cars-from-china-to-nigeria-2026/) guides.
+
+## Benin and Togo: Cotonou and Lomé
+
+Many West African dealers consider Cotonou or Lomé instead of, or as well as, Abidjan. The sourced picture is thinner than for Côte d'Ivoire, so treat this section as a starting point.
+
+**Age limits.**
+
+- **Togo:** the Council of Ministers adopted a decree regulating used-vehicle imports on 10 January 2018. The age limit was not published at the time. Later secondary sources cite a 10-year limit for cars under Decree No. 2018-005, but we have not seen the decree text. Confirm with Togolese customs before buying used stock for Lomé.
+- **Benin:** we found no primary text setting an age limit. Secondary sources disagree, giving 7 or 10 years for light vehicles, so **do not assume either figure**. Benin's customs authority has published Circular No. 0079 of 31 January 2022 on clearing new vehicles. Ask the Direction Générale des Douanes of Benin which rule applies to your units.
+
+**Transit role.**
+
+- **Lomé:** Togo's maritime economy minister has said Burkina Faso, Niger and Mali accounted for more than 92% of the port's transit traffic in 2022, with Burkina Faso alone at about 80%.
+- **Cotonou:** Niger was historically the port's main transit customer. Its role has been disrupted since the Benin–Niger border at Malanville–Gaya closed in July 2023. Nigeria reopened a detour corridor through Kebbi State in February 2026, but security along the border zone remains a stated concern.
+- **Abidjan:** Mali-bound transit through Abidjan rose sharply in 2025, which makes it a competing gateway to the Sahel.
+
+A car cleared for transit is taxed in the destination country, not at the port, so the destination country's age and tax rules decide whether the deal works.
+
+## Confirm Before You Order
+
+Côte d'Ivoire's rates are stable and published, but three points need written confirmation from your customs broker before you price a unit:
+
+- the VAT base
+- the fiscal horsepower rating that triggers the 10% special tax
+- the first-registration date on any unit that is not brand new
+
+Send us the model, quantity and destination port, and we will build the landed-cost sheet around the rates your broker confirms.`,
+    faqs: [
+      { q: 'How old can a used car be to import into Côte d\'Ivoire?', a: 'Five years for a passenger car. Decree No. 2017-792 of 6 December 2017, in force since 1 July 2018, counts age from the date of first registration abroad, not the model year. Taxis are also limited to five years, minibuses and vans up to 5 tonnes to seven, and buses over 34 seats and trucks to ten.' },
+      { q: 'What is the customs duty on cars imported into Côte d\'Ivoire in 2026?', a: '20% for a built-up passenger car under heading 87.03, whether petrol, diesel, hybrid, plug-in hybrid or battery-electric, new or used, according to the Ivorian customs tariff updated on 27 March 2026. A 5% rate applies only to lines for the local assembly industry. On top come the statistical fee (1%), PCS (0.8%), PCC (0.5%), the African Union levy (0.2%) and 18% VAT.' },
+      { q: 'Is there a special tax on large cars in Côte d\'Ivoire?', a: 'Yes. Article 418 of the General Tax Code charges a 10% special tax on passenger cars of 13 fiscal horsepower or more. It is charged at import on the customs value plus all duties and taxes except VAT. It is not a separate column in the customs tariff, so ask your broker to rate the fiscal horsepower of each model before quoting.' },
+      { q: 'Does Côte d\'Ivoire exempt electric cars from import duty?', a: 'Not as of 2026. Decree No. 2024-326 of 22 May 2024 promotes electric mobility, and the government targets 10% electric vehicles in the national fleet by 2030. But the March 2026 customs tariff still charges 20% duty and 18% VAT on a new built-up battery-electric car, and the 2026 fiscal annex contains no EV import measure. Do not quote an exemption your broker cannot evidence.' },
+      { q: 'Which documents are needed before a car ships to Abidjan?', a: 'The importer needs a taxpayer account, an importer code and a GUCE account. At order, the pro-forma invoice is domiciliated with a bank and the Fiche de Déclaration à l\'Importation (FDI) is obtained. At loading, the BSC cargo tracking note is validated through the Office Ivoirien des Chargeurs. A Final Classification and Value Report (RFCV) is then issued, and only a licensed customs broker can lodge the detailed declaration.' },
+    ],
+    related: ['import-cars-from-china-to-nigeria-2026', 'import-chinese-cars-to-ghana', 'roro-vs-container-shipping-cars-from-china'],
+  },
+
+  'chinese-suv-for-gcc-dealers-2026': {
+    slug: 'chinese-suv-for-gcc-dealers-2026',
+    category: 'product', categoryLabel: 'Model Comparison',
+    title: 'Which Chinese SUVs Should GCC Dealers Stock in 2026? A Segment-by-Segment Guide',
+    seoTitle: 'Chinese SUVs for GCC Dealers (2026): What to Stock',
+    excerpt: 'A stocking guide for dealers in Saudi Arabia, the UAE, Oman, Qatar, Kuwait and Bahrain: Chinese SUVs judged on heat and AC, powertrain versus charging, GCC-spec availability, official brand presence and size segment.',
+    expertInsight: 'For a GCC dealer, the right Chinese SUV to stock is decided less by the spec sheet than by three Gulf-specific filters: a proven petrol, HEV or PHEV/EREV powertrain that does not depend on public charging, a build that can clear Gulf conformity for the exact VIN, and a clear view of whether the brand already has an official distributor in your country. Official networks from Changan, Geely, Haval, Chery, Jetour, Deepal and BYD already operate in Saudi Arabia and/or the UAE, so a parallel importer should either target gaps in those line-ups or compete on availability, and never promise the official warranty.',
+    hero: '/images/vehicles/evautopro-jetour-t2-01.webp',
+    date: '2026-09-18 09:00:00', readMin: 9,
+    body: `Chinese SUVs worth stocking for the GCC in 2026 fall into five segments, and in each one the Gulf changes the ranking: extreme heat punishes weak air-conditioning and battery cooling, public charging is still uneven outside the big cities, every unit has to clear Gulf conformity, and most major Chinese brands already have an official distributor in Saudi Arabia and the UAE. This guide is written for dealers and importers deciding what to put on the lot, not for retail buyers. It covers the whole GCC (Saudi Arabia, UAE, Oman, Qatar, Kuwait, Bahrain) and compares models segment by segment. For a UAE-only overview with tax detail, see our [UAE guide](/news/best-chinese-cars-uae-2026/); for the Saudi SABER process, see [importing cars from China to Saudi Arabia](/news/import-cars-from-china-to-saudi-arabia-2026/).
+
+## The Five Filters a GCC Stocking Decision Should Pass
+
+Before comparing models, score each candidate against five questions. A car that fails one of them is a slow mover however good its China spec looks.
+
+1. **Heat and AC performance.** Ask the supplier which climate package the export build carries, how the cabin is pre-cooled, and, for any car with a traction battery, how that battery is cooled while parked in summer sun. Get the answer in writing for the exact trim; do not assume the China-market car and the Gulf-market car are built the same.
+2. **Powertrain fit with charging.** Petrol, HEV, PHEV and EREV all run without a public charger. A pure BEV only suits buyers with reliable home or workplace charging. Our [BEV vs PHEV vs EREV vs hybrid guide](/news/bev-vs-phev-vs-erev-vs-hybrid-which-to-import/) explains the trade-offs in detail.
+3. **GCC-spec and conformity.** Saudi Arabia requires conformity to be confirmed before shipping, and SASO runs a separate conformity certificate for electric vehicles faster than 25 km/h. The UAE, Oman, Qatar, Kuwait and Bahrain each have their own registration authority. Confirm the conformity route for the exact model, model year and VIN before paying a deposit.
+4. **Brand presence and after-sales.** If the brand already has an official distributor in your country, factory warranty and parts follow that channel, not a parallel-imported unit. That is not a reason to avoid the model, but it changes how you price and what you can promise.
+5. **Size segment.** Official Gulf line-ups from Jetour, Haval, Chery and Geely all include three-row and off-road SUVs alongside compact models, so plan a lot that covers more than one segment and test your own local demand before committing volume.
+
+## Segment 1: Compact SUVs (Volume and First-Time Buyers)
+
+This is the entry point for most showrooms: five seats, petrol turbo engines, simple ownership.
+
+- **[Geely Coolray](/cars/geely-coolray/)**: Volvo-shared CMA platform, 1.5T petrol with a 7-speed DCT, 4,330 mm long. Note that Geely UAE lists its current Coolray at 174 hp and 290 Nm, which differs from the China-market figures on our page, so confirm which version a quotation covers. Export pages: [Coolray to UAE](/export/geely-coolray-to-uae/) · [Coolray to Saudi Arabia](/export/geely-coolray-to-saudi-arabia/).
+- **[Changan CS55 Plus](/cars/changan-cs55-plus/)**: 188 PS 1.5T with a 7-speed DCT, 4,515 mm long with 1,680 mm of height, a practical upright body. Export pages: [UAE](/export/changan-cs55-plus-to-uae/) · [Saudi Arabia](/export/changan-cs55-plus-to-saudi-arabia/).
+- **[Haval Jolion](/brands/haval/jolion/)**: offered as a 1.5T petrol and as a 1.5L HEV (140 kW) with a dedicated hybrid transmission. The HEV is the one to look at for city fleets that want lower fuel use without any charging.
+- **[Chery Tiggo 7](/brands/chery/tiggo-7/)**: 1.5T and 1.6T petrol (the 1.6T is 147 kW with a 7-speed DCT) plus a plug-in hybrid. Chery UAE lists hybrid versions of the Tiggo 7, 8 and 9.
+
+**Dealer takeaway:** in this segment every brand above already has an official network in at least one GCC country, so price competition is tight. Compete on availability, trim mix and delivery time, and keep the DCT service question in mind: confirm a local workshop can maintain dual-clutch gearboxes before you commit to fleet volume.
+
+## Segment 2: Mid-Size Five-Seat SUVs
+
+A step up in size and power for buyers who drive long highway distances in heat.
+
+- **[Haval H6](/brands/haval/h6/)**: the most complete powertrain spread in this guide: 1.5T and 2.0T petrol, a 1.5L HEV (179 kW), and PHEV versions. GWM's UAE distributor lists an H6 Hybrid. PHEV battery size varies by market, so specify which pack you are quoting.
+- **[Geely Monjaro](/brands/geely/geely-monjaro/)**: 2.0T Volvo-derived Drive-E petrol, 163 kW front-wheel drive with a DCT or 177 kW all-wheel drive with an 8-speed Aisin automatic. A second-generation car has been revealed in China, so confirm the generation on the build sheet. Export pages: [UAE](/export/geely-monjaro-to-uae/) · [Saudi Arabia](/export/geely-monjaro-to-saudi-arabia/).
+- **[Changan CS75 Plus](/brands/changan/changan-cs75-plus/)**: the all-new generation from September 2024 is 4,770 mm long on a 2,800 mm wheelbase, with a 141 kW 1.5T or 171 kW 2.0T, both with an 8-speed Aisin automatic. Older-generation stock is still in the channel. Export pages: [UAE](/export/changan-cs75-plus-to-uae/) · [Saudi Arabia](/export/changan-cs75-plus-to-saudi-arabia/).
+
+**Dealer takeaway:** a torque-converter automatic (Monjaro AWD, CS75 Plus) or a hybrid DHT (H6 HEV) is a simpler story for fleet buyers who worry about clutch wear in stop-go traffic and heat. That is a sales argument, not a guarantee; verify with the workshop that will service the car.
+
+## Segment 3: Three-Row Family SUVs
+
+Three-row SUVs serve family buyers who will test every seat and every air vent, so this segment rewards careful trim selection.
+
+- **[Jetour X90 Plus](/cars/jetour-x90-plus/)**: 5-, 6- or 7-seat configurations, 4,858 mm long on a 2,850 mm wheelbase, with a 1.6T (197 PS) or 2.0T (254 PS) and a 7-speed wet DCT. At the time of writing the X90 Plus does not appear on the official Jetour UAE or Jetour KSA model lists, which matters for a parallel importer in two ways: you are not competing with the official showroom, but parts and warranty support must come through your own arrangement. Export pages: [UAE](/export/jetour-x90-plus-to-uae/) · [Saudi Arabia](/export/jetour-x90-plus-to-saudi-arabia/).
+- **[Geely Okavango](/brands/geely/geely-okavango/)**: second-generation car, 4,860 mm long, 2+3+2 seating, 2.0T (160 kW) with a 7-speed DCT. Geely's Saudi distributor features the Okavango, and Geely UAE lists it in its current UAE line-up. Export pages: [UAE](/export/geely-okavango-to-uae/) · [Saudi Arabia](/export/geely-okavango-to-saudi-arabia/).
+- **[Chery Tiggo 8](/brands/chery/tiggo-8/)** and **[Chery Tiggo 9](/brands/chery/tiggo-9/)**: the Tiggo 8 runs up to a 2.0T (187 kW) and a plug-in hybrid; the larger Tiggo 9 has a 2.0T (195 kW) with an 8-speed automatic, plus a PHEV rated at 1,400 km combined range (CLTC). A second-generation Tiggo 8 arrived in 2025, so confirm which one you are buying.
+
+**Dealer takeaway:** three-row buyers test the third row and the rear air-conditioning. Ask for photos or video of the rear AC vents and controls on the exact trim before ordering.
+
+## Segment 4: Off-Road and Adventure SUVs
+
+Desert and mountain driving is a real use case in the Gulf; GWM's own Saudi launch material for the new H9 features desert and off-road use.
+
+- **[Haval H9](/brands/haval/h9/)**: a body-on-frame SUV with four-wheel drive, a low-range transfer case and diff locks. The second generation offers a 2.0T petrol (180 kW) and a 2.4T diesel; confirm diesel can be registered in your market before promising it. GWM says its Saudi distributor ADMC launched the new H9 in Saudi Arabia in October 2024.
+- **[Jetour T2](/cars/jetour-t2/)**: our listed export T2 i-DM is a plug-in hybrid with a 26.7 kWh LFP battery, 165 kW combined, and a 139 km electric range (NEDC). The export spec on our page is front-wheel drive, which matters for serious sand use; ask whether a 4WD version is available for your market. Both T2 and T2 i-DM appear on the official Jetour UAE and KSA sites. Export pages: [UAE](/export/jetour-t2-to-uae/) · [Saudi Arabia](/export/jetour-t2-to-saudi-arabia/).
+- **[Jetour G700](/cars/jetour-g700/)**: a full-size four-wheel-drive PHEV flagship with a 34.13 kWh battery and about 100 km of electric range (WLTC, as listed), 230 mm ground clearance and 900 mm wading depth. It is a premium, low-volume stocking decision. Export pages: [UAE](/export/jetour-g700-to-uae/) · [Saudi Arabia](/export/jetour-g700-to-saudi-arabia/).
+
+**Dealer takeaway:** the H9 is the traditional ladder-frame choice. The T2 and G700 bring a plug-in hybrid to the segment, which only pays off if the buyer can charge at home.
+
+## Segment 5: New-Energy SUVs (EREV and BEV)
+
+- **[Deepal S07](/cars/deepal-s07/)**: an EREV with a 31.7 kWh LFP battery, 200 km electric range (CLTC) or 160 km (WLTP), and a petrol generator for longer trips. Al Tayer Motors, the official Deepal dealer in the UAE, lists the S07 and markets Deepal's range-extender models as driving electrically while a small petrol engine recharges the battery. Export pages: [UAE](/export/deepal-s07-to-uae/) · [Saudi Arabia](/export/deepal-s07-to-saudi-arabia/).
+- **[BYD Atto 3](/brands/byd/atto-3/)**: a compact BEV with a Blade LFP battery, 430 km (CLTC) / 345 km (WLTP) on the 49.92 kWh pack and 510 km (CLTC) / 420 km (WLTP) on the 60.48 kWh pack. BYD is distributed by Al-Futtaim Electric Mobility in both the UAE and Saudi Arabia. Specify the charging connector (GB/T or CCS2) at order, because it is a factory build option.
+
+**Dealer takeaway:** outside metro buyers with home charging, an EREV like the S07 is easier to place than a BEV. A BEV that competes head-on with an official BYD network needs a clear reason to exist, such as a trim or connector the official channel does not offer.
+
+## Who Already Represents These Brands in the Gulf?
+
+The table lists official distributors we confirmed on the brand's or distributor's own website. It covers Saudi Arabia and the UAE only. **For Oman, Qatar, Kuwait and Bahrain, check each brand's country site before you assume a market is open or closed.**
+
+| Brand | Saudi Arabia | UAE |
+| --- | --- | --- |
+| Changan | Almajdouie (Changan KSA site) | Not confirmed in this review |
+| Geely | Wallan Trading Company | AGMC |
+| Haval / GWM | ADMC | Al Naboodah Group (Swaidan Trading) |
+| Chery | Not confirmed in this review | AW Rostamani Automotive |
+| Jetour | NMS (Jetour KSA site) | Elite Group Holding |
+| Deepal | Not confirmed in this review | Al Tayer Motors |
+| BYD | Al-Futtaim Electric Mobility | Al-Futtaim Electric Mobility |
+
+What this means for an independent importer:
+
+- **Warranty follows the official channel.** Do not advertise a factory warranty on a parallel unit unless the brand confirms in writing that it will honour it.
+- **Spec gaps are your opportunity.** A model, trim or powertrain the official distributor does not sell in your country faces less direct competition.
+- **Parts planning is your job.** Budget for a starter parts kit and a workshop that can service the transmission type you are importing.
+
+## A Pre-Order Checklist for GCC Stock
+
+- Exact model, generation, model year and trim on the build sheet
+- Factory left-hand drive, with Arabic/English infotainment confirmed
+- Climate package and rear-AC details for the exact trim
+- Conformity route for the destination country, confirmed VIN by VIN
+- For PHEV, EREV and BEV: charging connector, battery warranty terms and the SASO EV certificate route if the car goes to Saudi Arabia
+- Official distributor status in your country, and what that means for warranty and parts
+
+Use our [import cost calculator](/tools/import-cost-calculator/) to build a landed-cost worksheet, then confirm duty and fees with a licensed broker in the destination country.
+
+## Get a GCC Stocking Proposal
+
+Tell us your country, city, target segments and monthly volume. We will reply with the models we can supply, the generation and trim details, and the documents your broker and conformity body will need.
+
+**Official references:** [SASO certificates of conformity](https://saso.gov.sa/en/sectors/certificates/compliance_certificate/pages/default.aspx) · [Jetour UAE](https://www.jetouruae.com/en/) · [Jetour KSA](https://www.jetourksa.com/) · [Geely KSA](https://geelyksa.com/news/) · [Geely UAE Coolray](https://www.geely.ae/en/car/coolray) · [Geely UAE line-up](https://www.geely.ae/en/brochure-download) · [Changan KSA](https://changan-ksa.com/) · [HAVAL Saudi Arabia](https://www.haval.com.sa/) · [GWM UAE](https://gwmuae.com/) · [Chery UAE](https://cheryuae.com/) · [Deepal at Al Tayer Motors](https://www.altayermotors.com/deepal/) · [BYD KSA](https://www.byd.sa/en/news/byd-ksa-opening/).
+
+**WhatsApp:** [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20GCC%20stocking%20proposal%20for%20Chinese%20SUVs.) · **Email:** [info@evautopro.com](mailto:info@evautopro.com)`,
+    faqs: [
+      { q: 'Which Chinese SUV segments sell best for GCC dealers?', a: 'Plan across segments rather than one model: three-row family SUVs such as the Jetour X90 Plus, Geely Okavango and Chery Tiggo 8/9, and off-road models such as the Haval H9 and Jetour T2. Compact SUVs such as the Geely Coolray and Changan CS55 Plus carry volume with first-time buyers. A balanced lot usually covers at least one compact, one three-row and one off-road model.' },
+      { q: 'Should a GCC dealer stock BEVs or hybrids?', a: 'For most GCC buyers, petrol, HEV, PHEV or EREV models are easier to place because they do not depend on public charging. A BEV such as the BYD Atto 3 suits metro buyers with reliable home or workplace charging. An EREV such as the Deepal S07 (200 km CLTC / 160 km WLTP electric range) sits between the two.' },
+      { q: 'Can I sell a parallel-imported Chinese SUV with factory warranty in Saudi Arabia or the UAE?', a: 'Do not assume so. Brands such as Changan, Geely, Haval, Jetour, Chery, Deepal and BYD have official distributors in Saudi Arabia and/or the UAE, and warranty normally follows that channel. Get written confirmation from the brand before promising any factory warranty on a parallel unit.' },
+      { q: 'What does GCC-spec mean for a Chinese SUV?', a: 'In practice it means a left-hand-drive export build that can pass the destination country\'s conformity and registration process. In Saudi Arabia conformity must be confirmed before shipping, and SASO runs a separate conformity certificate for electric vehicles. Confirm the route for the exact model and VIN rather than relying on a brochure label.' },
+      { q: 'Does this guide cover Oman, Qatar, Kuwait and Bahrain distributors?', a: 'The distributor table covers Saudi Arabia and the UAE only, where we confirmed each entry on the brand\'s or distributor\'s own website. For Oman, Qatar, Kuwait and Bahrain, check each brand\'s country website before assuming a market has or lacks an official network.' },
+    ],
+    related: ['best-chinese-cars-uae-2026', 'import-cars-from-china-to-saudi-arabia-2026', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import'],
+  },
 
   'import-cars-from-china-to-saudi-arabia-2026': {
     slug: 'import-cars-from-china-to-saudi-arabia-2026',
@@ -127,7 +759,7 @@ Send the target model, quantity, destination city and preferred port. We will re
 
 **Official references:** [SASO Certificates of Conformity](https://saso.gov.sa/en/sectors/certificates/compliance_certificate/pages/default.aspx) · [SASO vehicle import service announcement](https://saso.gov.sa/ar/mediacenter/news/Pages/saso-news-1473.aspx) · [ZATCA Vehicle Import Controls](https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/import-vehicles.aspx).
 
-**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20Saudi%20Arabia%20vehicle%20import%20quote%20with%20SABER%20requirements) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20Saudi%20Arabia%20vehicle%20import%20quote%20with%20SABER%20requirements) or email [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Do cars imported into Saudi Arabia need SABER certification?', a: 'The importer should use the SABER vehicle-import service before shipping, select an accepted inspection body and obtain the vehicle shipment conformity certificate. Electric vehicles also fall under SASO electric-vehicle conformity requirements. Confirm the route for the exact model and VIN before loading.' },
       { q: 'How much does Saudi vehicle conformity certification cost?', a: 'There is no dependable universal flat fee. Cost varies by vehicle category, assessment body, inspection location, shipment size and any additional testing. Request the live amount shown by SABER and a written inspection-body quotation before signing the vehicle order.' },
@@ -194,7 +826,7 @@ China's auto industry is expected to export 6+ million vehicles in 2026, up from
 - Stronger warranty + parts support globally
 - Better financing terms (more banks accepting L/C for Chinese exports)
 
-## Conclusion
+## What China's 2026 NEV Export Policy Means for Dealers
 
 The 2026 policy update strengthens China auto export's foundation. International dealers benefit from clearer rules, better quality control, and longer-term partnerships with authorized exporters.
 
@@ -261,13 +893,13 @@ T2 uses Jetour's most advanced PHEV system — 137 km WLTP pure electric range +
 
 ## Pricing Math for Russia Dealer
 
-**UNI-T**: FOB $13,800 → CIF St. Petersburg $17,200 → Russian customs (12% + 12% VAT) + EAC ~$2,800 → Total landed ~$22,500 → Russian retail $30K-35K → Dealer margin $7,500-12,500.
+**UNI-T**: FOB $13,800, then CIF St. Petersburg $17,200, then Russian customs (12% + 12% VAT) + EAC ~$2,800, then Total landed ~$22,500, then Russian retail $30K-35K, then Dealer margin $7,500-12,500.
 
-**T2**: FOB $22,500 → CIF SPB $26,300 → Customs + VAT + EAC ~$4,500 → Total landed ~$33,800 → Russian retail $48K-55K → Dealer margin $14,000-21,000.
+**T2**: FOB $22,500, then CIF SPB $26,300, then Customs + VAT + EAC ~$4,500, then Total landed ~$33,800, then Russian retail $48K-55K, then Dealer margin $14,000-21,000.
 
 T2 has higher absolute margin per unit. UNI-T has higher volume + faster turnover.
 
-## Conclusion
+## Changan UNI-T or Jetour T2: Which Should You Import?
 
 There's no winner — both fill different demand segments. For first-time importers, UNI-T's lower entry price + larger stock + faster turnover make it easier to start. For established dealers seeking premium segment + higher unit margin, T2's 7-seater PHEV positioning is strong.
 
@@ -412,6 +1044,201 @@ Want specs, FOB pricing and a direct quote? See the [Geely Coolray](/cars/geely-
     ], related: ['top-7-chinese-suv-for-russia-2026'],
   },
 
+  'how-to-choose-geely': {
+    slug: 'how-to-choose-geely', category: 'product', categoryLabel: 'Model Comparison',
+    title: 'How to Choose a Geely for Export: Coolray, Monjaro, Okavango and the Badge Trap',
+    seoTitle: 'Geely Export Guide: Coolray vs Monjaro vs Okavango',
+    excerpt: 'Geely is the most-searched Chinese brand in Russia, but the Coolray is sold there as the Belgee X50. Which model to stock, why the T5 beats the T4, and the rebadge names your buyers actually search.',
+    expertInsight: 'Geely is the second-largest Chinese exporter into Africa and the CIS and the most-searched Chinese brand in Russia, but the badge changes by market: the Coolray is the Belgee X50 in Russia, which was the country\'s fourth best-selling model in 2025 at 38,304 units. Stock the Coolray first, then the Monjaro T5 as the halo car - take the T5 over the T4 for its 177 kW, all-wheel drive and 8-speed Aisin torque-converter automatic rather than a dual-clutch. Note the Okavango offers no torque-converter option at all, both engines run a seven-speed DCT, so plan for dual-clutch servicing in the destination market.',
+    hero: '/images/vehicles/evautopro-geely-coolray-01.webp', date: '2026-09-11', readMin: 9,
+    body: `Geely is the second-largest Chinese exporter into the markets this site serves, and in Russia it is the **most-searched Chinese car brand outright**. In June 2026 Geely Holding shipped 15,352 units to Africa and 23,518 to the CIS. Its export target for the year is 920,000 vehicles.
+
+The catch for a dealer is that Geely's lineup spans a naturally aspirated sedan at one end and a Volvo-engined flagship at the other, and the badge changes from country to country. Here is how we sort it.
+
+## The Rebadge Problem, First
+
+Before anything else: **the car your customers search for may not be called a Geely.**
+
+- **Coolray** is sold as **Belgee X50** in Russia and Belarus, and as **Proton X50** in Malaysia. Belgee X50 was Russia's fourth best-selling model in 2025 at 38,304 units.
+- **Monjaro** is the **Xingyue L** in China and has been sold as the **Tugella** in some export markets.
+
+Advertise under the Chinese domestic name in Russia and you will not be found. We list every rebadge name on the model pages for exactly this reason.
+
+## The Volvo Connection Is Real, and It Sells
+
+Geely has owned Volvo since 2010, and the 2.0-litre Drive-E engine in the Monjaro and Okavango comes from that shared engineering family. For a buyer who is hesitant about Chinese powertrains, that is a verifiable fact rather than a marketing line, and in our experience it closes more deals than any spec-sheet number.
+
+## The Four SUVs
+
+### Coolray — the volume car you already know by another name
+
+Compact SUV. It is the seventh most-exported Chinese vehicle overall, and Geely's single strongest export nameplate. If you sell into Russia, the CIS or Africa, this is the anchor. We hold it in stock with published FOB pricing — see [Coolray stock and price](/cars/geely-coolray/).
+
+### Boyue Pro — mature, cheap to run, two transmission choices
+
+4,544 mm, 5 seats, 2,670 mm wheelbase.
+
+- **1.5T:** 130 kW / 255 Nm, 7-speed DCT
+- **1.8T:** 135 kW / 300 Nm, **6-speed torque-converter automatic**
+
+The Boyue family has been in export production since 2016, sold as the **Atlas** in Russia and elsewhere. That maturity is the selling point: design faults were resolved years ago, parts are cheap and abundant, and mechanics across Africa and Central Asia already know the car.
+
+**Specify the 1.8T where servicing is basic or traffic is heavy.** Its torque-converter automatic handles heat and stop-start use better than the 1.5T's dual-clutch, and local workshops are more comfortable with it. [Boyue Pro specifications](/brands/geely/geely-boyue-pro/).
+
+### Monjaro — the flagship, and the Volvo engine argument
+
+4,770 mm, 5 seats, 2,845 mm wheelbase.
+
+- **T4 Evo:** 163 kW / 325 Nm, 7-speed DCT, front-wheel drive
+- **T5:** 177 kW / 350 Nm, **8-speed Aisin torque-converter automatic**, all-wheel drive
+
+Lead with the **T5**. It has the AWD system, the stronger 350 Nm output, and the Aisin 8-speed rather than a dual-clutch — the combination that competes with Japanese mid-size SUVs on refinement instead of on price alone. Cross-shopped against the Toyota RAV4, Haval H6 and Chery Tiggo 8. [Monjaro specifications](/brands/geely/geely-monjaro/).
+
+### Okavango — seven seats at mid-size money
+
+4,860 mm, 7 seats, 2,825 mm wheelbase. 2.0T Volvo-derived Drive-E at 160 kW / 325 Nm, plus a 1.5T, **both through a 7-speed dual-clutch**.
+
+In the Gulf, Central Asia and much of Africa, seat count decides the purchase before specification does. The Okavango gives three rows in a mid-size body.
+
+One thing to be straight with customers about: **there is no torque-converter automatic on this car**. Both engines use the DCT, so plan for dual-clutch servicing wherever the units are going and confirm a local workshop can handle it. [Okavango specifications](/brands/geely/geely-okavango/).
+
+## The Sedan and the EV
+
+### Emgrand — the fleet and taxi workhorse
+
+4,638 mm compact sedan, 1.5-litre **naturally aspirated** petrol at 80 kW, CVT or five-speed manual.
+
+No turbocharger means fewer failure points and better tolerance of variable fuel quality — a practical advantage where fuel standards are inconsistent. More than a decade of export production across Africa, Russia and the Middle East means parts cost very little and every workshop knows the car. For a taxi operator calculating cost per kilometre over five years, that maturity beats a longer feature list. [Emgrand specifications](/brands/geely/geely-emgrand/) · From US$11,500 FOB.
+
+### Geometry C — the compact electric
+
+4,432 mm electric SUV, 149 kW / 310 Nm, CATL NMC batteries: **53 kWh for 400 km NEDC**, or **70 kWh for 500 km NEDC**.
+
+Two honest notes. First, those are **NEDC** figures, an older and more optimistic cycle than WLTP — expect roughly 20 to 30% less in real comparison, and quote the standard explicitly. Second, production of this model ended in 2024, so confirm availability before you build a campaign around it. [Geometry C specifications](/brands/geely/geely-geometry-c/).
+
+## What We Would Stock First
+
+1. **Coolray** — the export volume nameplate, and the one already in stock with FOB pricing. Sell it under the local badge.
+2. **Monjaro T5** — the halo car; the Volvo engine and Aisin automatic do the persuading
+3. **Okavango** — where families need seven seats
+4. **Emgrand** — fleet, taxi and entry retail
+
+Adjust for your market: in Russia lead with Coolray as the **Belgee X50**; in the Gulf, Okavango's third row moves it up.
+
+## Confirm Before You Order
+
+Geely specifications vary by destination and model year, and rebadged versions differ from the Chinese domestic car. Figures here come from our own model research, with the confidence level and sources stated on each specification page — the Emgrand and Boyue Pro pages carry lower confidence than the Monjaro, and we say so rather than presenting everything as equally certain. Confirm the exact trim, engine and transmission on the invoice.
+
+## Get Geely Pricing for Your Market
+
+Send us the models, quantity and destination port. We return an itemised quote — vehicle, inland transport, export handling, documentation and freight stated separately as EXW, FOB or CIF.
+
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20Geely%20export%20pricing) or [request a Geely quote](/brands/geely/#quote).`,
+    faqs: [
+      { q: 'Which Geely should I import first?', a: 'The Coolray. It is the seventh most-exported Chinese vehicle overall and Geely\'s strongest export nameplate, and we hold it in stock with published FOB pricing. Add the Monjaro T5 next as the halo car, then the Okavango where families need seven seats and the Emgrand for fleet and taxi buyers. In Russia and Belarus, advertise the Coolray as the Belgee X50 — that is the name buyers search.' },
+      { q: 'Is the Volvo engine connection genuine?', a: 'Yes, and it is verifiable. Geely has owned Volvo since 2010, and the 2.0-litre Drive-E engine in the Monjaro and Okavango comes from that shared engineering family. For buyers hesitant about Chinese powertrains it is the most useful fact you can give them, because it is a matter of corporate record rather than a marketing claim.' },
+      { q: 'Monjaro T4 or T5?', a: 'T5 in almost every case. It has 177 kW and 350 Nm against the T4\'s 163 kW and 325 Nm, it adds all-wheel drive, and critically it uses an 8-speed Aisin torque-converter automatic rather than the T4\'s dual-clutch. Torque-converter units handle heat, towing and stop-start traffic better and are easier for local workshops to service. Take the T4 only where duty or budget makes the difference decisive.' },
+      { q: 'Does the Okavango have a torque-converter automatic?', a: 'No. Both the 2.0T and the 1.5T drive the front wheels through the same seven-speed dual-clutch — there is no torque-converter option on this car. Plan for DCT servicing wherever the units are going and confirm a local workshop can handle it, particularly in heavy stop-start traffic where dual-clutch units wear faster.' },
+      { q: 'Why does the same Geely have different names in different countries?', a: 'Geely badges by market. The Coolray is the Belgee X50 in Russia and Belarus and the Proton X50 in Malaysia; the Monjaro is the Xingyue L in China and has been sold as the Tugella in some export markets. Belgee X50 was Russia\'s fourth best-selling model in 2025 at 38,304 units — advertise it as a Coolray there and you will not be found. Every rebadge name we can source is listed on the model pages.' },
+    ],
+    related: ['how-to-choose-chery-suv', 'how-to-choose-changan-suv', 'import-cars-from-china-to-kazakhstan-2026'],
+  },
+  'how-to-choose-chery-suv': {
+    slug: 'how-to-choose-chery-suv', category: 'product', categoryLabel: 'Model Comparison',
+    title: 'How to Choose a Chery SUV for Export: Tiggo 7 vs 8 vs 9 and the C-DM Question',
+    seoTitle: 'Chery SUV Export Guide: Tiggo 7 vs 8 vs 9 (2026)',
+    excerpt: 'Chery is the largest Chinese exporter into Africa, the CIS and the Middle East. Which Tiggo to stock, when the C-DM plug-in hybrid pays for itself in duty, and the rebadge names your buyers actually search.',
+    expertInsight: 'Chery is the largest Chinese exporter into the markets this site serves — 16,564 units to Africa and 39,338 to the CIS in June 2026 alone, against BYD\'s 4,491 and 10,631 — so the question is not whether to stock Chery but which models. Decide on powertrain before size: every Tiggo comes in petrol and in C-DM plug-in hybrid form, and the electrified version can save six to eight thousand dollars in duty on a single Ghana shipment. For most dealers the order is Tiggo 7 1.5T for volume, Tiggo 8 for seven seats, Tiggo 9 C-DM as the halo unit with 210 km electric and 1,400 km combined. Note that every range figure is CLTC, which reads 20-30% above WLTP.',
+    hero: '/images/faq-sourcing.webp', date: '2026-09-11', readMin: 9,
+    body: `Chery is the largest Chinese vehicle exporter, and in the markets this site serves it is not close. In June 2026 Chery Holding shipped **16,564 units to Africa** and **39,338 to the CIS**, against BYD's 4,491 and 10,631. If you are buying for Nigeria, Ghana, Kazakhstan, Russia or the Gulf, Chery is the volume brand — but the lineup is wide enough that picking the wrong model wastes a container.
+
+This is how we sort it for dealers.
+
+## Start With the Powertrain Question, Not the Size
+
+Every Chery SUV in the export range now comes in petrol and in **C-DM plug-in hybrid** form. That decision matters more than body size, because it determines both the duty band and whether the car works where your customers actually drive.
+
+**Take petrol** if your market has thin charging infrastructure, if buyers do long inter-city runs, or if your duty regime does not reward electrification. Petrol Tiggos are mechanically conventional, and independent workshops across Africa and Central Asia already know them.
+
+**Take C-DM plug-in hybrid** if your market gives electrified vehicles a duty advantage — Ghana's reduced band and Nigeria's Green Tax exemption for units under 2,000cc are both real money — or if urban buyers can charge at home. C-DM cars drive as electric vehicles for the first 90 to 210 km and then run as hybrids, so they never strand a driver.
+
+Run both through the [landed-cost calculator](/tools/import-cost-calculator/) before you decide. On a Ghana shipment the gap between a petrol SUV in the 35–45% duty band and an electrified unit in the 5–15% band is six to eight thousand dollars on a single car.
+
+## The Four SUVs, and Who Each One Is For
+
+### Tiggo 7 — the volume compact
+
+4,500 mm, 5 seats, 2,670 mm wheelbase.
+
+- **1.5T (230T):** 116 kW / 230 Nm, 6-speed manual or CVT
+- **1.6T (290T):** 147 kW / 290 Nm, 7-speed DCT, front or all-wheel drive
+- **1.5T C-DM plug-in hybrid:** 240 kW / 545 Nm, 18.3 kWh, **93 km electric**
+
+This is the model most dealers should anchor on. It sits in the compact SUV segment where the volume is, the manual 1.5T keeps entry pricing low for fleet and taxi buyers, and the 1.6T DCT covers retail. Cross-shopped against the Haval Jolion, MG HS and Toyota Corolla Cross.
+
+Note the rebadging before you advertise: this car is sold as **Tenet T7** and **Xcite X-Cross 7** in Russia and as the **Chirey Tiggo 7 Pro** in Mexico. See the [Tiggo 7 specifications](/brands/chery/tiggo-7/).
+
+### Tiggo 8 — when the customer needs seven seats
+
+4,745 mm, 5 or 7 seats, 2,710 mm wheelbase.
+
+- **1.5T:** 115 kW / 230 Nm · **1.6T:** 145 kW / 290 Nm · **2.0T:** 187 kW / 390 Nm, front or four-wheel drive
+- **1.5T C-DM:** 255 kW front-drive or **368 kW all-wheel drive**, 18.3 kWh, 90 km electric
+
+In the Gulf, Central Asia and much of Africa, seat count decides the sale before specification does. The Tiggo 8 gives you three rows at compact-SUV money. The 2.0T with 4WD is the version to lead with where customers tow or drive unsealed roads. [Tiggo 8 specifications](/brands/chery/tiggo-8/).
+
+### Tiggo 9 — the flagship, and the one with real range
+
+4,850 mm, 7 seats, 2,820 mm wheelbase.
+
+- **2.0T petrol:** 195 kW / 400 Nm, 8-speed automatic, front or four-wheel drive
+- **C-DM plug-in hybrid:** 34.46 kWh CATL LFP, **210 km electric and 1,400 km combined (CLTC)**
+
+The Tiggo 9 C-DM is the strongest single argument in the Chery range for a market with patchy charging: 210 km of electric running covers a week of urban use, and the combined 1,400 km figure removes range anxiety entirely. The 8-speed torque-converter automatic on the petrol version is also more durable under heat and load than the DCTs elsewhere in the range — worth knowing for Gulf and African fleet buyers. [Tiggo 9 specifications](/brands/chery/tiggo-9/).
+
+## Two Sedans Worth Stocking
+
+### Arrizo 8 — the executive sedan
+
+4,780 mm, 2,790 mm wheelbase. 1.6T at 145 kW or 2.0T at 186 kW / 390 Nm, both 7-speed DCT. Positioned against the Toyota Camry and Kia K5 at a substantially lower landed cost. Strongest in Russia, the CIS, Central Asia and the Gulf, where large sedans still carry status. [Arrizo 8 specifications](/brands/chery/arrizo-8/).
+
+### Fulwin A8L — the efficiency play
+
+4,790 mm plug-in hybrid sedan, C-DM 5.0. The long-range version carries 18.67 kWh, **145 km electric and a claimed 2,100 km combined on CLTC**. Where fuel is expensive and duty favours electrification, this is the cheapest car per kilometre in the Chery range. [Fulwin A8L specifications](/brands/chery/fulwin-a8l/).
+
+## A Straight Note on Range Figures
+
+Every electric range above is **CLTC**, China's domestic test cycle. CLTC reads roughly 20 to 30% higher than WLTP for the same car. If your customers compare against European figures, adjust before you quote, or you will have a complaint after delivery rather than before. We always attach the standard to the number for exactly this reason.
+
+## What We Would Stock First
+
+For a dealer opening a Chery line in Africa, Central Asia or the Gulf, the sequence we would run:
+
+1. **Tiggo 7 1.5T** — entry price point, largest addressable segment
+2. **Tiggo 8 1.6T or 2.0T** — seven seats, where the family money is
+3. **Tiggo 9 C-DM** — the halo unit that proves the brand is not budget-only
+4. Add **Arrizo 8** once the SUVs have established the showroom
+
+Adjust that order if your duty regime rewards electrification, in which case the C-DM versions move up.
+
+## Confirm Before You Order
+
+Chery specifications vary by destination market and model year, and rebadged versions differ from the Chinese domestic car. Figures here come from our own model research, with the confidence level and sources stated on each specification page. Before you commit, confirm the exact trim, powertrain and homologation status for your market on the invoice.
+
+## Get Chery Pricing for Your Market
+
+Send us the models, quantity and destination port. We return an itemised quote — vehicle, inland transport, export handling, documentation and freight stated separately as EXW, FOB or CIF — so you can see exactly what is and is not included before any deposit.
+
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20Chery%20export%20pricing) or [request a Chery quote](/brands/chery/#quote).`,
+    faqs: [
+      { q: 'Which Chery SUV should I import first?', a: 'For most dealers the Tiggo 7 1.5T, because it sits in the compact SUV segment where volume is and the manual version keeps entry pricing low for fleet and taxi buyers. Add the Tiggo 8 next for customers who need seven seats, then the Tiggo 9 C-DM as a halo unit. Move the C-DM plug-in hybrid versions up the order if your destination gives electrified vehicles a duty advantage.' },
+      { q: 'What is Chery C-DM and how is it different from a normal hybrid?', a: 'C-DM is Chery\'s plug-in hybrid system. The car drives as an electric vehicle for the first 90 to 210 km depending on model and battery, then runs as a hybrid using the petrol engine, so it never strands a driver in a market with thin charging. That matters commercially because many duty regimes treat plug-in hybrids more favourably than petrol vehicles — Ghana\'s reduced band and Nigeria\'s Green Tax exemption for units under 2,000cc are both real savings.' },
+      { q: 'Is Chery bigger than BYD for export?', a: 'In the markets this site serves, yes, and not by a small margin. Gasgoo\'s June 2026 regional figures put Chery Holding at 16,564 units to Africa and 39,338 to the CIS, against BYD at 4,491 and 10,631. BYD\'s export volume is concentrated in Latin America and Europe. If you are buying for Africa, Central Asia, Russia or the Gulf, Chery is the volume brand.' },
+      { q: 'Why is the Chery Tiggo sold under different names?', a: 'Chery badges the same vehicle differently by market. The Tiggo 7 is sold as the Tenet T7 and Xcite X-Cross 7 in Russia and as the Chirey Tiggo 7 Pro in Mexico. Check which nameplate your customers search for before you advertise, because a listing under the Chinese domestic name may not be found by buyers who only know the local badge.' },
+      { q: 'Are the electric range figures comparable to European numbers?', a: 'No. Every electric range figure we publish for Chery is CLTC, China\'s domestic test cycle, which reads roughly 20 to 30% higher than WLTP for the same vehicle. We attach the standard to every number so you can adjust before quoting. Quote a CLTC figure to a customer who expects WLTP and you will have a complaint after delivery.' },
+    ],
+    related: ['how-to-choose-changan-suv', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import', 'import-chinese-cars-to-ghana'],
+  },
   'how-to-choose-changan-suv': {
     expertInsight: 'In our experience the choice buyers agonize over here is narrower than it looks: both SUVs run the identical 188 PS 1.5T and 7-speed DCT, so you are picking a body style, not a different car. That reframes the real deciding factor — for a first order into an unproven market it is restock velocity, not the UNI-T slightly lower FOB floor or its coupe looks. We steer new dealers onto the CS55 Plus first because as Changan\'s global best-seller it carries the deepest stock and fastest replenishment; add the UNI-T once you know your buyers will pay for styling over the extra cabin height (1680mm vs 1565mm) that the conventional body gives you.',
     slug: 'how-to-choose-changan-suv', category: 'guide', categoryLabel: 'Buyer Guide',
@@ -471,9 +1298,9 @@ FOB $15,200. 5-seater compact. 1.5T turbo + 7-DCT. Volvo CMA platform safety.
 
 ## Africa-Specific Considerations
 
-**Charging infrastructure**: Limited in most African markets → PHEV (T2) better than BEV.
+**Charging infrastructure**: Limited in most African markets, so a PHEV (T2) is better than a BEV.
 **Road conditions**: Rural roads favor higher ground clearance (T2). Cities OK with Coolray.
-**Family size**: Large families dominant in Africa → 7-seater T2 wins.
+**Family size**: Large families are dominant in Africa, so the 7-seater T2 wins.
 **Fuel quality**: T2's PHEV reduces fuel quality sensitivity. Coolray's modern engine OK with E20 ethanol.
 
 ## Verdict
@@ -508,11 +1335,11 @@ Best for: markets wanting real EREV technology in a sedan body at a lower price 
 
 ## Alternative 2: Geely Coolray (Compact, not EREV but lower price)
 
-FOB $15,200-18,800. ICE only. Different segment but if EREV not required → significantly cheaper. [Full specs](/cars/geely-coolray/).
+FOB $15,200-18,800. ICE only. Different segment but if EREV is not required, it is significantly cheaper. [Full specs](/cars/geely-coolray/).
 
 ## Alternative 3: Jetour T2 PHEV
 
-FOB $22,500. 7-seater PHEV (4WD). If family + adventure trump premium cabin → T2 better choice. [Full specs](/cars/jetour-t2/).
+FOB $22,500. 7-seater PHEV (4WD). If family and adventure matter more than a premium cabin, the T2 is the better choice. [Full specs](/cars/jetour-t2/).
 
 ## When to Stay with S07
 
@@ -522,14 +1349,14 @@ If buyer specifically wants:
 - RWD sporty driving
 - Competing with Li Auto / AITO
 
-→ S07 is the right choice — the NEVO A07 is the closest real EREV alternative in our catalog, but it's a sedan, not an SUV.
+The Deepal S07 is the right choice — the NEVO A07 is the closest real EREV alternative in our catalog, but it's a sedan, not an SUV.
 
 ## Decision Tree
 
 Need EREV (long range, limited charging)?
-- YES, SUV body → S07 (best in class in our catalog)
-- YES, sedan body / lower budget → NEVO A07 EREV
-- NO → Geely Coolray (lowest FOB, ICE only)`,
+- Yes, and you want an SUV body: Deepal S07 (best in class in our catalog)
+- Yes, and you want a sedan body or a lower budget: NEVO A07 EREV
+- No: Geely Coolray (lowest FOB, ICE only)`,
     faqs: [
       { q: 'EREV vs PHEV difference?', a: 'EREV: gas engine only charges battery (no mechanical drive). PHEV: both engines can drive directly. EREV simpler, smoother.' },
       { q: 'Why S07 over Li Auto L7?', a: 'Same segment, meaningfully lower FOB. Same Snapdragon 8295 chip, similar feature set.' },
@@ -614,6 +1441,7 @@ Want specs, FOB pricing and a direct quote? See the [Jetour X90 Plus](/cars/jeto
     expertInsight: 'In our experience the deciding factor is not the headline electric range but whether the buyer will ever charge at all. A PHEV like the Jetour T2, with its 137 km electric range, becomes a heavier ICE that burns 5-15% more fuel when it never sees a plug, so for genuinely charge-less markets we steer dealers toward an EREV such as the Deepal S07, which still runs as a series hybrid when uncharged. The point most buyers miss is that a battery kept topped up by the engine rather than by frequent DC fast charging actually cycles less and lasts longer, so zero charging is a fuel-cost problem, not a durability one.',
     slug: 'can-you-drive-phev-without-charging', category: 'guide', categoryLabel: 'Buyer Guide',
     title: 'Can You Drive a Plug-In Hybrid Without Charging? An Essential Guide',
+    seoTitle: 'Can You Drive a Plug-In Hybrid Without Charging?',
     excerpt: 'PHEV / EREV explained for markets with limited charging infrastructure. Practical guide for African, Central Asian, and Latin American dealers.',
     hero: '/images/vehicles/evautopro-jetour-t2-02.webp', date: '2026-04-30', readMin: 6,
     body: `## Short Answer: Yes, but...
@@ -634,16 +1462,16 @@ EREV has a gas engine but it's only a battery charger (not direct drive):
 
 ## When PHEV/EREV Beats ICE
 
-✅ Charging available occasionally (home + work) → save 50-70% fuel cost
-✅ City driving with regenerative braking → battery topped up free
-✅ Government EV tax / parking incentives → financial benefit
-✅ Quieter, smoother drive → premium feel
+- Charging available occasionally (home and work): save 50-70% fuel cost
+- City driving with regenerative braking: battery topped up free
+- Government EV tax or parking incentives: financial benefit
+- Quieter, smoother drive: premium feel
 
 ## When PHEV/EREV Doesn't Help
 
-❌ Zero charging access ever → just heavier ICE car
-❌ Long highway driving only → minimal regen, mostly ICE mode
-❌ Fuel cheap, electricity expensive (rare but possible)
+- Zero charging access ever: just a heavier ICE car
+- Long highway driving only: minimal regen, mostly ICE mode
+- Fuel cheap, electricity expensive (rare but possible)
 
 ## Best PHEV/EREV from China for Limited-Charging Markets
 
@@ -653,10 +1481,10 @@ EREV has a gas engine but it's only a battery charger (not direct drive):
 
 ## Markets Where PHEV/EREV Wins
 
-- **Africa (Egypt / Kenya / Nigeria)**: Limited grid → EREV (S07) best.
-- **Russia rural**: Long distances → S07 or T2.
-- **Saudi Arabia desert**: Charging stations sparse → EREV ideal.
-- **LATAM rural**: Spread infrastructure → PHEV good middle ground.
+- **Africa (Egypt / Kenya / Nigeria)**: Limited grid, so an EREV (S07) is best.
+- **Russia rural**: Long distances, so the S07 or T2.
+- **Saudi Arabia desert**: Charging stations are sparse, so an EREV is ideal.
+- **LATAM rural**: Spread-out infrastructure, so a PHEV is a good middle ground.
 
 Want specs, FOB pricing and a direct quote? See the [Jetour T2 PHEV](/cars/jetour-t2/) and [Deepal S07 EREV](/cars/deepal-s07/) product pages in our export catalogue.`,
     faqs: [
@@ -720,6 +1548,7 @@ Want specs, FOB pricing and a direct quote? See the [Changan CS55 Plus](/cars/ch
     expertInsight: 'In our experience the platform matters more than the badge on the grille, and that is exactly why we steer dealers toward Volkswagen China over the legacy JV nameplates: the ID series rides the same MEB platform as Europe at 30-40% lower FOB, so the price gap costs you almost nothing in engineering, whereas a China-built Toyota or Honda often trades a smaller 1.5T engine and stripped trim for that same discount. The mistake most first-time buyers make is chasing FOB and skipping the warranty line, because a China JV frequently will not honor coverage in your market, so get it confirmed in writing before you sign or the savings vanish at the first aftersales claim. Read the spec sheet the way we source it, feature by feature, not by assuming the China car equals the Japan or US version.',
     slug: 'china-vs-japan-vs-usa-models', category: 'product', categoryLabel: 'Model Comparison',
     title: 'Toyota, Honda, Mercedes: China vs. USA Model Differences & Import Guide',
+    seoTitle: 'China vs USA Toyota, Honda, Mercedes: Import Guide',
     excerpt: 'Chinese-built Toyota / Honda / Mercedes models differ from US/Japan versions. Import guide for international dealers.',
     hero: '/images/faq-sourcing.webp', date: '2026-01-31', readMin: 5,
     body: `## Chinese-Built International Brand Models
@@ -765,54 +1594,240 @@ Want specs, FOB pricing and a direct quote? See the [Volkswagen Magotan](/cars/v
     ], related: ['2026-china-nev-export-rules-guide'],
   },
 
-  'import-chinese-cars-to-ghana': {
-    expertInsight: 'In our experience the number most Ghana buyers fixate on, FOB price, is the least decisive one, because the standard 35-45% duty plus 17.5% VAT and 2.5% NHIL can add more to landed cost than the vehicle itself. That duty stack is exactly why the EV incentive matters more than the sticker: a Deepal S07 EREV at 24,800 USD carrying the reduced 5-15% EV rate lands closer to a 14,500 USD ICE SUV like the CS55 Plus than the raw FOB gap suggests. The catch is that this math rides on the 2024-plus government incentive, so we tell first-movers to confirm the current EV duty rate before quoting a customer, not after. And because Cedi volatility can erase a deal faster than duty does, we invoice in USD and back first orders with a letter of credit.',
-    slug: 'import-chinese-cars-to-ghana', category: 'market', categoryLabel: 'Market & Import',
-    title: 'How to Import Cars from China to Ghana: Process, Costs & Model Guide',
-    excerpt: 'Complete guide to importing Chinese cars to Ghana — customs, duties, port logistics, and recommended models for Ghana market.',
-    hero: '/images/vehicles/evautopro-changan-cs55-plus-01.webp', date: '2026-01-08', readMin: 8,
-    body: `## Ghana Auto Import Overview
+  'import-cars-from-china-to-angola-2026': {
+    slug: 'import-cars-from-china-to-angola-2026', category: 'market', categoryLabel: 'Market & Import',
+    title: 'Import Cars from China to Angola (2026): the Five-Year Rule and What Actually Sells',
+    seoTitle: 'Import Cars from China to Angola (2026): 5-Year Rule',
+    excerpt: 'Angola caps used light vehicles at five years from first registration, which pushes the market toward new units. The verified age limits, the real brand ranking, and the FX constraint that decides whether an order completes.',
+    expertInsight: 'Angola caps imported light vehicles at five years from first registration under Decreto Presidencial 155/20, which is tight enough to remove most used-import trade and push the market toward new units — and China was already the largest single origin for Angolan vehicle imports in H1 2024 at 2,148 of 8,207. Two numbers get repeated wrongly: the age limit is five years, not the three or six from the superseded 2010 and 2018 decrees, and Jetour is not Angola\'s top-selling brand — Suzuki is, at roughly 31% share, with Chery the highest Chinese brand at fourth. The real constraint on an Angolan order is foreign exchange and letter-of-credit access, not duty.',
+    hero: '/images/vehicles/evautopro-jetour-x70-plus-01.webp', date: '2026-09-11', readMin: 9,
+    body: `## The Rule That Decides Everything: Five Years
 
-Ghana imports 30,000+ used cars annually but new Chinese vehicle market is growing 15%+ per year. Tema and Takoradi ports handle vehicle imports.
+Angola caps the age of imported used vehicles, and the cap is tight enough to change what you should ship.
 
-## Ghana Import Process
+Under **Decreto Presidencial n.º 155/20**, in force since 1 June 2020, Article 17(2) sets the limits **counted from the date of first registration**, not from manufacture:
 
-1. **Inquiry & Quote**: Send target market + qty. We respond 24h.
-2. **Contract**: PI signed, T/T 30% deposit.
-3. **Pre-Shipment**: Heat + dust-resistant config for Ghana climate.
-4. **Ghana Standards (GS) Cert**: Required for new vehicles.
-5. **Shipping**: Container/RoRo via Suez to Tema port. 28-40 days.
-6. **Ghana Customs**: 35-45% duty (high). Plus VAT 17.5% + NHIL 2.5%.
-7. **Door Delivery**: Tema → Accra / Kumasi / Tamale.
+| Category | Maximum age |
+|---|---|
+| Light vehicles (ligeiros) | **5 years** |
+| Heavy vehicles (pesados) | **8 years** |
+| Heavy vehicles for collective passenger transport | 5 years — Article 17(4) |
+| Motorcycles (motociclos) | 3 years |
 
-## Ghana Import Duty Structure
+**Check the number your freight forwarder gave you.** Two older regimes are still quoted all over the internet: Decreto Presidencial 135/10 set light vehicles at 3 years, and 161/18 set them at 6. Both were superseded by 155/20. If someone quotes you 3 or 6 years for a light vehicle in 2026, they are reading a repealed decree.
 
-Standard: 35-45% based on engine size.
-EV / Hybrid: Reduced 5-15% (government incentive 2024+).
-Used vehicles: Higher (penalty discouraging old imports).
+Article 17(6) lists the exceptions where the age cap does not apply — diplomatic and consular vehicles, competition vehicles, collector and exhibition vehicles, vehicles over 30 years imported for cultural purposes, donations to recognised non-profits, inherited vehicles, vehicles belonging to Angolan diplomats, students or workers returning after more than a year abroad, agricultural tractors, and specialised equipment such as concrete mixers, cranes and street sweepers.
 
-## Recommended Models for Ghana
+## Why This Favours New Chinese Vehicles
 
-**Changan CS55 Plus** ($14,500 FOB) — Affordable family SUV, reliable parts.
-**Changan UNI-T** ($13,800) — Sport coupé style for young urban.
-**Jetour X70 Plus** ($18,500) — 7-seater family fleet (Uber/Bolt operators).
-**Deepal S07 EREV** ($24,800) — Premium EREV (5-15% duty rate for EV!).
+A five-year cap on light vehicles removes most of the used-import trade that dominates neighbouring markets. In Ghana the limit is fifteen years; in Kenya it is eight and tightening. In Angola, a five-year-old car is already at the edge, which pushes buyers toward **new or nearly-new units** — exactly what a China export programme supplies.
 
-## Currency + Payment
+The trade data agrees. In the first half of 2024, Angola imported **8,207 vehicles** in total, new and used, and **China was the single largest origin at 2,148 units**, ahead of the UAE (1,208), Japan (1,005), India (831), Belgium (828) and South Korea (803).
 
-Ghana Cedi (GHS) volatility a concern. USD invoicing default. Letter of Credit recommended for first orders.
+## Be Realistic About Market Size
 
-## EV Auto Pro Ghana Setup
+Angola is a small, volatile market, and anyone telling you otherwise is selling something.
 
-We have not yet established Ghana dealer network. **Open to first-mover Ghana partner**. Volume ≥30 units/quarter for exclusive Accra territory.
+- **2014: 40,686 new units.** **2018: 2,654.** **2025: 6,175** per ACETRO, the dealers' association covering 33 member dealers, or **8,141** on Best Selling Cars Blog's broader count.
+- Today's market is roughly **15–20% of its 2014 peak**
+- The 2025 recovery was real, though: ACETRO recorded **+37.7%** year on year, with light passenger vehicles up **49%** to 4,876 units
+- Total H1 2024 imports fell **66%** year on year, from 23,823 to 8,207 — the swings are violent
 
-Want specs, FOB pricing and a direct quote? See the [Jetour X70 Plus](/cars/jetour-x70-plus/) and [Changan CS55 Plus](/cars/changan-cs55-plus/) product pages in our export catalogue.`,
+Drivers cited for the 2025 rebound: better foreign-exchange availability, the 50th anniversary of independence, and buyers shifting to smaller, cheaper models as purchasing power fell.
+
+## Who Actually Sells Here — and One Claim to Stop Repeating
+
+The ACETRO brand ranking for 2025:
+
+| Rank | Brand | Units |
+|---|---|---|
+| 1 | Suzuki | **3,414** |
+| 2 | Toyota | 689 |
+| 3 | Hyundai | 375 |
+| **4** | **Chery** | **270** |
+| 5 | Renault | 207 |
+| 6 | Nissan | 139 |
+
+**Jetour does not appear in that table**, and it is not in Best Selling Cars Blog's 2025 top ten either. You will see "Jetour is the top-selling brand in Angola" repeated across the trade press. The original source is a Jetour press release from March 2025, and what it actually claims is narrower: *"Jetour Angola has held the top spot in market share within the country's SUV sector since 2021."* That is an SUV-segment claim with no units and no percentage attached. Both independent datasets put **Suzuki clearly first overall**, with roughly 31% share.
+
+We would rather tell you that than have you build a business case on a paraphrase.
+
+What **is** verifiable about Jetour in Angola is the retail footprint, and it is substantial: **seven or more showrooms** — five in Luanda (Viana, Kilamba Kiaxi, Talatona, 1 de Maio, Benfica) plus Benguela and Lubango — a new Mutamba store opened 24 July 2026, the G700 launched in April 2026, and a presence at FILDA 2026. That is a real dealer network, not a paper distributor.
+
+Other Chinese brands with confirmed presence: **GAC** is strong at model level (GS4 was the #3 best-selling model in 2025, GS3 was #7), **Chery** is the #4 brand overall, and **Changan**, **Dongfeng** and **Geely** all operate in Luanda.
+
+## Local Assembly Has Started
+
+**Opaia Motors** launched on 20 January 2026 in the Luanda Special Economic Zone at Icolo e Bengo, described as Angola's only operational vehicle assembly plant. Claimed capacity is **22,000 light vehicles and 1,000 buses per year**, with 1,500 employees and a target of 3,500. Its named partners include **Volvo, Chery and DONGYANG**, financed by Afreximbank.
+
+For an exporter this matters in two directions: it creates a CKD/SKD channel that may carry different duty treatment from fully-built units, and it signals that the Angolan government is pushing assembly over import. Confirm which side your shipment falls on before you price it.
+
+## Duties: What We Will Not Tell You
+
+We publish landed-cost estimates for eleven markets with rates traced to an external authority. **Angola is not one of them**, because we have not found a duty schedule we can source and stand behind.
+
+We are not going to invent a percentage. What we can tell you is that the binding constraint in Angola is usually not the duty rate at all — it is **foreign exchange**. Kwanza availability and letter-of-credit access have gated vehicle imports for years, and the 2025 recovery was attributed largely to FX loosening rather than demand returning.
+
+Send us the model, quantity and destination port and we will have the current stack confirmed by a licensed Angolan clearing agent before you commit to a price. If you need a market where we already publish the full duty stack, the [landed-cost calculator](/tools/import-cost-calculator/) covers Nigeria, Ghana, Kenya, the UAE, Saudi Arabia, Kazakhstan, Russia, Chile, Uzbekistan, Georgia and Ethiopia.
+
+## Practical Notes for an Angola Shipment
+
+**Port:** Luanda is the main entry; Lobito serves the central corridor.
+
+**Currency:** Invoice in USD. The kwanza was around 919 to the dollar in April 2026 and has moved substantially; a Kwanza-denominated quote held for weeks is a margin you have already lost.
+
+**Payment:** Back first orders with a letter of credit. LC access is the practical bottleneck for Angolan importers, and a buyer who can open one is a buyer who can actually complete.
+
+**Language:** Angola is Portuguese-speaking. Manuals, infotainment language packs and service documentation in Portuguese are worth specifying at order stage, not after arrival.
+
+**Age documentation:** Because the cap runs from **first registration**, the registration document — not the build plate — is what customs will read. For new units this is moot, which is another reason the five-year rule pushes this market toward new vehicles.
+
+## Confirm Before You Order
+
+Angola has changed its vehicle import decree three times since 2010, and there are public calls to suspend the current restriction, so this is politically live. The age limits above were verified against the text of Decreto Presidencial 155/20 on 11 September 2026. Have your clearing agent confirm the current position for your HS code and shipping date before you buy.
+
+**Sources & further reading:** [Decreto Presidencial n.º 155/20 — full text, LEX.AO](https://lex.ao/docs/presidente-da-republica/2020/decreto-presidencial-n-o-155-20-de-01-de-junho/) · [Polígrafo África fact-check on the age limit](https://poligrafoafrica.com/fact-check/presidente-joao-lourenco-havia-autorizado-a-entrada-no-pais-de-carros-com-mais-de-cinco-anos-de-fabrico/) · [Ministério dos Transportes — enforcement of the import law](https://mintrans.gov.ao/web/noticias/ag%C3%AAncia-de-transportes-defende-observ%C3%A2ncia-da-lei-de-importa%C3%A7%C3%A3o-de-carros)
+
+## Get an Angola Quote With the Numbers Confirmed
+
+Tell us the model, quantity and destination port. We return an itemised quote — vehicle, inland transport, export handling, documentation and freight stated separately as EXW, FOB or CIF — with the Angolan duty position confirmed by a local agent rather than estimated.
+
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20an%20Angola%20quote) or [request an Angola quote](/contact/quote/?market=angola).`,
     faqs: [
-      { q: 'Why are Ghana car import duties so high?', a: 'Government revenue + protect local assembly programs. EV duty reduced to encourage NEV adoption.' },
-      { q: 'Cheapest reliable Chinese car for Ghana?', a: 'Jetour X50 ($9,000-13,500 FOB), our lowest-priced compact SUV. After duties + VAT, budget for meaningfully higher retail pricing — confirm current Ghana duty rates with us before quoting a customer.' },
-    ], related: ['guide-to-sourcing-chinese-auto-parts', '2026-china-nev-export-rules-guide'],
+      { q: 'How old can a used car be to import into Angola?', a: 'Five years for light vehicles, counted from the date of first registration rather than manufacture, under Article 17(2) of Decreto Presidencial 155/20. Heavy vehicles are capped at eight years, heavy vehicles used for collective passenger transport at five, and motorcycles at three. Older figures of three or six years come from Decreto 135/10 and 161/18, both superseded in 2020.' },
+      { q: 'Is Jetour really the best-selling brand in Angola?', a: 'No. That claim traces to a March 2025 Jetour press release whose actual wording is narrower: leadership in the SUV segment since 2021, with no units or percentage given. Both independent 2025 datasets put Suzuki clearly first overall at roughly 31% share, with Toyota second and Chery the highest-ranked Chinese brand at fourth on 270 units. Jetour does not appear in either top ten, although its Angolan retail network of seven-plus showrooms is real and verifiable.' },
+      { q: 'Does the five-year rule mean I should ship new vehicles to Angola?', a: 'In most cases yes. A five-year cap counted from first registration leaves very little usable used inventory, which is why Angola behaves differently from Ghana at fifteen years or Kenya at eight. It also explains why China was the largest single origin for Angolan vehicle imports in the first half of 2024 at 2,148 of 8,207 units — new Chinese vehicles fit a market where used ones largely cannot.' },
+      { q: 'What duty will I pay on a vehicle imported into Angola?', a: 'We do not publish an Angolan duty figure because we have not found a schedule we can trace to an authority and stand behind, and we would rather say that than guess. In practice the binding constraint in Angola is usually foreign exchange and letter-of-credit access rather than the duty rate itself. Send us the model and destination and we will have the current stack confirmed by a licensed Angolan clearing agent before quoting.' },
+      { q: 'How big is Angola\'s vehicle market?', a: 'Small and volatile. New-vehicle sales were 6,175 units in 2025 per the ACETRO dealers\' association, or 8,141 on a broader independent count, against 40,686 units in 2014 — roughly 15 to 20% of the peak. The direction is positive, with ACETRO recording growth of 37.7% in 2025 and light passenger vehicles up 49%, but total imports had fallen 66% year on year in the first half of 2024. Plan for swings.' },
+    ],
+    related: ['import-chinese-cars-to-ghana', 'import-cars-from-china-to-nigeria-2026', 'import-cars-from-china-to-kenya-2026'],
   },
+  'import-chinese-cars-to-ghana': {
+    slug: 'import-chinese-cars-to-ghana', category: 'market', categoryLabel: 'Market & Import',
+    title: 'Import Cars from China to Ghana (2026): the 15-Year Rule, CoC and Real Duty Stack',
+    seoTitle: 'Import Cars from China to Ghana (2026): Duty & Age Rule',
+    excerpt: 'Ghana\'s vehicle import rules changed in August 2026 — 15-year age limit from 1 October, mandatory pre-shipment Certificate of Conformance, and a duty stack where powertrain matters more than FOB price.',
+    expertInsight: 'Ghana\'s used-vehicle rules changed twice in 2026 and the number most importers still quote is wrong: the age limit is 15 years from 1 October 2026, not ten, and from that date every used unit needs a Certificate of Conformance issued by a GSA-approved inspector in the country of origin, before shipment. On cost, the decisive variable is powertrain rather than FOB price — a petrol SUV falls in a 35-45% duty band set by engine size while a BEV or PHEV has carried a reduced 5-15% rate, a gap worth six to eight thousand dollars on a single 20,000 USD unit. That EV advantage rides on a government incentive written for public-transport vehicles, so confirm your unit\'s classification before quoting a customer, not after.',
+    hero: '/images/vehicles/evautopro-geely-coolray-01.webp', date: '2026-09-11', readMin: 9,
+    body: `## What Changes on 1 October 2026
 
+The Ghana Standards Authority issued a new Public Notice on 13 August 2026 setting out how Ghana's vehicle standards will be enforced from **1 October 2026**. It replaces the notice issued weeks earlier, and it changed the single number every importer quotes.
+
+**The age limit is 15 years, not 10.** An earlier notice would have barred used vehicles older than ten years from the same date. The 15-year threshold supersedes it. If your supplier or clearing agent is still working to a 10-year rule, they are working from a withdrawn document.
+
+Also prohibited from 1 October, regardless of age:
+
+- Vehicles **submerged in water or flood-damaged**
+- **Burnt or fire-damaged** vehicles
+- Vehicles with **chassis or safety-cage damage** — broken, cracked, bent or twisted
+- Vehicles **assembled from spare parts**
+- Vehicles **without a speedometer reading in km/h**
+
+**Transition:** units shipped before 1 October 2026 are exempt even if they arrive later, and vehicles already in Ghana are exempt. The shipping date is what counts, not the arrival date — get the bill of lading date documented.
+
+## The Right-Hand-Drive Question — Sources Disagree, So Confirm in Writing
+
+The right-hand-drive question for Ghana is the trap that can strand a whole shipment, and we are not going to pretend it is settled.
+
+Some reporting of the August notice states that **right-hand-drive vehicles are now permitted** under a government-regulated conversion regime with designated conversion centres. Other coverage of the same notice states that **originally manufactured right-hand-drive vehicles remain prohibited**.
+
+Both readings are circulating in Ghanaian media. We have not been able to reconcile them from a single authoritative text, and we will not guess on a point where being wrong means a container that cannot clear.
+
+**What to do:** before you buy a single RHD unit for Ghana, get written confirmation from the GSA or your licensed clearing agent covering your specific HS code and shipping date. For China-sourced vehicles this is usually moot — Chinese factory production for export is overwhelmingly left-hand drive, which is one quiet advantage of sourcing new from China rather than used from Japan or the UK.
+
+## Pre-Shipment Inspection Is the New Hard Gate
+
+From 1 October, every used vehicle must be inspected **in the country of origin, before shipment**, by a GSA-approved third-party inspection body, which issues a **Certificate of Conformance (CoC)**.
+
+That reverses the old order of operations. Inspection used to be something that happened after arrival. Now a unit that ships without a CoC is a unit that may not be allowed to land.
+
+Two further requirements sit alongside it:
+
+- **Importers and dealers must register** with the GSA Vehicle Homologation Unit
+- **New models require homologation**, and the minimum emissions standard is **Euro 2**
+
+The legal basis is Section 61 of Act 891 as amended by the Customs (Amendment) Act 2020 (Act 1014), operating against standard **GS 4510:2022**, which Ghana notified to the WTO in April 2022.
+
+Worth knowing for context: Act 1014 originally banned vehicles over ten years old and salvaged vehicles back in 2020, but implementation was **suspended in September 2020** after trader pressure and never took effect. The 2026 notices are the enforcement framework that was missing for six years. Treat this one as real.
+
+## The Cost Stack
+
+Ghana assesses on **CIF value**, and the duty band for combustion vehicles is set by engine size.
+
+| Charge | Rate | Calculated on |
+|---|---|---|
+| Import duty — petrol / diesel / hybrid | **35–45%** (band by engine size) | CIF value |
+| Import duty — BEV / PHEV under the EV incentive | **5–15%** | CIF value |
+| VAT | 17.5% | CIF plus duty and levies |
+| NHIL | 2.5% | CIF plus duty and levies |
+
+Two honest caveats on this table. First, the EV incentive rate is a government policy that has been narrowed before — Ghana's 2024 budget waiver was written for **public transport** vehicles (buses, tro-tros, taxi sedans) and explicitly excludes fully-built electric cars for personal use. Confirm which side of that line your unit falls on before you quote a retail customer. Second, Ghana applies an **over-age penalty on top of normal duties** for older units, and the Ghana Revenue Authority does not publish a codified schedule — it is assessed case by case in ICUMS. Ask your agent for the actual figure on your model year rather than working from a table you found online.
+
+## Worked Example
+
+A new Chinese SUV at **USD 20,000 FOB**, with USD 1,500 freight and USD 200 insurance, gives a CIF of **USD 21,700**.
+
+- As a **petrol SUV** at the 35–45% band: duty USD 7,595–9,765, then VAT and NHIL on the total. Landed estimate roughly **USD 33,600–36,000**.
+- As a **BEV** at the 5–15% incentive band: duty USD 1,085–3,255. Landed estimate roughly **USD 27,300–29,900**.
+
+That gap — six to eight thousand dollars on the same shipment — is the whole commercial case for taking a Chinese BEV or EREV into Ghana rather than an equivalent petrol SUV. It also rides entirely on an incentive that can be changed in a budget statement, which is why we confirm the rate before quoting, not after.
+
+Run your own numbers on our [landed-cost calculator](/tools/import-cost-calculator/?country=ghana) — every rate carries the source we took it from and the date we last checked it.
+
+## Why Chinese Brands Are Already Winning Here
+
+Ghana has the strongest Chinese-brand penetration of any West African market we track. In the 2025 new-vehicle top ten, **five models were Chinese**: Haval Jolion, Geely Coolray, Jetour T2, Great Wall Poer and MG ZS.
+
+The pattern behind that is worth copying. Ghana's Chinese brands sit inside the **established distributor houses** rather than standalone Chinese-owned entities — Geely with Japan Motors Trading (which assembles the Coolray locally), Changan with Automobile Industries Ltd under the Stallion Group. Service networks and parts channels came with the franchise. That is the opposite of the model used in Nigeria, and it is a large part of why Chinese cars convert in Ghana.
+
+Note the scale honestly: Ghana's **new** vehicle market was only **6,523 units in 2025**, down 60% year on year. More than 90% of the roughly 100,000 vehicles imported annually are used. The new-car market is small and volatile; the used and near-new segments are where the volume is.
+
+## Step-by-Step Process
+
+1. **Confirm the rules for your shipping date** — age limit, RHD status and CoC requirement, in writing from your clearing agent
+2. **Send us the model, quantity and destination port** (Tema or Takoradi) — we come back within 24 hours
+3. **Proforma invoice and 30% T/T deposit**; we invoice in USD because Cedi movement can erase a margin faster than duty does
+4. **Pre-shipment inspection and CoC** by a GSA-approved body, in China, before loading
+5. **Shipping** — container or RoRo, roughly 28–40 days to Tema
+6. **Clearance** — duty band, VAT and NHIL assessed on CIF in ICUMS
+7. **Delivery** — Tema to Accra, Kumasi or Tamale
+
+## Documents You Need
+
+Commercial invoice · packing list · bill of lading · certificate of origin · **Certificate of Conformance from a GSA-approved inspector** · GSA homologation for new models · importer registration with the GSA Vehicle Homologation Unit.
+
+## Common Traps
+
+**Working from the 10-year rule.** It was withdrawn. The threshold is 15 years from 1 October 2026.
+
+**Assuming the EV rate applies to a private car.** The published waiver was written for public-transport vehicles. Get your unit's classification confirmed.
+
+**Shipping before the CoC exists.** From 1 October the inspection happens in the country of origin. A unit loaded without one is a risk you cannot fix at Tema.
+
+**Quoting a landed price in Cedi weeks ahead.** Invoice in USD and back first orders with a letter of credit.
+
+**Assuming local assembly still carries the VAT break.** The 20% VAT waiver on locally assembled vehicles was **removed at the start of 2026**, and assemblers have been lobbying publicly for its restoration. Do not build a business case on it without checking its current status.
+
+## Confirm Before You Order
+
+Ghana changed this framework twice in 2026 and suspended a near-identical rule in 2020. Rates and thresholds in this guide were checked on 11 September 2026 against the sources below. Have your clearing agent confirm the full stack in writing for your model year, HS code and shipping date before you price a unit.
+
+**Sources & further reading:** [Ghana Standards Authority public notice coverage — Graphic Online](https://www.graphic.com.gh/news/general-news/ghana-standards-authority-to-strictly-enforce-guidelines-on-importation-of-used-vehicle-october-1-2026.html) · [Citi Newsroom — no more used vehicles 15 years and older from 1 October](https://www.citinewsroom.com/2026/08/no-more-importation-of-used-vehicles-15-years-and-older-from-october-1/) · [Ghana Revenue Authority — Customs Division](https://gra.gov.gh/customs/)
+
+## Lock In Today's Numbers Before They Move Again
+
+Send us the model, quantity and destination port and we return an itemised quote — vehicle, inland transport, export handling, documentation and freight stated separately as EXW, FOB or CIF, so you can see exactly what is and is not included before any deposit.
+
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20Ghana%20landed-cost%20quote) or [request a Ghana quote](/contact/quote/?market=ghana).`,
+    faqs: [
+      { q: 'Is the Ghana used-car age limit 10 years or 15 years?', a: 'Fifteen. The Ghana Standards Authority notice of 13 August 2026 sets the limit at 15 years from 1 October 2026, superseding an earlier notice that would have set it at ten. Vehicles shipped before 1 October are exempt even if they arrive later, and vehicles already in Ghana are exempt. If a supplier or agent quotes you the 10-year rule they are working from a withdrawn document.' },
+      { q: 'Can I import a right-hand-drive vehicle into Ghana in 2026?', a: 'Coverage of the August 2026 notice conflicts on this point: some reporting says right-hand-drive vehicles are permitted under a regulated conversion regime with designated conversion centres, other reporting says originally manufactured right-hand-drive vehicles remain prohibited. We cannot reconcile the two from an authoritative text, so get written confirmation from the GSA or your clearing agent for your HS code and shipping date before buying. For China-sourced vehicles the question is usually moot, since export production is overwhelmingly left-hand drive.' },
+      { q: 'What is the Certificate of Conformance and when do I need it?', a: 'From 1 October 2026 every used vehicle must be inspected in the country of origin, before shipment, by a GSA-approved third-party inspection body, which issues the Certificate of Conformance. This reverses the old sequence where inspection happened after arrival. A unit that ships without a CoC may not be allowed to land, and it is not a problem you can fix at Tema.' },
+      { q: 'How much duty will I pay on a Chinese car in Ghana?', a: 'Duty is assessed on CIF value. Petrol, diesel and hybrid vehicles fall in a 35-45% band set by engine size; battery-electric and plug-in hybrids have carried a reduced 5-15% rate under the government EV incentive. VAT of 17.5% and NHIL of 2.5% then apply on CIF plus duty and levies. Ghana also applies an over-age penalty on older units that the GRA does not publish as a codified schedule, so ask your agent for the figure on your specific model year.' },
+      { q: 'Which Chinese models actually sell in Ghana?', a: 'Five Chinese models made Ghana\'s 2025 new-vehicle top ten: Haval Jolion, Geely Coolray, Jetour T2, Great Wall Poer and MG ZS. The common factor is distribution — Ghana\'s Chinese brands sit inside established distributor houses such as Japan Motors (Geely, which assembles the Coolray locally) and the Stallion Group\'s Automobile Industries (Changan), so service and parts came with the franchise.' },
+    ],
+    related: ['import-cars-from-china-to-nigeria-2026', 'import-cars-from-china-to-kenya-2026', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import'],
+  },
   'mg-zs-vs-geely-coolray-africa': {
     expertInsight: 'In our experience the real decision here is capital allocation, not the spec sheet: both models run the same 1.5T turbo, so dealers over-index on the 177PS versus 156PS and the screen size when the number that actually moves the business is the FOB gap. At $9,000 to $13,500 the X50 lets a first-time dealer float more units and turn inventory faster to establish demand, while the Coolray at $15,200 to $18,800 only earns its premium once you have a proven base that will pay for its Volvo-platform resale story. One thing most buyers miss is that the X50 is export-only, so there is no China home-market price for customers to anchor against, which leaves you more room to set your own retail than the Coolray does.',
     slug: 'mg-zs-vs-geely-coolray-africa', category: 'product', categoryLabel: 'Model Comparison',
@@ -856,6 +1871,7 @@ Both models are in our standing export catalog — [X50](/cars/jetour-x50/) and 
     slug: 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import',
     category: 'guide', categoryLabel: 'Buyer Guide',
     title: 'BEV vs PHEV vs EREV vs Hybrid: Which Should You Import for Your Market? (2026 Dealer Guide)',
+    seoTitle: 'BEV vs PHEV vs EREV vs Hybrid: Which to Import (2026)',
     excerpt: 'The right powertrain to stock depends on charging infrastructure and climate at your destination, not on which one is "best." Here is the decision framework, real spec comparison, and region-by-region fit.',
     expertInsight: 'For most Chinese-EV import markets, EREV outperforms pure BEV where charging infrastructure is still developing — it delivers full electric-driving character with zero range-anxiety risk. BEV wins where charging is reliable and running cost matters most; ICE and HEV still lead in markets with little to no charging network. Match the powertrain to the destination city, not the country average.',
     hero: '/images/faq-hero.webp',
@@ -939,7 +1955,7 @@ Often, yes — and the rules change faster than most buyer guides acknowledge. K
 
 Guessing wrong on powertrain is expensive — a container of the wrong technology sits unsold while a competitor with the right one turns their stock in weeks. You don't have to guess. Tell us your destination city, climate and buyer profile, and we'll recommend which of our in-stock BEV, PHEV, EREV or ICE models fits — with a landed-cost quote attached.
 
-**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20powertrain%20recommendations%20for%20my%20market) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) — we reply within 24 hours, usually faster.`,
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20powertrain%20recommendations%20for%20my%20market) or email [info@evautopro.com](mailto:info@evautopro.com) — we reply within 24 hours, usually faster.`,
     faqs: [
       { q: 'Which powertrain is best for cold-climate markets with limited charging infrastructure?', a: 'EREV. It drives like a full electric vehicle day-to-day but carries a small combustion engine purely to generate power once the battery runs low, so cold-weather range loss or a gap in the charging network never strands the buyer. Deepal S07 and Deepal S09 are our top-performing models for exactly this reason in Russia and Central Asia.' },
       { q: 'Does powertrain type affect import duty or VAT in CIS/Gulf markets?', a: 'Often, yes, and the rules change over time. Kazakhstan is a current example: EVs clear at 0% duty under WTO terms, but the duty-and-VAT-free quota was exhausted in October 2025 and VAT rose to 16% from January 2026. Confirm current treatment for your specific destination before finalizing an order — do not rely on a general guide for this.' },
@@ -954,6 +1970,7 @@ Guessing wrong on powertrain is expensive — a container of the wrong technolog
     slug: 'import-cars-from-china-to-kazakhstan-2026',
     category: 'market', categoryLabel: 'Market & Import',
     title: 'How to Import Cars from China to Kazakhstan (2026): Duty, VAT, Recycling Fee & Process',
+    seoTitle: 'Import Cars from China to Kazakhstan (2026): Duty & VAT',
     excerpt: 'The rules changed hard in 2025–26: the EV duty-free quota is gone and VAT rose to 16%. Here is the current landed-cost math, document list, and step-by-step process for dealers importing from China.',
     expertInsight: 'Importing a car from China to Kazakhstan in 2026 costs duty (0% on EVs under WTO terms, 15% on combustion cars), 16% VAT from January 2026, and a power/age-based recycling fee — the EV duty-free quota that made this route especially cheap was exhausted in October 2025. Vehicles cleared at the 0% EV tariff cannot legally be re-exported to Russia or other EAEU states.',
     hero: '/images/vehicles/evautopro-geely-coolray-01.webp',
@@ -1049,7 +2066,7 @@ Duty, VAT and the recycling fee in Kazakhstan changed twice in the last year and
 
 Kazakhstan's rules have already changed twice in the last year — the quota closed, then VAT rose. Waiting rarely makes the math better. If Almaty or Aktau is your market, send us your target model and quantity and we'll return a full landed-cost quote — FOB, freight, duty and current VAT — so you're pricing against real numbers, not last year's.
 
-**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20Kazakhstan%20landed-cost%20quote) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) — we reply within 24 hours, usually faster.`,
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20Kazakhstan%20landed-cost%20quote) or email [info@evautopro.com](mailto:info@evautopro.com) — we reply within 24 hours, usually faster.`,
     faqs: [
       { q: 'Do electric cars still clear duty-free in Kazakhstan in 2026?', a: 'The 0% customs tariff still applies to EVs under Kazakhstan\'s WTO commitments if the vehicle stays in the country, but the duty-and-VAT-free quota was exhausted around 15 October 2025, and VAT rose to 16% from 1 January 2026. So an EV is no longer fully free — budget the 16% VAT plus the recycling fee.' },
       { q: 'Can I import a car cheaply into Kazakhstan and move it to Russia?', a: 'No. A vehicle cleared at the 0% WTO tariff carries a "Kazakhstan-only" clause and cannot be re-exported to other EAEU countries (Russia, Belarus, Armenia, Kyrgyzstan). It is strictly enforced. Import for the Kazakhstan market, not as transit.' },
@@ -1064,6 +2081,7 @@ Kazakhstan's rules have already changed twice in the last year — the quota clo
     slug: 'import-cars-from-china-to-russia-2026-recycling-fee',
     category: 'market', categoryLabel: 'Market & Import',
     title: 'Importing Cars from China to Russia in 2026: The Recycling Fee Reform and the 160 HP Line',
+    seoTitle: 'Import Cars from China to Russia (2026): Recycling Fee',
     excerpt: 'Russia now ties the recycling fee (утильсбор) to engine power, with the preferential rate kept only up to 160 hp. Here is what that means for landed cost, and where the popular Chinese SUVs actually sit.',
     expertInsight: 'Since December 2025, Russia\'s vehicle recycling fee scales with engine power, and the preferential rate applies only up to 160 hp — above that line the fee rises sharply on top of the existing 15% import tariff and VAT. Nearly every popular Chinese export SUV (177–462 PS) sits above that line, so the fee must be modelled per model, not assumed from FOB price alone.',
     hero: '/images/vehicles/evautopro-changan-uni-t-01.webp',
@@ -1132,7 +2150,7 @@ Russia's recycling fee has changed several times and is indexed annually — the
 
 The queues at Russia's borders in late 2025 were dealers who waited too long to model this fee — don't repeat that scramble. Send us your target model and volume and we'll return the full landed cost, recycling fee included, calculated against current rates rather than a guess.
 
-**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20Russia%20landed-cost%20quote%20including%20recycling%20fee) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) — we reply within 24 hours, usually faster.`,
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20Russia%20landed-cost%20quote%20including%20recycling%20fee) or email [info@evautopro.com](mailto:info@evautopro.com) — we reply within 24 hours, usually faster.`,
     faqs: [
       { q: 'How is Russia\'s recycling fee calculated in 2026?', a: 'Since December 2025 it is tied to engine power on a progressive scale, with the preferential (lower) rate kept only for cars up to 160 hp. Above 160 hp the fee rises sharply. It is indexed 10–20% annually and sits on top of the 15% import tariff and VAT.' },
       { q: 'Do most Chinese SUVs fall under the 160 hp preferential band?', a: 'No. Most modern Chinese SUVs — including the popular export models — produce well over 160 hp (typically 177–260 PS, and much higher for PHEV/EREV flagships), which places them above the preferential band where the fee is highest. Budget the fee explicitly per model.' },
@@ -1147,6 +2165,7 @@ The queues at Russia's borders in late 2025 were dealers who waited too long to 
     slug: 'how-to-verify-a-chinese-car-exporter-before-you-pay',
     category: 'guide', categoryLabel: 'Buyer Guide',
     title: 'How to Verify a Chinese Car Exporter Before You Pay (2026 Dealer Checklist)',
+    seoTitle: 'How to Verify a Chinese Car Exporter Before You Pay',
     excerpt: 'Before you wire a deposit to a Chinese car supplier, run these seven checks. They separate a MOFCOM-authorized exporter from a grey-market reseller — and protect your money.',
     expertInsight: 'A legitimate Chinese car exporter can produce a MOFCOM authorized-exporter licence number, invoices from a company bank account matching that same registered name, and offers pre-shipment photo/video inspection as standard — a grey-market reseller usually fails at least one of these. The single biggest red flag is a mismatch between the invoicing company and the bank account receiving payment.',
     hero: '/images/news/russia-1.webp',
@@ -1171,7 +2190,7 @@ China requires anyone exporting passenger vehicles to hold **MOFCOM authorized e
 
 ## Match the Bank Account to the Company
 
-This is where money is lost. A legitimate exporter invoices from a registered company and receives payment to a **company bank account in that same name**. If the proforma invoice says one company but the bank details are a personal account or an unrelated third party, treat it as a stop sign — no matter how good the price. Insist the beneficiary name on the wire matches the business licence.
+Paying into a bank account that does not match the exporter's company is where money is lost. A legitimate exporter invoices from a registered company and receives payment to a **company bank account in that same name**. If the proforma invoice says one company but the bank details are a personal account or an unrelated third party, treat it as a stop sign — no matter how good the price. Insist the beneficiary name on the wire matches the business licence.
 
 ## Payment Terms That Protect You
 
@@ -1214,7 +2233,7 @@ Every order runs the [EV Auto Pro Export PDI](/services/inspection/) with a phot
 
 Don't take our word for anything on this page — ask us to prove every item in the checklist above before you commit a deposit anywhere, on your specific target model. Pick a model from our [in-stock vehicle lineup](/cars/) and tell us your destination; we'll walk you through our export documentation and licence details for that order before you pay anything.
 
-**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20to%20verify%20your%20export%20credentials%20before%20ordering) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) — we reply within 24 hours, usually faster.
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20to%20verify%20your%20export%20credentials%20before%20ordering) or email [info@evautopro.com](mailto:info@evautopro.com) — we reply within 24 hours, usually faster.
 
 Want specs, FOB pricing and a direct quote? See the [Geely Coolray](/cars/geely-coolray/) product page in our export catalogue.`,
     faqs: [
@@ -1231,6 +2250,7 @@ Want specs, FOB pricing and a direct quote? See the [Geely Coolray](/cars/geely-
     slug: 'chinese-car-dealers-uae-vs-direct-import-2026',
     category: 'market', categoryLabel: 'Market & Import',
     title: 'Chinese Car Dealers in the UAE vs Direct Import from China: A 2026 Buyer\'s Guide',
+    seoTitle: 'Chinese Car Dealers in UAE vs Direct Import (2026)',
     excerpt: 'The UAE now has official distributors for every major Chinese brand — and a thriving direct-import channel through Jebel Ali. Which one you should use depends entirely on who you are: retail buyer, fleet operator, or trader.',
     expertInsight: 'UAE buyers who contact me usually start by asking for a price — but the first question should be channel. A retail buyer in Dubai is almost always better served by the official distributor (warranty, service, finance); a fleet operator, wholesale trader or re-exporter is usually better served importing directly from China, where the same vehicle typically lands 15–25% cheaper through Jebel Ali. This guide maps both channels honestly.',
     hero: '/images/vehicles/evautopro-jetour-t2-01.webp',
@@ -1247,7 +2267,7 @@ Three things make the UAE unlike Russia, Central Asia or Africa for Chinese-car 
 
 ## The Official Chinese-Brand Distributors in the UAE
 
-These are the established official channels as of early 2026 — verified against UAE motoring directories:
+The official Chinese-brand distributors below are the established UAE channels as of early 2026 — verified against UAE motoring directories:
 
 | Brand | Official UAE channel | Known for |
 | --- | --- | --- |
@@ -1312,7 +2332,7 @@ Distributor line-ups and UAE fees change — brands re-sign dealers, and GCC con
 
 If you're buying at trade volume — dealer stock, fleet, or re-export through Jebel Ali — send us your target models and quantity. We'll return CIF Jebel Ali pricing with GCC certification, current duty/VAT math, and container configuration, so you can compare the two channels on real numbers instead of showroom guesses.
 
-**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20CIF%20Jebel%20Ali%20trade%20quote) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) — we reply within 24 hours, usually faster.`,
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20CIF%20Jebel%20Ali%20trade%20quote) or email [info@evautopro.com](mailto:info@evautopro.com) — we reply within 24 hours, usually faster.`,
     faqs: [
       { q: 'Who are the official Chinese car distributors in the UAE?', a: 'As of early 2026: Jetour is sold through The Elite Cars in Dubai, Geely through AGMC, BYD through Al-Futtaim, and Chery and Zeekr through AW Rostamani Group. Line-ups change as brands re-sign dealers, so confirm directly with the brand before relying on this.' },
       { q: 'Is it cheaper to import a Chinese car directly from China to the UAE?', a: 'At trade volume, yes — typically 15–25% lower landed cost than official retail, because UAE import costs are low (~5% duty + 5% VAT) and the saving is mostly distributor margin. For a single retail vehicle, the saving rarely justifies the import process; buy from the official dealer instead.' },
@@ -1410,7 +2430,7 @@ Send us the model, quantity and destination city. We will provide the China-side
 
 **Official references:** [Uzbekistan Integrated Tariff](https://tarif.customs.uz/en?lang=en_EN) · [Government conformity update](https://gov.uz/en/eco/news/view/87493) · [Ministry guidance on customs payments and utilization fee](https://gov.uz/en/miit/sections/view/12769).
 
-**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20an%20Uzbekistan%20vehicle%20import%20quote) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20an%20Uzbekistan%20vehicle%20import%20quote) or email [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Are electric cars duty-free in Uzbekistan in 2026?', a: 'Do not assume a blanket exemption from an older article. Run the exact BEV HS code, origin and transaction through Uzbekistan’s official Integrated Tariff service and confirm VAT and recycling fee with a licensed broker before ordering.' },
       { q: 'Do electric cars need environmental certification in Uzbekistan?', a: 'Under the September 2025 reform, electric vehicles are not assessed for an emissions category. They still require the applicable wheeled-vehicle safety conformity, customs and registration documents.' },
@@ -1518,7 +2538,7 @@ Send the target quantity, Addis Ababa delivery point and charging plan. We will 
 
 **Official references:** [Ethiopia Ministry of Planning climate portal](https://climate.mopd.gov.et/about/) · [Ethiopian Customs Commission directives](https://www.ecc.gov.et/directives) · [National Bank foreign-exchange directives](https://nbe.gov.et/directives/foreign-exchange-management/) · [Ministry of Transport e-mobility strategy](https://www.motl.gov.et/news/-e-mobility-).
 
-**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20pure%20BEV%20quote%20for%20Ethiopia) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20pure%20BEV%20quote%20for%20Ethiopia) or email [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Can Ethiopia import gasoline or diesel cars in 2026?', a: 'Ethiopia introduced a ban on gasoline- and diesel-vehicle imports in February 2024, and official 2026 climate policy continues the electric-mobility transition. Obtain written customs confirmation for any claimed exception before shipping.' },
       { q: 'Can I import a PHEV or EREV as an electric car to Ethiopia?', a: 'Do not assume so. Both contain a fuel-burning engine. The conservative compliant recommendation is a pure BEV unless Ethiopian Customs gives written approval for the exact PHEV/EREV classification.' },
@@ -1616,9 +2636,9 @@ Chile generally offers a more open import structure, while Brazil has been incre
 
 Send the model, quantity and target port. We will provide the China-side quote, VIN/specification file and origin documents for your Chilean broker and 3CV partner to validate.
 
-**Official references:** [Chile Customs](https://www.aduana.cl/) · [Chile Customs decision on China FTA origin evidence](https://www.aduana.cl/fallo-de-segunda-instancia-n-17-de-06-01-2010/aduana/2010-03-12/105416.html) · [3CV](https://www.mtt.gob.cl/3cv).
+**Official references:** [Chile Customs](https://www.aduana.cl/) · [Chile Customs decision on China FTA origin evidence](https://www.aduana.cl/fallo-de-segunda-instancia-n-17-de-06-01-2010/aduana/2010-03-12/105416.html) · [3CV vehicle homologation](https://www.subtrans.gob.cl/3cv/homologacion-de-vehiculos-livianos-medianos-y-motocicletas/).
 
-**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20Chile%20vehicle%20import%20quote) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20Chile%20vehicle%20import%20quote) or email [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Are Chinese cars duty-free in Chile?', a: 'A qualifying vehicle may receive the Chile–China FTA preferential rate, but the importer must verify the exact 2026 HS schedule and provide valid proof of origin and transport evidence. Preference is not automatic.' },
       { q: 'What VAT applies to imported cars in Chile?', a: 'Chile’s IVA is 19%. Ask the broker to calculate it on the legally applicable import base together with any customs duty and charges for the exact shipment.' },
@@ -1692,7 +2712,7 @@ Add both sets of handling, storage and border costs. Georgia wins when consolida
 
 **Official references:** [Georgia vehicle levy calculator and 180-day refund notice](https://www.rs.ge/CarClearance-en?cat=2&tab=1) · [Georgia HS/tax service](https://www.rs.ge/CommodityCodes-en) · [Georgia Tax Code](https://www.rs.ge/Media/Default/კანონმდებლობა/კანონები/tax%20code.pdf).
 
-**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20Georgia%20re-export%20vehicle%20quote) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20Georgia%20re-export%20vehicle%20quote) or email [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Why is Georgia used for car re-export?', a: 'Poti/Batumi access and a formal customs mechanism support regional redistribution. Revenue Service states that eligible duty and excise can be refunded when the car is exported and leaves within 180 days.' },
       { q: 'Are imported cars tax-free in Georgia?', a: 'No. Import duty, excise and fees are calculated under Georgian rules. A qualifying 180-day re-export can refund paid import duty and excise, but other costs require separate treatment.' },
@@ -1744,7 +2764,7 @@ RoRo exposes the vehicle to more handoffs and normally forbids loose items. Cont
 
 Quote the same origin, destination, insurance and inland scope. Require RoRo port charges and container stuffing, rack, unloading and demurrage to be visible—not hidden outside the ocean rate.
 
-WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20please%20compare%20RoRo%20and%2040HQ%20for%20my%20models) or [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20please%20compare%20RoRo%20and%2040HQ%20for%20my%20models) or [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Is RoRo cheaper than container shipping?', a: 'Often for one operable vehicle to a RoRo port. A 40HQ can become cheaper per unit when several compatible cars share the box, but include racks, loading, unloading and inland charges.' },
       { q: 'How many cars fit in a 40HQ?', a: 'Common plans range from two to four, but no count is guaranteed from length alone. Model width/height, rack engineering, weight and carrier rules determine the approved load.' },
@@ -1800,7 +2820,7 @@ The [Changan CS55 Plus](/cars/changan-cs55-plus/) illustrates the process: the i
 
 **Not ideal for:** buyers expecting an official distributor to repair an unauthorized parallel-import vehicle for free.
 
-Read the [China auto-parts sourcing guide](/news/guide-to-sourcing-chinese-auto-parts/) and verify the exporter before payment. WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20send%20a%20VIN-matched%20spare-parts%20and%20warranty%20plan) or [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+Read the [China auto-parts sourcing guide](/news/guide-to-sourcing-chinese-auto-parts/) and verify the exporter before payment. WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20send%20a%20VIN-matched%20spare-parts%20and%20warranty%20plan) or [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Do Chinese cars have an international warranty?', a: 'Not automatically. Confirm whether the VIN is covered by an official destination-country network or only by a written exporter parts arrangement.' },
       { q: 'Are Chinese car parts difficult to obtain?', a: 'They are easier when ordered by VIN and OEM part number. Dealers should import a fast-moving starter pack with the vehicles instead of waiting for a breakdown.' },
@@ -1848,7 +2868,7 @@ Link the payment to a real product such as [Geely Coolray](/cars/geely-coolray/)
 
 **Never accept:** beneficiary mismatch, last-minute bank-detail change without independent callback, 100% to a personal account, Western Union or cryptocurrency for a normal B2B vehicle order.
 
-WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20send%20your%20T%2FT%20and%20L%2FC%20payment%20terms) or [gacaicai@gmail.com](mailto:gacaicai@gmail.com).`,
+WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20send%20your%20T%2FT%20and%20L%2FC%20payment%20terms) or [info@evautopro.com](mailto:info@evautopro.com).`,
     faqs: [
       { q: 'Is T/T 30/70 safe for buying cars from China?', a: 'It is common, but only after verifying the exporter and matching company bank account. Tie the 70% balance to VIN-level inspection and shipping readiness.' },
       { q: 'Is L/C safer than T/T?', a: 'It reduces payment risk when documents comply, but banks do not inspect vehicle quality. Poor wording and document discrepancies can still delay or trigger payment.' },
@@ -1998,7 +3018,7 @@ The Q05 is a pure BEV with no range-extender option. The A07 is the more flexibl
 
 ## Where Has NEVO Actually Been Sold?
 
-This is the question that separates marketing claims from confirmed facts, and it's worth answering narrowly rather than broadly.
+Where NEVO has actually been sold is the question that separates marketing claims from confirmed facts, and it's worth answering narrowly rather than broadly.
 
 The **NEVO Q05** launched in Thailand in May 2026, assembled there via CKD (complete knock-down kit assembly), and is also sold in Uzbekistan. Those are the two markets currently confirmed for this model.
 
@@ -2023,7 +3043,7 @@ If a supplier tells you NEVO has an export history broader than these confirmed 
 
 If you're evaluating the Changan NEVO lineup for your market, we can walk you through current spec sheets, confirm which powertrain configuration fits your charging infrastructure, and quote current FOB pricing for either model.
 
-**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20current%20FOB%20pricing%20on%20the%20Changan%20NEVO%20Q05%20and%20A07) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) — we reply within 24 hours, usually faster.`,
+**Talk to us now:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20current%20FOB%20pricing%20on%20the%20Changan%20NEVO%20Q05%20and%20A07) or email [info@evautopro.com](mailto:info@evautopro.com) — we reply within 24 hours, usually faster.`,
     faqs: [
       { q: 'Is NEVO a different manufacturer from Changan?', a: 'No. NEVO is Changan Auto\'s own export brand name for its new-energy sub-brand, sold in China as Changan Qiyuan (长安启源). The vehicles, engineering, and manufacturer are the same — only the brand name changes between the domestic and export markets.' },
       { q: 'What\'s the difference between NEVO Q05 and NEVO A07?', a: 'The Q05 is a compact electric SUV: 51.9kWh LFP battery, rated 506km CLTC / 462km NEDC, 120kW/163PS single motor. The A07 is a larger mid-large sedan offered as a 79kWh BEV (730km CLTC, 190kW/255PS) or as an EREV with a 1.5L range-extender, 35.1kWh battery, and 310km pure-electric range.' },
@@ -2128,7 +3148,7 @@ Armenia's vehicle duty tiers, the environmental tax schedule, and the reach of t
 
 **Sources & further reading:** [brokers.am — car customs clearance guide](https://brokers.am/en/blog/avtomeqenaneri-maqsazercum) · [trade.gov — Armenia Import Tariffs](https://www.trade.gov/country-commercial-guides/armenia-import-tariffs) · [trade.gov — Armenia Import Requirements and Documentation](https://www.trade.gov/country-commercial-guides/armenia-import-requirements-and-documentation) · [PwC Worldwide Tax Summaries — Armenia](https://taxsummaries.pwc.com/armenia/corporate/other-taxes) · [armenian-lawyer.com — Import Customs Procedures & Compliance Guide](https://armenian-lawyer.com/business-immigration/armenia-import-customs-procedures-compliance-guide/) · [EEC official announcement — 2026 EV quota](https://eec.eaeunion.org/en/news/mezhpravsovet-predostavil-tarifnuyu-lgotu-na-vvoz-elektromobiley-v-armeniyu-belarus-i-kyrgyzstan-v-2/) · [Armenpress](https://armenpress.am/en/article/1237410) · [Arka.am](https://arka.am/en/news/business/armenia-will-be-granted-duty-free-quota-for-import-of-15-000-electric-vehicles-in-2026-/). Always confirm current duty, VAT and quota rules with Armenia's State Revenue Committee or a licensed customs broker before finalizing an order.
 
-**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20an%20Armenia%20vehicle%20import%20quote) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) — we reply within 24 hours, usually faster.`,
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%20need%20an%20Armenia%20vehicle%20import%20quote) or email [info@evautopro.com](mailto:info@evautopro.com) — we reply within 24 hours, usually faster.`,
     faqs: [
       { q: 'What is the customs duty on a car imported from China to Armenia?', a: 'Under the EAEU Common Customs Tariff, a legal-entity import pays 15% of the customs (CIF) value for a vehicle up to 3 years old, 20% of customs value with a minimum of €0.44/cm³ of engine displacement for a 3-7 year old car, and a steep specific per-cm³ duty for anything older. These figures come from a customs-broker source and are not yet confirmed against Armenia\'s State Revenue Committee directly — verify with a licensed broker before pricing.' },
       { q: 'How much VAT do I pay importing a car into Armenia?', a: '20% VAT, applied to the customs value plus the duty already paid, not to the customs value alone. This rate is confirmed by the US Commerce Department\'s trade.gov guide and PwC\'s Worldwide Tax Summaries. A separate environmental tax also applies to legal-entity imports of vehicles over 5 years old.' },
@@ -2141,13 +3161,14 @@ Armenia's vehicle duty tiers, the environmental tax schedule, and the reach of t
     expertInsight: 'In our sourcing experience the costliest mistake is not the badge but the name: a China quote for a VW Passat can mean two entirely different cars — the FAW-Volkswagen Magotan (rebadged Passat for Kazakhstan only) or the separate SAIC-Volkswagen Passat Pro sold in China and Uzbekistan — and we cannot substitute one for the other. So before comparing a single FOB figure in the 21,420 to 28,736 dollar range, pin down which joint venture built the unit and which of the three markets you are actually shipping into (UAE and Saudi Arabia live since November 2025, Kazakhstan only certified in July 2026 for an H2 2026 launch). And because the program only began shipping in September 2025, every car is made to order on a roughly 30-day lead time with no ready stock — so for a Kazakhstan buyer the real move is locking allocation now, not waiting for units that do not yet sit at port.',
     slug: 'volkswagen-china-export-program-explained', category: 'industry', categoryLabel: 'Industry & Policy',
     title: 'Volkswagen\'s China Export Program Explained: What Buyers Need to Know',
+    seoTitle: 'Volkswagen China Export Program Explained (2026)',
     excerpt: 'FAW-Volkswagen shipped 554 Magotan and Sagitar units from Shanghai Port in September 2025 as China\'s first official VW export. Here\'s how the program works.',
     hero: '/images/vehicles/evautopro-volkswagen-magotan-01.webp', date: '2026-07-18 10:30:00', readMin: 8,
     body: `Volkswagen's China export program is real and factory-backed — not a grey-market rebadge job. In September 2025, FAW-Volkswagen (one of Volkswagen's two Chinese joint-venture manufacturers) shipped 554 Magotan and Sagitar units out of Shanghai Port bound for the Middle East, marking China's first official Volkswagen export shipment. Volkswagen Brand Middle East's own General Manager personally received the first unit at the handover ceremony. The flagship model of that program, the [Volkswagen Magotan](/cars/volkswagen-magotan/), has been on sale in the UAE and Saudi Arabia since November 2025, with Kazakhstan completing certification in July 2026.
 
 ## Is This Actually an Official Volkswagen Program, or Just a Rebadged Export Car?
 
-This is the question every skeptical buyer should ask first, and it's a fair one — plenty of "China export" listings are grey-market vehicles with no factory involvement at all. The Magotan export program is different in one specific, checkable way: it wasn't handed off quietly. When the first 554 units (a mix of Magotan and Sagitar) left Shanghai Port in September 2025, Volkswagen Brand Middle East's own General Manager was present to personally receive the first unit at the handover ceremony. That's a regional brand executive, not a third-party distributor or reseller, putting their name on the shipment.
+Whether the Volkswagen China export program is official is the question every skeptical buyer should ask first, and it's a fair one — plenty of "China export" listings are grey-market vehicles with no factory involvement at all. The Magotan export program is different in one specific, checkable way: it wasn't handed off quietly. When the first 554 units (a mix of Magotan and Sagitar) left Shanghai Port in September 2025, Volkswagen Brand Middle East's own General Manager was present to personally receive the first unit at the handover ceremony. That's a regional brand executive, not a third-party distributor or reseller, putting their name on the shipment.
 
 The Magotan itself is built by FAW-Volkswagen — one of Volkswagen's two long-running joint-venture manufacturers in China (the other being SAIC-Volkswagen, which matters later in this article). In China, the Magotan (迈腾) is FAW-Volkswagen's flagship mid-size sedan. This September 2025 shipment was the model's, and the program's, first-ever official export run — meaning there's no decade of export history to point to yet, but there is a documented factory-to-market handover to anchor the claim of "official" on.
 
@@ -2167,7 +3188,7 @@ UAE and Saudi Arabia are the most mature part of the program — both have had l
 
 ## Is the Kazakhstan "Passat" the Same Car as the Magotan — or a Different Vehicle Entirely?
 
-This is the single most important clarification in this article, because it's where buyers researching Volkswagen exports online are most likely to get confused.
+Whether the Kazakhstan Passat and the Magotan are the same car is the single most important clarification in this article, because it's where buyers researching Volkswagen exports online are most likely to get confused.
 
 For the Kazakhstan market specifically, FAW-Volkswagen's Magotan will be sold under the name **"Passat"** rather than "Magotan." Mechanically and in every spec that matters, it's the same export vehicle described in this article — just rebadged for that one market.
 
@@ -2212,7 +3233,7 @@ One thing this article deliberately does not do is quote you a landed cost inclu
 
 If you're sourcing the Volkswagen Magotan for the UAE, Saudi Arabia, or Kazakhstan, reach out with your target market and trim and we'll confirm current FOB pricing and allocation against the September 2025 export program.
 
-[WhatsApp: +86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20the%20Volkswagen%20Magotan%20export%20program%20%28FOB%20pricing%20%2B%20lead%20time%29.) · [gacaicai@gmail.com](mailto:gacaicai@gmail.com)`,
+[WhatsApp: +86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20the%20Volkswagen%20Magotan%20export%20program%20%28FOB%20pricing%20%2B%20lead%20time%29.) · [info@evautopro.com](mailto:info@evautopro.com)`,
     faqs: [
       { q: 'Is the Magotan a genuine official Volkswagen export model?', a: 'Yes — it\'s the flagship model of FAW-Volkswagen\'s first-ever official export program. 554 Magotan and Sagitar units departed Shanghai Port in September 2025 for the Middle East, with Volkswagen Brand Middle East\'s own General Manager receiving the first unit at the handover ceremony.' },
       { q: 'Is "Magotan" the same car as the Kazakhstan-market "Passat"?', a: 'Yes, for the Kazakhstan case specifically — FAW-Volkswagen\'s Magotan is rebadged "Passat" for the Kazakhstan market, certified July 2026. This is different from SAIC-Volkswagen\'s own separate "Passat Pro" sold in China and Uzbekistan — same name, two different cars from two different joint ventures.' },
@@ -2333,7 +3354,7 @@ Let seating and budget decide: if your market needs the larger body and up to 25
 
 ## Get a Current Quote for the Jetour X90 Plus
 
-FOB pricing, seat configuration availability, and duty/tax rules shift by market and by month — the fastest way to get numbers you can actually budget against is to ask directly. [Message us on WhatsApp](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20importing%20the%20Jetour%20X90%20Plus.%20Please%20send%20current%20FOB%20pricing%20and%20available%20configurations.) at +86 159 6446 7914 with your target country, preferred engine, and seat configuration, or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com) with the same details. See the full [Jetour X90 Plus product page](/cars/jetour-x90-plus/) for additional photos and specs.`,
+FOB pricing, seat configuration availability, and duty/tax rules shift by market and by month — the fastest way to get numbers you can actually budget against is to ask directly. [Message us on WhatsApp](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20importing%20the%20Jetour%20X90%20Plus.%20Please%20send%20current%20FOB%20pricing%20and%20available%20configurations.) at +86 159 6446 7914 with your target country, preferred engine, and seat configuration, or email [info@evautopro.com](mailto:info@evautopro.com) with the same details. See the full [Jetour X90 Plus product page](/cars/jetour-x90-plus/) for additional photos and specs.`,
     faqs: [
       { q: 'What\'s the difference between the Jetour X90 Plus\'s two engine options?', a: 'The entry 1.6TGDI makes 145kW (197PS) and 290N·m of torque, while the flagship 2.0TGDI makes 187kW (254PS) and 390N·m. Both route power through a 7-speed wet dual-clutch transmission to the front wheels. Jetour rates the flagship 2.0TGDI at 190km/h; a top-speed figure for the 1.6TGDI isn\'t published in our spec data. The practical difference is torque and mid-range pull — the 2.0TGDI\'s extra 100N·m matters most when the vehicle is loaded with 6-7 occupants and cargo.' },
       { q: 'Is the Jetour X90 Plus available with 7 seats?', a: 'Yes. It\'s a factory-built SUV offered in 5, 6, or 7-seat configurations, with cargo space ranging from 486L in the 5-seat layout (seats up) to 1052L with all seats folded flat. Confirm your target market\'s specific seat-count and cargo requirement with your supplier before ordering, since not every configuration is necessarily stocked at every export point.' },
@@ -2360,7 +3381,7 @@ The single biggest thing to understand before requesting a quote is that "NEVO A
 
 ## BEV or EREV — Which NEVO A07 Should You Buy?
 
-This is the core choice. Both versions use electric motors to drive the wheels, but they solve the range problem in opposite ways.
+BEV or EREV is the core choice for the Changan NEVO A07. Both versions use electric motors to drive the wheels, but they solve the range problem in opposite ways.
 
 The **BEV** uses a single 190kW/255PS motor drawing from a 79kWh LFP (lithium iron phosphate) battery, rated at 730km on China's CLTC test cycle. LFP chemistry is generally valued for thermal stability and longer cycle life versus higher-density NMC packs, though we don't have model-specific cycle-life figures to quote here. There's no engine, no fuel tank, and no combustion maintenance — just a charger.
 
@@ -2426,7 +3447,7 @@ Duty and tax rules change often and vary sharply by destination, so treat the fi
 
 ## Ready to Get a Current Quote?
 
-FOB pricing, delivery timelines, and duty specifics move by trim and by destination country — everything above is a planning baseline, not a final quote. Message us on WhatsApp at [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20the%20NEVO%20A07%20-%20please%20send%20current%20FOB%20pricing%20and%20export%20details%20for%20my%20country.) with your destination country and whether you want the BEV or EREV, or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com?subject=NEVO%20A07%20Inquiry). Full specs and photos are on the [NEVO A07](/cars/nevo-a07/) product page.`,
+FOB pricing, delivery timelines, and duty specifics move by trim and by destination country — everything above is a planning baseline, not a final quote. Message us on WhatsApp at [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20the%20NEVO%20A07%20-%20please%20send%20current%20FOB%20pricing%20and%20export%20details%20for%20my%20country.) with your destination country and whether you want the BEV or EREV, or email [info@evautopro.com](mailto:info@evautopro.com?subject=NEVO%20A07%20Inquiry). Full specs and photos are on the [NEVO A07](/cars/nevo-a07/) product page.`,
     faqs: [
       { q: 'What\'s the real difference between the NEVO A07 BEV and EREV?', a: 'The BEV runs a single 190kW/255PS motor off a 79kWh LFP battery for 730km CLTC range with no engine at all. The EREV pairs a 200kW/268PS motor with a 1.5L range-extender engine and a smaller 35.1kWh battery, giving 310km of pure-electric range for daily driving plus 1,570km combined range once the engine contributes. Pick the BEV where charging is reliable; pick the EREV where it isn\'t.' },
       { q: 'Is the NEVO A07 the same car as the Qiyuan A07?', a: 'Yes. NEVO A07 is the export name for the same vehicle sold domestically in China as the Qiyuan A07. Both badges cover the same mid-large, 5-seat, RWD sedan with hidden door handles, an AR-HUD, and a 15.4-inch Snapdragon 8155-powered touchscreen — there\'s no difference in the underlying product.' },
@@ -2439,6 +3460,7 @@ FOB pricing, delivery timelines, and duty specifics move by trim and by destinat
     expertInsight: 'In our experience the trap sits in the $13,000-13,500 overlap, where a base Dashing and a top-spec X50 land at nearly the same FOB and buyers fixate on the sticker instead of the paperwork. Once the prices converge like that, price stops deciding anything — the real gate is certification, because only the Dashing carries EAC and SASO while the X50 is GCC-only, so any market that mandates EAC or SASO ends the conversation no matter how close the numbers get. And because the X50 is a distributor-managed export model that never shows up on jetourglobal.com, we always confirm its spec and homologation against local dealer inventory before quoting rather than trusting a global catalog, especially for the Kazakhstan, Panama, Chile, Philippines and Malaysia markets where its groundwork already exists but the Dashing has no confirmed sales.',
     slug: 'jetour-dashing-vs-x50-entry-level-comparison', category: 'product', categoryLabel: 'Model Comparison',
     title: 'Jetour Dashing vs Jetour X50: Which Entry-Level SUV Fits Your Market?',
+    seoTitle: 'Jetour Dashing vs X50: Which Entry SUV to Import?',
     excerpt: 'The Jetour Dashing (FOB $13,000-16,800) and Jetour X50 (FOB $9,000-13,500) are both compact SUVs from Jetour, but they differ sharply in size, tech, and price. Here\'s the full spec-by-spec breakdown to help you pick the right entry-level model for your market.',
     hero: '/images/vehicles/evautopro-jetour-dashing-01.webp', date: '2026-07-18 15:00:00', readMin: 8,
     body: `Both the Jetour Dashing and the Jetour X50 are compact, front-wheel-drive, five-seat SUVs sold under the same brand, but they sit at different points on the price-and-size spectrum. The Dashing is the larger, better-equipped model, with FOB pricing of $13,000-16,800 and a flagship 197PS turbo option, while the X50 is the smaller, export-only model priced at FOB $9,000-13,500 with a single 156PS engine. For a distributor sourcing an **entry-level SUV** from Jetour, the real decision is whether your market wants more size, screen, and driver-assist tech at a higher landed cost, or the lowest possible entry price on a smaller footprint. Both models are currently confirmed for sale in the Gulf region.
@@ -2475,7 +3497,7 @@ Neither size is objectively "better" — it depends entirely on what your buyers
 
 ## How Do the Tech and Safety Features Differ?
 
-This is where the price gap becomes most visible, and it's worth being direct about it: the X50's lower price is not just about a smaller body — it also reflects a simpler feature set.
+Tech and safety features are where the price gap between the Jetour Dashing and the X50 becomes most visible, and it's worth being direct about it: the X50's lower price is not just about a smaller body — it also reflects a simpler feature set.
 
 The Dashing comes with a 15.6-inch touchscreen, an 8-inch head-up display (HUD), and L2.5 assisted driving. The X50 comes with a 10.25-inch touchscreen, 6 airbags, and an L1 assist package — blind-spot detection, lane-change assist, rear cross-traffic alert, and door-open warning — but no HUD, and its assist tier stops at L1 rather than the Dashing's L2.5. On the transmission side, the Dashing's flagship engine pairs with a 7-speed DCT while the X50 uses a 6-speed wet DCT across its lineup.
 
@@ -2540,7 +3562,7 @@ If you're weighing the Jetour Dashing against the Jetour X50 for your specific m
 
 **WhatsApp:** [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20comparing%20the%20Jetour%20Dashing%20and%20Jetour%20X50%20for%20my%20market.%20Can%20you%20share%20more%20details%3F)
 
-**Email:** [gacaicai@gmail.com](mailto:gacaicai@gmail.com)`,
+**Email:** [info@evautopro.com](mailto:info@evautopro.com)`,
     faqs: [
       { q: 'What\'s the actual price difference between the Jetour Dashing and Jetour X50?', a: 'FOB pricing for the Dashing runs $13,000-16,800; the X50 runs $9,000-13,500. There\'s a $13,000-13,500 overlap zone where a base-spec Dashing and a top-spec X50 could land close together, but on average the Dashing costs more, which tracks with its larger body, second engine tier, and added tech (bigger screen, HUD, L2.5 assist).' },
       { q: 'Is the Jetour X50 the same vehicle as the Jetour X70?', a: 'No. The X50 is a distinct, smaller model, a rebadged Soueast DX5, but it shares its core 1.5T powertrain family (115kW/156PS) with the Jetour X70. So the engine lineage is related, but the body, dimensions, and overall vehicle are not the same.' },
@@ -2553,13 +3575,14 @@ If you're weighing the Jetour Dashing against the Jetour X50 for your specific m
     expertInsight: 'In our experience the roughly $3,000 FOB gap between the T1 and T1 i-DM is the least important number in this comparison — the deciding factor is landed cost plus what you can honestly promise the customer. Dealers reflexively assume the plug-in hybrid lands cheaper on duty, but Russia assesses its utilization fee off the i-DM\'s electric-motor power rather than engine displacement, and crossing a power threshold can push it into a higher bracket than the gasoline car — so we run the math per trim and destination before quoting, never assuming the PHEV is automatically cheaper to land. The mistake we see most is selling the i-DM on electric range: Jetour has published no combined WLTC or CLTC figure, so any kilometer number you quote today is invented. And if the customer needs 4WD or ships to South Africa, the choice is already made — only the gasoline T1 offers either.',
     slug: 'jetour-t1-vs-t1-idm-ice-or-phev', category: 'product', categoryLabel: 'Model Comparison',
     title: 'Jetour T1 vs T1 i-DM: Gasoline or Plug-In Hybrid — Which Should You Import?',
+    seoTitle: 'Jetour T1 vs T1 i-DM: Petrol or PHEV to Import?',
     excerpt: 'Same 4705mm body, same 2800mm wheelbase, same cabin tech — the Jetour T1 and T1 i-DM differ almost entirely in powertrain. Here\'s how the gasoline and plug-in hybrid versions compare on power, price, 4WD availability, and import duties across Russia, Saudi Arabia, and the UAE.',
     hero: '/images/vehicles/evautopro-jetour-t1-01.webp', date: '2026-07-18 16:30:00', readMin: 7,
     body: `The Jetour T1 and Jetour T1 i-DM share the exact same 4705×1967×1843mm body, 2800mm wheelbase, and cabin tech — the only real decision is what's under the hood. The T1 runs a conventional 1.5T or flagship 2.0T petrol engine (up to 187kW/254PS/390N·m) with available real-time 4WD, while the T1 i-DM pairs a 1.5T dedicated hybrid engine (99kW/200N·m) with a 150kW/310N·m electric motor and a 26.7kWh LFP battery, FWD only. For most buyers weighing Jetour T1 vs T1 i-DM, the choice isn't styling — it's whether your market's duty structure, terrain needs, and customer expectations favor a gasoline drivetrain or a plug-in hybrid one.
 
 ## What's actually different between the T1 and the T1 i-DM?
 
-These are the same vehicle sold under two names in two markets. In China, the gasoline version is badged Jetour Freedom (捷途自由者); the plug-in hybrid version is badged Shanhai T1 (山海T1). On the export site they're listed as two trims of one platform: [Jetour T1](/cars/jetour-t1/) and [Jetour T1 i-DM](/cars/jetour-t1-idm/).
+The Jetour T1 and the T1 i-DM are the same vehicle sold under two names in two markets. In China, the gasoline version is badged Jetour Freedom (捷途自由者); the plug-in hybrid version is badged Shanhai T1 (山海T1). On the export site they're listed as two trims of one platform: [Jetour T1](/cars/jetour-t1/) and [Jetour T1 i-DM](/cars/jetour-t1-idm/).
 
 Both share identical exterior dimensions (4705×1967×1843mm), the same 2800mm wheelbase, and the same cabin tech stack — a 15.6"/12.8" touchscreen depending on trim, a Snapdragon 8155 chipset, and multi-language voice control including Russian. So if you're choosing based on how the car looks or how the cabin feels, you won't find a meaningful difference — both are the same crossover SUV body.
 
@@ -2597,7 +3620,7 @@ Whether that $3,000 gap is worth it depends entirely on your destination market:
 
 ## Which markets can you actually import each version into?
 
-This is where the two models genuinely part ways in availability. The gasoline T1 is currently listed for Russia, Saudi Arabia, UAE, and South Africa. The T1 i-DM is listed for Russia, Saudi Arabia, and UAE only — South Africa does not currently have the plug-in hybrid version on the export site.
+Import markets are where the Jetour T1 and the T1 i-DM genuinely part ways in availability. The gasoline T1 is currently listed for Russia, Saudi Arabia, UAE, and South Africa. The T1 i-DM is listed for Russia, Saudi Arabia, and UAE only — South Africa does not currently have the plug-in hybrid version on the export site.
 
 If South Africa is your target market, the decision is already made for you: order the T1. For Russia, Saudi Arabia, and UAE, both versions are available and both carry the same certifications — GCC (Gulf Cooperation Council conformity) and EAC (Eurasian Economic Union conformity for Russia and neighboring EAEU markets). Neither model has a certification advantage over the other in the three markets where both are sold.
 
@@ -2638,7 +3661,7 @@ Because Russia's fee logic genuinely diverges by powertrain, don't assume the T1
 Both the [Jetour T1](/cars/jetour-t1/) and [Jetour T1 i-DM](/cars/jetour-t1-idm/) are in EV Auto Pro's export lineup for Russia, Saudi Arabia, and the UAE (T1 only for South Africa). If you need current FOB quotes, trim availability, or help running the landed-cost comparison for your specific destination, reach out directly:
 
 - WhatsApp: [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20comparing%20the%20Jetour%20T1%20and%20T1%20i-DM%20for%20import%20%E2%80%94%20can%20you%20send%20current%20FOB%20pricing%20and%20trim%20availability%20for%20my%20market%3F)
-- Email: [gacaicai@gmail.com](mailto:gacaicai@gmail.com)`,
+- Email: [info@evautopro.com](mailto:info@evautopro.com)`,
     faqs: [
       { q: 'Is the Jetour T1 i-DM available with 4WD?', a: 'Not on the export lineup. The T1 i-DM sold through the export site is FWD only. Real-time 4WD with an electronic limited-slip differential is available only on the gasoline T1\'s 2.0T Lux trim. China\'s domestic Shanhai T1 range does include a rear-motor AWD trim, but it has not been listed for export markets, so it isn\'t currently orderable through evautopro.com.' },
       { q: 'What\'s the FOB price difference between the T1 and T1 i-DM?', a: 'The gasoline T1 is priced $18,700-$21,200 FOB. The T1 i-DM is priced $21,700-$24,500 FOB — roughly a $3,000 premium at comparable trim for the hybrid engine, 150kW/310N·m electric motor, DHT, and 26.7kWh LFP battery pack, before freight and destination-market duties.' },
@@ -2724,7 +3747,7 @@ For distributors and fleet buyers evaluating the G700 for a new market, the curr
 **Best for:**
 - Distributors and buyers in markets with real off-road use cases (desert, unpaved terrain, river crossings) who also want PHEV efficiency and long combined range
 - Fleet or family buyers who need 6-seat capacity and are willing to specify Luxury/Flagship trim for L2 driving assist
-- Markets with 800V-capable DC fast-charging infrastructure, where the 30-minute 30%→80% charge time is actually usable
+- Markets with 800V-capable DC fast-charging infrastructure, where the 30-minute 30% to 80% charge time is actually usable
 - Buyers positioning a genuine flagship/halo model in a premium GCC- or Latin America-facing lineup, rather than a volume mainstream SUV
 
 **Not ideal for:**
@@ -2736,7 +3759,7 @@ For distributors and fleet buyers evaluating the G700 for a new market, the curr
 Interested in FOB pricing, trim availability, or export documentation for the Jetour G700? Contact EV Auto Pro directly:
 
 - **WhatsApp:** [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20interested%20in%20the%20Jetour%20G700%20PHEV%20for%20export%20-%20can%20you%20share%20current%20FOB%20pricing%20and%20trim%20availability%3F)
-- **Email:** [gacaicai@gmail.com](mailto:gacaicai@gmail.com)`,
+- **Email:** [info@evautopro.com](mailto:info@evautopro.com)`,
     faqs: [
       { q: 'What is the actual difference between Comfort and Luxury/Flagship trim on the G700?', a: 'Comfort trim seats 5; Luxury and Flagship trim seats 6. Luxury/Flagship also includes L2 autonomous driving assist, which is not confirmed as available on Comfort. Core tech — the 15.6" touchscreen, Snapdragon 8255 chipset, 35.4" instrument display, and 360° transparent chassis camera — is standard across trims.' },
       { q: 'How long does it take to charge the G700\'s battery?', a: 'On the 800V platform, DC fast-charging takes the 34.13kWh LFP battery from 30% to 80% state of charge in approximately 30 minutes. Full electric range on a full charge is 100km (WLTC).' },
@@ -2799,9 +3822,9 @@ Flex-fuel technology matters more as a **market-entry requirement** than a US ta
 
 If you're a dealer or importer sourcing flex-fuel-compatible vehicles for Brazil or another ethanol-blend market — rather than a US individual weighing a purchase against your own tax return — that's a question EV Auto Pro can actually help with.
 
-**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20looking%20for%20flex-fuel%2FE25-compatible%20vehicles%20for%20export) or email [gacaicai@gmail.com](mailto:gacaicai@gmail.com).
+**Talk to us:** WhatsApp [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27m%20looking%20for%20flex-fuel%2FE25-compatible%20vehicles%20for%20export) or email [info@evautopro.com](mailto:info@evautopro.com).
 
-**Sources:** [IRS: Alternative Fuel Vehicle Refueling Property Credit](https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit) · [TurboTax Community: Is there a tax break for flex fuel vehicles?](https://ttlc.intuit.com/community/tax-credits-deductions/discussion/is-there-a-tax-break-for-flex-fuel-vehicles/00/72980) · [CarParts.com: The Pros and Cons of Flexible Fuel Vehicles](https://www.carparts.com/blog/the-pros-and-cons-of-flexible-fuel-vehicles/) · [U.S. DOE Alternative Fuels Data Center: Flexible Fuel Vehicles](https://afdc.energy.gov/vehicles/flexible-fuel)`,
+**Sources:** [IRS: Alternative Fuel Vehicle Refueling Property Credit](https://www.irs.gov/credits-deductions/alternative-fuel-vehicle-refueling-property-credit) · [TurboTax Community: Is there a tax break for flex fuel vehicles?](https://ttlc.intuit.com/community/tax-credits-deductions/discussion/is-there-a-tax-break-for-flex-fuel-vehicles/00/72980) · [U.S. DOE Alternative Fuels Data Center: Flexible Fuel Vehicles](https://afdc.energy.gov/vehicles/flexible-fuel)`,
     faqs: [
       { q: 'Is there a federal tax credit for buying a flex-fuel vehicle in 2026?', a: 'No. Flex-fuel/E85-capable vehicles have never had a dedicated federal purchase tax credit, unlike plug-in EVs (Form 8936) or fuel cell vehicles (Form 8910). The Alternative Fuel Vehicle Refueling Property Credit (Form 8911) is sometimes confused with a vehicle credit, but it only covers fueling infrastructure like EV chargers and hydrogen/propane equipment — not the vehicle itself, and not E85 pumps specifically.' },
       { q: 'Are flex-fuel vehicles more fuel efficient than gasoline vehicles?', a: 'No — the opposite. Running on E85, a flex-fuel vehicle gets 15% to 27% fewer miles per gallon than the same vehicle on regular gasoline, because ethanol has about two-thirds the energy density of gasoline. Lower price per gallon at the pump does not reliably translate into a lower cost per mile.' },
@@ -2884,7 +3907,7 @@ We handle the GCC certification and documentation set in-house for every export 
 
 Tell us the model and quantity and your destination emirate, and we'll send a full CIF Jebel Ali quote with the duty, VAT and GCC certification picture for your order.
 
-**WhatsApp:** [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20UAE%20landed-cost%20quote%20for%20Chinese%20cars%20from%20China.) · **Email:** [gacaicai@gmail.com](mailto:gacaicai@gmail.com)`,
+**WhatsApp:** [+86 159 6446 7914](https://wa.me/8615964467914?text=Hi%2C%20I%27d%20like%20a%20UAE%20landed-cost%20quote%20for%20Chinese%20cars%20from%20China.) · **Email:** [info@evautopro.com](mailto:info@evautopro.com)`,
     faqs: [
       { q: 'What is the best Chinese car to import into the UAE in 2026?', a: 'It depends on the buyer. For lowest entry price, the Jetour X50 starts at FOB $9,000. For families, the Jetour X90 Plus (5/6/7-seat) starts at $12,990. For the best landed cost right now, a battery-electric model like the NEVO Q05 ($18,500 FOB) or Deepal S05 ($19,200) pays 0% customs duty and is VAT-exempt in the UAE until December 2026 — a real advantage over petrol cars, which pay 5% duty plus 5% VAT.' },
       { q: 'How much does it cost to import a car from China to the UAE?', a: 'Petrol and hybrid cars pay 5% customs duty plus 5% VAT (an effective ~10.25% on the duty-inclusive value). Battery-electric vehicles pay 0% duty and are VAT-exempt until December 2026. On top of tax, add ocean freight, GCC certification, inspection, insurance and registration — the total typically lands 13–18% above the FOB purchase price.' },
@@ -2892,6 +3915,180 @@ Tell us the model and quantity and your destination emirate, and we'll send a fu
       { q: 'Can I import a right-hand-drive car into the UAE?', a: 'No. The UAE strictly prohibits right-hand-drive vehicles. Every car imported for UAE registration must be factory left-hand drive — confirm the steering configuration before shipping.' },
       { q: 'Which Chinese car brands are best for the UAE?', a: 'Jetour (adventure/family SUVs), Changan and Changan NEVO (best-seller CS55 Plus plus electric Q05/A07), Geely (Volvo-platform Coolray/Atlas) and Deepal (electric and EREV) all have GCC-certified export models. BYD and Zeekr are also established in the UAE with local distributors and can be sourced for export on request.' },
     ], related: ['chinese-car-dealers-uae-vs-direct-import-2026', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import', 'geely-coolray-export-deep-dive'],
+  },
+
+  'import-cars-from-china-to-nigeria-2026': {
+    slug: 'import-cars-from-china-to-nigeria-2026', category: 'market', categoryLabel: 'Market & Import',
+    title: 'How to Import Cars from China to Nigeria (2026): Duty Cut, Green Tax and Landed Cost',
+    seoTitle: 'Import Cars from China to Nigeria (2026): Duty & Levies',
+    excerpt: 'Nigeria cut vehicle import duty in 2026 and added a Green Tax on large engines in the same year. Here is the current landed-cost stack, the two rules that disqualify a shipment before the maths matters, and the documents Customs will ask for.',
+    expertInsight: 'Importing a car from China to Nigeria in 2026 costs less in duty than it did in 2025 — the rate on new vehicles was cut from 20% to 10% and on used vehicles from 15% to 5%, with implementation from May 2026 — but duty is only one line in a stack that also carries the NAC levy, a 7% surcharge on the duty itself, the ECOWAS levy, the Green Tax on engines from 2,000cc, and 7.5% VAT computed on top of all of it. Two rules kill a shipment before the arithmetic matters: Nigeria admits left-hand-drive vehicles only, and prohibits used vehicles more than 12 years old from their year of manufacture. A battery-electric unit sidesteps the Green Tax entirely, because it has no engine capacity to rate.',
+    hero: '/images/vehicles/evautopro-changan-cs55-plus-01.webp',
+    date: '2026-09-06 09:00:00', readMin: 11,
+    body: `Nigeria became cheaper to import into during 2026, and more complicated at the same time. The duty rate fell, a new engine-capacity surcharge appeared, and the two structural rules that decide whether a container is even legal did not move at all.
+
+This guide sets out the current stack, in the order Customs applies it, with the source for each number.
+
+## What Changed in 2026
+
+Two changes matter to anyone pricing a unit.
+
+**Import duty was cut.** Under the 2026 Fiscal Policy Measures, duty on new vehicles fell from 20% to 10%, and on used vehicles from 15% to 5%. The Comptroller-General of the Nigeria Customs Service confirmed the reduction while defending the 2026 budget before the House of Representatives Committee on Customs and Excise, with implementation from May 2026.
+
+**A Green Tax was added.** From 1 July 2026, vehicles with engine capacity from 2,000cc to 3,999cc attract a 2% surcharge, and vehicles from 4,000cc attract 4%. Below 2,000cc there is nothing to pay. A battery-electric vehicle has no engine capacity, so the surcharge has no basis to apply — which quietly widens the gap between an electric SUV and a large-displacement combustion one.
+
+## The Full Duty Stack
+
+Duty is the headline, not the total. On a CIF value, Nigeria applies:
+
+1. **Import duty** — 10% new, 5% used.
+2. **NAC levy** — 10% new, 5% used, funding the National Automotive Council programme.
+3. **Surcharge** — 7%, calculated on the duty amount rather than on CIF.
+4. **ECOWAS levy** — 0.5%.
+5. **Green Tax** — 0%, 2% or 4% by engine capacity, from 1 July 2026.
+6. **VAT** — 7.5%, computed on CIF plus duty plus the levies above, not on CIF alone.
+
+That last line is the one importers underestimate. VAT compounds on a base that already contains every other charge, so a levy you dismissed as small pulls the VAT up with it.
+
+## A Worked Example
+
+Take a 20,000 USD FOB electric SUV, 1,500 USD freight, 200 USD insurance, imported new.
+
+CIF is 21,700 USD. Duty at 10% is 2,170. The NAC levy at 10% is another 2,170. The 7% surcharge on duty is 152. The ECOWAS levy is 109. Green Tax is nil on a battery-electric unit. VAT at 7.5% then applies to 26,300 USD, which is 1,973.
+
+Landed cost before port charges, clearing and inland transport: **28,273 USD**, of which 6,573 USD is tax. Run your own numbers in our [import cost calculator](/tools/import-cost-calculator/), which carries these rates with their sources.
+
+## Two Rules That Disqualify a Shipment
+
+Neither of these is negotiable, and both are cheaper to check before you pay a deposit than after a container is on the water.
+
+**Left-hand drive only.** Nigeria prohibits the importation of right-hand-drive vehicles. This is one of the few markets where Chinese export inventory has a structural advantage, because most Chinese models are built left-hand drive as standard.
+
+**Twelve-year age limit.** Used vehicles more than 12 years old from their year of manufacture sit on the import prohibition list. For 2026 that means model year 2014 or newer. Some ports apply a stricter reading to units in the 10-to-12-year band, so leave margin rather than buying at the edge of the rule.
+
+## Documents Customs Will Ask For
+
+Form M, opened before shipment. The Pre-Arrival Assessment Report (PAAR). Commercial invoice, bill of lading and packing list. The Combined Certificate of Value and Origin. Duty payment through NICIS II. A SONCAP certificate is required for new vehicles under the Standards Organisation of Nigeria conformity programme; used units may need a SON waiver instead.
+
+Open Form M before the vehicle leaves China. Trying to regularise it after arrival is where demurrage starts.
+
+## Why Electric Units Price Better Than They Look
+
+Three separate effects stack in favour of a BEV or EREV in Nigeria right now. The Green Tax has no engine capacity to rate. The duty cut applies to the same CIF base regardless of powertrain, so the absolute saving is larger on a higher-value electric unit. And Nigeria has periodically run VAT and levy reliefs aimed at electric vehicles.
+
+That third one carries a warning. Do not assume an exemption applies to your HS code and your shipment date without written confirmation from your clearing agent. An incentive you cannot evidence at the port is not an incentive.
+
+## Ports and Practicalities
+
+Most vehicle volume moves through Lagos, at Apapa and Tin Can Island, with Onne and Warri as alternatives when Lagos congestion bites. Ask for a berthing and clearing estimate alongside the freight quote, because storage and demurrage at a congested terminal can exceed the ECOWAS levy several times over.
+
+Naira volatility is a separate risk from duty. We invoice in USD and back first orders with a letter of credit, so an exchange-rate move between deposit and arrival does not erase the margin you priced.
+
+## What We Would Ship to Nigeria
+
+Left-hand drive is not a constraint here, which opens the whole Chinese catalogue. For fleet and ride-hailing buyers the compact electric sedans and small SUVs price well against the duty stack. For retail, the [Changan](/brands/changan/), [Geely](/brands/geely/) and [Jetour](/brands/jetour/) SUV lines are the volume sellers across West Africa, and [BYD](/brands/byd/) and [Deepal](/brands/deepal/) cover the electric and range-extender end. Browse the full [export catalogue](/cars/) or compare against our [Ghana guide](/news/import-chinese-cars-to-ghana/) if you are weighing two West African markets.
+
+## Confirm Before You Order
+
+The duty cut was announced in July 2026 for implementation from May 2026, and the announcement did not restate the NAC levy, surcharge or VAT lines. The Green Tax took effect on 1 July 2026. Both changes are recent enough that published guides still carry the old numbers.
+
+Have your clearing agent confirm the full stack against your HS code and shipment date before you price a unit for a customer. Then send us the model, quantity and destination port and we will return an itemised landed-cost quote calculated against those confirmed rates.
+
+**Sources:** [Premium Times — Customs announces lower tariffs on imported vehicles](https://www.premiumtimesng.com/business/business-news/893489-customs-announces-lower-tariffs-on-imported-vehicles-sets-%E2%82%A611tn-revenue-goal.html) · [Economy Post — Nigeria cuts import tariff on used vehicles to 5%, new vehicles to 10%](https://economypost.ng/business/maritime/customs-nigeria-cuts-import-tariff-on-used-vehicles-to-5-new-vehicles-to-10/2026/07/06/) · [Legit.ng — 2026 import rules, age limit, LHD rule and new levies](https://www.legit.ng/business-economy/industry/1725778-nigeria-car-import-rules-2026-cars-import-age-limit-lhd-rule-levies/) · [Nigeria Customs Service](https://customs.gov.ng/).`,
+    faqs: [
+      { q: 'What is the import duty on cars in Nigeria in 2026?', a: 'Under the 2026 Fiscal Policy Measures, 10% on new vehicles and 5% on used vehicles, down from 20% and 15%, with implementation from May 2026. Duty is not the total charge: the NAC levy, a 7% surcharge on the duty, the ECOWAS levy, the Green Tax on engines from 2,000cc and 7.5% VAT all apply on top, and VAT is computed on a base that already includes the others.' },
+      { q: 'Can I import a right-hand-drive car into Nigeria?', a: 'No. Nigeria prohibits the importation of right-hand-drive vehicles. This is one of the markets where Chinese inventory fits naturally, because most Chinese export models are built left-hand drive as standard.' },
+      { q: 'How old can a used car be to import into Nigeria?', a: 'Used vehicles more than 12 years old from their year of manufacture are on the import prohibition list, so in 2026 that means model year 2014 or newer. Some ports apply a stricter reading to units in the 10-to-12-year band, so do not buy at the edge of the limit.' },
+      { q: 'What is the Nigeria Green Tax on imported vehicles?', a: 'An engine-capacity surcharge in force from 1 July 2026: 2% for vehicles from 2,000cc to 3,999cc and 4% from 4,000cc, with nothing payable below 2,000cc. A battery-electric vehicle has no engine capacity, so the surcharge has no basis to apply to it.' },
+      { q: 'Are electric vehicles cheaper to import into Nigeria?', a: 'Usually, and by more than the FOB difference suggests, because the Green Tax does not reach them and Nigeria has periodically run reliefs aimed at electric vehicles. Do not rely on a relief you cannot evidence: confirm in writing with your clearing agent that it applies to your HS code and shipment date before you quote a customer.' },
+      { q: 'Which documents does Nigeria Customs require for a vehicle import?', a: 'Form M opened before shipment, the Pre-Arrival Assessment Report, commercial invoice, bill of lading, packing list, the Combined Certificate of Value and Origin, and duty payment through NICIS II. New vehicles need a SONCAP certificate under the Standards Organisation of Nigeria programme; used units may need a SON waiver.' },
+    ],
+    related: ['import-chinese-cars-to-ghana', '2026-china-nev-export-rules-guide', 'roro-vs-container-shipping-cars-from-china'],
+  },
+
+  'import-cars-from-china-to-kenya-2026': {
+    slug: 'import-cars-from-china-to-kenya-2026', category: 'market', categoryLabel: 'Market & Import',
+    title: 'How to Import Cars from China to Kenya (2026): The Right-Hand-Drive Gate, CRSP Valuation and EV Excise',
+    seoTitle: 'Import Cars from China to Kenya (2026): Duty & CRSP',
+    excerpt: 'Kenya admits right-hand-drive vehicles only, values them on its own retail schedule rather than your invoice, and tightened the age rule in January 2026. Here is what actually decides whether a Chinese car works in this market.',
+    expertInsight: 'Kenya is not a volume market for Chinese cars, and the reason is structural rather than commercial: it admits right-hand-drive vehicles only, while most Chinese export inventory is built left-hand drive. Clear that gate and two further rules decide the deal — from 1 January 2026 only vehicles first registered on or after 1 January 2019 may be imported under the eight-year rule, and Kenya Revenue Authority assesses duty on its own CRSP retail schedule rather than on your commercial invoice. Electric and hybrid units pay 10% excise against a petrol band that reaches 35%, which is the largest single cost lever available in this market.',
+    hero: '/images/vehicles/evautopro-geely-coolray-01.webp',
+    date: '2026-09-06 10:00:00', readMin: 10,
+    body: `Most guides to importing Chinese cars into Kenya skip the first question, which is whether the car can legally be sold there at all. We will start with it, because it disqualifies more shipments than duty ever does.
+
+## The Right-Hand-Drive Gate
+
+Kenya admits right-hand-drive vehicles only, and enforces an absolute ban on left-hand-drive vehicles for general road use. Most Chinese manufacturers build their export volume left-hand drive, and right-hand-drive variants exist for a narrower set of models aimed at the UK, Japan, Australia, South Africa and the ASEAN right-hand-drive markets.
+
+This is the honest position: we will not tell you a model is available in right-hand drive because it would be convenient. Send us the model you want and we confirm whether a factory right-hand-drive variant exists before you commit to anything. Where it does not, converting steering is not a route we recommend for a market with type-approval and inspection requirements.
+
+## The 2026 Age Rule
+
+Kenya operates an eight-year age limit under KS 1515, the Kenya Standard Code of Practice for Inspection of Road Vehicles, administered by the Kenya Bureau of Standards.
+
+From 1 January 2026, only right-hand-drive vehicles whose year of first registration is 1 January 2019 or later may be imported. The rule moves forward each January, so a unit that qualifies in December will not qualify in January. If you are buying used, check the date of first registration rather than the model year, because those are not always the same.
+
+For a new, zero-kilometre Chinese vehicle the age rule is not a constraint at all — which is one reason new units, rather than used, are the sensible way into this market.
+
+## Kenya Values Your Car, You Do Not
+
+Kenya's own customs valuation of your car is the trap that makes most landed-cost estimates for Kenya wrong.
+
+Kenya Revenue Authority does not assess duty on your commercial invoice. It values the vehicle from its CRSP schedule, a published current retail selling price list, depreciated for the age of the unit. Every duty and tax line is then computed from that figure.
+
+If the CRSP value for your model is higher than your CIF, the entire stack scales up with it, and the cheap FOB you negotiated does not protect you. Before you commit, get the CRSP entry for the exact model, trim and year, and run the arithmetic on that.
+
+## The Tax Stack
+
+On the assessed value, Kenya applies:
+
+1. **Import duty** — 25%.
+2. **Excise duty** — 10% for electric and hybrid vehicles; 20% to 35% for petrol and diesel, banded by engine size.
+3. **VAT** — 16%, computed on the value plus duty plus excise.
+4. **Import Declaration Fee** — 3.5%.
+5. **Railway Development Levy** — 2%.
+
+The excise line is where powertrain choice pays. A battery-electric or hybrid unit sits at 10% while a large-engined petrol equivalent can carry 35%, and because VAT is computed on a base that includes excise, the saving compounds rather than simply subtracting.
+
+Our [import cost calculator](/tools/import-cost-calculator/) models this stack with the rates and their sources. Treat its output as a shape check, then re-run it on the CRSP value for your exact model.
+
+## Conformity Happens Before Loading, Not After
+
+Kenya operates a Pre-Export Verification of Conformity programme. Regulated goods, vehicles included, must be inspected in the country of export by a KEBS-appointed conformity assessment body, and the shipment must travel with a Certificate of Conformity or a Certificate of Roadworthiness.
+
+This is a pre-shipment obligation. A container that arrives in Mombasa without the certificate is not a paperwork problem to solve on the quay, it is a shipment that should not have sailed. Build the inspection into the timeline before you book freight, and confirm which body will issue the certificate for a China-origin unit.
+
+## A Worked Example
+
+Take a 20,000 USD FOB battery-electric SUV, 1,500 USD freight, 200 USD insurance, and assume for illustration that the assessed value matches the 21,700 USD CIF.
+
+Import duty at 25% is 5,425. Excise at the 10% electric rate, on value plus duty, is 2,713. The Import Declaration Fee is 760 and the Railway Development Levy is 434. VAT at 16%, on value plus duty plus excise and levies, is 4,965.
+
+Landed cost before port charges and clearing: **35,996 USD**, of which 14,296 USD is tax. The same unit as a large petrol SUV at the top excise band would land materially higher.
+
+Remember the caveat: if the CRSP figure for that model exceeds 21,700 USD, every line above rises with it.
+
+## Is Kenya Worth It?
+
+For a dealer who can source right-hand-drive Chinese stock, yes — the electric excise band is genuinely favourable and the market is under-served. For a dealer who cannot, the honest answer is that neighbouring left-hand-drive markets will be easier and faster, and we would rather tell you that than sell you a shipment that cannot register.
+
+If you want to test the market, start with one confirmed right-hand-drive unit rather than a container, prove the conformity and clearance path end to end, and scale after that. See the [export catalogue](/cars/) for current models, or the [brand pages](/brands/) if you are narrowing by manufacturer.
+
+## Confirm Before You Order
+
+Three things to have in writing before any deposit: that a factory right-hand-drive variant of your chosen model exists, the CRSP entry for that exact model and year, and which KEBS-appointed body will issue the Certificate of Conformity in China.
+
+Send us the model, quantity and destination and we will confirm feasibility honestly, including telling you when the answer is no.
+
+**Sources:** [Kenya Bureau of Standards — Pre-Export Verification of Conformity](https://www.kebs.org/pre-export-verification-of-conformity/) · [KEBS PVoC manual](https://kebs.org/wp-content/uploads/2026/03/PVoC-Manual-Version-15.pdf) · [Kenya Revenue Authority — motor vehicle importation procedure](https://www.kra.go.ke/individual/importing/learn-about-importation/procedures-for-motor-vehicle).`,
+    faqs: [
+      { q: 'Can I import a left-hand-drive Chinese car into Kenya?', a: 'No. Kenya admits right-hand-drive vehicles only and bans left-hand-drive vehicles for general road use. Since most Chinese export models are built left-hand drive, the first question on any Kenya enquiry is whether a factory right-hand-drive variant of that model exists. We confirm that before quoting rather than after.' },
+      { q: 'What is the Kenya eight-year rule in 2026?', a: 'Under KS 1515, administered by the Kenya Bureau of Standards, imported vehicles must be within eight years of first registration. From 1 January 2026 that means only vehicles first registered on or after 1 January 2019 qualify. The window moves forward every January, and it is the date of first registration that counts, not the model year.' },
+      { q: 'Why is my Kenya duty higher than my invoice suggests?', a: 'Because Kenya Revenue Authority does not assess on your invoice. It values the vehicle from its CRSP schedule, a published retail price list depreciated for age, and computes every duty and tax line from that figure. If the CRSP value for your model exceeds your CIF, the whole stack scales up with it.' },
+      { q: 'What excise duty do electric cars pay in Kenya?', a: 'Electric and hybrid vehicles fall in a 10% excise band, against 20% to 35% for petrol and diesel depending on engine size. Because VAT is calculated on a base that already includes excise, the saving compounds rather than simply subtracting, which makes powertrain the largest single cost lever in this market.' },
+      { q: 'Do I need a certificate before shipping a car to Kenya?', a: 'Yes. Kenya runs a Pre-Export Verification of Conformity programme, and vehicles must be inspected in the country of export by a KEBS-appointed body and travel with a Certificate of Conformity or Certificate of Roadworthiness. It is a pre-shipment requirement, not something that can be resolved after arrival at Mombasa.' },
+    ],
+    related: ['import-chinese-cars-to-ghana', 'import-cars-from-china-to-ethiopia-2026-ev-only', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import'],
   },
 
 };

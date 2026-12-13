@@ -1,0 +1,387 @@
+[
+ {
+  "brand_slug": "nissan",
+  "slug": "sylphy",
+  "model": "Nissan Sylphy",
+  "model_cn": "日产轩逸",
+  "years": "2019–present",
+  "generation_note": "Facelifted in 2023 with a 12.3-inch touchscreen. The e-POWER hybrid version was added for China and does not need external charging.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.6L petrol",
+    "power_kw": 99,
+    "power_ps": 135,
+    "torque_nm": 159,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "1.2L e-POWER series hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": 300,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.6L petrol — 135 PS, CVT",
+   "e-POWER — 300 Nm, 3.9 L/100 km"
+  ],
+  "highlights": [
+   { "title": "One of China's best-selling sedans", "desc": "The Sylphy consistently ranks among the top-selling passenger cars in China. That volume means mature production, cheap parts and a car every workshop knows." },
+   { "title": "e-POWER drives like an electric car", "desc": "The petrol engine only generates electricity — it never drives the wheels. Customers get electric smoothness and 300 Nm of instant torque with no charging at all." },
+   { "title": "3.9 L/100 km on the hybrid", "desc": "That consumption figure in a compact sedan transforms operating cost for taxi and ride-hailing fleets, which is where this car sells hardest." },
+   { "title": "Nissan's most trusted nameplate in Asia", "desc": "The Sylphy has been a default family and fleet sedan across Asia for decades. Buyers need no persuading about durability." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "16\" or 17\" wheels", "Compact sedan body"],
+   "interior": ["12.3-inch touchscreen (2023 facelift)", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Nissan Safety Shield", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Sylphy is Nissan's compact sedan and one of the highest-volume passenger cars in China. It offers a 1.6-litre petrol engine producing 135 PS through a CVT, and an e-POWER hybrid where the petrol engine acts purely as a generator — the wheels are always driven electrically, giving 300 Nm of instant torque and 3.9 L/100 km with no charging required.\n\nThe e-POWER version is the interesting one for export. It delivers an electric driving experience and electric-level fuel savings in markets that have no charging infrastructure at all, which is exactly the situation across much of Africa, Central Asia and Southeast Asia. Nissan does not export the Chinese Sylphy officially, so parallel-export applies without dealer warranty.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "The Sylphy is a regional staple and Nissan's brand standing is strong; e-POWER suits markets with no charging network." },
+   { "market": "Middle East", "reason": "Taxi and private fleet demand across the Gulf where fuel economy matters and Nissan is well established." },
+   { "market": "Central Asia", "reason": "Compact sedan demand with Japanese brand preference and Chinese production undercutting alternatives." },
+   { "market": "Africa", "reason": "Taxi and ride-hailing fleets where 3.9 L/100 km transforms the operating economics without any infrastructure change." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Sylphy is not documented. Nissan does not export the Chinese version, so parallel-export applies with no dealer warranty. Nissan builds the Sylphy in several countries including Thailand, so compare landed cost and duty across origins — a Thai-built car may be cheaper overall in ASEAN markets. The e-POWER system is a series hybrid and needs no charging, which is the main reason to choose it over a conventional hybrid in infrastructure-poor markets.",
+  "rivals": ["Toyota Corolla", "Honda Civic", "Chery Arrizo 8"],
+  "faqs": [
+   { "q": "How is e-POWER different from a normal hybrid?", "a": "In e-POWER the petrol engine never drives the wheels — it only generates electricity for the motor. The car always drives as an electric vehicle, with instant torque and no gear changes, but there is no plug and no charging. A conventional hybrid like Toyota's drives its wheels mechanically part of the time. For customers who want electric feel without infrastructure, e-POWER is the closer match." },
+   { "q": "Is 3.9 L/100 km realistic?", "a": "It is Nissan's official figure for the e-POWER Sylphy, and like all official consumption numbers real-world results will be somewhat higher. That said, series hybrids do particularly well in stop-start city driving, which is exactly how taxi and ride-hailing vehicles are used. For a fleet operator comparing against a conventional 1.6-litre petrol car, the saving is substantial and worth calculating on their actual duty cycle." },
+   { "q": "Should I source from China or Thailand?", "a": "Compare both. Nissan builds the Sylphy in several countries, and Thai production often attracts lower duty in ASEAN markets under regional trade agreements while also being officially supported in more countries. Chinese production is usually cheaper ex-works and offers the e-POWER version. We run both numbers for your destination when it is a genuine choice." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://global.nissannews.com/en/releases/nissan-unveils-e-power-sylphy-in-china",
+   "https://paultan.org/2023/03/16/2023-nissan-sylphy-facelift-debuts-in-china-1-6l-petrol-e-power-hybrid-larger-12-3-inch-touchscreen/"
+  ]
+ },
+ {
+  "brand_slug": "nissan",
+  "slug": "n7",
+  "model": "Nissan N7",
+  "model_cn": "日产N7",
+  "years": "2025–present",
+  "generation_note": "Dongfeng Nissan's first China-developed electric sedan, launched April 2025. Uses Sunwoda LFP batteries.",
+  "body": "Mid-size electric sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "58 kWh Sunwoda LFP",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": null,
+    "battery_kwh": 58,
+    "range_km": 540,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "73 kWh LFP — long range",
+    "power_kw": 200,
+    "power_ps": 272,
+    "torque_nm": null,
+    "battery_kwh": 73,
+    "range_km": 625,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "58 kWh — 160 kW, 510–540 km CLTC",
+   "73 kWh — 200 kW, 625 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Maxima size at Versa money", "desc": "A large electric sedan launched in China from around 119,900 yuan. The price-to-size ratio is what makes this car interesting rather than any single specification." },
+   { "title": "625 km CLTC on the 73 kWh pack", "desc": "Long range from a moderately sized LFP battery, which keeps both weight and landed cost down while removing charging anxiety." },
+   { "title": "LFP chemistry throughout", "desc": "Both battery options are lithium iron phosphate — durable under daily fast charging and tolerant of heat, which suits fleet duty in hot markets." },
+   { "title": "China-developed by Dongfeng Nissan", "desc": "Engineered in China for Chinese conditions rather than adapted from a global model, which is why it is priced competitively against domestic rivals." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "LED light bar", "17\" or 18\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Nissan driver assistance", "Sunwoda LFP battery", "Multi-camera parking"]
+  },
+  "positioning": "The N7 is Dongfeng Nissan's first China-developed electric sedan, launched in April 2025 with Sunwoda LFP batteries of 58 or 73 kWh delivering 510 to 625 km CLTC from front motors of 160 or 200 kW.\n\nIts distinguishing characteristic is size relative to price — a large sedan launched from around 119,900 yuan, which is entry-hatchback money in most Western markets. Nissan engineered it in China for Chinese conditions rather than localising a global car, which is why the pricing works. For an importer targeting markets where Nissan's badge carries weight but no affordable electric Nissan exists, it fills a real gap. No official export means parallel-export terms.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Strong Nissan brand standing across the region with expanding electric incentives in Thailand, Indonesia and Vietnam." },
+   { "market": "Middle East", "reason": "LFP chemistry suits Gulf heat, sedan demand is strong, and there is no affordable official electric Nissan alternative." },
+   { "market": "Central Asia", "reason": "Large sedans are the preferred body style and Japanese badges are trusted; 625 km CLTC covers regional distances." },
+   { "market": "Africa", "reason": "Nissan's reputation among urban buyers where an affordable electric sedan does not otherwise exist." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for this China-market model. Nissan does not export the N7, so parallel-export applies with no dealer warranty. Charging is GB/T on China-market cars. Published dimensional and weight data is limited outside China, so we obtain the manufacturer build sheet for the exact units rather than quoting estimates. Both battery options are LFP, which is genuinely advantageous for hot climates and high-cycle fleet use.",
+  "rivals": ["BYD Qin Plus EV", "Aion S", "Toyota bZ3"],
+  "faqs": [
+   { "q": "How can a large electric sedan be this cheap?", "a": "Because it was developed in China for the Chinese market using Chinese suppliers and cost structures, rather than being an adapted global model. Dongfeng Nissan launched it from around 119,900 yuan. LFP batteries from Sunwoda cost less than NMC packs, and the car is engineered to a price rather than to a global specification. The trade-off is that it exists only for China." },
+   { "q": "Which battery for taxi or fleet use?", "a": "Either works well because both are LFP, which tolerates daily fast charging and heat far better than NMC over a long service life. The 73 kWh at 625 km CLTC is the safer choice for ride-hailing, where a driver needs to complete a full shift without a mid-day charge. The 58 kWh version suits shorter urban shifts with depot charging between them." },
+   { "q": "Is there any Nissan support outside China?", "a": "No. The N7 is a China-market model with no official export programme, so Nissan's dealer networks elsewhere will not honour warranty or provide parts support. That gap has to be filled by your own service arrangement. Nissan's global presence does mean general mechanical familiarity exists, but the electric drivetrain and battery are China-specific." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2025/04/28/nissan-n7-ev-sedan-from-dongfeng-launched-in-china-for-16450-usd/",
+   "https://en.wikipedia.org/wiki/Nissan_N7"
+  ]
+ },
+ {
+  "brand_slug": "nissan",
+  "slug": "x-trail",
+  "model": "Nissan X-Trail",
+  "model_cn": "日产奇骏",
+  "years": "2021–present",
+  "generation_note": "The Chinese X-Trail offers a second-generation e-POWER system with dual motors and all-wheel drive that most markets do not receive.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "HEV",
+    "label": "1.5T e-POWER — dual motor AWD",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 330,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T VC-Turbo petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "e-POWER AWD — front 150 kW / 330 Nm, rear 100 kW / 195 Nm",
+   "1.5T VC-Turbo petrol — FWD or AWD"
+  ],
+  "highlights": [
+   { "title": "Dual-motor e-POWER all-wheel drive", "desc": "Front motor at 150 kW and 330 Nm, rear at 100 kW and 195 Nm, with no mechanical connection between axles. Traction control is electronic and instantaneous — better than a conventional system on slippery surfaces." },
+   { "title": "Electric drive without charging", "desc": "The 1.5-litre turbo engine generates electricity only. Customers get electric all-wheel drive and electric refinement with nothing to plug in." },
+   { "title": "The X-Trail nameplate is global", "desc": "Known as the Rogue in North America, the X-Trail is one of Nissan's most widely sold vehicles. Buyers and mechanics everywhere are familiar with it." },
+   { "title": "VC-Turbo variable compression engine", "desc": "Nissan's variable-compression turbo adjusts compression ratio on the fly for either efficiency or power — genuinely novel engineering rather than a marketing label." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights", "18\" or 19\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Nissan ProPILOT", "Dual-motor e-4ORCE all-wheel drive", "Multiple airbags"]
+  },
+  "positioning": "The X-Trail is Nissan's global compact SUV, sold as the Rogue in North America. The Chinese version offers a second-generation e-POWER system that most markets do not get: a 1.5-litre turbo generating electricity for two motors — 150 kW and 330 Nm at the front, 100 kW and 195 Nm at the rear — giving genuine electric all-wheel drive with no charging required.\n\nThat combination is unusual and commercially useful. Electric all-wheel drive with instantaneous torque distribution works better than a mechanical system on loose or slippery surfaces, and it needs no infrastructure. For markets with poor roads, winter conditions or simply no charging network, it is a more practical proposition than a battery-electric SUV. Nissan does not export the Chinese X-Trail officially.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Poor road surfaces and harsh winters where electric all-wheel drive helps and charging infrastructure does not exist." },
+   { "market": "Middle East", "reason": "Nissan's Gulf standing is very strong, and e-POWER delivers fuel savings without any infrastructure change." },
+   { "market": "Southeast Asia", "reason": "The X-Trail is a regional staple and the e-POWER version suits markets electrifying without charging networks." },
+   { "market": "Africa", "reason": "Nissan's durability reputation with all-wheel drive that works on poor surfaces and no charging dependency." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built X-Trail is not documented, though Nissan builds RHD X-Trail elsewhere. Nissan does not export the Chinese version officially — parallel-export with no dealer warranty. Nissan produces the X-Trail in several countries including Japan and Thailand, so compare landed cost and duty across origins; the dual-motor e-POWER version is the main reason to source from China specifically. Published China-specification dimensions are limited, so we obtain the build sheet before quoting.",
+  "rivals": ["Toyota RAV4", "Honda CR-V", "Chery Tiggo 8"],
+  "faqs": [
+   { "q": "How does e-POWER all-wheel drive compare with a conventional system?", "a": "There is no mechanical link between the axles — each is driven by its own motor, so torque distribution is electronic and effectively instantaneous. On loose gravel, snow or wet surfaces that responds faster than a mechanical system waiting for wheel slip. It is not a substitute for a low-range transfer case off-road, but for the conditions most SUV buyers actually face it works very well." },
+   { "q": "Does the e-POWER version need charging?", "a": "No. The 1.5-litre turbo engine runs as a generator only and charges the small battery itself. The customer never plugs it in. They get electric drive characteristics — instant torque, no gear changes, quiet running — with a normal fuel station routine. In markets with no charging infrastructure this is often a more sensible sale than a battery-electric SUV." },
+   { "q": "Why source the X-Trail from China rather than Japan or Thailand?", "a": "Mainly for the dual-motor e-POWER version, which several markets do not receive, and for price. Nissan builds the X-Trail in multiple countries and supports those cars officially in more markets, so if your customer simply wants a standard X-Trail another origin may serve better. We compare landed cost and specification across origins when both are available." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.marklines.com/en/news/288533",
+   "https://www.gneenev.com/news/industry-news/173.html"
+  ]
+ },
+ {
+  "brand_slug": "nissan",
+  "slug": "frontier-pro",
+  "model": "Nissan Frontier Pro",
+  "model_cn": "日产纳瓦拉Pro",
+  "years": "2025–present",
+  "generation_note": "Nissan's first China-built global pickup, launched with pre-sales from October 2025. Offered as a conventional pickup and as a plug-in hybrid. Nissan has stated global export plans for this model.",
+  "body": "Double-cab pickup",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "1.5T plug-in hybrid",
+    "power_kw": 300,
+    "power_ps": 408,
+    "torque_nm": 800,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 135,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "DHT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Frontier Pro — conventional pickup",
+   "Frontier Pro PHEV — over 300 kW, 800 Nm, 135 km electric"
+  ],
+  "highlights": [
+   { "title": "Nissan plans to export it globally", "desc": "Unlike almost every other China-built Japanese model here, Nissan has publicly stated global export intentions for the Frontier Pro. That could mean official support in your market rather than parallel import." },
+   { "title": "800 Nm from a plug-in hybrid pickup", "desc": "Over 300 kW and 800 Nm is far beyond any conventional diesel pickup. For towing and load work, torque of that order changes what the vehicle can do." },
+   { "title": "135 km of electric range", "desc": "A working day on electricity for most operators, with the engine available for long hauls. Fuel costs drop without any range compromise." },
+   { "title": "6 kW external power supply", "desc": "The vehicle can power tools, lighting or cooking equipment from its battery. For construction, agricultural and remote-site operators that is a genuine working feature." }
+  ],
+  "equipment": {
+   "exterior": ["Double-cab body", "Side steps", "17\" or 18\" wheels", "Bed tie-downs"],
+   "interior": ["Central touchscreen", "Digital instrument cluster", "Five-seat cab"],
+   "safety": ["Four-wheel drive", "6 kW vehicle-to-load output", "Nissan driver assistance"]
+  },
+  "positioning": "The Frontier Pro is Nissan's first China-built global pickup, with pre-sales from October 2025. The plug-in hybrid version pairs a 1.5-litre turbo with a high-output motor for over 300 kW and 800 Nm, with around 135 km of electric-only range and a 6 kW external power supply for tools and equipment.\n\nWhat makes it different from other China-built Japanese models is Nissan's stated intention to export it globally. That could mean official distribution and warranty in your market rather than parallel import — worth confirming before assuming otherwise. The torque figure is the commercial argument: 800 Nm is beyond any diesel pickup in the class, and for towing or heavy load work that translates directly into capability.",
+  "best_markets": [
+   { "market": "Latin America", "reason": "One of the world's largest pickup markets, and Nissan has strong regional presence with the Frontier nameplate already established." },
+   { "market": "Middle East", "reason": "Construction and utility fleets in the Gulf, where the 6 kW power output has real site value and Nissan is well established." },
+   { "market": "Southeast Asia", "reason": "Pickup-dominated markets with strong Nissan presence; Thailand in particular is a major pickup market." },
+   { "market": "Africa", "reason": "Agricultural and small-business transport where the external power supply and electric range both reduce operating costs." }
+  ],
+  "export_notes": "Nissan has announced global export plans for the Frontier Pro, so check whether official distribution has reached your market before treating this as a parallel import — official channels would bring warranty and service. LHD confirmed; right-hand-drive availability should be verified given Nissan's strong RHD pickup markets. The plug-in hybrid needs no charging to function, running as a hybrid when the battery is depleted. Published dimensional data and battery capacity are not consistently available yet given the recent launch, so we obtain the build sheet.",
+  "rivals": ["Ford Ranger", "Toyota Hilux", "BYD Shark"],
+  "faqs": [
+   { "q": "Will Nissan support this pickup officially in my market?", "a": "Possibly, and that would change everything about the transaction. Nissan has publicly stated global export plans for the Frontier Pro, which is unusual for a China-built model. If official distribution has reached your market, you would get factory warranty and service — but you would also be competing with Nissan's own channel. We check the current status for your destination before quoting rather than assuming parallel import." },
+   { "q": "Is 800 Nm useful or just a headline number?", "a": "Genuinely useful. For a pickup, torque determines what it can tow and how it handles a full load on gradients, and 800 Nm is roughly double what a typical 2.5-litre diesel pickup produces. Electric motors also deliver it instantly rather than at a specific engine speed. For operators towing trailers or carrying heavy loads on poor roads, the difference is immediately noticeable." },
+   { "q": "What can the 6 kW power supply actually run?", "a": "Power tools, site lighting, welding equipment, refrigeration, cooking appliances — 6 kW covers most portable equipment a construction, agricultural or remote-site operator would otherwise need a generator for. For those buyers it removes the cost and hassle of carrying a separate generator, which is a concrete operational saving rather than a novelty feature." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://global.nissannews.com/en/releases/nissan-launches-all-new-frontier-pro-and-frontier-pro-phev-in-china",
+   "https://carnewschina.com/2025/10/30/nissans-first-china-built-global-pickup-frontier-pro-starts-pre-sale-from-24800-usd/"
+  ]
+ },
+ {
+  "brand_slug": "nissan",
+  "slug": "teana",
+  "model": "Nissan Teana",
+  "model_cn": "日产天籁",
+  "years": "2019–present",
+  "generation_note": "The Chinese Teana is closely related to the Nissan Altima sold in North America. China-specification cars include a lower-output base engine of around 142 hp alongside the VC-Turbo.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L VC-Turbo variable compression",
+    "power_kw": 185,
+    "power_ps": 252,
+    "torque_nm": 370,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0L naturally aspirated — China base",
+    "power_kw": 105,
+    "power_ps": 142,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   }
+  ],
+  "dimensions_mm": { "length": 4900, "width": 1850, "height": 1440, "wheelbase": 2825 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0L VC-Turbo — 252 hp, 370 Nm",
+   "2.0L naturally aspirated — around 142 hp"
+  ],
+  "highlights": [
+   { "title": "Variable compression engine", "desc": "The VC-Turbo physically changes its compression ratio while running, switching between efficiency and power. It is the only production engine that does this, and it is genuinely clever engineering." },
+   { "title": "252 hp in a comfortable sedan", "desc": "185 kW and 370 Nm gives performance well beyond the class norm, in a car otherwise tuned for comfort rather than sport." },
+   { "title": "Nissan's comfort reputation", "desc": "The Teana and Altima have long been known for seat comfort and ride quality above their price class — the qualities that matter for chauffeur and long-distance use." },
+   { "title": "Two engine tunes for different duties", "desc": "The 142 hp base engine suits taxi and fleet work with lower duty and running costs; the VC-Turbo serves private and executive buyers." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "17\" or 18\" wheels", "Mid-size sedan body"],
+   "interior": ["Central touchscreen", "Zero-gravity seats", "Leather upholstery (trim dependent)"],
+   "safety": ["Nissan ProPILOT (trim dependent)", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Teana is Nissan's mid-size sedan for China, closely related to the North American Altima. It offers the 2.0-litre VC-Turbo variable-compression engine producing 252 hp and 370 Nm, alongside a lower-output naturally aspirated 2.0-litre of around 142 hp specific to China, both through a CVT.\n\nNissan's long-standing strength in this class is comfort — the zero-gravity seats and ride quality have consistently been rated above the price point, which matters for chauffeur, executive fleet and long-distance private use. The two engine tunes cover different commercial situations: the base engine for taxi fleets where duty and fuel cost decide, the VC-Turbo for buyers who want performance. It is a China-market car, so parallel-export terms apply.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Executive and chauffeur sedan demand across the Gulf where Nissan is well established and comfort is valued." },
+   { "market": "Central Asia", "reason": "Large sedan preference with Japanese brands trusted; Chinese production undercuts Japanese-built alternatives." },
+   { "market": "Africa", "reason": "Government and corporate fleet demand where Nissan's reputation and ride comfort both matter." },
+   { "market": "Southeast Asia", "reason": "Corporate fleet and private demand with strong regional Nissan presence." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Teana is not documented. Nissan does not export the Chinese version officially, so parallel-export applies with no dealer warranty. Note the China-market base engine at around 142 hp is considerably less powerful than the VC-Turbo and is not offered in most other markets — a customer expecting Altima performance would be disappointed by it, so specify the engine explicitly. Nissan builds the Altima in North America, so compare origins if that is relevant to your destination.",
+  "rivals": ["Toyota Camry", "Honda Accord", "Chery Arrizo 8"],
+  "faqs": [
+   { "q": "What is a variable compression engine?", "a": "The VC-Turbo physically alters its compression ratio while running — high compression for efficiency at light load, low compression for power under boost. No other production engine does this. In practice it means a 2.0-litre that produces 252 hp when needed and consumes like a smaller engine when cruising. It is genuinely novel, though it also means more complex servicing than a conventional turbo." },
+   { "q": "Which engine should I order?", "a": "Depends on the buyer. The 142 hp naturally aspirated base engine suits taxi and fleet work — lower purchase cost, lower duty in markets taxing on power, simpler servicing. The 252 hp VC-Turbo suits private and executive buyers who want performance. Be explicit at order time, because a customer expecting Altima-level performance would be unhappy with the base engine." },
+   { "q": "Is the Teana the same as the Altima?", "a": "Closely related but not identical. They share the platform and much of the engineering, with the Teana tuned and equipped for Chinese preferences and offering a China-specific base engine. The North American Altima is built in Tennessee. If your customer specifically wants the Altima specification, sourcing from China will not deliver it exactly — we make that clear rather than treating the names as interchangeable." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://usa.nissannews.com/en-US/releases/2024-nissan-altima-specifications",
+   "https://en.wikipedia.org/wiki/Nissan_Teana"
+  ]
+ }
+]

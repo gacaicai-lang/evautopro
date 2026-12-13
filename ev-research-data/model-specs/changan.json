@@ -1,0 +1,441 @@
+[
+ {
+  "brand_slug": "changan",
+  "brand": "Changan",
+  "brand_cn": "长安",
+  "slug": "changan-cs75-plus",
+  "model": "Changan CS75 Plus",
+  "model_cn": "长安CS75PLUS",
+  "years": "2024–present",
+  "generation_note": "The CS75 Plus nameplate has run since 2019. The figures here are the all-new generation launched in September 2024 (Changan code C928), which is 60 mm longer and 45 mm wider than the car it replaces, on a 90 mm longer wheelbase. Earlier CS75 Plus units still moving through the export channel measure 4,710 × 1,865 × 1,700 mm on a 2,710 mm wheelbase and use a 140 kW / 300 Nm 1.5T — confirm which generation a quotation covers.",
+  "body": "Compact SUV",
+  "fuel": "ICE",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T Blue Whale petrol",
+    "power_kw": 141,
+    "power_ps": 192,
+    "torque_nm": 310,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "8-speed Aisin automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol — Ultra",
+    "power_kw": 171,
+    "power_ps": 232,
+    "torque_nm": 390,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": 7.3,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "8-speed Aisin automatic"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4770,
+   "width": 1910,
+   "height": 1695,
+   "wheelbase": 2800
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 141 kW, 310 Nm, 8-speed Aisin automatic",
+   "2.0T Ultra — 171 kW, 390 Nm, 7.3 s to 100 km/h (from December 2024)"
+  ],
+  "highlights": [
+   {
+    "title": "Changan's highest-volume SUV",
+    "desc": "The CS75 Plus is the model Changan sells most of, which means mature production, cheap parts and a car workshops across the developing world already know."
+   },
+   {
+    "title": "Aisin 8-speed automatic",
+    "desc": "A Japanese torque-converter automatic rather than a CVT or dual-clutch. More durable under heat and load, and easier for local workshops to service."
+   },
+   {
+    "title": "Blue Whale engine family",
+    "desc": "Changan's own turbo engine line, used across millions of vehicles. The 1.5T at 141 kW is strong for its displacement and keeps the car in favourable tax brackets."
+   },
+   {
+    "title": "We are an authorized Changan dealer",
+    "desc": "Unlike most models on this site, Changan is a brand we hold direct authorization for — factory invoicing, allocation priority and genuine warranty support."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "LED light-bar daytime running lights",
+    "Retractable power door handles",
+    "Illuminated front and rear emblems",
+    "R19 wheels"
+   ],
+   "interior": [
+    "10.25\" digital instrument cluster",
+    "14.6\" central touchscreen",
+    "12.3\" front passenger display",
+    "Zero-gravity front passenger seat with powered leg support"
+   ],
+   "safety": [
+    "L2 driver assistance with adaptive cruise control",
+    "Autonomous parking",
+    "Multiple airbags"
+   ]
+  },
+  "positioning": "The CS75 Plus is Changan's best-selling SUV and, since September 2024, an all-new car: 4,770 mm long on a 2,800 mm wheelbase, with a 141 kW 1.5-litre Blue Whale turbo producing 310 Nm. A 2.0-litre turbo with 171 kW and 390 Nm followed in December 2024 as the Ultra, quoted at 7.3 seconds to 100 km/h. Both drive the front wheels through an Aisin eight-speed torque-converter automatic.\n\nTwo things matter commercially. The Aisin torque-converter automatic avoids the dual-clutch and CVT durability questions that follow many rivals, and it is a gearbox local workshops already understand. And Changan is a brand we hold direct dealer authorization for, so this is factory-invoiced supply with allocation priority rather than parallel sourcing — a materially different proposition from most cars in this catalogue. Two generations of CS75 Plus are still circulating in the export channel, so confirm which one a quotation covers.",
+  "best_markets": [
+   {
+    "market": "Russia and the CIS",
+    "reason": "Changan is the top-selling Chinese brand in Russia and the CS75 Plus is a core volume model there."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Established Changan networks across the Gulf with strong mid-size SUV demand."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Changan has deep regional presence and the 8AT suits the long highway distances."
+   },
+   {
+    "market": "Africa",
+    "reason": "Growing Changan footprint with the naturally straightforward mechanicals suiting local servicing."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed per batch. As an authorized Changan dealer we supply this model with factory-traceable invoicing and genuine warranty documentation rather than through the parallel channel — which is the main reason to source it through us. Check the generation on the build sheet: the September 2024 car is 4,770 mm on a 2,800 mm wheelbase, while stock built before it is 4,710 mm on a 2,710 mm wheelbase with a slightly weaker 1.5T. Both generations are front-wheel drive only.",
+  "rivals": [
+   "Haval H6",
+   "Chery Tiggo 8",
+   "Geely Atlas"
+  ],
+  "faqs": [
+   {
+    "q": "What does your Changan authorization actually give me?",
+    "a": "Factory-traceable invoicing, allocation priority when supply is tight, and genuine warranty documentation for your market. With a parallel-imported car none of that exists. For a dealer building a long-term business rather than doing one container, the difference shows up in warranty claims, parts access and how the manufacturer treats your orders when demand exceeds supply."
+   },
+   {
+    "q": "Is the Aisin transmission worth paying attention to?",
+    "a": "Yes. It is a Japanese-designed torque-converter 8-speed rather than a CVT or dual-clutch. In markets with heat, heavy traffic or towing, torque-converter automatics last longer and local workshops know how to service them. Buyers who have had poor experiences with CVTs specifically ask about this, and it is a genuine advantage worth raising."
+   },
+   {
+    "q": "Which engine should I order?",
+    "a": "The 1.5T at 141 kW and 310 Nm is the volume choice and adequate for most use, with lower duty in markets taxing on displacement. The 2.0T Ultra at 171 kW and 390 Nm, added in December 2024 and quoted at 7.3 seconds to 100 km/h, suits the Gulf and Central Asia where sustained highway speeds with air conditioning at full load demand the extra headroom. Both use the same Aisin eight-speed automatic and both are front-wheel drive."
+   }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://carnewschina.com/2024/09/24/new-changan-cs75-plus-enters-china-as-ice-suv-for-17750-usd/",
+   "https://carnewschina.com/2024/12/16/4th-gen-changan-cs75-plus-ultra-gasoline-powered-suv-official-images-revealed/",
+   "https://en.wikipedia.org/wiki/Changan_CS75"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "changan",
+  "brand": "Changan",
+  "brand_cn": "长安",
+  "slug": "changan-uni-k",
+  "model": "Changan UNI-K",
+  "model_cn": "长安UNI-K",
+  "years": "2020–present",
+  "generation_note": "The iDD plug-in hybrid was introduced in January 2022 with a 30.74 kWh pack and 130 km of NEDC electric range; the 2023 model year is listed with a 28.4 kWh CATL pack, 117 km CLTC / 135 km NEDC and a six-speed dual-clutch gearbox, and CarNewsChina's database now shows those trims as end-of-life. Confirm the model year and pack before quoting the iDD.",
+  "body": "Mid-size SUV",
+  "fuel": "ICE / PHEV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 171,
+    "power_ps": 232,
+    "torque_nm": 390,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "PHEV",
+    "label": "1.5T iDD plug-in hybrid — 125 kW petrol plus 85 kW motor",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 30.74,
+    "range_km": null,
+    "range_standard": "NEDC",
+    "electric_range_km": 130,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "3-speed DCT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4865,
+   "width": 1948,
+   "height": 1700,
+   "wheelbase": 2890
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0T — 171 kW, 390 Nm, 8-speed automatic, front- or four-wheel drive",
+   "iDD plug-in hybrid — 1.5T, 30.74 kWh, 130 km NEDC electric"
+  ],
+  "highlights": [
+   {
+    "title": "Changan's flagship SUV",
+    "desc": "At 4,865 mm on a 2,890 mm wheelbase the UNI-K is the largest SUV in Changan's mainstream range, with presence that suits executive and government fleet use."
+   },
+   {
+    "title": "Plug-in hybrid available",
+    "desc": "The iDD pairs a 125 kW 1.5-litre turbo with an 85 kW motor and a 30.74 kWh battery for 130 km of NEDC electric range and a quoted 1,100 km combined, plus 3.3 kW of external power output. It cuts running costs without requiring any charging network."
+   },
+   {
+    "title": "Distinctive UNI design language",
+    "desc": "The borderless grille and angular styling make it visually unmistakable — genuinely useful in markets where an SUV is a statement purchase."
+   },
+   {
+    "title": "Authorized dealer supply",
+    "desc": "Changan is a brand we hold direct authorization for, so this is factory-invoiced with warranty documentation rather than parallel-sourced."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Borderless grille",
+    "20\" wheels (trim dependent)",
+    "Panoramic sunroof",
+    "Roof rails"
+   ],
+   "interior": [
+    "Triple-screen dashboard",
+    "Leather upholstery",
+    "Ventilated seats (trim dependent)",
+    "3.3 kW external power output (iDD)"
+   ],
+   "safety": [
+    "Level 2 driver assistance",
+    "All-wheel drive available",
+    "360-degree camera"
+   ]
+  },
+  "positioning": "The UNI-K is Changan's largest mainstream SUV — 4,865 mm on a 2,890 mm wheelbase, powered by a 171 kW 2.0-litre turbo producing 390 Nm through an Aisin eight-speed automatic, with front-wheel drive standard and four-wheel drive offered. The iDD plug-in hybrid pairs a 125 kW 1.5-litre turbo with an 85 kW motor and a 30.74 kWh battery for 130 km of NEDC electric range and a quoted 1,100 km combined. Changan does not publish a combined system output for the iDD, so we do not quote one.\n\nIts appeal is size and presence at a price well below equivalent Japanese or Korean SUVs, with the borderless-grille UNI styling that makes it visually memorable. The plug-in hybrid is the version to lead with where fuel costs decide, since it runs as a hybrid once the battery is empty and needs no charging infrastructure. As an authorized Changan dealer we supply it with factory invoicing and genuine warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Middle East",
+    "reason": "Large SUV demand in the Gulf where presence matters and Changan has established dealer networks."
+   },
+   {
+    "market": "Russia and the CIS",
+    "reason": "Changan is the leading Chinese brand there and large SUVs suit the roads and the buyer preference."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Flagship SUV demand with all-wheel drive useful in winter and long intercity distances."
+   },
+   {
+    "market": "Africa",
+    "reason": "Government and corporate fleet demand where size and equipment level carry weight."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed per batch. Supplied through our Changan dealer authorization with factory-traceable invoicing and warranty documentation. The 2.0T is offered in front-wheel and four-wheel drive; the iDD is front-wheel drive only. The iDD runs as a hybrid when the battery is depleted, so it works with no charging infrastructure, and its charge port is GB/T on China-market cars. Changan publishes engine and motor outputs for the iDD separately and no combined system figure, and the pack changed size between model years — get the build sheet before quoting a specific number.",
+  "rivals": [
+   "Haval H9",
+   "Chery Tiggo 9",
+   "Toyota Highlander"
+  ],
+  "faqs": [
+   {
+    "q": "Petrol or the iDD plug-in hybrid?",
+    "a": "The iDD where fuel costs matter: a 125 kW 1.5-litre turbo with an 85 kW motor and a 30.74 kWh battery gives 130 km of NEDC electric range and a quoted 1,100 km combined, and it runs as a normal hybrid once the battery is empty, so no charging infrastructure is required. Changan has not published a combined system output for it and we will not quote one. The plain 2.0T at 171 kW and 390 Nm is cheaper to land and simpler to service, which suits markets where capital cost decides."
+   },
+   {
+    "q": "How does the UNI-K compare with the CS75 Plus?",
+    "a": "The UNI-K is the larger car at 4,865 mm on a 2,890 mm wheelbase, against 4,770 mm and 2,800 mm for the 2024 CS75 Plus, and it sits a class above it in Changan's range with more equipment and the distinctive UNI styling. The CS75 Plus is the volume seller at a lower price and the easier car to service. For fleet buyers the CS75 Plus usually makes more sense; for executive or private buyers who want presence, the UNI-K. Both come under the same dealer authorization."
+   },
+   {
+    "q": "Does authorization change the warranty position?",
+    "a": "Substantially. Because we are an authorized Changan dealer, units come with factory-traceable invoicing and genuine warranty documentation that can be honoured in markets where Changan operates. A parallel-imported car has none of that. It also means allocation priority when factory supply is constrained, which matters more than people expect during peak demand."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Changan_UNI-K",
+   "https://data.carnewschina.com/database/changan/changan-uni-k-idd/2023/params",
+   "https://www.changan.com.cn/"
+  ],
+  "official_export_status": "official"
+ },
+ {
+  "brand_slug": "changan",
+  "brand": "Changan",
+  "brand_cn": "长安",
+  "slug": "changan-uni-z",
+  "model": "Changan UNI-Z",
+  "model_cn": "长安UNI-Z",
+  "years": "2024–present",
+  "generation_note": "The UNI-Z is a rebadged and facelifted Oshan Z6, which Changan sold from 2022 to 2024 and which the UNI-Z replaced in March 2024. In China the UNI-Z is offered only as a plug-in hybrid; the 1.5T and 2.0T petrol engines below are the Oshan Z6 units the car inherits. Changan lists the UNI-Z PHEV at 4,730 mm long and 1,660 mm tall (1,680 mm on the trims with 20-inch wheels), while Wikipedia's shared Oshan Z6 infobox gives 4,699 mm. The same car is assembled in Nizhny Novgorod, Russia as the Volga K40.",
+  "body": "Compact SUV",
+  "fuel": "PHEV / petrol",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "1.5 L New Blue Whale plug-in hybrid — 18.4 kWh LFP",
+    "power_kw": 158,
+    "power_ps": 215,
+    "torque_nm": 330,
+    "battery_kwh": 18.4,
+    "range_km": 1200,
+    "range_standard": "CLTC",
+    "electric_range_km": 125,
+    "accel_0_100_s": 7.4,
+    "top_speed_kmh": 180,
+    "drive": "FWD",
+    "transmission": "E-CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 140,
+    "power_ps": 191,
+    "torque_nm": 300,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 174,
+    "power_ps": 236,
+    "torque_nm": 390,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": {
+   "length": 4730,
+   "width": 1890,
+   "height": 1660,
+   "wheelbase": 2795
+  },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "125KM plug-in hybrid — 18.4 kWh, 125 km CLTC electric, 1,200 km combined",
+   "1.5T petrol — 140 kW, 300 Nm, 7-speed DCT",
+   "2.0T petrol — 174 kW, 390 Nm, 7-speed DCT"
+  ],
+  "highlights": [
+   {
+    "title": "Long wheelbase for its length",
+    "desc": "2,795 mm between the axles on a 4,730 mm body means interior space above what the exterior dimensions suggest, with 638 litres of boot space behind the rear seats — the measures family buyers actually care about."
+   },
+   {
+    "title": "Plug-in hybrid in China, petrol elsewhere",
+    "desc": "The China-market UNI-Z is a 158 kW plug-in hybrid rated 125 km CLTC on electricity and 1,200 km combined. The 1.5T and 2.0T petrol engines it inherits from the Oshan Z6 cover markets with no charging network or duty rules that favour combustion."
+   },
+   {
+    "title": "UNI design family",
+    "desc": "Shares the distinctive borderless-grille styling with the UNI-K and UNI-T, which gives Changan's range a coherent and recognisable look."
+   },
+   {
+    "title": "Authorized dealer supply",
+    "desc": "Factory-invoiced through our Changan authorization rather than parallel-sourced, with genuine warranty documentation."
+   }
+  ],
+  "equipment": {
+   "exterior": [
+    "Borderless grille",
+    "19\" or 20\" wheels",
+    "LED headlights",
+    "Panoramic sunroof (trim dependent)"
+   ],
+   "interior": [
+    "14.6\" central touchscreen",
+    "10.2\" digital instrument cluster",
+    "Leatherette upholstery",
+    "Multi-function steering wheel"
+   ],
+   "safety": [
+    "Tianshu vision-based driver assistance (2026 upper trims)",
+    "Reversing camera",
+    "Multiple airbags"
+   ]
+  },
+  "positioning": "The UNI-Z is Changan's compact SUV in the UNI design family, a rebadged and facelifted Oshan Z6 that took over the nameplate in 2024. In China it is sold only as a plug-in hybrid: a 1.5-litre New Blue Whale engine with a 158 kW motor and an 18.4 kWh LFP battery, rated 125 km CLTC on electricity alone, 1,200 km combined and 7.4 seconds to 100 km/h. The petrol 1.5T and 2.0T engines listed here are the Oshan Z6 units the car inherits, at 140 kW / 300 Nm and 174 kW / 390 Nm, both through a seven-speed dual-clutch gearbox.\n\nAt 4,730 mm on a 2,795 mm wheelbase it puts most of its length into the cabin, and the UNI styling gives it identity in a segment where rivals look interchangeable. The same car is assembled in Russia as the Volga K40, which says where the export volume goes. Supplied through our Changan dealer authorization with factory invoicing and warranty documentation.",
+  "best_markets": [
+   {
+    "market": "Russia and the CIS",
+    "reason": "Changan's strongest export region, where compact SUVs are the core segment — and the same car is assembled locally as the Volga K40, so brand familiarity already exists."
+   },
+   {
+    "market": "Middle East",
+    "reason": "Established Changan dealer networks and strong SUV demand; the 2.0T suits highway heat."
+   },
+   {
+    "market": "Central Asia",
+    "reason": "Compact SUV demand with Changan's regional presence supporting parts and service."
+   },
+   {
+    "market": "Latin America",
+    "reason": "Growing Changan presence and compact SUVs are a volume segment across the region."
+   }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability should be confirmed per batch. Supplied through our Changan authorization with factory-traceable invoicing. Note that the China-market UNI-Z is a plug-in hybrid only — the 1.5T and 2.0T petrol engines come from the Oshan Z6 it replaced, so specify which build a quotation covers. The hybrid charges on a GB/T port at up to 26 kW DC. The same vehicle is assembled in Nizhny Novgorod as the Volga K40, which matters if you are quoting Russia or the neighbouring CIS markets.",
+  "rivals": [
+   "Chery Tiggo 7",
+   "Haval Jolion",
+   "Geely Coolray"
+  ],
+  "faqs": [
+   {
+    "q": "How is the UNI-Z different from the CS75 Plus?",
+    "a": "They are close in size and the current CS75 Plus is now the bigger car: 4,770 mm on a 2,800 mm wheelbase against the UNI-Z's 4,730 mm and 2,795 mm. The real difference is the powertrain. The CS75 Plus is a petrol SUV with an Aisin eight-speed automatic; the China-market UNI-Z is a plug-in hybrid with an e-CVT, so it is the one to quote where fuel prices or NEV incentives decide. The CS75 Plus is also the older, higher-volume nameplate with broader recognition."
+   },
+   {
+    "q": "Is the UNI-Z a petrol car or a plug-in hybrid?",
+    "a": "In China it is a plug-in hybrid only. The UNI-Z replaced the Oshan Z6 in March 2024 and Changan sells it with a 1.5-litre engine, a 158 kW motor and an 18.4 kWh LFP battery — 125 km CLTC on electricity, 1,200 km combined, and DC charging at up to 26 kW. The 1.5T and 2.0T petrol engines shown here are the Oshan Z6 units the car is based on, and they are what petrol markets see. Tell us which one your customers want before we quote, because they are different builds."
+   },
+   {
+    "q": "Which engine for my market?",
+    "a": "For the petrol car, the 1.5T at 140 kW and 300 Nm where duty is calculated on displacement or where landed cost decides; the 2.0T at 174 kW and 390 Nm where customers drive long distances at speed, particularly the Gulf and Central Asia where air conditioning runs at full load and the extra headroom is genuinely used. Both use the same seven-speed dual-clutch gearbox. Where fuel is expensive and buyers can charge at home, the plug-in hybrid is the stronger proposition."
+   }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Changan_UNI-Z",
+   "https://data.carnewschina.com/database/changan/changan-uni-z/2025/params",
+   "https://www.changan.com.cn/"
+  ],
+  "official_export_status": "official"
+ }
+]

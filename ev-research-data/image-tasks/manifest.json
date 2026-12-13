@@ -1,0 +1,5307 @@
+{
+ "version": 2,
+ "target_dir": "public/images/vehicles/",
+ "naming": "evautopro-{model-slug}-01.webp (exterior), evautopro-{model-slug}-console-01.webp (interior)",
+ "status_values": [
+  "todo",
+  "in_progress",
+  "done",
+  "blocked"
+ ],
+ "owners": [
+  "codex",
+  "claude"
+ ],
+ "total": 165,
+ "tasks": [
+  {
+   "id": "changan/changan-cs75-plus",
+   "brand": "changan",
+   "brand_name": "Changan",
+   "slug": "changan-cs75-plus",
+   "model": "Changan CS75 Plus",
+   "body": "Compact SUV",
+   "page": "/brands/changan/changan-cs75-plus/",
+   "priority": "P0",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-changan-cs75-plus-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-changan-cs75-plus-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-changan-cs75-plus-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "changan/changan-uni-k",
+   "brand": "changan",
+   "brand_name": "Changan",
+   "slug": "changan-uni-k",
+   "model": "Changan UNI-K",
+   "body": "Mid-size SUV",
+   "page": "/brands/changan/changan-uni-k/",
+   "priority": "P0",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-changan-uni-k-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-changan-uni-k-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-changan-uni-k-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "changan/changan-uni-z",
+   "brand": "changan",
+   "brand_name": "Changan",
+   "slug": "changan-uni-z",
+   "model": "Changan UNI-Z",
+   "body": "Compact SUV",
+   "page": "/brands/changan/changan-uni-z/",
+   "priority": "P0",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-changan-uni-z-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-changan-uni-z-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-changan-uni-z-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "deepal/deepal-l07",
+   "brand": "deepal",
+   "brand_name": "Deepal",
+   "slug": "deepal-l07",
+   "model": "Deepal L07",
+   "body": "Mid-size sedan",
+   "page": "/brands/deepal/deepal-l07/",
+   "priority": "P0",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-deepal-l07-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-deepal-l07-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-deepal-l07-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "deepal/deepal-sl03",
+   "brand": "deepal",
+   "brand_name": "Deepal",
+   "slug": "deepal-sl03",
+   "model": "Deepal SL03",
+   "body": "Coupé sedan",
+   "page": "/brands/deepal/deepal-sl03/",
+   "priority": "P0",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-deepal-sl03-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-deepal-sl03-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-deepal-sl03-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "qiyuan/nevo-a05",
+   "brand": "qiyuan",
+   "brand_name": "Qiyuan",
+   "slug": "nevo-a05",
+   "model": "Changan Nevo A05",
+   "body": "Compact sedan",
+   "page": "/brands/qiyuan/nevo-a05/",
+   "priority": "P0",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-nevo-a05-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-nevo-a05-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-nevo-a05-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "qiyuan/nevo-q07",
+   "brand": "qiyuan",
+   "brand_name": "Qiyuan",
+   "slug": "nevo-q07",
+   "model": "Changan Nevo Q07",
+   "body": "Mid-size SUV",
+   "page": "/brands/qiyuan/nevo-q07/",
+   "priority": "P0",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-nevo-q07-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-nevo-q07-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-nevo-q07-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd/atto-3",
+   "brand": "byd",
+   "brand_name": "BYD",
+   "slug": "atto-3",
+   "model": "BYD Atto 3",
+   "body": "Compact SUV",
+   "page": "/brands/byd/atto-3/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-atto-3-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-atto-3-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-atto-3-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd/dolphin",
+   "brand": "byd",
+   "brand_name": "BYD",
+   "slug": "dolphin",
+   "model": "BYD Dolphin",
+   "body": "Compact hatchback",
+   "page": "/brands/byd/dolphin/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-dolphin-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-dolphin-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-dolphin-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd/han",
+   "brand": "byd",
+   "brand_name": "BYD",
+   "slug": "han",
+   "model": "BYD Han",
+   "body": "Full-size / executive sedan",
+   "page": "/brands/byd/han/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-han-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-han-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-han-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd/seal",
+   "brand": "byd",
+   "brand_name": "BYD",
+   "slug": "seal",
+   "model": "BYD Seal",
+   "body": "Mid-size sedan",
+   "page": "/brands/byd/seal/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-seal-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-seal-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-seal-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd/shark",
+   "brand": "byd",
+   "brand_name": "BYD",
+   "slug": "shark",
+   "model": "BYD Shark",
+   "body": "Pickup truck",
+   "page": "/brands/byd/shark/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-shark-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-shark-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-shark-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chery/arrizo-8",
+   "brand": "chery",
+   "brand_name": "Chery",
+   "slug": "arrizo-8",
+   "model": "Chery Arrizo 8",
+   "body": "Mid-size sedan",
+   "page": "/brands/chery/arrizo-8/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-arrizo-8-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-arrizo-8-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-arrizo-8-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chery/fulwin-a8l",
+   "brand": "chery",
+   "brand_name": "Chery",
+   "slug": "fulwin-a8l",
+   "model": "Chery Fulwin A8L",
+   "body": "Sedan",
+   "page": "/brands/chery/fulwin-a8l/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-fulwin-a8l-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-fulwin-a8l-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-fulwin-a8l-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chery/tiggo-7",
+   "brand": "chery",
+   "brand_name": "Chery",
+   "slug": "tiggo-7",
+   "model": "Chery Tiggo 7",
+   "body": "Compact SUV",
+   "page": "/brands/chery/tiggo-7/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-tiggo-7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-tiggo-7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-tiggo-7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chery/tiggo-8",
+   "brand": "chery",
+   "brand_name": "Chery",
+   "slug": "tiggo-8",
+   "model": "Chery Tiggo 8",
+   "body": "Mid-size SUV (5- or 7-seat)",
+   "page": "/brands/chery/tiggo-8/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-tiggo-8-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-tiggo-8-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-tiggo-8-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chery/tiggo-9",
+   "brand": "chery",
+   "brand_name": "Chery",
+   "slug": "tiggo-9",
+   "model": "Chery Tiggo 9",
+   "body": "Mid-to-large SUV",
+   "page": "/brands/chery/tiggo-9/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-tiggo-9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-tiggo-9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-tiggo-9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "geely/geely-boyue-pro",
+   "brand": "geely",
+   "brand_name": "Geely",
+   "slug": "geely-boyue-pro",
+   "model": "Geely Boyue Pro",
+   "body": "Compact SUV",
+   "page": "/brands/geely/geely-boyue-pro/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-geely-boyue-pro-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-geely-boyue-pro-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-geely-boyue-pro-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "geely/geely-geometry-c",
+   "brand": "geely",
+   "brand_name": "Geely",
+   "slug": "geely-geometry-c",
+   "model": "Geometry C",
+   "body": "Compact electric SUV",
+   "page": "/brands/geely/geely-geometry-c/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-geely-geometry-c-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-geely-geometry-c-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-geely-geometry-c-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "geely/geely-okavango",
+   "brand": "geely",
+   "brand_name": "Geely",
+   "slug": "geely-okavango",
+   "model": "Geely Okavango",
+   "body": "Mid-size seven-seat SUV",
+   "page": "/brands/geely/geely-okavango/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-geely-okavango-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-geely-okavango-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-geely-okavango-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "haval/dargo",
+   "brand": "haval",
+   "brand_name": "Haval",
+   "slug": "dargo",
+   "model": "Haval Dargo",
+   "body": "Compact crossover SUV",
+   "page": "/brands/haval/dargo/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-dargo-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-dargo-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-dargo-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "haval/h6",
+   "brand": "haval",
+   "brand_name": "Haval",
+   "slug": "h6",
+   "model": "Haval H6",
+   "body": "Compact / mid-size SUV",
+   "page": "/brands/haval/h6/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-h6-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-h6-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-h6-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "haval/h9",
+   "brand": "haval",
+   "brand_name": "Haval",
+   "slug": "h9",
+   "model": "Haval H9",
+   "body": "Large body-on-frame (ladder-frame) SUV",
+   "page": "/brands/haval/h9/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-h9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-h9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-h9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "haval/jolion",
+   "brand": "haval",
+   "brand_name": "Haval",
+   "slug": "jolion",
+   "model": "Haval Jolion",
+   "body": "Compact SUV",
+   "page": "/brands/haval/jolion/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-jolion-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-jolion-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-jolion-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "haval/raptor",
+   "brand": "haval",
+   "brand_name": "Haval",
+   "slug": "raptor",
+   "model": "Haval Raptor",
+   "body": "Compact SUV (longer Raptor Plus is mid-size)",
+   "page": "/brands/haval/raptor/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-raptor-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-raptor-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-raptor-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "saic/maxus-t60",
+   "brand": "saic",
+   "brand_name": "SAIC",
+   "slug": "maxus-t60",
+   "model": "Maxus T60 / T90",
+   "body": "Pickup",
+   "page": "/brands/saic/maxus-t60/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-maxus-t60-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-maxus-t60-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-maxus-t60-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "saic/maxus-v80",
+   "brand": "saic",
+   "brand_name": "SAIC",
+   "slug": "maxus-v80",
+   "model": "Maxus V80 / Deliver 9",
+   "body": "Panel van",
+   "page": "/brands/saic/maxus-v80/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-maxus-v80-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-maxus-v80-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-maxus-v80-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "saic/mg-hs",
+   "brand": "saic",
+   "brand_name": "SAIC",
+   "slug": "mg-hs",
+   "model": "MG HS",
+   "body": "Mid-size SUV",
+   "page": "/brands/saic/mg-hs/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mg-hs-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mg-hs-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mg-hs-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "saic/mg-zs",
+   "brand": "saic",
+   "brand_name": "SAIC",
+   "slug": "mg-zs",
+   "model": "MG ZS",
+   "body": "Compact SUV",
+   "page": "/brands/saic/mg-zs/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mg-zs-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mg-zs-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mg-zs-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "saic/mg4-ev",
+   "brand": "saic",
+   "brand_name": "SAIC",
+   "slug": "mg4-ev",
+   "model": "MG4 EV",
+   "body": "Compact hatchback",
+   "page": "/brands/saic/mg4-ev/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mg4-ev-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mg4-ev-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mg4-ev-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "volkswagen/volkswagen-passat-pro",
+   "brand": "volkswagen",
+   "brand_name": "Volkswagen",
+   "slug": "volkswagen-passat-pro",
+   "model": "Volkswagen Passat Pro",
+   "body": "Full-size sedan",
+   "page": "/brands/volkswagen/volkswagen-passat-pro/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-volkswagen-passat-pro-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-volkswagen-passat-pro-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-volkswagen-passat-pro-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "volkswagen/volkswagen-sagitar",
+   "brand": "volkswagen",
+   "brand_name": "Volkswagen",
+   "slug": "volkswagen-sagitar",
+   "model": "Volkswagen Sagitar",
+   "body": "Compact sedan",
+   "page": "/brands/volkswagen/volkswagen-sagitar/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-volkswagen-sagitar-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-volkswagen-sagitar-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-volkswagen-sagitar-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "volkswagen/volkswagen-teramont-pro",
+   "brand": "volkswagen",
+   "brand_name": "Volkswagen",
+   "slug": "volkswagen-teramont-pro",
+   "model": "Volkswagen Teramont Pro",
+   "body": "Full-size seven-seat SUV",
+   "page": "/brands/volkswagen/volkswagen-teramont-pro/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-volkswagen-teramont-pro-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-volkswagen-teramont-pro-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-volkswagen-teramont-pro-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "volkswagen/volkswagen-tiguan-l-pro",
+   "brand": "volkswagen",
+   "brand_name": "Volkswagen",
+   "slug": "volkswagen-tiguan-l-pro",
+   "model": "Volkswagen Tiguan L Pro",
+   "body": "Mid-size SUV",
+   "page": "/brands/volkswagen/volkswagen-tiguan-l-pro/",
+   "priority": "P1",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-volkswagen-tiguan-l-pro-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-volkswagen-tiguan-l-pro-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-volkswagen-tiguan-l-pro-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aion/es",
+   "brand": "aion",
+   "brand_name": "Aion",
+   "slug": "es",
+   "model": "Aion ES",
+   "body": "Compact sedan",
+   "page": "/brands/aion/es/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-es-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-es-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-es-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aion/hyptec-ht",
+   "brand": "aion",
+   "brand_name": "Aion",
+   "slug": "hyptec-ht",
+   "model": "Hyptec HT",
+   "body": "Mid-size SUV",
+   "page": "/brands/aion/hyptec-ht/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-hyptec-ht-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-hyptec-ht-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-hyptec-ht-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aion/s",
+   "brand": "aion",
+   "brand_name": "Aion",
+   "slug": "s",
+   "model": "Aion S / S Plus",
+   "body": "Compact sedan",
+   "page": "/brands/aion/s/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-s-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-s-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-s-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aion/v",
+   "brand": "aion",
+   "brand_name": "Aion",
+   "slug": "v",
+   "model": "Aion V",
+   "body": "Mid-size SUV",
+   "page": "/brands/aion/v/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-v-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-v-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-v-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aion/y",
+   "brand": "aion",
+   "brand_name": "Aion",
+   "slug": "y",
+   "model": "Aion Y / Y Plus",
+   "body": "Compact SUV",
+   "page": "/brands/aion/y/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-y-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-y-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-y-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aito/m5",
+   "brand": "aito",
+   "brand_name": "AITO",
+   "slug": "m5",
+   "model": "AITO M5",
+   "body": "Mid-size SUV",
+   "page": "/brands/aito/m5/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-m5-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-m5-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-m5-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aito/m7",
+   "brand": "aito",
+   "brand_name": "AITO",
+   "slug": "m7",
+   "model": "AITO M7",
+   "body": "Mid-size 5/6-seat SUV",
+   "page": "/brands/aito/m7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-m7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-m7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-m7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aito/m8",
+   "brand": "aito",
+   "brand_name": "AITO",
+   "slug": "m8",
+   "model": "AITO M8",
+   "body": "Full-size SUV",
+   "page": "/brands/aito/m8/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-m8-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-m8-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-m8-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "aito/m9",
+   "brand": "aito",
+   "brand_name": "AITO",
+   "slug": "m9",
+   "model": "AITO M9",
+   "body": "Full-size flagship SUV",
+   "page": "/brands/aito/m9/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-m9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-m9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-m9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "audi/a4l",
+   "brand": "audi",
+   "brand_name": "Audi",
+   "slug": "a4l",
+   "model": "Audi A4L / A5L",
+   "body": "Mid-size sedan",
+   "page": "/brands/audi/a4l/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-a4l-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-a4l-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-a4l-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "audi/a6l",
+   "brand": "audi",
+   "brand_name": "Audi",
+   "slug": "a6l",
+   "model": "Audi A6L",
+   "body": "Executive sedan",
+   "page": "/brands/audi/a6l/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-a6l-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-a6l-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-a6l-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "audi/a7l",
+   "brand": "audi",
+   "brand_name": "Audi",
+   "slug": "a7l",
+   "model": "Audi A7L",
+   "body": "Executive sedan",
+   "page": "/brands/audi/a7l/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-a7l-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-a7l-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-a7l-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "audi/e5-sportback",
+   "brand": "audi",
+   "brand_name": "Audi",
+   "slug": "e5-sportback",
+   "model": "AUDI E5 Sportback",
+   "body": "Mid-size sportback",
+   "page": "/brands/audi/e5-sportback/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-e5-sportback-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-e5-sportback-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-e5-sportback-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "audi/q5l",
+   "brand": "audi",
+   "brand_name": "Audi",
+   "slug": "q5l",
+   "model": "Audi Q5L",
+   "body": "Mid-size SUV",
+   "page": "/brands/audi/q5l/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-q5l-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-q5l-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-q5l-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "audi/q6l-e-tron",
+   "brand": "audi",
+   "brand_name": "Audi",
+   "slug": "q6l-e-tron",
+   "model": "Audi Q6L e-tron",
+   "body": "Mid-size SUV",
+   "page": "/brands/audi/q6l-e-tron/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-q6l-e-tron-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-q6l-e-tron-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-q6l-e-tron-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "avatr/06",
+   "brand": "avatr",
+   "brand_name": "AVATR",
+   "slug": "06",
+   "model": "Avatr 06",
+   "body": "Mid-size sedan",
+   "page": "/brands/avatr/06/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-06-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-06-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-06-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "avatr/07",
+   "brand": "avatr",
+   "brand_name": "AVATR",
+   "slug": "07",
+   "model": "Avatr 07",
+   "body": "Mid-size SUV",
+   "page": "/brands/avatr/07/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-07-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-07-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-07-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "avatr/11",
+   "brand": "avatr",
+   "brand_name": "AVATR",
+   "slug": "11",
+   "model": "Avatr 11",
+   "body": "Mid-size SUV coupe",
+   "page": "/brands/avatr/11/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-11-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-11-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-11-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "avatr/12",
+   "brand": "avatr",
+   "brand_name": "AVATR",
+   "slug": "12",
+   "model": "Avatr 12",
+   "body": "Full-size sedan",
+   "page": "/brands/avatr/12/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-12-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-12-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-12-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "bmw/3-series-li",
+   "brand": "bmw",
+   "brand_name": "BMW",
+   "slug": "3-series-li",
+   "model": "BMW 3 Series Li",
+   "body": "Mid-size sedan",
+   "page": "/brands/bmw/3-series-li/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-3-series-li-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-3-series-li-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-3-series-li-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "bmw/5-series-li",
+   "brand": "bmw",
+   "brand_name": "BMW",
+   "slug": "5-series-li",
+   "model": "BMW 5 Series Li",
+   "body": "Executive sedan",
+   "page": "/brands/bmw/5-series-li/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-5-series-li-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-5-series-li-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-5-series-li-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "bmw/i3",
+   "brand": "bmw",
+   "brand_name": "BMW",
+   "slug": "i3",
+   "model": "BMW i3",
+   "body": "Mid-size electric sedan",
+   "page": "/brands/bmw/i3/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-i3-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-i3-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-i3-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "bmw/ix3",
+   "brand": "bmw",
+   "brand_name": "BMW",
+   "slug": "ix3",
+   "model": "BMW iX3",
+   "body": "Mid-size SUV",
+   "page": "/brands/bmw/ix3/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-ix3-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-ix3-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-ix3-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "bmw/x1-li",
+   "brand": "bmw",
+   "brand_name": "BMW",
+   "slug": "x1-li",
+   "model": "BMW X1 Li",
+   "body": "Compact SUV",
+   "page": "/brands/bmw/x1-li/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-x1-li-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-x1-li-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-x1-li-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "bmw/x3-li",
+   "brand": "bmw",
+   "brand_name": "BMW",
+   "slug": "x3-li",
+   "model": "BMW X3 Li",
+   "body": "Mid-size SUV",
+   "page": "/brands/bmw/x3-li/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-x3-li-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-x3-li-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-x3-li-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "buick/electra-e5",
+   "brand": "buick",
+   "brand_name": "Buick",
+   "slug": "electra-e5",
+   "model": "Buick Electra E5",
+   "body": "Mid-size SUV",
+   "page": "/brands/buick/electra-e5/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-electra-e5-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-electra-e5-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-electra-e5-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "buick/envision",
+   "brand": "buick",
+   "brand_name": "Buick",
+   "slug": "envision",
+   "model": "Buick Envision / Envision S",
+   "body": "Mid-size SUV",
+   "page": "/brands/buick/envision/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-envision-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-envision-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-envision-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "buick/excelle",
+   "brand": "buick",
+   "brand_name": "Buick",
+   "slug": "excelle",
+   "model": "Buick Excelle",
+   "body": "Compact sedan",
+   "page": "/brands/buick/excelle/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-excelle-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-excelle-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-excelle-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "buick/gl8",
+   "brand": "buick",
+   "brand_name": "Buick",
+   "slug": "gl8",
+   "model": "Buick GL8",
+   "body": "Full-size MPV",
+   "page": "/brands/buick/gl8/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-gl8-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-gl8-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-gl8-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "buick/regal",
+   "brand": "buick",
+   "brand_name": "Buick",
+   "slug": "regal",
+   "model": "Buick Regal",
+   "body": "Mid-size sedan",
+   "page": "/brands/buick/regal/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-regal-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-regal-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-regal-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd-leopard/bao-5",
+   "brand": "byd-leopard",
+   "brand_name": "BYD Leopard",
+   "slug": "bao-5",
+   "model": "Bao 5",
+   "body": "Mid-size off-road SUV",
+   "page": "/brands/byd-leopard/bao-5/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-bao-5-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-bao-5-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-bao-5-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd-leopard/bao-8",
+   "brand": "byd-leopard",
+   "brand_name": "BYD Leopard",
+   "slug": "bao-8",
+   "model": "Bao 8",
+   "body": "Full-size off-road SUV",
+   "page": "/brands/byd-leopard/bao-8/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-bao-8-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-bao-8-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-bao-8-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd-leopard/tai-7",
+   "brand": "byd-leopard",
+   "brand_name": "BYD Leopard",
+   "slug": "tai-7",
+   "model": "Tai 7",
+   "body": "Mid-size SUV",
+   "page": "/brands/byd-leopard/tai-7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-tai-7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-tai-7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-tai-7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "byd-leopard/titanium-3",
+   "brand": "byd-leopard",
+   "brand_name": "BYD Leopard",
+   "slug": "titanium-3",
+   "model": "Titanium 3",
+   "body": "Compact SUV",
+   "page": "/brands/byd-leopard/titanium-3/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-titanium-3-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-titanium-3-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-titanium-3-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chevrolet/cavalier",
+   "brand": "chevrolet",
+   "brand_name": "Chevrolet",
+   "slug": "cavalier",
+   "model": "Chevrolet Cavalier",
+   "body": "Compact sedan",
+   "page": "/brands/chevrolet/cavalier/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-cavalier-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-cavalier-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-cavalier-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chevrolet/equinox",
+   "brand": "chevrolet",
+   "brand_name": "Chevrolet",
+   "slug": "equinox",
+   "model": "Chevrolet Equinox",
+   "body": "Mid-size SUV",
+   "page": "/brands/chevrolet/equinox/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-equinox-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-equinox-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-equinox-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chevrolet/monza",
+   "brand": "chevrolet",
+   "brand_name": "Chevrolet",
+   "slug": "monza",
+   "model": "Chevrolet Monza",
+   "body": "Compact sedan",
+   "page": "/brands/chevrolet/monza/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-monza-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-monza-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-monza-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "chevrolet/tracker",
+   "brand": "chevrolet",
+   "brand_name": "Chevrolet",
+   "slug": "tracker",
+   "model": "Chevrolet Tracker",
+   "body": "Compact SUV",
+   "page": "/brands/chevrolet/tracker/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-tracker-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-tracker-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-tracker-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "denza/d9",
+   "brand": "denza",
+   "brand_name": "Denza",
+   "slug": "d9",
+   "model": "Denza D9",
+   "body": "Full-size MPV",
+   "page": "/brands/denza/d9/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-d9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-d9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-d9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "denza/n7",
+   "brand": "denza",
+   "brand_name": "Denza",
+   "slug": "n7",
+   "model": "Denza N7",
+   "body": "Mid-size SUV",
+   "page": "/brands/denza/n7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-n7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-n7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-n7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "denza/n9",
+   "brand": "denza",
+   "brand_name": "Denza",
+   "slug": "n9",
+   "model": "Denza N9",
+   "body": "Full-size SUV",
+   "page": "/brands/denza/n9/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-n9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-n9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-n9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "denza/z9gt",
+   "brand": "denza",
+   "brand_name": "Denza",
+   "slug": "z9gt",
+   "model": "Denza Z9GT",
+   "body": "Executive shooting brake",
+   "page": "/brands/denza/z9gt/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-z9gt-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-z9gt-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-z9gt-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "dongfeng/aeolus",
+   "brand": "dongfeng",
+   "brand_name": "Dongfeng",
+   "slug": "aeolus",
+   "model": "Dongfeng Aeolus",
+   "body": "Compact sedan and SUV",
+   "page": "/brands/dongfeng/aeolus/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-aeolus-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-aeolus-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-aeolus-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "dongfeng/box",
+   "brand": "dongfeng",
+   "brand_name": "Dongfeng",
+   "slug": "box",
+   "model": "Dongfeng Box",
+   "body": "City car",
+   "page": "/brands/dongfeng/box/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-box-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-box-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-box-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "dongfeng/forthing-t5-evo",
+   "brand": "dongfeng",
+   "brand_name": "Dongfeng",
+   "slug": "forthing-t5-evo",
+   "model": "Dongfeng Forthing T5 EVO",
+   "body": "Compact SUV",
+   "page": "/brands/dongfeng/forthing-t5-evo/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-forthing-t5-evo-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-forthing-t5-evo-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-forthing-t5-evo-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "dongfeng/nammi-01",
+   "brand": "dongfeng",
+   "brand_name": "Dongfeng",
+   "slug": "nammi-01",
+   "model": "Dongfeng Nammi 01",
+   "body": "Compact hatchback",
+   "page": "/brands/dongfeng/nammi-01/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-nammi-01-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-nammi-01-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-nammi-01-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "dongfeng/rich-6",
+   "brand": "dongfeng",
+   "brand_name": "Dongfeng",
+   "slug": "rich-6",
+   "model": "Dongfeng Rich 6",
+   "body": "Pickup",
+   "page": "/brands/dongfeng/rich-6/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-rich-6-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-rich-6-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-rich-6-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "ford/everest",
+   "brand": "ford",
+   "brand_name": "Ford",
+   "slug": "everest",
+   "model": "Ford Everest",
+   "body": "Full-size SUV",
+   "page": "/brands/ford/everest/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-everest-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-everest-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-everest-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "ford/explorer",
+   "brand": "ford",
+   "brand_name": "Ford",
+   "slug": "explorer",
+   "model": "Ford Explorer",
+   "body": "Full-size SUV",
+   "page": "/brands/ford/explorer/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-explorer-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-explorer-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-explorer-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "ford/mondeo",
+   "brand": "ford",
+   "brand_name": "Ford",
+   "slug": "mondeo",
+   "model": "Ford Mondeo",
+   "body": "Mid-size sedan",
+   "page": "/brands/ford/mondeo/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mondeo-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mondeo-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mondeo-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "ford/mustang-mach-e",
+   "brand": "ford",
+   "brand_name": "Ford",
+   "slug": "mustang-mach-e",
+   "model": "Ford Mustang Mach-E",
+   "body": "Mid-size SUV",
+   "page": "/brands/ford/mustang-mach-e/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mustang-mach-e-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mustang-mach-e-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mustang-mach-e-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "ford/ranger",
+   "brand": "ford",
+   "brand_name": "Ford",
+   "slug": "ranger",
+   "model": "Ford Ranger",
+   "body": "Pickup",
+   "page": "/brands/ford/ranger/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-ranger-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-ranger-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-ranger-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "ford/territory",
+   "brand": "ford",
+   "brand_name": "Ford",
+   "slug": "territory",
+   "model": "Ford Territory",
+   "body": "Compact SUV",
+   "page": "/brands/ford/territory/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-territory-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-territory-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-territory-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "foton/auman",
+   "brand": "foton",
+   "brand_name": "Foton",
+   "slug": "auman",
+   "model": "Foton Auman",
+   "body": "Heavy truck / tractor unit",
+   "page": "/brands/foton/auman/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-auman-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-auman-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-auman-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "foton/aumark",
+   "brand": "foton",
+   "brand_name": "Foton",
+   "slug": "aumark",
+   "model": "Foton Aumark",
+   "body": "Light truck",
+   "page": "/brands/foton/aumark/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-aumark-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-aumark-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-aumark-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "foton/toano",
+   "brand": "foton",
+   "brand_name": "Foton",
+   "slug": "toano",
+   "model": "Foton Toano",
+   "body": "Passenger van",
+   "page": "/brands/foton/toano/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-toano-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-toano-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-toano-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "foton/tunland-g7",
+   "brand": "foton",
+   "brand_name": "Foton",
+   "slug": "tunland-g7",
+   "model": "Foton Tunland G7 / G9",
+   "body": "Pickup",
+   "page": "/brands/foton/tunland-g7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-tunland-g7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-tunland-g7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-tunland-g7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "foton/view",
+   "brand": "foton",
+   "brand_name": "Foton",
+   "slug": "view",
+   "model": "Foton View",
+   "body": "Van and minibus",
+   "page": "/brands/foton/view/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-view-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-view-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-view-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "gac-mitsubishi/mitsubishi-airtrek",
+   "brand": "gac-mitsubishi",
+   "brand_name": "GAC Mitsubishi",
+   "slug": "mitsubishi-airtrek",
+   "model": "Mitsubishi Airtrek / Eupheme",
+   "body": "Compact SUV",
+   "page": "/brands/gac-mitsubishi/mitsubishi-airtrek/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mitsubishi-airtrek-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mitsubishi-airtrek-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mitsubishi-airtrek-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "gac-mitsubishi/mitsubishi-eclipse-cross",
+   "brand": "gac-mitsubishi",
+   "brand_name": "GAC Mitsubishi",
+   "slug": "mitsubishi-eclipse-cross",
+   "model": "Mitsubishi Eclipse Cross",
+   "body": "Compact SUV",
+   "page": "/brands/gac-mitsubishi/mitsubishi-eclipse-cross/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mitsubishi-eclipse-cross-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mitsubishi-eclipse-cross-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mitsubishi-eclipse-cross-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "gac-mitsubishi/mitsubishi-outlander",
+   "brand": "gac-mitsubishi",
+   "brand_name": "GAC Mitsubishi",
+   "slug": "mitsubishi-outlander",
+   "model": "Mitsubishi Outlander",
+   "body": "Mid-size SUV",
+   "page": "/brands/gac-mitsubishi/mitsubishi-outlander/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mitsubishi-outlander-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mitsubishi-outlander-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mitsubishi-outlander-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "honda/accord",
+   "brand": "honda",
+   "brand_name": "Honda",
+   "slug": "accord",
+   "model": "Honda Accord",
+   "body": "Mid-size sedan",
+   "page": "/brands/honda/accord/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-accord-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-accord-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-accord-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "honda/breeze",
+   "brand": "honda",
+   "brand_name": "Honda",
+   "slug": "breeze",
+   "model": "Honda Breeze / Haoying",
+   "body": "Compact SUV",
+   "page": "/brands/honda/breeze/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-breeze-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-breeze-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-breeze-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "honda/cr-v",
+   "brand": "honda",
+   "brand_name": "Honda",
+   "slug": "cr-v",
+   "model": "Honda CR-V",
+   "body": "Mid-size SUV",
+   "page": "/brands/honda/cr-v/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-cr-v-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-cr-v-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-cr-v-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "honda/e-ns1",
+   "brand": "honda",
+   "brand_name": "Honda",
+   "slug": "e-ns1",
+   "model": "Honda e:NS1 / e:NP1",
+   "body": "Compact SUV",
+   "page": "/brands/honda/e-ns1/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-e-ns1-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-e-ns1-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-e-ns1-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "honda/lingpai",
+   "brand": "honda",
+   "brand_name": "Honda",
+   "slug": "lingpai",
+   "model": "Honda Lingpai / Integra",
+   "body": "Mid-size sedan",
+   "page": "/brands/honda/lingpai/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-lingpai-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-lingpai-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-lingpai-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "honda/ye-p7",
+   "brand": "honda",
+   "brand_name": "Honda",
+   "slug": "ye-p7",
+   "model": "Honda Ye P7 / S7",
+   "body": "Mid-size SUV",
+   "page": "/brands/honda/ye-p7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-ye-p7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-ye-p7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-ye-p7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "hyundai/elantra",
+   "brand": "hyundai",
+   "brand_name": "Hyundai",
+   "slug": "elantra",
+   "model": "Hyundai Elantra",
+   "body": "Compact sedan",
+   "page": "/brands/hyundai/elantra/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-elantra-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-elantra-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-elantra-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "hyundai/elexio",
+   "brand": "hyundai",
+   "brand_name": "Hyundai",
+   "slug": "elexio",
+   "model": "Hyundai Elexio",
+   "body": "Mid-size SUV",
+   "page": "/brands/hyundai/elexio/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-elexio-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-elexio-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-elexio-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "hyundai/mufasa",
+   "brand": "hyundai",
+   "brand_name": "Hyundai",
+   "slug": "mufasa",
+   "model": "Hyundai Mufasa",
+   "body": "Compact SUV",
+   "page": "/brands/hyundai/mufasa/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mufasa-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mufasa-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mufasa-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "hyundai/sonata",
+   "brand": "hyundai",
+   "brand_name": "Hyundai",
+   "slug": "sonata",
+   "model": "Hyundai Sonata",
+   "body": "Mid-size sedan",
+   "page": "/brands/hyundai/sonata/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-sonata-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-sonata-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-sonata-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "hyundai/tucson-l",
+   "brand": "hyundai",
+   "brand_name": "Hyundai",
+   "slug": "tucson-l",
+   "model": "Hyundai Tucson L",
+   "body": "Mid-size SUV",
+   "page": "/brands/hyundai/tucson-l/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-tucson-l-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-tucson-l-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-tucson-l-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "kia/ev5",
+   "brand": "kia",
+   "brand_name": "Kia",
+   "slug": "ev5",
+   "model": "Kia EV5",
+   "body": "Compact electric SUV",
+   "page": "/brands/kia/ev5/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-ev5-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-ev5-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-ev5-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "kia/k3",
+   "brand": "kia",
+   "brand_name": "Kia",
+   "slug": "k3",
+   "model": "Kia K3",
+   "body": "Compact sedan",
+   "page": "/brands/kia/k3/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-k3-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-k3-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-k3-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "kia/k5",
+   "brand": "kia",
+   "brand_name": "Kia",
+   "slug": "k5",
+   "model": "Kia K5",
+   "body": "Mid-size sedan",
+   "page": "/brands/kia/k5/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-k5-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-k5-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-k5-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "kia/sonet",
+   "brand": "kia",
+   "brand_name": "Kia",
+   "slug": "sonet",
+   "model": "Kia Sonet",
+   "body": "Compact SUV",
+   "page": "/brands/kia/sonet/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-sonet-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-sonet-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-sonet-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "kia/sportage",
+   "brand": "kia",
+   "brand_name": "Kia",
+   "slug": "sportage",
+   "model": "Kia Sportage",
+   "body": "Mid-size SUV",
+   "page": "/brands/kia/sportage/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-sportage-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-sportage-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-sportage-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "leapmotor/b10",
+   "brand": "leapmotor",
+   "brand_name": "Leapmotor",
+   "slug": "b10",
+   "model": "Leapmotor B10",
+   "body": "Compact SUV",
+   "page": "/brands/leapmotor/b10/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-b10-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-b10-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-b10-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "leapmotor/c10",
+   "brand": "leapmotor",
+   "brand_name": "Leapmotor",
+   "slug": "c10",
+   "model": "Leapmotor C10",
+   "body": "Mid-size SUV",
+   "page": "/brands/leapmotor/c10/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-c10-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-c10-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-c10-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "leapmotor/c11",
+   "brand": "leapmotor",
+   "brand_name": "Leapmotor",
+   "slug": "c11",
+   "model": "Leapmotor C11",
+   "body": "Mid-size SUV",
+   "page": "/brands/leapmotor/c11/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-c11-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-c11-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-c11-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "leapmotor/c16",
+   "brand": "leapmotor",
+   "brand_name": "Leapmotor",
+   "slug": "c16",
+   "model": "Leapmotor C16",
+   "body": "Six-seat SUV",
+   "page": "/brands/leapmotor/c16/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-c16-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-c16-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-c16-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "leapmotor/t03",
+   "brand": "leapmotor",
+   "brand_name": "Leapmotor",
+   "slug": "t03",
+   "model": "Leapmotor T03",
+   "body": "City car",
+   "page": "/brands/leapmotor/t03/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-t03-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-t03-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-t03-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "lexus/es",
+   "brand": "lexus",
+   "brand_name": "Lexus",
+   "slug": "es",
+   "model": "Lexus ES",
+   "body": "Executive sedan",
+   "page": "/brands/lexus/es/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-es-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-es-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-es-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "lexus/lm",
+   "brand": "lexus",
+   "brand_name": "Lexus",
+   "slug": "lm",
+   "model": "Lexus LM",
+   "body": "Full-size luxury MPV",
+   "page": "/brands/lexus/lm/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-lm-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-lm-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-lm-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "lexus/nx",
+   "brand": "lexus",
+   "brand_name": "Lexus",
+   "slug": "nx",
+   "model": "Lexus NX",
+   "body": "Compact SUV",
+   "page": "/brands/lexus/nx/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-nx-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-nx-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-nx-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "lexus/rx",
+   "brand": "lexus",
+   "brand_name": "Lexus",
+   "slug": "rx",
+   "model": "Lexus RX",
+   "body": "Mid-size SUV",
+   "page": "/brands/lexus/rx/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-rx-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-rx-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-rx-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "li-auto/li-l6",
+   "brand": "li-auto",
+   "brand_name": "Li Auto",
+   "slug": "li-l6",
+   "model": "Li L6",
+   "body": "Mid-size SUV",
+   "page": "/brands/li-auto/li-l6/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-li-l6-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-li-l6-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-li-l6-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "li-auto/li-l7",
+   "brand": "li-auto",
+   "brand_name": "Li Auto",
+   "slug": "li-l7",
+   "model": "Li L7",
+   "body": "Full-size SUV",
+   "page": "/brands/li-auto/li-l7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-li-l7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-li-l7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-li-l7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "li-auto/li-l9",
+   "brand": "li-auto",
+   "brand_name": "Li Auto",
+   "slug": "li-l9",
+   "model": "Li L9",
+   "body": "Full-size six-seat SUV",
+   "page": "/brands/li-auto/li-l9/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-li-l9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-li-l9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-li-l9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "mazda/cx-5",
+   "brand": "mazda",
+   "brand_name": "Mazda",
+   "slug": "cx-5",
+   "model": "Mazda CX-5",
+   "body": "Mid-size SUV",
+   "page": "/brands/mazda/cx-5/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-cx-5-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-cx-5-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-cx-5-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "mazda/cx-50",
+   "brand": "mazda",
+   "brand_name": "Mazda",
+   "slug": "cx-50",
+   "model": "Mazda CX-50",
+   "body": "Mid-size SUV",
+   "page": "/brands/mazda/cx-50/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-cx-50-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-cx-50-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-cx-50-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "mazda/ez-6",
+   "brand": "mazda",
+   "brand_name": "Mazda",
+   "slug": "ez-6",
+   "model": "Mazda EZ-6 / Mazda 6e",
+   "body": "Mid-size sedan",
+   "page": "/brands/mazda/ez-6/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-ez-6-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-ez-6-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-ez-6-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "mazda/ez-60",
+   "brand": "mazda",
+   "brand_name": "Mazda",
+   "slug": "ez-60",
+   "model": "Mazda EZ-60 / CX-6e",
+   "body": "Mid-size SUV",
+   "page": "/brands/mazda/ez-60/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-ez-60-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-ez-60-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-ez-60-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "mazda/mazda3-axela",
+   "brand": "mazda",
+   "brand_name": "Mazda",
+   "slug": "mazda3-axela",
+   "model": "Mazda3 Axela",
+   "body": "Compact sedan",
+   "page": "/brands/mazda/mazda3-axela/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mazda3-axela-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mazda3-axela-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mazda3-axela-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "nissan/frontier-pro",
+   "brand": "nissan",
+   "brand_name": "Nissan",
+   "slug": "frontier-pro",
+   "model": "Nissan Frontier Pro",
+   "body": "Pickup",
+   "page": "/brands/nissan/frontier-pro/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-frontier-pro-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-frontier-pro-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-frontier-pro-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "nissan/n7",
+   "brand": "nissan",
+   "brand_name": "Nissan",
+   "slug": "n7",
+   "model": "Nissan N7",
+   "body": "Mid-size sedan",
+   "page": "/brands/nissan/n7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-n7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-n7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-n7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "nissan/sylphy",
+   "brand": "nissan",
+   "brand_name": "Nissan",
+   "slug": "sylphy",
+   "model": "Nissan Sylphy",
+   "body": "Compact sedan",
+   "page": "/brands/nissan/sylphy/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-sylphy-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-sylphy-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-sylphy-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "nissan/teana",
+   "brand": "nissan",
+   "brand_name": "Nissan",
+   "slug": "teana",
+   "model": "Nissan Teana",
+   "body": "Mid-size sedan",
+   "page": "/brands/nissan/teana/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-teana-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-teana-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-teana-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "nissan/x-trail",
+   "brand": "nissan",
+   "brand_name": "Nissan",
+   "slug": "x-trail",
+   "model": "Nissan X-Trail",
+   "body": "Mid-size SUV",
+   "page": "/brands/nissan/x-trail/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-x-trail-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-x-trail-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-x-trail-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "tesla/model-3",
+   "brand": "tesla",
+   "brand_name": "Tesla",
+   "slug": "model-3",
+   "model": "Tesla Model 3",
+   "body": "Mid-size sedan",
+   "page": "/brands/tesla/model-3/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-model-3-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-model-3-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-model-3-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "tesla/model-y",
+   "brand": "tesla",
+   "brand_name": "Tesla",
+   "slug": "model-y",
+   "model": "Tesla Model Y",
+   "body": "Mid-size SUV",
+   "page": "/brands/tesla/model-y/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-model-y-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-model-y-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-model-y-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "tesla/model-y-l",
+   "brand": "tesla",
+   "brand_name": "Tesla",
+   "slug": "model-y-l",
+   "model": "Tesla Model Y L",
+   "body": "Six-seat SUV",
+   "page": "/brands/tesla/model-y-l/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-model-y-l-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-model-y-l-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-model-y-l-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "toyota/bz3",
+   "brand": "toyota",
+   "brand_name": "Toyota",
+   "slug": "bz3",
+   "model": "Toyota bZ3",
+   "body": "Mid-size sedan",
+   "page": "/brands/toyota/bz3/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-bz3-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-bz3-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-bz3-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "toyota/bz3x",
+   "brand": "toyota",
+   "brand_name": "Toyota",
+   "slug": "bz3x",
+   "model": "Toyota bZ3X",
+   "body": "Compact SUV",
+   "page": "/brands/toyota/bz3x/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-bz3x-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-bz3x-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-bz3x-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "toyota/camry",
+   "brand": "toyota",
+   "brand_name": "Toyota",
+   "slug": "camry",
+   "model": "Toyota Camry",
+   "body": "Mid-size sedan",
+   "page": "/brands/toyota/camry/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-camry-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-camry-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-camry-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "toyota/corolla",
+   "brand": "toyota",
+   "brand_name": "Toyota",
+   "slug": "corolla",
+   "model": "Toyota Corolla / Levin",
+   "body": "Compact sedan",
+   "page": "/brands/toyota/corolla/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-corolla-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-corolla-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-corolla-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "toyota/highlander",
+   "brand": "toyota",
+   "brand_name": "Toyota",
+   "slug": "highlander",
+   "model": "Toyota Highlander / Crown Kluger",
+   "body": "Full-size SUV",
+   "page": "/brands/toyota/highlander/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-highlander-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-highlander-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-highlander-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "toyota/rav4",
+   "brand": "toyota",
+   "brand_name": "Toyota",
+   "slug": "rav4",
+   "model": "Toyota RAV4 / Wildlander",
+   "body": "Mid-size SUV",
+   "page": "/brands/toyota/rav4/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-rav4-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-rav4-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-rav4-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "voyah/courage",
+   "brand": "voyah",
+   "brand_name": "Voyah",
+   "slug": "courage",
+   "model": "Voyah Courage",
+   "body": "Compact SUV",
+   "page": "/brands/voyah/courage/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-courage-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-courage-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-courage-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "voyah/dreamer",
+   "brand": "voyah",
+   "brand_name": "Voyah",
+   "slug": "dreamer",
+   "model": "Voyah Dreamer",
+   "body": "Full-size MPV",
+   "page": "/brands/voyah/dreamer/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-dreamer-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-dreamer-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-dreamer-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "voyah/free",
+   "brand": "voyah",
+   "brand_name": "Voyah",
+   "slug": "free",
+   "model": "Voyah Free",
+   "body": "Mid-size SUV",
+   "page": "/brands/voyah/free/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-free-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-free-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-free-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "voyah/passion",
+   "brand": "voyah",
+   "brand_name": "Voyah",
+   "slug": "passion",
+   "model": "Voyah Passion",
+   "body": "Mid-size sedan",
+   "page": "/brands/voyah/passion/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-passion-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-passion-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-passion-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "voyah/taishan",
+   "brand": "voyah",
+   "brand_name": "Voyah",
+   "slug": "taishan",
+   "model": "Voyah Taishan",
+   "body": "Full-size SUV",
+   "page": "/brands/voyah/taishan/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-taishan-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-taishan-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-taishan-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "wuling/air-ev",
+   "brand": "wuling",
+   "brand_name": "Wuling",
+   "slug": "air-ev",
+   "model": "Wuling Air EV",
+   "body": "City car",
+   "page": "/brands/wuling/air-ev/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-air-ev-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-air-ev-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-air-ev-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "wuling/bingo",
+   "brand": "wuling",
+   "brand_name": "Wuling",
+   "slug": "bingo",
+   "model": "Wuling Bingo",
+   "body": "Compact hatchback",
+   "page": "/brands/wuling/bingo/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-bingo-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-bingo-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-bingo-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "wuling/hong-guang-mini-ev",
+   "brand": "wuling",
+   "brand_name": "Wuling",
+   "slug": "hong-guang-mini-ev",
+   "model": "Wuling Hong Guang Mini EV",
+   "body": "City car",
+   "page": "/brands/wuling/hong-guang-mini-ev/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-hong-guang-mini-ev-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-hong-guang-mini-ev-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-hong-guang-mini-ev-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "wuling/hong-guang-v",
+   "brand": "wuling",
+   "brand_name": "Wuling",
+   "slug": "hong-guang-v",
+   "model": "Wuling Hong Guang V / Rongguang V",
+   "body": "Micro van",
+   "page": "/brands/wuling/hong-guang-v/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-hong-guang-v-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-hong-guang-v-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-hong-guang-v-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "wuling/starlight",
+   "brand": "wuling",
+   "brand_name": "Wuling",
+   "slug": "starlight",
+   "model": "Wuling Starlight",
+   "body": "Compact sedan",
+   "page": "/brands/wuling/starlight/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-starlight-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-starlight-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-starlight-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xiaomi/su7",
+   "brand": "xiaomi",
+   "brand_name": "Xiaomi",
+   "slug": "su7",
+   "model": "Xiaomi SU7",
+   "body": "Mid-size sedan",
+   "page": "/brands/xiaomi/su7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-su7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-su7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-su7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xiaomi/su7-ultra",
+   "brand": "xiaomi",
+   "brand_name": "Xiaomi",
+   "slug": "su7-ultra",
+   "model": "Xiaomi SU7 Ultra",
+   "body": "Performance sedan",
+   "page": "/brands/xiaomi/su7-ultra/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-su7-ultra-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-su7-ultra-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-su7-ultra-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xiaomi/yu7",
+   "brand": "xiaomi",
+   "brand_name": "Xiaomi",
+   "slug": "yu7",
+   "model": "Xiaomi YU7",
+   "body": "Mid-size SUV",
+   "page": "/brands/xiaomi/yu7/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-yu7-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-yu7-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-yu7-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xpeng/g6",
+   "brand": "xpeng",
+   "brand_name": "Xpeng",
+   "slug": "g6",
+   "model": "Xpeng G6",
+   "body": "Compact/coupe SUV",
+   "page": "/brands/xpeng/g6/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-g6-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-g6-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-g6-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xpeng/g9",
+   "brand": "xpeng",
+   "brand_name": "Xpeng",
+   "slug": "g9",
+   "model": "Xpeng G9",
+   "body": "Mid-to-large premium SUV",
+   "page": "/brands/xpeng/g9/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-g9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-g9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-g9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xpeng/mona-m03",
+   "brand": "xpeng",
+   "brand_name": "Xpeng",
+   "slug": "mona-m03",
+   "model": "Xpeng Mona M03",
+   "body": "Compact liftback sedan",
+   "page": "/brands/xpeng/mona-m03/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-mona-m03-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-mona-m03-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-mona-m03-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xpeng/p7plus",
+   "brand": "xpeng",
+   "brand_name": "Xpeng",
+   "slug": "p7plus",
+   "model": "Xpeng P7+ / P7",
+   "body": "Sedan",
+   "page": "/brands/xpeng/p7plus/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-p7plus-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-p7plus-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-p7plus-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "xpeng/x9",
+   "brand": "xpeng",
+   "brand_name": "Xpeng",
+   "slug": "x9",
+   "model": "Xpeng X9",
+   "body": "Seven-seat MPV",
+   "page": "/brands/xpeng/x9/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-x9-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-x9-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-x9-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "zeekr/001",
+   "brand": "zeekr",
+   "brand_name": "Zeekr",
+   "slug": "001",
+   "model": "Zeekr 001",
+   "body": "Shooting brake / estate (5-door liftback)",
+   "page": "/brands/zeekr/001/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-001-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-001-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-001-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "zeekr/007",
+   "brand": "zeekr",
+   "brand_name": "Zeekr",
+   "slug": "007",
+   "model": "Zeekr 007",
+   "body": "Sedan (mid-size)",
+   "page": "/brands/zeekr/007/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-007-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-007-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-007-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "zeekr/009",
+   "brand": "zeekr",
+   "brand_name": "Zeekr",
+   "slug": "009",
+   "model": "Zeekr 009",
+   "body": "MPV (full-size)",
+   "page": "/brands/zeekr/009/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-009-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-009-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-009-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "zeekr/7x",
+   "brand": "zeekr",
+   "brand_name": "Zeekr",
+   "slug": "7x",
+   "model": "Zeekr 7X",
+   "body": "Mid-size SUV",
+   "page": "/brands/zeekr/7x/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-7x-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-7x-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-7x-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  },
+  {
+   "id": "zeekr/x",
+   "brand": "zeekr",
+   "brand_name": "Zeekr",
+   "slug": "x",
+   "model": "Zeekr X",
+   "body": "Compact SUV / crossover",
+   "page": "/brands/zeekr/x/",
+   "priority": "P2",
+   "needed": [
+    {
+     "kind": "exterior",
+     "filename": "evautopro-x-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "interior",
+     "filename": "evautopro-x-console-01.webp",
+     "status": "blocked"
+    },
+    {
+     "kind": "spec-graphic",
+     "filename": "evautopro-x-spec.svg",
+     "status": "done",
+     "note": "Original SVG built from our own researched data — no third-party imagery."
+    }
+   ],
+   "owner": "claude",
+   "source_url": null,
+   "licence_note": "Manufacturer sites carry all-rights-reserved notices with no press or partner licence (checked cheryinternational.com 2026-09-11). Photography is blocked until we hold licensed assets — request a media pack from the supplier, or shoot the units. Original graphics proceed instead.",
+   "updated_at": "2026-09-11"
+  }
+ ],
+ "asset_policy": {
+  "photography": "BLOCKED — no licence found. Do not download manufacturer or dealer imagery.",
+  "original_graphics": "PROCEED — SVG built from src/data/sourced-models.json, our own data.",
+  "unblocks_photography": [
+   "Supplier or OEM export-department media pack with written permission",
+   "Photographs of units we actually hold (this is how the 19 /cars/ pages got theirs)",
+   "Licensed stock imagery of the specific model and generation"
+  ]
+ }
+}

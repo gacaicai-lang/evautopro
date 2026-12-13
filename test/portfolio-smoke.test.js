@@ -21,6 +21,7 @@ test("portfolio smoke is read-only and scoped to the continue queue", async () =
     "evautopro.com",
     "giplastic.com",
     "grandcoatings.com",
+    "horse-stall-systems-index.caiops.workers.dev",
     "seajoycandle.com",
     "seajoysourcing.com",
     "verdascapes.com",
@@ -33,6 +34,7 @@ test("portfolio smoke is read-only and scoped to the continue queue", async () =
   assert.doesNotMatch(script, /method: ["'](?:POST|PUT|PATCH|DELETE)["']/i);
   assert.doesNotMatch(script, /\.submit\s*\(|CF_API_TOKEN|password|authorization:/i);
   assert.equal((report.match(/^\| (?:auroquartz|caimind|evautopro|giplastic|grandcoatings|seajoycandle|seajoysourcing|verdascapes|vestajewelry)\.(?:com|pro) /gm) ?? []).length, 10);
+  assert.match(cockpit, /horse-stall-systems-index\.caiops\.workers\.dev[\s\S]*?4138caf3回滚基线完成\/正式上线冻结/);
   assert.match(report, /仅执行公开 `GET`/);
   assert.match(report, /未提交表单/);
 });

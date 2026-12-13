@@ -1,0 +1,455 @@
+[
+ {
+  "brand_slug": "wuling",
+  "slug": "hong-guang-mini-ev",
+  "model": "Wuling Hong Guang Mini EV",
+  "model_cn": "五菱宏光MINI EV",
+  "years": "2020–present",
+  "generation_note": "A second generation arrived in 2024 with a five-door body alongside the original three-door. A two-door convertible was offered in 2022. Battery sizes vary widely across variants — specify which one you are quoting.",
+  "body": "Micro city car",
+  "seats": 4,
+  "doors": 3,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "9.3 kWh LFP — entry",
+    "power_kw": 15,
+    "power_ps": 20,
+    "torque_nm": 85,
+    "battery_kwh": 9.3,
+    "range_km": 120,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 100,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "17.3 kWh LFP — mid",
+    "power_kw": 20,
+    "power_ps": 27,
+    "torque_nm": 85,
+    "battery_kwh": 17.3,
+    "range_km": 200,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 100,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "26.5 kWh LFP — long range",
+    "power_kw": 30,
+    "power_ps": 41,
+    "torque_nm": 110,
+    "battery_kwh": 26.5,
+    "range_km": 300,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 100,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 3268, "width": 1521, "height": 1665, "wheelbase": 2190 },
+  "curb_weight_kg": 925,
+  "cargo_l": null,
+  "trims": [
+   "9.2–9.3 kWh — 120 km NEDC",
+   "13.4–13.9 kWh — mid variants",
+   "17.3 kWh — 200 km NEDC",
+   "26.5 kWh — 300 km NEDC"
+  ],
+  "highlights": [
+   { "title": "Over 1.1 million sold worldwide", "desc": "One of the best-selling electric cars ever made, with more than 1.7 million units in China alone. Volume on that scale means the design is fully mature and parts cost almost nothing." },
+   { "title": "Already rebadged in four export markets", "desc": "Sold as the FreZe Nikrob in Lithuania, Rainwoll RW10 in Turkey, Aira EV in Indonesia and Macaron in Vietnam. Local assembly runs in Lithuania, Vietnam and Indonesia." },
+   { "title": "The lowest entry cost in electric mobility", "desc": "Nothing legally classed as a car costs less to land. For a dealer opening an electric line-up in a low-income market, this is the only realistic starting point." },
+   { "title": "925 kg and 3,268 mm", "desc": "Tiny and light, which is exactly the point in dense cities. It parks where nothing else fits and consumes almost no electricity." }
+  ],
+  "equipment": {
+   "exterior": ["Three-door or five-door body (2024+)", "12\" or 13\" wheels", "Compact 3,268 mm body"],
+   "interior": ["Four-seat layout", "Basic infotainment (trim dependent)", "Air conditioning (trim dependent)"],
+   "safety": ["LFP battery", "100 km/h limited top speed"]
+  },
+  "positioning": "The Hongguang Mini EV is the car that proved electric mobility could be cheap. Since 2020 it has sold more than 1.7 million units in China and over 1.1 million more globally, making it one of the best-selling electric vehicles ever built. It is a 3,268 mm four-seat micro car weighing as little as 665 kg, with LFP batteries from 9.2 kWh to 26.5 kWh giving 120 to 300 km NEDC and a 100 km/h top speed.\n\nSAIC-GM-Wuling has taken it abroad through rebadging rather than direct export: it is the FreZe Nikrob in Lithuania, the Rainwoll RW10 in Turkey, the Aira EV in Indonesia and the Macaron in Vietnam, with assembly in all three of those countries plus Lithuania. For an importer this is the entry point to electric retail in a price-sensitive market — nothing else comes close on landed cost, and the top speed limit means it must be sold honestly as an urban vehicle.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Indonesian and Vietnamese assembly already exist; dense cities and short daily distances match the car's design exactly." },
+   { "market": "Africa", "reason": "Lowest possible entry cost into electric mobility, and urban journeys in most African cities fall well inside even the smallest battery's range." },
+   { "market": "Central Asia", "reason": "Price-sensitive urban buyers where a conventional car is a stretch and journeys are short." },
+   { "market": "Latin America", "reason": "Urban second-car and delivery-fleet demand where capital cost decides every purchase." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. Critical limitation to state up front: top speed is 100 km/h, so this is an urban vehicle and cannot be sold as a highway car — in some markets it is classified as a quadricycle rather than a passenger car, which changes both homologation and licensing. Charging is GB/T; the smaller batteries charge from a domestic socket. Note that SGMW exports this model mainly through rebadged local partners rather than under the Wuling name, so check what badge and homologation route applies to your market.",
+  "rivals": ["BYD Seagull", "Dacia Spring", "Changan Lumin"],
+  "faqs": [
+   { "q": "Can this car be registered as a normal passenger car in my market?", "a": "It depends on local rules and it is the first thing to check. With a 100 km/h top speed and a kerb weight from 665 kg, several markets classify it as a quadricycle or light electric vehicle rather than a passenger car, which changes homologation requirements, licensing and where it may legally be driven. In others it registers normally. We check this for your destination before quoting, because getting it wrong is expensive." },
+   { "q": "Which battery size should I import?", "a": "The 17.3 kWh version at 200 km NEDC is the practical middle ground for most markets — enough range for genuine daily use without pushing the price into the next class. The 9.3 kWh entry car only suits fixed-route urban fleets with depot charging. The 26.5 kWh version at 300 km NEDC costs meaningfully more and starts competing with proper small cars like the Wuling Bingo." },
+   { "q": "Why is it sold under different names in different countries?", "a": "SAIC-GM-Wuling exports this model mainly through local partners who rebadge it — FreZe Nikrob in Lithuania, Rainwoll RW10 in Turkey, Aira EV in Indonesia, Macaron in Vietnam — with assembly in several of those countries. That means an existing homologation route may already exist near your market under a different badge. Tell us your destination and we will work out which route is cleanest." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wuling_Hongguang_Mini_EV",
+   "https://www.wuling.com/"
+  ]
+ },
+ {
+  "brand_slug": "wuling",
+  "slug": "air-ev",
+  "model": "Wuling Air EV",
+  "model_cn": "五菱Air EV",
+  "years": "2022–present",
+  "generation_note": "Offered in short-wheelbase two-seat and long-wheelbase four-seat forms. Sold in India as the MG Comet EV.",
+  "body": "City hatchback",
+  "seats": 4,
+  "doors": 3,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "17.3 kWh LFP — standard",
+    "power_kw": 30,
+    "power_ps": 41,
+    "torque_nm": null,
+    "battery_kwh": 17.3,
+    "range_km": 200,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "26.7 kWh LFP — long range",
+    "power_kw": 50,
+    "power_ps": 68,
+    "torque_nm": null,
+    "battery_kwh": 26.7,
+    "range_km": 300,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 2974, "width": 1505, "height": 1631, "wheelbase": 2010 },
+  "curb_weight_kg": 888,
+  "cargo_l": null,
+  "trims": [
+   "Short wheelbase — 2,599 mm, two seats",
+   "Long wheelbase — 2,974 mm, four seats",
+   "17.3 kWh — 200 km NEDC",
+   "26.7 kWh — 300 km NEDC"
+  ],
+  "highlights": [
+   { "title": "Indonesia's locally assembled EV", "desc": "Built at SGMW's Cikarang plant in West Java, which makes it a domestically produced vehicle in Indonesia with the tax and procurement advantages that carry." },
+   { "title": "Sold as the MG Comet in India", "desc": "The same car under an MG badge — proof it has been homologated for a demanding, price-sensitive right-hand-drive market." },
+   { "title": "6.6 kW AC charging", "desc": "Charges fully overnight from an ordinary domestic supply, with no dedicated infrastructure. That removes the main practical objection in markets with no public charging network." },
+   { "title": "Two- or four-seat layouts on two wheelbases", "desc": "The short-wheelbase two-seater is a genuine city commuter; the long-wheelbase four-seater works as a small family car. Same platform, two very different products." }
+  ],
+  "equipment": {
+   "exterior": ["Three-door body", "Compact footprint", "12\" or 13\" wheels"],
+   "interior": ["Twin display layout (trim dependent)", "Two- or four-seat configurations"],
+   "safety": ["LFP battery", "6.6 kW AC charging"]
+  },
+  "positioning": "The Air EV is Wuling's small electric hatchback and the model SAIC-GM-Wuling has pushed hardest internationally. It comes in a 2,599 mm short-wheelbase two-seat form or a 2,974 mm long-wheelbase four-seater, with LFP batteries of 17.3 kWh or 26.7 kWh giving 200 to 300 km and rear-mounted motors of 30 kW or 50 kW.\n\nWhat separates it from the Hongguang Mini EV is genuine international industrialisation. It is assembled in Indonesia at SGMW's Cikarang plant, sold officially in Indonesia, Thailand, Nepal, Brunei and Egypt, and marketed in India as the MG Comet EV. That gives real homologation precedent in Southeast Asia and a proven right-hand-drive route through the Indian version. For a dealer, it is a step up from a micro car — a properly registered passenger vehicle that still lands at a very low cost.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Indonesian assembly at Cikarang plus official sales in Thailand and Brunei; the compact size suits regional cities." },
+   { "market": "North Africa", "reason": "Egypt is a confirmed export market, and urban journey patterns match the car's range." },
+   { "market": "South Asia", "reason": "Sold in India as the MG Comet and in Nepal, proving RHD homologation for the region." },
+   { "market": "Africa", "reason": "Low landed cost with domestic-socket charging, which works where no public charging network exists." }
+  ],
+  "export_notes": "LHD and RHD both exist in practice — the Indian MG Comet EV version is right-hand drive, so RHD engineering is proven, though availability under the Wuling badge should be confirmed per market. Confirmed export markets are Indonesia, Thailand, Nepal, Brunei, Egypt and India. Indonesian assembly may give favourable duty treatment for ASEAN destinations — worth checking against a China-built unit. Charging is 6.6 kW AC from a domestic supply; DC fast charging is not the model's strength, which is fine for its intended urban use.",
+  "rivals": ["BYD Seagull", "Wuling Bingo", "Dacia Spring"],
+  "faqs": [
+   { "q": "How is the Air EV different from the Hongguang Mini EV?", "a": "The Air EV is larger, better equipped and registers as a normal passenger car in markets where the Mini EV sometimes falls into a quadricycle category. It has a proper four-seat long-wheelbase option, 6.6 kW AC charging and a more conventional interior. The Mini EV is cheaper and smaller. If your customers need a car they can register and use normally, the Air EV is the safer choice." },
+   { "q": "Is the Indonesian-built version better for my market?", "a": "It may land cheaper. Units assembled at SGMW's Cikarang plant in West Java are Indonesian-origin, which can attract lower duty in ASEAN markets with regional trade agreements, and in Indonesia itself it counts as a domestic product for government and fleet procurement. We compare the China-built and Indonesia-built routes for your destination when the difference is material." },
+   { "q": "Is right-hand drive available?", "a": "The engineering exists — the car is sold in India as the MG Comet EV in right-hand-drive form, and Nepal is a confirmed market. What varies is whether RHD is available under the Wuling badge for your specific destination, since MG and Wuling are separate distribution channels within SAIC. Tell us the market and we will confirm which badge and drive configuration can actually be supplied." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wuling_Air_EV",
+   "https://www.wuling.com/"
+  ]
+ },
+ {
+  "brand_slug": "wuling",
+  "slug": "bingo",
+  "model": "Wuling Bingo",
+  "model_cn": "五菱缤果",
+  "years": "2023–present",
+  "generation_note": null,
+  "body": "Compact hatchback",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "17.3 kWh LFP — entry",
+    "power_kw": 30,
+    "power_ps": 41,
+    "torque_nm": null,
+    "battery_kwh": 17.3,
+    "range_km": 203,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "31.9 kWh LFP — mid",
+    "power_kw": 50,
+    "power_ps": 68,
+    "torque_nm": null,
+    "battery_kwh": 31.9,
+    "range_km": 333,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "37.9 kWh LFP — long range",
+    "power_kw": 50,
+    "power_ps": 68,
+    "torque_nm": null,
+    "battery_kwh": 37.9,
+    "range_km": 410,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 3950, "width": 1708, "height": 1580, "wheelbase": 2560 },
+  "curb_weight_kg": 1185,
+  "cargo_l": null,
+  "trims": [
+   "17.3 kWh — 203 km CLTC",
+   "31.9 kWh — 333 km CLTC",
+   "37.9 kWh — 410 km CLTC"
+  ],
+  "highlights": [
+   { "title": "410 km from a 3,950 mm hatchback", "desc": "The 37.9 kWh version delivers range that genuinely covers intercity driving in a car small enough for congested streets. That combination is rare at this price." },
+   { "title": "Retro styling that sells itself", "desc": "Round headlights and a soft, rounded body. In a segment full of anonymous boxes, the Bingo is a car customers choose on looks — which shortens the sales conversation considerably." },
+   { "title": "Already exported to five markets", "desc": "Indonesia, Thailand, Malaysia and Pakistan take it now, with Brazil planned for 2026. Homologation precedent exists across Southeast Asia." },
+   { "title": "A proper five-door, five-seat car", "desc": "Unlike the Mini EV and Air EV, this registers and drives as a conventional small car everywhere. No quadricycle classification problems." }
+  ],
+  "equipment": {
+   "exterior": ["Retro round headlights and lamps", "Four colour options", "Five-door body"],
+   "interior": ["Dual displays — clock and multimedia touchscreen", "Five-seat layout"],
+   "safety": ["LFP battery", "Reversing camera (trim dependent)"]
+  },
+  "positioning": "The Bingo is Wuling's compact electric hatchback and the model that moves the brand from micro cars into mainstream retail. At 3,950 mm on a 2,560 mm wheelbase it is a genuine five-door, five-seat car, with LFP batteries from 17.3 kWh to 37.9 kWh delivering 203 to 410 km CLTC from a 30 kW or 50 kW front motor.\n\nThe styling matters commercially: round headlights and a soft retro shape make it a car people choose because they like it, not only because it is cheap. It is already exported to Indonesia, Thailand, Malaysia and Pakistan with Brazil planned for 2026, and it competes head-on with the BYD Seagull. For a dealer this is usually the right first electric car to stock — properly registrable, visually distinctive, and with enough range that customers do not feel they have compromised.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Indonesia, Thailand and Malaysia are confirmed markets with Wuling's regional assembly and distribution already in place." },
+   { "market": "Latin America", "reason": "Brazil is planned for 2026; compact hatchbacks are the volume segment and the retro styling suits the market." },
+   { "market": "South Asia", "reason": "Pakistan is a confirmed market where price-sensitive urban buyers want a real car rather than a micro EV." },
+   { "market": "Central Asia", "reason": "Entry-price electric demand with enough range in the 37.9 kWh version for the distances actually driven." }
+  ],
+  "export_notes": "LHD standard; right-hand-drive availability is not documented, though Thailand, Malaysia and Pakistan are confirmed export markets and are RHD — verify the specific build before quoting. Charging is GB/T on China-market cars. Range figures are CLTC, which reads higher than WLTP for the same car. Where Wuling has regional assembly and distribution, particularly across ASEAN, check whether the manufacturer's own channel already covers your destination before committing to an order.",
+  "rivals": ["BYD Seagull", "Leapmotor T03", "Dongfeng Nammi 01"],
+  "faqs": [
+   { "q": "How does the Bingo compare with the BYD Seagull?", "a": "They are direct rivals with similar dimensions and price positioning. The Bingo's advantages are its retro styling, which customers respond to strongly, and a 37.9 kWh option giving 410 km CLTC. The Seagull has BYD's stronger brand recognition and Blade battery marketing. In practice the choice often comes down to which brand already has service coverage in your market — that is worth more to a customer than a small specification difference." },
+   { "q": "Which battery should I stock?", "a": "The 31.9 kWh version at 333 km CLTC is the volume choice — enough range for almost all use, with a landed cost that keeps the car competitive against petrol alternatives. Order the 37.9 kWh at 410 km for customers who drive between cities. The 17.3 kWh entry car at 203 km CLTC only makes sense for pure urban use with reliable home charging." },
+   { "q": "Is the Bingo homologated for my region already?", "a": "It is exported to Indonesia, Thailand, Malaysia and Pakistan, with Brazil planned for 2026. If your destination is near one of those, homologation precedent usually shortens the approval path substantially. Where Wuling has appointed a distributor, factory warranty follows that channel rather than a parallel unit. Send us the country and we will confirm both points before you place an order." }
+  ],
+  "confidence": "high",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wuling_Bingo",
+   "https://www.wuling.com/"
+  ]
+ },
+ {
+  "brand_slug": "wuling",
+  "slug": "hong-guang-v",
+  "model": "Wuling Hong Guang V / Rongguang V",
+  "model_cn": "五菱宏光V / 荣光V",
+  "years": "2015–present",
+  "generation_note": "Sold as both Hongguang V and Rongguang V depending on market and model year. This is the sliding-door van version of the Hongguang MPV family, not the passenger MPV.",
+  "body": "Compact van / MPV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L petrol — 5-speed manual",
+    "power_kw": 77,
+    "power_ps": 105,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "5-speed manual"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5L petrol — 6-speed manual",
+    "power_kw": 73,
+    "power_ps": 99,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "RWD",
+    "transmission": "6-speed manual"
+   }
+  ],
+  "dimensions_mm": { "length": 4415, "width": 1685, "height": 1870, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5L 105 hp — 5-speed manual",
+   "1.5L 99 hp — 6-speed manual",
+   "Passenger and cargo configurations"
+  ],
+  "highlights": [
+   { "title": "Sliding doors, rear-wheel drive", "desc": "Sliding side doors rather than hinged, on a rear-drive layout with a simple 1.5-litre engine. That is the configuration small businesses actually need for loading in tight streets." },
+   { "title": "The cheapest way to move people or goods", "desc": "Wuling's commercial vans are the default light commercial vehicle across much of China precisely because nothing undercuts them. The same logic applies in developing export markets." },
+   { "title": "Mechanically simple", "desc": "A naturally aspirated 1.5-litre petrol engine with a manual gearbox and rear-wheel drive. Any competent workshop can maintain it, which matters more than technology where dealer networks are thin." },
+   { "title": "Passenger or cargo configurations", "desc": "The same vehicle serves as a seven-seat people carrier or a load van. Fleet buyers can order a mixed container." }
+  ],
+  "equipment": {
+   "exterior": ["Sliding side doors", "Steel wheels", "High-roof van body"],
+   "interior": ["Basic instrumentation", "Passenger or cargo layouts", "Air conditioning (trim dependent)"],
+   "safety": ["Driver airbag (trim dependent)", "ABS (trim dependent)"]
+  },
+  "positioning": "The Hongguang V, also sold as the Rongguang V, is SAIC-GM-Wuling's compact van — a 4,415 mm sliding-door vehicle on a rear-wheel-drive layout with a 1.5-litre petrol engine of 73 to 77 kW driving through a manual gearbox. It has been in production since 2015 at Liuzhou in Guangxi.\n\nThis is deliberately basic transport, and that is its commercial strength. Wuling's light commercial vehicles dominate their segment in China because nothing matches them on cost per unit of capacity, and the same argument works in developing markets where a small business needs to move goods or people cheaply and have the vehicle repairable by any local workshop. There is no published export programme for this model, so it moves through the parallel-export channel — which is common for Chinese light commercials and well understood by the trade.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Small-business transport demand where purchase price and mechanical simplicity outweigh everything else." },
+   { "market": "Southeast Asia", "reason": "Wuling has strong regional presence and light commercial vans are core transport for small traders across the region." },
+   { "market": "Central Asia", "reason": "Market traders and small logistics operators need cheap, repairable load-carrying vehicles." },
+   { "market": "Latin America", "reason": "Urban delivery and informal passenger transport where operating cost decides every purchase." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for this model. There is no published manufacturer export programme, so units move through the parallel-export channel — normal for Chinese light commercial vehicles but it means warranty and parts must be arranged locally. Emissions certification is the usual obstacle: a naturally aspirated 1.5-litre engine built to Chinese domestic standards may not meet the emissions regime in some destinations, so confirm homologation feasibility before ordering rather than after. Seating configuration affects duty classification in many markets — passenger versus cargo makes a real difference to landed cost.",
+  "rivals": ["Changan Star", "DFSK Glory", "Foton Gratour"],
+  "faqs": [
+   { "q": "Will this van pass emissions certification in my market?", "a": "That is the question to settle before anything else. It uses a naturally aspirated 1.5-litre petrol engine built to Chinese domestic emissions standards, which are not aligned with Euro 6 or equivalent regimes. In markets with older or less strict standards it certifies without difficulty; in stricter ones it may not be importable at all. We check the specific requirement for your destination before quoting rather than discovering the problem at the port." },
+   { "q": "Should I order the passenger or cargo version?", "a": "It depends heavily on your local duty structure. Many markets tax passenger vehicles and commercial vehicles at very different rates, and seat count is what determines the classification. A seven-seat passenger version and a two-seat cargo version of the same vehicle can land at substantially different costs. Tell us how your customs authority classifies them and we will specify the build accordingly." },
+   { "q": "Why is this vehicle so much cheaper than a Japanese equivalent?", "a": "It is engineered to a price for the Chinese domestic market: simple naturally aspirated engine, manual gearbox, rear-wheel drive, minimal electronics. There is no advanced safety equipment and comfort is basic. For a small business moving goods in a city, none of that matters and the purchase-price gap is decisive. For a buyer who needs long-term durability on poor roads, a used Japanese van may still be the better value." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wuling_Hongguang_V",
+   "https://www.autocango.com/carspecs-detail/WuLing-HongGuang-V-RE3QRA"
+  ]
+ },
+ {
+  "brand_slug": "wuling",
+  "slug": "starlight",
+  "model": "Wuling Starlight",
+  "model_cn": "五菱星光",
+  "years": "2023–present",
+  "generation_note": "The Starlight name now covers a family: the original sedan, the Starlight S and Starlight L crossovers, and the Starlight 560 SUV. Figures below are the sedan — specify which body you want quoted.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "PHEV",
+    "label": "9.5 kWh plug-in hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 9.5,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 70,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "PHEV",
+    "label": "20.5 kWh plug-in hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 20.5,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": 150,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "DHT"
+   },
+   {
+    "type": "BEV",
+    "label": "54.3 kWh LFP — electric",
+    "power_kw": 100,
+    "power_ps": 136,
+    "torque_nm": null,
+    "battery_kwh": 54.3,
+    "range_km": 510,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4745, "width": 1890, "height": 1685, "wheelbase": 2800 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "PHEV 9.5 kWh — 70 km CLTC electric",
+   "PHEV 20.5 kWh — 150 km CLTC electric",
+   "EV 41.9 kWh — 410 km CLTC",
+   "EV 54.3 kWh — 510 km CLTC"
+  ],
+  "highlights": [
+   { "title": "Mid-size sedan at compact-car money", "desc": "4,745 mm on a 2,800 mm wheelbase, which is Toyota Camry territory, at a price level Wuling built its reputation on. Space per unit of cost is the whole argument." },
+   { "title": "Plug-in hybrid or fully electric", "desc": "The PHEV with 150 km of electric range suits markets with no charging network; the 510 km battery-electric version suits those with one. Same car, two market situations." },
+   { "title": "150 km of electric range on the plug-in hybrid", "desc": "The 20.5 kWh pack covers a full week of commuting without fuel, and the engine removes any range concern for longer trips." },
+   { "title": "GM-affiliated engineering", "desc": "SAIC-GM-Wuling is a three-way venture including General Motors. For buyers wary of unfamiliar Chinese brands, that association carries weight." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "17\" alloy wheels (trim dependent)"],
+   "interior": ["Central touchscreen infotainment", "Digital instrument cluster"],
+   "safety": ["LFP battery", "Driver assistance (trim dependent)"]
+  },
+  "positioning": "The Starlight is Wuling's move upmarket — a 4,745 mm mid-size sedan on a 2,800 mm wheelbase, offered as a plug-in hybrid with 9.5 kWh or 20.5 kWh batteries giving 70 to 150 km of electric range, or as a battery-electric car with 41.9 kWh or 54.3 kWh LFP packs rated 410 and 510 km CLTC from a 100 kW motor.\n\nIt matters because it puts Camry-sized space at a Wuling price, and because the plug-in hybrid version works in markets with no charging infrastructure at all. The name has since expanded into a family covering the Starlight S and L crossovers and the Starlight 560 SUV, so precision matters when ordering. Wuling has not published an export programme for the sedan, so most destinations are served through the parallel-export channel — standard for this brand and well understood by the trade.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Wuling has strong regional distribution and brand recognition; mid-size sedans serve both private and ride-hailing demand." },
+   { "market": "Central Asia", "reason": "Large sedans remain the preferred body style and the plug-in hybrid avoids any dependence on charging infrastructure." },
+   { "market": "Latin America", "reason": "Taxi and ride-hailing fleets need mid-size sedans at low capital cost with low running cost." },
+   { "market": "Middle East", "reason": "Sedan demand for private and fleet use where fuel is cheap but buyers increasingly want electrified options." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. No published manufacturer export programme for the Starlight sedan, so most destinations are served through the parallel-export channel with warranty and after-sales arranged locally. Charging is GB/T. Be precise about which vehicle you are ordering: the Starlight name now covers the sedan, the Starlight S and Starlight L crossovers and the Starlight 560 SUV, and all appear in export listings under similar names. We confirm the exact body and powertrain on the invoice before production.",
+  "rivals": ["BYD Qin Plus", "Chery Arrizo 8", "Toyota Corolla"],
+  "faqs": [
+   { "q": "Which Starlight am I actually buying?", "a": "Worth pinning down, because the name now covers several vehicles: the original mid-size sedan, the Starlight S and Starlight L crossovers, and the Starlight 560 SUV. They share branding but are different cars with different dimensions, powertrains and prices. Export listings frequently blur them. We confirm the exact body style, model year and powertrain on the invoice before production starts so there is no dispute at delivery." },
+   { "q": "Plug-in hybrid or fully electric for my market?", "a": "The plug-in hybrid where charging is unreliable — the 20.5 kWh version gives 150 km of electric range for daily use with a petrol engine beyond that, so the customer never plans around chargers. The battery-electric version with 510 km CLTC is the better product where charging exists and running cost is the priority, particularly for taxi and ride-hailing fleets with depot charging." },
+   { "q": "Is Wuling credible as a sedan brand?", "a": "It is a fair question — Wuling built its name on micro cars and commercial vans. The Starlight is its move into mainstream passenger cars, backed by SAIC-GM-Wuling's scale and the General Motors association. The engineering is conventional and sound rather than advanced. Where the brand has no local recognition, expect to sell on size and specification rather than badge, which is precisely how the car is priced." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Wuling_Starlight",
+   "https://carnewschina.com/2024/08/29/wuling-starlight-s-launched-at-14000-usd-available-in-phev-and-ev/"
+  ]
+ }
+]

@@ -1,0 +1,387 @@
+[
+ {
+  "brand_slug": "hyundai",
+  "slug": "elantra",
+  "model": "Hyundai Elantra",
+  "model_cn": "北京现代伊兰特",
+  "years": "2020–present (CN7, China)",
+  "generation_note": "Built by Beijing Hyundai. Based on the seventh-generation Elantra (CN7) with China-specific engine tunes.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L naturally aspirated petrol",
+    "power_kw": 85,
+    "power_ps": 115,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 103,
+    "power_ps": 140,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5L — 115 hp, CVT",
+   "1.5T — 140 hp, 7-speed DCT"
+  ],
+  "highlights": [
+   { "title": "One of the most produced compact sedans", "desc": "The Elantra has sold in enormous volumes worldwide for decades. Every workshop knows it, parts are everywhere, and buyers require no persuading about the basics." },
+   { "title": "Beijing Hyundai production", "desc": "Built in China since 2020 at Hyundai's Beijing joint venture, which means Chinese cost structures on a globally proven design." },
+   { "title": "Two clearly different tunes", "desc": "A 115 hp naturally aspirated engine for fleet and taxi work, or a 140 hp turbo for private buyers. Different duty brackets and running costs from one model line." },
+   { "title": "Hyundai's global networks", "desc": "Unlike Chinese brands, Hyundai has dealers and parts channels in most markets, which reduces the practical risk of a parallel import considerably." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights (trim dependent)", "16\" or 17\" wheels", "Compact sedan body"],
+   "interior": ["Central touchscreen", "Digital instrument cluster (trim dependent)", "Five-seat layout"],
+   "safety": ["Multiple airbags", "ABS and stability control", "Reversing camera"]
+  },
+  "positioning": "The Elantra is Hyundai's compact sedan and one of the highest-volume cars in its class worldwide. The Chinese version, built by Beijing Hyundai since 2020, is based on the seventh-generation CN7 platform with two China-specific engines: a 115 hp naturally aspirated 1.5-litre with a CVT, and a 140 hp 1.5-litre turbo with a seven-speed dual-clutch.\n\nIts value in export is entirely practical — a globally familiar car at Chinese production cost, with Hyundai's parts networks available almost everywhere even though the Chinese version carries no official warranty abroad. The naturally aspirated engine suits taxi and fleet operators; the turbo suits private buyers. Note the dual-clutch transmission on the turbo, which needs more careful servicing than a conventional automatic.",
+  "best_markets": [
+   { "market": "Central Asia", "reason": "Hyundai is among the most trusted badges in the region and compact sedans dominate taxi and private use." },
+   { "market": "Middle East", "reason": "Strong Hyundai networks across the Gulf with substantial taxi and fleet demand for compact sedans." },
+   { "market": "Africa", "reason": "Hyundai's established parts presence with entry-price sedan demand for both private and taxi buyers." },
+   { "market": "Latin America", "reason": "Compact sedan is the volume segment and Hyundai has solid regional distribution." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Elantra is not documented, though Hyundai builds RHD versions elsewhere. Hyundai does not export the Chinese Elantra officially, so parallel-export applies without dealer warranty — though Hyundai's global parts channels make service easier to arrange than for a Chinese brand. Hyundai builds the Elantra in Korea, India, the United States and elsewhere; compare landed cost and official support across origins. The 1.5T's dual-clutch needs careful servicing where workshop expertise is limited.",
+  "rivals": ["Toyota Corolla", "Kia K3", "Nissan Sylphy"],
+  "faqs": [
+   { "q": "Which engine for taxi or fleet use?", "a": "The 115 hp naturally aspirated 1.5-litre with the CVT. It is simpler, cheaper, and in many markets falls into a lower duty and road-tax bracket. Naturally aspirated engines also tolerate poor fuel quality better than turbos. The 140 hp turbo with the dual-clutch is the private-buyer choice, but the DCT needs more careful servicing in heavy traffic." },
+   { "q": "Should I source from China or another Hyundai plant?", "a": "Compare carefully. Hyundai builds the Elantra in Korea, India, the United States and China, and the non-Chinese cars are officially supported with warranty in most markets. Indian production in particular often attracts favourable duty in Africa and South Asia. Chinese cars are usually cheapest ex-works but carry no warranty. We run the numbers for your specific destination." },
+   { "q": "Is the dual-clutch transmission a concern?", "a": "It depends on the market and use. Dual-clutch gearboxes are efficient and quick but they wear faster in heavy stop-start traffic and need specialist servicing that is not universally available. In markets with congested cities and basic workshops, the CVT-equipped naturally aspirated car is the safer recommendation despite lower performance." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.autocango.com/cs/carspecs-Hyundai-Elantra-XEW9",
+   "https://en.wikipedia.org/wiki/Hyundai_Elantra"
+  ]
+ },
+ {
+  "brand_slug": "hyundai",
+  "slug": "tucson-l",
+  "model": "Hyundai Tucson L",
+  "model_cn": "北京现代途胜L",
+  "years": "2020–present",
+  "generation_note": "A China-specific long-wheelbase Tucson launched at the 2020 Guangzhou Motor Show, with dual exhausts, black-package lighting and an oversized display not fitted to the global car.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T Smartstream petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T Smartstream petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T Smartstream",
+   "2.0T Smartstream",
+   "Long-wheelbase China-specific body"
+  ],
+  "highlights": [
+   { "title": "Longer than the global Tucson", "desc": "The Tucson L is built on the long-wheelbase version specifically for China. Rear-seat space exceeds the standard car, which matters for family buyers everywhere." },
+   { "title": "China-specific equipment", "desc": "Dual exhausts, black-package lighting and a much larger display than the global car. Chinese buyers expect more cabin technology, and the Tucson L delivers it." },
+   { "title": "Smartstream turbo engines", "desc": "Hyundai's current turbo family in 1.5 and 2.0-litre forms, with all-wheel drive available on the larger engine." },
+   { "title": "A globally known nameplate", "desc": "The Tucson is one of Hyundai's core global products, so buyers, workshops and parts suppliers are all familiar with it." }
+  ],
+  "equipment": {
+   "exterior": ["Long-wheelbase body", "Dual exhausts", "Black-package lighting", "18\" or 19\" wheels"],
+   "interior": ["Oversized central display", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Hyundai SmartSense", "Multiple airbags", "All-wheel drive available"]
+  },
+  "positioning": "The Tucson L is Beijing Hyundai's China-specific long-wheelbase Tucson, launched at the 2020 Guangzhou Motor Show. It uses the extended body rather than the standard global one, with dual exhausts, black-package lighting and a considerably larger display than the international car, powered by 1.5 and 2.0-litre Smartstream turbo engines with all-wheel drive available.\n\nThe extra length is the practical argument — rear-seat space beyond the global Tucson matters to family buyers in every market. Combined with Chinese production pricing and more cabin technology than the international version, it is a stronger product than the standard car on paper. Hyundai does not export it officially, so parallel-export applies, though Hyundai's global parts networks ease servicing.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Hyundai has strong Gulf dealer networks and compact SUV demand is high; the extra rear space suits family buyers." },
+   { "market": "Central Asia", "reason": "Hyundai is a trusted regional badge and all-wheel drive suits winter road conditions." },
+   { "market": "Africa", "reason": "Hyundai's continental presence supports parts availability, and SUV demand continues to grow." },
+   { "market": "Latin America", "reason": "Compact SUV is the volume segment and Hyundai has solid regional distribution." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Tucson L is not documented. Hyundai does not export the Chinese version officially — parallel-export with no dealer warranty. Note the Tucson L is dimensionally different from the global Tucson, being longer, so a customer comparing against the local-market car will find it larger, which is an advantage worth stating. Published China-specification power figures are inconsistent, so we obtain the manufacturer build sheet before quoting rather than estimating.",
+  "rivals": ["Kia Sportage", "Toyota RAV4", "Chery Tiggo 7"],
+  "faqs": [
+   { "q": "How is the Tucson L different from a normal Tucson?", "a": "It uses the long-wheelbase body developed for China rather than the standard global one, so rear-seat space is greater. It also gets dual exhausts, black-package exterior lighting and a much larger interior display than the international car. For most export markets that makes it the more appealing version — more space and more equipment at a lower price." },
+   { "q": "Which engine and drivetrain should I order?", "a": "The 2.0-litre turbo with all-wheel drive where roads are poor, winters harsh or customers expect performance. The 1.5-litre turbo front-drive where duty is calculated on displacement or landed cost decides. Both are Hyundai Smartstream units. We confirm the exact output figures on the build sheet, since published China-specification numbers vary between sources." },
+   { "q": "Can I get warranty support?", "a": "Not from Hyundai on a Chinese-built car — the Tucson L is a China-market model Hyundai does not export, so local dealers will not honour warranty. That said, Hyundai's parts networks exist in most markets and the mechanical components are shared with globally sold Tucsons, so arranging independent service is considerably easier than for an unfamiliar Chinese brand." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://thekoreancarblog.com/hyundai-reveals-chinese-tucson-l/",
+   "https://en.wikipedia.org/wiki/Hyundai_Tucson"
+  ]
+ },
+ {
+  "brand_slug": "hyundai",
+  "slug": "mufasa",
+  "model": "Hyundai Mufasa",
+  "model_cn": "北京现代沐飒",
+  "years": "2023–present",
+  "generation_note": "A China-only compact SUV from Beijing Hyundai, sold nowhere else.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L naturally aspirated petrol",
+    "power_kw": 118,
+    "power_ps": 160,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4475, "width": 1850, "height": 1686, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0L — 158 hp naturally aspirated",
+   "1.5T turbo"
+  ],
+  "highlights": [
+   { "title": "Sold only in China", "desc": "The Mufasa exists nowhere else, so it is genuinely distinctive in an export market — no customer will have seen one locally, and no grey competition exists on the same model." },
+   { "title": "Naturally aspirated 2.0-litre available", "desc": "158 hp without a turbocharger means simpler servicing and better tolerance of variable fuel quality — practical advantages outside developed markets." },
+   { "title": "Angular, distinctive styling", "desc": "The Mufasa was designed to stand out in a crowded Chinese SUV market, which translates directly into showroom appeal elsewhere." },
+   { "title": "Hyundai engineering and parts commonality", "desc": "Despite being China-only, it shares components with Hyundai's global range, so parts and workshop familiarity are better than the exclusivity suggests." }
+  ],
+  "equipment": {
+   "exterior": ["Angular SUV styling", "LED headlights", "17\" or 18\" wheels", "Roof rails"],
+   "interior": ["Central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Hyundai SmartSense ADAS", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Mufasa is a China-only compact SUV from Beijing Hyundai, launched in 2023 — 4,475 mm long, 1,850 mm wide and 1,686 mm tall, with a naturally aspirated 2.0-litre petrol producing 158 hp and a 1.5-litre turbo option.\n\nBeing China-exclusive cuts both ways. It gives a dealer something genuinely distinctive with no local grey-market competition on the same model, and the angular styling was designed specifically to stand out. Against that, no customer will have prior familiarity with the name, so it must be sold on the Hyundai badge and the specification rather than nameplate recognition. The naturally aspirated engine is a practical advantage where fuel quality is variable.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Hyundai's Gulf standing carries the unfamiliar model name, and the naturally aspirated engine suits sustained highway heat." },
+   { "market": "Central Asia", "reason": "Hyundai is trusted regionally and distinctive styling appeals; simple mechanicals suit local servicing." },
+   { "market": "Africa", "reason": "Naturally aspirated engines tolerate variable fuel quality and Hyundai's parts presence supports ownership." },
+   { "market": "Southeast Asia", "reason": "Compact SUV is the growth segment and Hyundai has regional distribution to support parts." }
+  ],
+  "export_notes": "LHD; right-hand-drive is not available — the Mufasa is a China-only model with no RHD production. No official export programme exists, so parallel-export applies with no dealer warranty. Because the model is unknown outside China, marketing must rest on the Hyundai badge rather than nameplate recognition. Published power figures for the 1.5T are not consistently available, so we obtain the manufacturer build sheet before quoting that variant.",
+  "rivals": ["Kia Seltos", "Chery Tiggo 7", "Toyota Corolla Cross"],
+  "faqs": [
+   { "q": "Is a China-only model risky to import?", "a": "It has trade-offs. The advantage is exclusivity — no grey-market competition on the same model and something visually distinctive in your showroom. The disadvantage is that customers have no prior familiarity with the name, so you sell on the Hyundai badge and specification rather than reputation. Parts are less of a concern than the exclusivity suggests, since components are shared with Hyundai's global range." },
+   { "q": "Why choose the naturally aspirated engine?", "a": "The 2.0-litre at 158 hp has no turbocharger, which means fewer components to fail, no turbo lag, better tolerance of poor fuel quality and simpler servicing. In markets with inconsistent fuel standards or basic workshops, that reliability advantage usually outweighs the turbo's efficiency benefit. The 1.5T is the choice where displacement-based duty makes the larger engine costly." },
+   { "q": "How do I market a model nobody has heard of?", "a": "On the badge and the specification, not the nameplate. Hyundai's reputation carries the introduction, the styling gives it showroom presence, and the size and equipment can be compared directly against known rivals. It is genuinely harder work than selling a Tucson, which is why the pricing needs to reflect that — we would not recommend it as a first order in a cautious market." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyundai_Mufasa",
+   "https://www.carscoops.com/2023/04/hyundai-mufasa-compact-suv-reveals-production-design-in-china/"
+  ]
+ },
+ {
+  "brand_slug": "hyundai",
+  "slug": "sonata",
+  "model": "Hyundai Sonata",
+  "model_cn": "北京现代索纳塔",
+  "years": "2019–present (DN8, China)",
+  "generation_note": "Built by Beijing Hyundai. Chinese specification differs from Korean and American cars in equipment and engine availability.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T Smartstream petrol",
+    "power_kw": 125,
+    "power_ps": 170,
+    "torque_nm": 253,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T Smartstream petrol",
+    "power_kw": 176,
+    "power_ps": 240,
+    "torque_nm": 353,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 170 hp, 7-speed DCT",
+   "2.0T — 240 hp, 8-speed automatic"
+  ],
+  "highlights": [
+   { "title": "Striking design in a conservative class", "desc": "The current Sonata is one of the boldest-looking mid-size sedans on sale. In a segment dominated by cautious styling, that gives buyers a reason to choose it." },
+   { "title": "240 hp from the 2.0-litre turbo", "desc": "176 kW and 353 Nm gives genuine executive-sedan performance at a price well below German alternatives." },
+   { "title": "Shares mechanicals with the Kia K5", "desc": "Same group platform and engines, which means broad parts commonality and workshop familiarity across two brands." },
+   { "title": "Hyundai's global service reach", "desc": "Dealer and parts networks exist in most markets, which makes even a parallel import considerably easier to support than a Chinese brand." }
+  ],
+  "equipment": {
+   "exterior": ["LED light signature", "17\" or 18\" wheels", "Fastback sedan profile"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Leather upholstery (trim dependent)"],
+   "safety": ["Hyundai SmartSense", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Sonata is Hyundai's mid-size sedan, built in China by Beijing Hyundai with a 1.5-litre turbo producing 170 hp through a seven-speed dual-clutch, and a 2.0-litre turbo producing 240 hp and 353 Nm through a conventional eight-speed automatic.\n\nIt shares its platform and engines with the Kia K5, so parts commonality across the group is broad. The current generation's styling is deliberately bold in a segment where the Camry and Accord play safe, which is the main reason private buyers choose it. Hyundai does not export the Chinese Sonata officially, so parallel-export applies — but Hyundai's global networks make service and parts far easier to arrange than for a Chinese marque.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Executive and fleet sedan demand across the Gulf with strong Hyundai dealer coverage." },
+   { "market": "Central Asia", "reason": "Mid-size sedans are the status body style and Hyundai is among the most trusted badges regionally." },
+   { "market": "Africa", "reason": "Government and corporate fleet demand where Hyundai's parts networks support long-term ownership." },
+   { "market": "Latin America", "reason": "Hyundai has solid regional presence and the Sonata's design differentiates it from Japanese rivals." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Sonata is not documented. Hyundai does not export the Chinese version, so parallel-export applies with no dealer warranty. Hyundai builds the Sonata in Korea and the United States as well and supports those officially in most markets — compare landed cost before deciding. The 1.5T uses a seven-speed dual-clutch which needs more careful servicing than the 2.0T's torque-converter automatic; specify accordingly for markets with basic workshop infrastructure.",
+  "rivals": ["Kia K5", "Toyota Camry", "Honda Accord"],
+  "faqs": [
+   { "q": "Sonata or Kia K5?", "a": "They share a platform, engines and much of the engineering — Hyundai and Kia are the same group. The differences are styling, interior design and brand positioning. Both are built in China and both are strong products. Choose on which badge has better dealer presence in your market and which styling your customers respond to; mechanically the decision barely matters." },
+   { "q": "Which transmission should I specify?", "a": "The 2.0-litre turbo's eight-speed torque-converter automatic where servicing is basic or the car will work hard. The 1.5-litre turbo's seven-speed dual-clutch is more efficient but wears faster in heavy traffic and needs specialist servicing. In markets with congested cities and limited workshop expertise, the 2.0T is the more durable recommendation despite higher fuel use." },
+   { "q": "Is Chinese production a quality concern?", "a": "No. Beijing Hyundai has built cars to Hyundai's global standards for over two decades, and the Sonata shares its engineering with Korean and American production. What differs is equipment specification and the absence of official warranty abroad, not build quality. The practical risk is warranty coverage, which is a commercial issue rather than an engineering one." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hyundai_Sonata",
+   "https://www.beijing-hyundai.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "hyundai",
+  "slug": "elexio",
+  "model": "Hyundai Elexio",
+  "model_cn": "北京现代ELEXIO",
+  "years": "2025–present",
+  "generation_note": "Beijing Hyundai's first China-developed electric SUV, launched October 2025 with Huawei driver-assistance technology. Confirmed for Australia in 2026.",
+  "body": "Compact electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "88.1 kWh battery",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": 88.1,
+    "range_km": 722,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "88.1 kWh — 722 km CLTC, 30–80% in about 27 minutes"
+  ],
+  "highlights": [
+   { "title": "722 km CLTC", "desc": "An 88.1 kWh battery delivering range at the top of the compact electric SUV class. That figure alone answers the charging objection in most markets." },
+   { "title": "Huawei driver assistance", "desc": "Hyundai adopted Huawei's ADAS for the Chinese market rather than using its own system — an unusual move that gives the car the software stack Chinese buyers rate most highly." },
+   { "title": "Already confirmed for Australia", "desc": "Hyundai has committed the Elexio to Australia for 2026, which means official export, right-hand drive and manufacturer warranty in at least one market beyond China." },
+   { "title": "Hyundai's China electric strategy flagship", "desc": "The Elexio launched alongside Hyundai's new-energy strategy for China, so it has serious corporate backing rather than being a niche experiment." }
+  ],
+  "equipment": {
+   "exterior": ["Compact electric SUV body", "Flush door handles", "18\" or 19\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Huawei ADAS", "Multiple airbags", "Multi-camera parking"]
+  },
+  "positioning": "The Elexio is Beijing Hyundai's first China-developed electric SUV, launched in October 2025 alongside Hyundai's new-energy strategy for China. It carries an 88.1 kWh battery rated 722 km CLTC, charging from 30 to 80 percent in around 27 minutes, and uses Huawei's driver-assistance system rather than Hyundai's own.\n\nThe Huawei partnership is notable — a global manufacturer adopting a Chinese software stack for a Chinese-developed car, which tells you how seriously Hyundai is treating the market. Australia is already confirmed for 2026, meaning official export with right-hand drive and warranty in at least one market. For destinations not on Hyundai's list, parallel-export applies, but the 722 km range and Hyundai badge make it a strong proposition.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Hyundai's Gulf networks are strong and 722 km CLTC covers the distances buyers there actually drive." },
+   { "market": "Central Asia", "reason": "Long intercity distances where the large battery is genuinely useful, and Hyundai is a trusted regional badge." },
+   { "market": "Southeast Asia", "reason": "Hyundai has regional presence and electric incentives are expanding; Australia's official launch may extend to nearby markets." },
+   { "market": "Latin America", "reason": "Growing electric SUV interest where Hyundai's brand standing removes the hesitation an unknown Chinese marque faces." }
+  ],
+  "export_notes": "Australia is confirmed for 2026, so right-hand drive exists and official export is under way — check whether Hyundai's programme covers your destination before assuming parallel import. Charging is GB/T on China-market cars and would be CCS2 on export specification. Published power and dimensional figures are limited given the recent launch, so we obtain the manufacturer build sheet before quoting. Note the Huawei ADAS: some driver-assistance functions may be restricted or disabled outside China depending on local regulation.",
+  "rivals": ["Kia EV5", "Toyota bZ3X", "BYD Atto 3"],
+  "faqs": [
+   { "q": "Why is a Hyundai using Huawei software?", "a": "Because in China, Huawei's driver-assistance and cabin software are rated above what most global manufacturers offer, and buyers there specifically look for it. Hyundai judged that adopting Huawei's stack was better than competing with it. For an export customer that means genuinely current technology, though some functions may be limited outside China by local regulation on automated driving." },
+   { "q": "Is official export available?", "a": "Partly. Hyundai has confirmed the Elexio for Australia in 2026, which means right-hand-drive production and official distribution with warranty in at least one market. Whether that extends to your destination depends on Hyundai's rollout plan. Where it does, the customer gets manufacturer backing; where it does not, parallel-export applies. We check the current position for your market." },
+   { "q": "How does 722 km compare with rivals?", "a": "It is at the top of the compact electric SUV class — the Kia EV5's largest battery gives 720 km CLTC and most rivals are well below both. Remember CLTC is optimistic and a WLTP figure would be meaningfully lower, so quote the right standard for your market. What the number genuinely tells you is that charging anxiety should not be an obstacle for these buyers." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-launches-all-new-elexio-suv-and-unveils-new-energy-vehicle-strategy-for-china",
+   "https://en.wikipedia.org/wiki/Hyundai_Elexio"
+  ]
+ }
+]

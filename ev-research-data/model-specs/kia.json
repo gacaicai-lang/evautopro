@@ -1,0 +1,421 @@
+[
+ {
+  "brand_slug": "kia",
+  "slug": "ev5",
+  "model": "Kia EV5",
+  "model_cn": "起亚EV5",
+  "years": "2023–present",
+  "generation_note": "Built in China by Yueda Kia and exported by Kia itself — production for export markets began in April 2024. Australia and other markets receive China-built cars officially.",
+  "body": "Compact electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "64.2 kWh — front motor",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": 310,
+    "battery_kwh": 64.2,
+    "range_km": 530,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "88.1 kWh — long range",
+    "power_kw": 160,
+    "power_ps": 218,
+    "torque_nm": 310,
+    "battery_kwh": 88.1,
+    "range_km": 720,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4615, "width": 1875, "height": 1715, "wheelbase": 2750 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "64.2 kWh — 530 km CLTC",
+   "88.1 kWh — 720 km CLTC",
+   "GT Line"
+  ],
+  "highlights": [
+   { "title": "Kia exports it from China officially", "desc": "Yueda Kia began building the EV5 for export in April 2024, and Australia among others receives China-built cars through Kia's own channel. That means manufacturer warranty rather than parallel import." },
+   { "title": "720 km CLTC on the large battery", "desc": "The 88.1 kWh pack delivers range well beyond most compact electric SUVs, which removes the charging objection in markets with thin infrastructure." },
+   { "title": "A globally credible Korean badge", "desc": "Kia has real dealer networks and brand recognition across most of the world, which is a fundamentally different starting position from an unknown Chinese marque." },
+   { "title": "Practical boxy packaging", "desc": "At 1,715 mm tall on a 2,750 mm wheelbase, the EV5 prioritises interior space over styling — which is what family and fleet buyers actually measure." }
+  ],
+  "equipment": {
+   "exterior": ["Boxy SUV body", "LED headlights", "18\" or 19\" wheels", "Roof rails"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Kia driver assistance suite", "Multiple airbags", "Multi-camera parking"]
+  },
+  "positioning": "The EV5 is Kia's compact electric SUV, built in China by Yueda Kia — 4,615 mm on a 2,750 mm wheelbase with 64.2 and 88.1 kWh batteries delivering 530 and 720 km CLTC from a 160 kW front motor producing 310 Nm.\n\nThe commercially important fact is that Kia exports it from China itself. Production for export began in April 2024, and markets including Australia receive China-built EV5 through Kia's official channel with manufacturer warranty. That puts it in a different category from most cars on this site: where Kia has appointed distribution you are competing with the manufacturer, but the model's homologation and credibility are already established. The independent opening is in markets Kia has not yet reached with this model.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Kia has strong Gulf dealer networks and premium compact SUV demand; check whether official EV5 distribution has arrived yet." },
+   { "market": "Central Asia", "reason": "Kia is a trusted badge across the region and 720 km CLTC covers the long distances there; official EV5 coverage is limited." },
+   { "market": "Southeast Asia", "reason": "Kia has regional presence and electric incentives are expanding across several markets." },
+   { "market": "Latin America", "reason": "Kia's regional standing is solid and compact SUVs are the volume segment." }
+  ],
+  "export_notes": "Both LHD and RHD exist — Australia receives China-built right-hand-drive EV5 officially. Because Kia runs its own export programme from China for this model, check first whether official distribution covers your destination: if it does, you compete with the manufacturer but the customer gets warranty; if not, parallel-export applies. Charging is GB/T on China-market cars and CCS2 on export specification. Range figures differ by standard — 530 and 720 km CLTC translate to considerably lower WLTP numbers, so quote the right one.",
+  "rivals": ["BYD Atto 3", "Toyota bZ3X", "Aion V"],
+  "faqs": [
+   { "q": "Is this an official Kia export or a parallel import?", "a": "Depends on your market, and it is worth checking first. Kia began building the EV5 in China specifically for export in April 2024, and markets including Australia receive those cars through Kia's own distribution with full manufacturer warranty. Where that official channel exists, competing with it is difficult. Where it does not, parallel-export applies and the car has no local warranty. We confirm which situation applies to your destination." },
+   { "q": "Which battery should I order?", "a": "The 88.1 kWh at 720 km CLTC where distances are long or charging is sparse — the range is exceptional for a compact SUV. The 64.2 kWh at 530 km is entirely adequate for urban and suburban use and lands meaningfully cheaper. Both use the same 160 kW motor, so performance is identical; the choice is purely range against cost." },
+   { "q": "How does a Korean badge help compared with a Chinese one?", "a": "Considerably, in most markets. Kia has spent decades building dealer networks and brand recognition, and buyers who hesitate over an unfamiliar Chinese marque accept Kia without question. Even where the car is a parallel import without warranty, general mechanical familiarity and parts channels for Kia exist in a way they do not for a new Chinese brand." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kia_EV5",
+   "https://carnewschina.com/2024/04/03/kia-begins-production-of-ev5-for-export-in-china/"
+  ]
+ },
+ {
+  "brand_slug": "kia",
+  "slug": "sportage",
+  "model": "Kia Sportage",
+  "model_cn": "起亚狮铂拓界",
+  "years": "2022–present (China)",
+  "generation_note": "Built by Yueda Kia for the Chinese market. The China version differs from the global Sportage in specification and equipment.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol with CVVD",
+    "power_kw": 147,
+    "power_ps": 200,
+    "torque_nm": 253,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 210,
+    "drive": "FWD",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0L petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 200 hp, 253 Nm, 8-speed automatic",
+   "2.0L — naturally aspirated",
+   "2.0T — offered in some configurations"
+  ],
+  "highlights": [
+   { "title": "200 hp from the 1.5-litre turbo", "desc": "147 kW and 253 Nm with Kia's fourth-generation CVVD variable valve duration technology. That output from 1.5 litres is strong and keeps the car in lower displacement tax brackets." },
+   { "title": "Eight-speed torque-converter automatic", "desc": "Not a CVT and not a dual-clutch. A conventional eight-speed automatic is more durable under load and simpler for local workshops to service." },
+   { "title": "The Sportage is a global nameplate", "desc": "One of Kia's best-known models worldwide, so buyers, mechanics and parts suppliers all have prior familiarity with it." },
+   { "title": "Kia has real networks almost everywhere", "desc": "Unlike Chinese brands, Kia has established dealers and parts channels in most markets, which reduces the service risk even on a parallel import." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights", "17\" or 19\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Kia driver assistance", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Sportage is one of Kia's best-known global nameplates, and the Chinese version is built by Yueda Kia with a 1.5-litre turbo producing 200 hp and 253 Nm through an eight-speed automatic, using Kia's fourth-generation CVVD variable valve duration technology, plus a 2.0-litre naturally aspirated option.\n\nThe engine and transmission combination is well suited to export markets: 200 hp from 1.5 litres keeps the car in favourable displacement tax brackets while delivering real performance, and the eight-speed torque-converter automatic avoids the CVT and dual-clutch durability questions that affect some rivals. Kia builds the Sportage in several countries and supports it officially in most markets, so compare origins carefully — the Chinese car is cheaper but carries no dealer warranty.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Kia has strong Gulf networks and the 1.5T's output suits highway driving; the price gap against Korean-built cars is meaningful." },
+   { "market": "Central Asia", "reason": "Kia is among the most trusted badges in the region and Chinese production undercuts Korean-built alternatives." },
+   { "market": "Africa", "reason": "Kia's established presence with compact SUV demand growing; conventional automatic suits local servicing." },
+   { "market": "Latin America", "reason": "Compact SUV is the volume segment and Kia has solid regional distribution." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Sportage is not documented, though Kia builds RHD Sportage in Korea. Kia does not export the Chinese Sportage officially, so parallel-export applies with no dealer warranty. Because Kia builds the Sportage in Korea, Slovakia, Mexico and elsewhere and supports those officially in most markets, compare landed cost carefully — the Chinese price advantage may not outweigh losing warranty. Chinese specification differs from global cars in equipment and engine availability.",
+  "rivals": ["Hyundai Tucson", "Toyota RAV4", "Chery Tiggo 7"],
+  "faqs": [
+   { "q": "Should I source the Chinese or Korean-built Sportage?", "a": "Compare both. Kia builds the Sportage in Korea, Slovakia, Mexico and China, and the non-Chinese cars are officially supported with dealer warranty in most markets. The Chinese car is cheaper ex-works but carries no warranty. For fleet buyers where capital cost limits fleet size the Chinese car can work; for private customers expecting Kia's service backing, usually not." },
+   { "q": "What is CVVD and does it matter?", "a": "Continuously Variable Valve Duration — Kia's system that adjusts how long the valves stay open, not just when they open. It lets the same engine optimise for efficiency at light load and power under demand. Practically it is why a 1.5-litre produces 200 hp while remaining reasonably economical. It also means the engine is more complex than a conventional one, which is worth knowing for servicing." },
+   { "q": "Is the 8-speed automatic better than a CVT?", "a": "For most export markets, yes. A torque-converter automatic handles heat, towing and hard use better than a CVT, and local workshops are more familiar with servicing them. CVTs can be perfectly reliable but they make buyers nervous in markets where they have a poor reputation, and specialist servicing is harder to find. It is a genuine selling point worth mentioning." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kia_Sportage_(China)",
+   "https://www.dyk.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "kia",
+  "slug": "k3",
+  "model": "Kia K3",
+  "model_cn": "起亚K3",
+  "years": "2012–present (China)",
+  "generation_note": "Produced by Jiangsu Yueda Kia. Shares its platform and powertrains with the Kia Avante / Elantra family. The 2024 model measures 4,666 mm.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L petrol",
+    "power_kw": 85,
+    "power_ps": 115,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.6L Gamma MPI petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4666, "width": 1780, "height": 1450, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5L — 115 hp, CVT",
+   "1.6L Gamma MPI",
+   "1.8L Nu MPI"
+  ],
+  "highlights": [
+   { "title": "Elantra mechanicals at a lower price", "desc": "The K3 shares its platform and powertrains with the Hyundai Elantra and Kia Avante families — thoroughly proven engineering sold under a lower-priced badge in China." },
+   { "title": "Naturally aspirated MPI engines", "desc": "Multi-point injection rather than direct injection, which tolerates poor fuel quality far better and avoids the carbon build-up problems that affect direct-injection engines in markets with low-grade fuel." },
+   { "title": "In production since 2012", "desc": "More than a decade of continuous Chinese production means the design is fully debugged and parts are abundant and inexpensive." },
+   { "title": "A genuine fleet and taxi car", "desc": "Low purchase price, simple mechanicals and Kia's parts availability make it a practical choice for taxi and ride-hailing operators." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights (trim dependent)", "15\" or 16\" wheels", "Compact sedan body"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Fabric or synthetic leather trim"],
+   "safety": ["ABS and stability control", "Multiple airbags", "Reversing camera (trim dependent)"]
+  },
+  "positioning": "The K3 is Kia's compact sedan for China, built by Jiangsu Yueda Kia since 2012 and sharing its platform and powertrains with the Hyundai Elantra and Kia Avante families. The 2024 car is 4,666 mm long with a 1.5-litre petrol engine producing 115 hp through a CVT, plus 1.6-litre Gamma and 1.8-litre Nu multi-point injection options.\n\nIts appeal is entirely practical. The MPI engines tolerate poor fuel quality far better than direct-injection units, the platform has been proven across millions of Elantras worldwide, and a decade of Chinese production means parts cost almost nothing. For taxi, ride-hailing and entry-level fleet buyers in markets where fuel quality is variable and servicing is basic, that combination is more valuable than any modern feature.",
+  "best_markets": [
+   { "market": "Africa", "reason": "MPI engines tolerate variable fuel quality, purchase price is low, and Kia has established parts channels across the continent." },
+   { "market": "Central Asia", "reason": "Kia is a trusted badge, compact sedans serve taxi fleets, and simple mechanicals suit local workshops." },
+   { "market": "Middle East", "reason": "Taxi and entry fleet demand where Kia's networks exist and running cost is the deciding factor." },
+   { "market": "Latin America", "reason": "Compact sedan is the volume segment and Kia's regional presence supports parts availability." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built K3 is not documented. Kia does not export the Chinese K3 officially, so parallel-export applies without dealer warranty — though Kia's global parts networks mean mechanical support is generally easier to arrange than for a Chinese brand. Note the K3 name is used for different vehicles in different markets, and the Chinese K3 is Elantra-based; confirm the exact model and engine on the invoice. MPI engines are an advantage where fuel quality is poor.",
+  "rivals": ["Hyundai Elantra", "Toyota Corolla", "Chery Arrizo 5"],
+  "faqs": [
+   { "q": "Why do MPI engines matter for my market?", "a": "Multi-point injection sprays fuel into the intake port rather than directly into the cylinder. That makes the engine far more tolerant of low-grade or contaminated fuel, and it avoids the intake carbon build-up that plagues direct-injection engines where fuel quality is poor. In markets with variable fuel standards, an MPI engine will simply last longer and cause fewer problems." },
+   { "q": "Is the K3 the same as an Elantra?", "a": "Closely related. The Chinese K3 shares its platform and powertrains with the Hyundai Elantra and Kia Avante families — Hyundai and Kia are the same group. Styling, equipment and pricing differ, and the K3 is positioned below the Elantra in China. Mechanically, a workshop familiar with Elantras will be familiar with this car, which is useful for parts and service." },
+   { "q": "Is it suitable for taxi use?", "a": "It is one of the better options in its price class. Low purchase cost, simple naturally aspirated MPI engines, a decade of production maturity and Kia's global parts availability all matter more to a taxi operator than features. The CVT is the one point to consider — in markets where CVT servicing is difficult, check whether an automatic-equipped variant can be sourced instead." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.autocango.com/cs/carspecs-Kia-K3-N9KE",
+   "https://en.namu.wiki/w/%EA%B8%B0%EC%95%84%20K3/%EC%A4%91%EA%B5%AD%ED%98%95"
+  ]
+ },
+ {
+  "brand_slug": "kia",
+  "slug": "k5",
+  "model": "Kia K5",
+  "model_cn": "起亚K5凯酷",
+  "years": "2020–present (China)",
+  "generation_note": "Built by Yueda Kia. Sold as the K5 in China and Korea and as the Optima in some historical markets. Chinese specification differs from Korean and American cars.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 125,
+    "power_ps": 170,
+    "torque_nm": 253,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "7-speed DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 176,
+    "power_ps": 240,
+    "torque_nm": 353,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 170 hp, 7-speed DCT",
+   "2.0T — 240 hp, 8-speed automatic"
+  ],
+  "highlights": [
+   { "title": "Distinctive styling in a conservative class", "desc": "The K5 is the boldest-looking mid-size sedan from any mainstream manufacturer. In a segment where most cars are anonymous, that is a genuine reason customers choose it." },
+   { "title": "240 hp from the 2.0-litre turbo", "desc": "176 kW and 353 Nm gives real performance in an executive sedan, at a price well below German alternatives." },
+   { "title": "Kia's global service network", "desc": "Unlike Chinese brands, Kia has dealers and parts channels in most markets, which reduces the risk of a parallel import considerably." },
+   { "title": "Two very different powertrains", "desc": "A 1.5-litre turbo with a dual-clutch for economy-focused buyers, or a 2.0-litre turbo with a conventional eight-speed automatic for performance." }
+  ],
+  "equipment": {
+   "exterior": ["LED light bar", "17\" or 18\" wheels", "Fastback sedan profile"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Leather upholstery (trim dependent)"],
+   "safety": ["Kia driver assistance", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The K5 is Kia's mid-size sedan, built in China by Yueda Kia with a 1.5-litre turbo producing 170 hp through a seven-speed dual-clutch, and a 2.0-litre turbo producing 240 hp and 353 Nm through a conventional eight-speed automatic.\n\nIts strongest asset is styling. In a segment where the Camry and Accord are deliberately conservative, the K5's aggressive design gives customers a reason to choose it beyond price and specification. The 2.0-litre turbo backs that up with genuine performance. Kia's global networks mean parts and service are easier to arrange than for any Chinese brand, even on a parallel import. Note the dual-clutch on the 1.5T — worth considering where transmission servicing is a concern.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Sedan demand is strong across the Gulf, Kia's networks are established, and the styling appeals to younger buyers." },
+   { "market": "Central Asia", "reason": "Mid-size sedan preference with Kia among the most trusted badges; Chinese production undercuts Korean-built cars." },
+   { "market": "Latin America", "reason": "Kia has solid regional presence and the K5's design differentiates it from conservative Japanese rivals." },
+   { "market": "Africa", "reason": "Executive and corporate fleet demand where Kia's parts availability supports long-term ownership." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built K5 is not documented, though Kia builds RHD versions in Korea. Kia does not export the Chinese K5 officially, so parallel-export applies with no dealer warranty. Kia builds the K5 in Korea and the United States as well, and those are officially supported in most markets — compare landed cost before deciding. The 1.5T uses a seven-speed dual-clutch, which needs more careful servicing than a torque-converter automatic; the 2.0T's eight-speed automatic is the safer choice where servicing is basic.",
+  "rivals": ["Toyota Camry", "Honda Accord", "Hyundai Sonata"],
+  "faqs": [
+   { "q": "Which engine and transmission for my market?", "a": "The 2.0-litre turbo with the eight-speed torque-converter automatic where servicing infrastructure is basic or the car will be worked hard — 240 hp and 353 Nm, with a transmission that tolerates heat and abuse. The 1.5-litre turbo with the seven-speed dual-clutch is more economical but dual-clutches need more careful servicing and can be problematic in heavy stop-start traffic." },
+   { "q": "Does the styling actually sell the car?", "a": "In this segment, yes. The mid-size sedan class is dominated by deliberately conservative designs, so the K5's aggressive styling gives showroom traffic a reason to look at it. Kia has used design as its main differentiator for over a decade and it works — particularly with younger private buyers, less so with corporate fleet purchasers who prioritise resale value." },
+   { "q": "Chinese or Korean-built K5?", "a": "Compare landed cost, because Korean-built cars are officially supported with dealer warranty in most markets while Chinese ones are not. The Chinese car is cheaper ex-works. Where the price gap is large and the buyer is a fleet, the Chinese car can make sense; where the customer expects Kia's warranty and service, the Korean car is the honest recommendation." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kia_K5",
+   "https://www.dyk.com.cn/"
+  ]
+ },
+ {
+  "brand_slug": "kia",
+  "slug": "sonet",
+  "model": "Kia Sonet",
+  "model_cn": "起亚Sonet",
+  "years": "2020–present",
+  "generation_note": "Primarily an Indian-market model, also assembled at Yancheng by Yueda Kia. Indian production is the main source for most export markets.",
+  "body": "Subcompact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.0L turbo petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "manual / DCT"
+   },
+   {
+    "type": "ICE",
+    "label": "1.2L petrol",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "manual"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5L diesel",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "manual / automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 3995, "width": 1790, "height": 1610, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.0L turbo petrol",
+   "1.2L petrol",
+   "1.5L diesel"
+  ],
+  "highlights": [
+   { "title": "Under four metres", "desc": "At 3,995 mm the Sonet is deliberately sized below the four-metre threshold that determines tax brackets in India and several other markets — a design decision with direct commercial consequences." },
+   { "title": "Diesel option available", "desc": "A 1.5-litre diesel alongside the petrol engines, which matters in markets where diesel is cheaper or where buyers expect it in an SUV." },
+   { "title": "Kia's networks in emerging markets", "desc": "The Sonet was designed for India and similar markets, so Kia's dealer and parts infrastructure for it is strongest exactly where it sells." },
+   { "title": "Manual gearboxes offered", "desc": "Manual transmissions across most of the range, which suits markets where they remain preferred and where automatic servicing is costly." }
+  ],
+  "equipment": {
+   "exterior": ["Compact SUV body", "LED headlights (trim dependent)", "15\" or 16\" wheels"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Fabric or synthetic leather trim"],
+   "safety": ["Multiple airbags", "ABS and stability control", "Reversing camera"]
+  },
+  "positioning": "The Sonet is Kia's subcompact SUV, designed primarily for India and similar markets and deliberately sized at 3,995 mm to sit below the four-metre tax threshold that shapes pricing in several countries. It offers 1.0-litre turbo and 1.2-litre petrol engines plus a 1.5-litre diesel, with manual and automatic transmissions.\n\nAn important sourcing note: while Yueda Kia assembles it at Yancheng, the Sonet is fundamentally an Indian-market product and Indian production serves most export markets. For many destinations the Indian-built car will be officially supported by Kia with warranty, cheaper on duty under regional agreements, and easier to service. Check that route before assuming Chinese sourcing is the right one — for this particular model it often is not.",
+  "best_markets": [
+   { "market": "South Asia", "reason": "The Sonet's home market region, with Indian production, official Kia support and existing service infrastructure." },
+   { "market": "Africa", "reason": "Subcompact SUV demand with the diesel option suiting fuel availability and Kia's continental parts presence." },
+   { "market": "Middle East", "reason": "Entry SUV demand with Kia's strong Gulf networks, though Indian-built cars may be the better route." },
+   { "market": "Southeast Asia", "reason": "Compact footprint suits dense cities, though check whether Indian or Indonesian sourcing serves better on duty." }
+  ],
+  "export_notes": "LHD and RHD both exist given the Indian market. Important: the Sonet is primarily an Indian-market model, and Indian production is officially supported by Kia in most export markets with warranty and established parts channels — for this model, Indian sourcing is frequently the better commercial route than Chinese. Compare both before ordering. Chinese assembly at Yancheng exists but has a much smaller role. Diesel emissions certification should be confirmed for your destination if quoting the 1.5-litre diesel.",
+  "rivals": ["Hyundai Venue", "Chery Tiggo 4", "Toyota Raize"],
+  "faqs": [
+   { "q": "Should I source the Sonet from China or India?", "a": "For most markets, India. The Sonet is fundamentally an Indian-market product, Indian production is officially supported by Kia with warranty in many export destinations, Indian cars often attract lower duty in Africa and South Asia under trade agreements, and the parts infrastructure follows Indian production. This is one model where Chinese sourcing is usually not the right answer, and we would say so." },
+   { "q": "Why is it exactly 3,995 mm long?", "a": "India taxes cars under four metres at a substantially lower rate, so manufacturers design specifically to that threshold. Several other markets have adopted similar length-based brackets. It is worth checking whether your destination has any such rule, because a car five millimetres shorter than a threshold can land considerably cheaper than one five millimetres over it." },
+   { "q": "Is the diesel version worth quoting?", "a": "In markets where diesel is cheaper or expected in an SUV, yes — the 1.5-litre diesel gives better torque and economy for the class. The obstacle is emissions certification: diesel rules vary widely and some markets restrict or heavily tax small diesels. Confirm feasibility for your destination before quoting, since it is the variant most likely to hit a certification problem." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kia_Sonet",
+   "https://www.kia.com/in/our-vehicles/sonet/specs.html"
+  ]
+ }
+]

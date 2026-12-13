@@ -1,0 +1,211 @@
+[
+ {
+  "brand_slug": "gac-mitsubishi",
+  "slug": "mitsubishi-outlander",
+  "model": "Mitsubishi Outlander",
+  "model_cn": "广汽三菱欧蓝德",
+  "years": "2016–2023 (China production ended)",
+  "generation_note": "CRITICAL: GAC Mitsubishi halted production at Changsha in March 2023 and Mitsubishi exited Chinese manufacturing entirely, terminating its last engine joint venture in July 2025. Any China-sourced Outlander is used or remaining stock, not current production.",
+  "body": "Mid-size SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0L naturally aspirated petrol",
+    "power_kw": 122,
+    "power_ps": 166,
+    "torque_nm": 201,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or 4WD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "ICE",
+    "label": "2.4L naturally aspirated petrol",
+    "power_kw": 141,
+    "power_ps": 192,
+    "torque_nm": 235,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "4WD",
+    "transmission": "CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "2.0L — front or four-wheel drive",
+   "2.4L — four-wheel drive",
+   "Seven-seat layout available"
+  ],
+  "highlights": [
+   { "title": "Chinese production has ended", "desc": "GAC Mitsubishi stopped building cars at Changsha in March 2023 and Mitsubishi has now exited Chinese manufacturing completely. Anything from China is used or leftover stock." },
+   { "title": "Still built elsewhere", "desc": "Mitsubishi continues to produce the Outlander in Japan and sells it globally. For a customer wanting a current Outlander, Japanese sourcing is the correct route." },
+   { "title": "Naturally aspirated engines", "desc": "The Chinese Outlander used 2.0 and 2.4-litre engines without turbochargers, which tolerate poor fuel quality and are simple to service." },
+   { "title": "Seven seats with four-wheel drive", "desc": "The combination that made the Outlander popular — three rows plus genuine all-wheel-drive capability in a mid-size package." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights (trim dependent)", "18\" wheels"],
+   "interior": ["Central touchscreen", "Seven-seat layout available", "Leather upholstery (trim dependent)"],
+   "safety": ["Four-wheel drive available", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The essential fact about the GAC Mitsubishi Outlander: GAC Mitsubishi halted production at its Changsha plant in March 2023, and Mitsubishi Motors exited Chinese manufacturing entirely, terminating its last engine joint venture in July 2025. GAC took over the plant for its Aion electric brand. There is no current Chinese Outlander production.\n\nSo anything sourced from China is used inventory or remaining new stock, with no ongoing parts commitment from a Chinese manufacturer. Mitsubishi continues to build the Outlander in Japan and sells it globally with full support — for any customer wanting this vehicle, that is the route we would recommend. We list it here because buyers ask, and the honest answer is that China is the wrong source for this model now.",
+  "best_markets": [
+   { "market": "Not recommended from China", "reason": "Chinese production ended in 2023. Japanese-built Outlanders are current, officially supported and available — that is the route for any market." },
+   { "market": "Southeast Asia", "reason": "If sourcing the Japanese-built car, Mitsubishi has strong regional networks and the Outlander is well established." },
+   { "market": "Middle East", "reason": "Japanese-built Outlander is officially sold across the Gulf with warranty and dealer support." },
+   { "market": "Latin America", "reason": "Mitsubishi has regional presence with the current Japanese-built Outlander." }
+  ],
+  "export_notes": "Do not treat this as a current Chinese product. GAC Mitsubishi ended production in March 2023 and Mitsubishi exited China completely by July 2025, so China-sourced cars are used or end-of-line stock with no manufacturer parts commitment. Mitsubishi builds the Outlander in Japan for global markets with official support — we would direct any customer there instead. If a specific used-stock opportunity arises we will evaluate it honestly, but we will not present it as a current-production vehicle.",
+  "rivals": ["Toyota RAV4", "Honda CR-V", "Nissan X-Trail"],
+  "faqs": [
+   { "q": "Can I still buy a Chinese Outlander?", "a": "Only used cars or leftover stock. GAC Mitsubishi stopped production at Changsha in March 2023, and Mitsubishi has since exited Chinese manufacturing entirely — the plant now builds GAC Aion electric vehicles. There is no current Chinese Outlander. Mitsubishi still builds the Outlander in Japan and sells it worldwide with full support, which is where we would point you." },
+   { "q": "Why did Mitsubishi leave China?", "a": "Sales collapsed. GAC Mitsubishi delivered only 33,600 units in 2022 as Chinese domestic electric brands took the market, and the joint venture became unviable. Mitsubishi restructured out of Chinese production entirely rather than continue losing money. It is a commercial story about market competition rather than any problem with the vehicles themselves." },
+   { "q": "Is there any reason to source from China?", "a": "Rarely, and only for used vehicles at a price that reflects the situation. With no manufacturer parts commitment, no warranty and no production continuity, a China-sourced Outlander creates service problems that a Japanese-built one does not. If a customer specifically wants an Outlander, we would source the current Japanese car and say so plainly." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2025/07/25/mitsubishi-motors-exits-china-market-completely-with-termination-of-engine-joint-venture/",
+   "https://www.trendforce.com/news/2023/10/05/news-mitsubishi-motors-ceases-car-production-in-china-possible-takeover-by-gac-aion/"
+  ]
+ },
+ {
+  "brand_slug": "gac-mitsubishi",
+  "slug": "mitsubishi-eclipse-cross",
+  "model": "Mitsubishi Eclipse Cross",
+  "model_cn": "广汽三菱奕歌",
+  "years": "2018–2023 (China production ended)",
+  "generation_note": "CRITICAL: Chinese production ended with GAC Mitsubishi's Changsha plant closure in March 2023. Mitsubishi has exited Chinese manufacturing entirely. The Eclipse Cross remains in production in Japan.",
+  "body": "Compact coupé SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 250,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or 4WD",
+    "transmission": "CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — front or four-wheel drive",
+   "CVT transmission"
+  ],
+  "highlights": [
+   { "title": "Chinese production has ended", "desc": "GAC Mitsubishi closed Changsha in March 2023. Any China-sourced Eclipse Cross is used or leftover stock with no manufacturer parts commitment." },
+   { "title": "Still produced in Japan", "desc": "Mitsubishi continues building the Eclipse Cross, including a plug-in hybrid version, and sells it globally with full support." },
+   { "title": "Distinctive coupé-SUV styling", "desc": "The sloping roofline set it apart in a segment full of conventional shapes, which was always its main appeal." },
+   { "title": "Four-wheel drive available", "desc": "Mitsubishi's all-wheel-drive expertise is genuine, drawn from decades of rally and off-road engineering." }
+  ],
+  "equipment": {
+   "exterior": ["Coupé SUV roofline", "LED headlights", "18\" wheels (trim dependent)"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Synthetic leather trim (trim dependent)"],
+   "safety": ["Four-wheel drive available", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "As with the Outlander, the essential fact comes first: Chinese production of the Eclipse Cross ended when GAC Mitsubishi closed its Changsha plant in March 2023, and Mitsubishi has since exited Chinese manufacturing completely. Any China-sourced car is used or remaining stock.\n\nMitsubishi still builds the Eclipse Cross in Japan, including a plug-in hybrid version China never received, and sells it globally with warranty and parts support. For a customer wanting this vehicle, Japanese sourcing is the correct answer. We list it because buyers ask about the model, and being straight about the situation is more useful than presenting stock as though it were current production.",
+  "best_markets": [
+   { "market": "Not recommended from China", "reason": "Production ended in 2023. The Japanese-built car is current, officially supported and includes a plug-in hybrid option." },
+   { "market": "Southeast Asia", "reason": "If sourcing the Japanese-built car, Mitsubishi has strong regional distribution and service." },
+   { "market": "Middle East", "reason": "Japanese-built Eclipse Cross is officially sold with warranty across Gulf markets." },
+   { "market": "Latin America", "reason": "Mitsubishi has regional presence with the current Japanese-built model." }
+  ],
+  "export_notes": "China production ended in March 2023 and Mitsubishi has fully exited Chinese manufacturing, so China-sourced cars are used or end-of-line stock with no parts commitment. Mitsubishi builds the Eclipse Cross in Japan for global markets, including a plug-in hybrid version China never received — that is the route we would recommend for any customer. We will evaluate a specific used-stock opportunity honestly if one arises, but will not present it as current production.",
+  "rivals": ["Toyota C-HR", "Honda HR-V", "Chery Tiggo 7"],
+  "faqs": [
+   { "q": "Is the Eclipse Cross discontinued?", "a": "In China, yes — production ended with the Changsha plant closure in March 2023 and Mitsubishi has left Chinese manufacturing entirely. Globally, no: Mitsubishi still builds the Eclipse Cross in Japan and sells it in many markets, including a plug-in hybrid version that China never received. So the model is current, just not from China." },
+   { "q": "What about the plug-in hybrid version?", "a": "That was never built in China. Mitsubishi produces the Eclipse Cross PHEV in Japan and sells it in Europe, Japan and other markets. If a customer wants the plug-in hybrid, Chinese sourcing cannot supply it at all — only Japanese production. It is worth clarifying early, because the PHEV is the more interesting version of this car." },
+   { "q": "Should I consider used Chinese stock?", "a": "Only with clear eyes about the situation. No manufacturer parts commitment, no warranty and a discontinued production line mean service problems later and poor resale. For a fleet buyer servicing their own vehicles at a price reflecting all that, it might work. For a dealer selling to private customers, we would recommend the Japanese-built car instead." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mitsubishi_Eclipse_Cross",
+   "https://www.chinapev.com/gac-motor/gac-mitsubishi/gac-mitsubishi-announces-restructuring-mitsubishi-no-longer-make-in-china/"
+  ]
+ },
+ {
+  "brand_slug": "gac-mitsubishi",
+  "slug": "mitsubishi-airtrek",
+  "model": "Mitsubishi Airtrek / Eupheme",
+  "model_cn": "广汽三菱阿图柯",
+  "years": "2021–2023 (production ended)",
+  "generation_note": "CRITICAL: a China-only electric SUV built by GAC Mitsubishi from 2021 to 2023 on the same platform as the GAC Aion V. Production ended with the Changsha plant closure and the model exists nowhere else.",
+  "body": "Compact electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Battery electric — Aion V platform",
+    "power_kw": 135,
+    "power_ps": 184,
+    "torque_nm": null,
+    "battery_kwh": 70,
+    "range_km": 520,
+    "range_standard": "NEDC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Single battery-electric powertrain",
+   "Level 2 driver assistance with nine radars and cameras"
+  ],
+  "highlights": [
+   { "title": "Production ended in 2023", "desc": "Built only from 2021 to 2023 by a joint venture that no longer exists. This is a discontinued model from a defunct manufacturer, which is the dominant fact about it." },
+   { "title": "Really a GAC Aion V underneath", "desc": "The Airtrek shares its platform with the Aion V. If a customer wants this vehicle, the Aion V is in current production with parts support — a far better route." },
+   { "title": "Level 2 driver assistance", "desc": "Nine radars and cameras gave it capability that was competitive for 2021, though the segment has moved on considerably since." },
+   { "title": "Exists nowhere else", "desc": "A China-only model from a joint venture that has been dissolved. Genuinely rare, but rarity is not an advantage when parts are the problem." }
+  ],
+  "equipment": {
+   "exterior": ["Compact electric SUV body", "LED headlights", "18\" wheels"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Digital instrument cluster"],
+   "safety": ["Level 2 driver assistance", "Nine radars and cameras", "Multiple airbags"]
+  },
+  "positioning": "The Airtrek, also called the Eupheme, was a China-only electric SUV built by GAC Mitsubishi from 2021 to 2023, based on the same platform as the GAC Aion V. Production ended when the Changsha plant closed, and the joint venture that made it no longer exists.\n\nWe would advise against sourcing this vehicle. It is a discontinued model from a dissolved manufacturer, with no parts commitment and no service network anywhere — a serious problem on an electric car where battery and high-voltage components need specific support. The practical alternative is straightforward: the GAC Aion V shares its platform, is in current production and has proper parts support. That is what we would recommend to any customer who is drawn to this vehicle.",
+  "best_markets": [
+   { "market": "Not recommended", "reason": "Discontinued model from a dissolved joint venture with no parts or service support anywhere. The GAC Aion V is the practical alternative." },
+   { "market": "Consider the Aion V instead", "reason": "Same platform, current production, official export markets including Europe and Australia, and real parts support." }
+  ],
+  "export_notes": "We do not recommend sourcing this vehicle. Production ran only from 2021 to 2023, the manufacturing joint venture has been dissolved, and there is no parts or service support anywhere — a particular problem on an electric car where battery and high-voltage service require specific expertise and components. The GAC Aion V shares the same platform, remains in production and is officially exported to several markets. If a customer is interested in the Airtrek, we would direct them to the Aion V and explain why.",
+  "rivals": ["GAC Aion V", "BYD Atto 3", "Toyota bZ3X"],
+  "faqs": [
+   { "q": "Why do you advise against this vehicle?", "a": "Because it was built for two years by a joint venture that no longer exists, and there is no parts or service support anywhere in the world. On an electric car that is more serious than on a combustion one — battery modules, high-voltage components and diagnostic software all need manufacturer support that does not exist. A customer would be buying a vehicle nobody can properly maintain." },
+   { "q": "What should I offer a customer instead?", "a": "The GAC Aion V. The Airtrek was built on the Aion V platform, so it is essentially the same vehicle underneath, and the Aion V is in current production with official export to Indonesia, Singapore, Thailand, Europe and Australia. Parts and service support exist, the technology is newer, and the range options are better. It is the same idea done properly." },
+   { "q": "Is there any situation where the Airtrek makes sense?", "a": "Honestly, no situation we would recommend to a customer. Even at a very low price, an electric vehicle with no parts availability becomes worthless when something fails, and battery components are not generic. We would rather lose the sale than supply a vehicle that will strand the end owner — and we would explain the reasoning rather than simply declining." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mitsubishi_Airtrek_(China)",
+   "https://www.trendforce.com/news/2023/10/05/news-mitsubishi-motors-ceases-car-production-in-china-possible-takeover-by-gac-aion/"
+  ]
+ }
+]

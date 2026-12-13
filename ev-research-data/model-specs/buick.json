@@ -1,0 +1,425 @@
+[
+ {
+  "brand_slug": "buick",
+  "slug": "gl8",
+  "model": "Buick GL8",
+  "model_cn": "别克GL8",
+  "years": "1999–present",
+  "generation_note": "China's best-selling MPV for most of two decades, built by SAIC-GM. The line now includes the petrol GL8, the luxury GL8 Century, a plug-in hybrid, and the electric GL8 Encasa launched in 2026.",
+  "body": "Luxury MPV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 174,
+    "power_ps": 237,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "type": "BEV",
+    "label": "GL8 Encasa electric — dual motor",
+    "power_kw": 475,
+    "power_ps": 646,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": 601,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": 5.1,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 5300, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "GL8 — 2.0T petrol, seven seats",
+   "GL8 Century — luxury version",
+   "GL8 PHEV — plug-in hybrid",
+   "GL8 Encasa — 646 hp electric, 601 km CLTC"
+  ],
+  "highlights": [
+   { "title": "China's best-selling MPV for two decades", "desc": "The GL8 has dominated Chinese business MPV sales since 1999. Nothing else in the segment has that record, and it means mature production and abundant parts." },
+   { "title": "The default Chinese business vehicle", "desc": "If a Chinese company transports executives or clients, the GL8 is what it uses. That institutional recognition travels to markets with Chinese business communities." },
+   { "title": "646 hp in the electric Encasa", "desc": "The 2026 electric version produces 475 kW and reaches 100 km/h in 5.1 seconds with 601 km CLTC — extraordinary for a 5.3-metre seven-seat MPV." },
+   { "title": "Petrol, plug-in hybrid and electric", "desc": "One nameplate covering every powertrain, so a dealer can serve markets with and without charging infrastructure from a single model line." }
+  ],
+  "equipment": {
+   "exterior": ["Powered sliding doors", "5.3-metre body", "18\" or 19\" wheels"],
+   "interior": ["Seven seats in 2+2+3 layout", "Captain chairs in second row", "Large infotainment display", "Rear entertainment (trim dependent)"],
+   "safety": ["GM driver assistance", "Multiple airbags", "360-degree camera (trim dependent)"]
+  },
+  "positioning": "The GL8 is China's business MPV — the default vehicle for corporate and client transport since 1999, and the segment's best-seller for most of that time. Built by SAIC-GM, it runs from a 174 kW 2.0-litre turbo petrol through a plug-in hybrid to the 2026 GL8 Encasa electric version, which produces 475 kW and reaches 100 km/h in 5.1 seconds with 601 km CLTC.\n\nTwo decades of segment dominance means mature engineering and abundant parts. For export the strongest markets are those with significant Chinese business communities, where the GL8's institutional recognition is already established, and hotel or executive-transport operators who need a seven-seat MPV at below Alphard money. It is a China-market model, so parallel-export applies without GM warranty abroad.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Large Chinese business communities recognise the GL8 immediately, and MPVs dominate regional business transport." },
+   { "market": "Middle East", "reason": "Hotel, airport-transfer and corporate fleet demand in the Gulf where seven-seat MPVs are core transport." },
+   { "market": "Central Asia", "reason": "Executive and family transport with growing Chinese business presence across the region." },
+   { "market": "Africa", "reason": "Corporate and government transport where Chinese business links are strong and MPVs serve VIP duty." }
+  ],
+  "export_notes": "LHD; right-hand-drive GL8 is not documented. SAIC-GM does not export the GL8 officially, so parallel-export applies with no dealer warranty — though GM's global parts networks make servicing more feasible than for a Chinese-only brand. The line spans several distinct vehicles (GL8, GL8 Century, PHEV, Encasa electric) with very different specifications and prices, so confirm exactly which one a quote covers. The 5.3-metre length should be checked against local parking and registration rules.",
+  "rivals": ["Toyota Alphard", "Denza D9", "Trumpchi M8"],
+  "faqs": [
+   { "q": "Why is the GL8 so dominant in China?", "a": "It arrived in 1999 when China had no established business MPV and defined the category. Chinese companies standardised on it for client and executive transport, and two decades of that made it institutional. For an exporter the practical consequences are mature production, abundant parts and, in markets with Chinese business communities, a vehicle customers already recognise and trust." },
+   { "q": "Which version should I quote?", "a": "The 2.0-litre turbo petrol for markets without charging infrastructure — it is the volume car and the cheapest to land. The GL8 Century where a buyer wants the luxury interior for VIP transport. The Encasa electric only where charging genuinely exists; 646 hp and 601 km CLTC is remarkable but it is also the most expensive by a wide margin." },
+   { "q": "How does it compare with a Toyota Alphard?", "a": "The Alphard has better resale value and a stronger reputation for reliability. The GL8 costs substantially less, offers similar seven-seat business-transport capability, and now has electric and plug-in hybrid options the Alphard does not. In markets where Chinese business presence is strong the GL8 also carries recognition the Alphard lacks. For fleet buyers calculating capital cost, the GL8 usually wins." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2026/03/17/buick-gl8-encasa-electric-mpv-with-646-hp-launched-in-china-for-70425-usd/",
+   "https://carnewschina.com/2024/04/17/buick-gl8-chinas-top-selling-mpv-finally-got-electric-fever/"
+  ]
+ },
+ {
+  "brand_slug": "buick",
+  "slug": "envision",
+  "model": "Buick Envision / Envision S",
+  "model_cn": "别克昂科威 / 昂科威S",
+  "years": "2014–present",
+  "generation_note": "Built by SAIC-GM. The Envision S is the sportier China-market variant. GM has announced that Envision production for the United States moves from China to America in 2028.",
+  "body": "Mid-size SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 174,
+    "power_ps": 237,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 133,
+    "power_ps": 181,
+    "torque_nm": 270,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "Envision S Pioneer",
+   "Envision S Black Fashion",
+   "Envision S Black Premium",
+   "1.5T and 2.0T petrol"
+  ],
+  "highlights": [
+   { "title": "Exported to the United States until 2028", "desc": "GM has sold the China-built Envision in America for years — proof that Chinese production meets US safety and quality standards. Production shifts to America in 2028." },
+   { "title": "30-inch curved display", "desc": "The 2024 Envision S carries a continuous curved screen far larger than anything in its price class, reflecting Chinese buyer expectations." },
+   { "title": "2.0T with 350 Nm", "desc": "174 kW through a nine-speed automatic with all-wheel drive available gives genuine mid-size SUV capability." },
+   { "title": "GM's global parts network", "desc": "Unlike Chinese-only brands, GM has service infrastructure across most of the world, which makes independent servicing far more practical." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "18\" or 19\" wheels", "Roof rails"],
+   "interior": ["30-inch curved display (2024 Envision S)", "Leather upholstery (trim dependent)", "Five-seat layout"],
+   "safety": ["GM driver assistance", "All-wheel drive available", "Multiple airbags"]
+  },
+  "positioning": "The Envision is SAIC-GM's mid-size SUV, and the most commercially interesting fact about it is that GM has exported the China-built car to the United States for years — a rare case of Chinese production being sold under a Western brand in a developed market, which demonstrates it meets US safety and quality standards. GM has announced the move to American production in 2028.\n\nThe Chinese Envision S variant carries a 30-inch curved display and sportier styling. Engines are 1.5 and 2.0-litre turbos, the latter with 350 Nm and all-wheel drive. For export it combines a Western brand, proven quality credentials and Chinese pricing, with GM's global parts networks making independent servicing considerably more practical than for a Chinese-only marque.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "GM has strong Gulf networks and mid-size SUV demand is high; American brand association carries weight." },
+   { "market": "Latin America", "reason": "GM's regional presence is extensive and Buick's positioning as an accessible premium brand fits the market." },
+   { "market": "Central Asia", "reason": "Mid-size SUV demand with GM parts availability and Chinese pricing undercutting Korean and Japanese rivals." },
+   { "market": "Africa", "reason": "Corporate fleet demand where GM's service infrastructure supports long-term ownership." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Envision is not documented. The US-market Envision was China-built until the 2028 production move, which is useful evidence of quality standards but does not mean GM will warranty a parallel import in your market. GM's global parts networks do make servicing feasible. The Envision and Envision S are different variants with different styling and equipment — confirm which one is on the invoice, as export listings conflate them.",
+  "rivals": ["Toyota RAV4", "Honda CR-V", "Chery Tiggo 8"],
+  "faqs": [
+   { "q": "Was this really sold in America?", "a": "Yes — GM imported the China-built Envision into the United States for years and sold it through Buick dealers, which is unusual for a Chinese-manufactured vehicle. It had to meet US federal safety, emissions and quality standards to do so. GM announced production moves to America in 2028, but the record stands as concrete evidence of what Chinese production can meet." },
+   { "q": "What is the difference between the Envision and Envision S?", "a": "The Envision S is the sportier China-market variant with different styling, and the 2024 version carries a 30-inch continuous curved display. The standard Envision is the more conservative car and the one that was exported to America. They share mechanicals. Export listings frequently use the names interchangeably, so we confirm which body and equipment level is on the invoice." },
+   { "q": "Can it be serviced outside China?", "a": "More easily than most cars on this site. GM has parts and service infrastructure across most of the world, and the Envision's engines and transmissions are shared with globally sold GM products. That does not give you warranty — a parallel import has none — but it makes independent servicing genuinely practical rather than a constant problem." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://gmauthority.com/blog/2024/03/refreshed-2024-buick-envision-s-launches-in-china/",
+   "https://en.wikipedia.org/wiki/Buick_Envision"
+  ]
+ },
+ {
+  "brand_slug": "buick",
+  "slug": "excelle",
+  "model": "Buick Excelle",
+  "model_cn": "别克英朗",
+  "years": "2003–present",
+  "generation_note": "A long-running SAIC-GM nameplate spanning four generations. The current Excelle GT is closely related to the Chevrolet Cruze. The original was based on the Daewoo Lacetti.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5L naturally aspirated petrol",
+    "power_kw": 83,
+    "power_ps": 113,
+    "torque_nm": 141,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "1.3T petrol",
+    "power_kw": 120,
+    "power_ps": 163,
+    "torque_nm": 230,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5L naturally aspirated",
+   "1.3T turbo",
+   "Excelle GT — current generation"
+  ],
+  "highlights": [
+   { "title": "Two decades of continuous production", "desc": "The Excelle has been built since 2003 across four generations. Parts are abundant and cheap, and the design is thoroughly debugged." },
+   { "title": "Naturally aspirated option", "desc": "The 1.5-litre without a turbo means simpler servicing and better tolerance of poor fuel quality — genuinely valuable in markets with variable fuel standards." },
+   { "title": "Chevrolet Cruze mechanicals", "desc": "The current Excelle shares its platform with the Cruze, one of GM's highest-volume global products, so component availability is broad." },
+   { "title": "A Western badge at entry pricing", "desc": "Buick carries premium associations in China and reasonable recognition elsewhere, at a price competing with Chinese domestic brands." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights (trim dependent)", "15\" or 16\" wheels", "Compact sedan body"],
+   "interior": ["Central touchscreen", "Five-seat layout", "Fabric or synthetic leather trim"],
+   "safety": ["ABS and stability control", "Multiple airbags", "Reversing camera (trim dependent)"]
+  },
+  "positioning": "The Excelle is SAIC-GM's compact sedan and one of the longest-running nameplates in China, in production since 2003 across four generations. The current car shares its platform with the Chevrolet Cruze, with a 1.5-litre naturally aspirated engine and a 1.3-litre turbo, both through a six-speed automatic.\n\nIt is a straightforward, affordable car and that is the point. Two decades of production means parts cost little and any workshop can handle it, the naturally aspirated engine tolerates poor fuel, and GM's global networks support servicing. For taxi, ride-hailing and entry-level private buyers in markets where fuel quality is variable and servicing is basic, that combination matters more than modern features. Parallel-export applies with no GM warranty abroad.",
+  "best_markets": [
+   { "market": "Africa", "reason": "Naturally aspirated engines tolerate poor fuel, purchase price is low, and GM parts channels exist across the continent." },
+   { "market": "Central Asia", "reason": "Entry sedan and taxi demand where simple mechanics suit local workshops." },
+   { "market": "Latin America", "reason": "GM's regional presence is extensive and compact sedans are the volume segment." },
+   { "market": "Middle East", "reason": "Taxi and entry fleet demand where GM networks exist and running cost decides." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Excelle is not documented. SAIC-GM does not export it officially, so parallel-export applies with no dealer warranty, though GM parts channels ease servicing. Note the Excelle name has covered four distinct generations and several different platforms since 2003 — confirm the exact generation, model year and engine on the invoice, since export listings frequently blur them. The naturally aspirated 1.5-litre is the better choice where fuel quality is poor.",
+  "rivals": ["Chevrolet Cruze", "Hyundai Elantra", "Chery Arrizo 5"],
+  "faqs": [
+   { "q": "Which generation am I buying?", "a": "Worth pinning down. The Excelle name has covered four generations since 2003 on several different platforms — the original was Daewoo Lacetti-based, the current car is Chevrolet Cruze-based. Export listings often describe them all simply as 'Buick Excelle'. We confirm the exact generation, model year, engine and platform on the invoice so there is no dispute at delivery." },
+   { "q": "Turbo or naturally aspirated?", "a": "The naturally aspirated 1.5-litre where fuel quality is variable or workshops are basic — fewer components to fail, no turbo to damage on poor fuel, simpler servicing. The 1.3-litre turbo gives more performance at 120 kW and 230 Nm and may sit in a lower displacement tax bracket, which in some markets outweighs the simplicity argument." },
+   { "q": "Does the Buick badge help?", "a": "Somewhat. Buick is positioned as an accessible premium brand in China and carries reasonable recognition in the Middle East, Latin America and parts of Asia, though far less than Toyota or Volkswagen. Its main practical value is GM's global parts and service infrastructure, which makes independent servicing considerably easier than for a Chinese-only marque." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Buick_Excelle_GT",
+   "https://gmauthority.com/blog/gm/buick/excelle/"
+  ]
+ },
+ {
+  "brand_slug": "buick",
+  "slug": "electra-e5",
+  "model": "Buick Electra E5",
+  "model_cn": "别克微蓝E5",
+  "years": "2023–present",
+  "generation_note": "Built by SAIC-GM on GM's Ultium platform. A revised version launched in June 2025 at a considerably lower price with up to 620 km CLTC.",
+  "body": "Mid-size electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "Ultium battery — standard range",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": 515,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Ultium battery — mid range",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": 545,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "Ultium battery — long range",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": 620,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "515 km CLTC",
+   "545 km CLTC",
+   "620 km CLTC",
+   "Avenir luxury trim"
+  ],
+  "highlights": [
+   { "title": "GM's Ultium platform", "desc": "A dedicated electric architecture developed by GM globally, not a Chinese design under a Western badge. The engineering pedigree is genuine." },
+   { "title": "620 km CLTC at an aggressive price", "desc": "The 2025 revision launched from around 23,600 US dollars in China with up to 620 km range — pricing that undercuts most domestic Chinese rivals." },
+   { "title": "A Western brand on Chinese electric pricing", "desc": "Buyers who hesitate over unfamiliar Chinese brands but want electric-vehicle pricing have very few options. This is one of them." },
+   { "title": "Avenir luxury trim available", "desc": "Buick's premium sub-brand treatment, giving a higher-specification option for buyers who want it." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "LED headlights", "19\" or 20\" wheels"],
+   "interior": ["Large central display", "Avenir trim available", "Five-seat layout"],
+   "safety": ["GM driver assistance", "Ultium battery platform", "Multi-camera parking"]
+  },
+  "positioning": "The Electra E5 is SAIC-GM's mid-size electric SUV, built on GM's Ultium platform — a dedicated global electric architecture rather than a Chinese design wearing a Western badge. Battery options give 515, 545 and 620 km CLTC, and the June 2025 revision launched from around 23,600 US dollars in China.\n\nThat combination is unusual: genuine GM engineering at pricing that undercuts most Chinese domestic electric SUVs. For buyers in markets where an unfamiliar Chinese brand is a hard sell but electric pricing is attractive, the Electra E5 answers both. Parallel-export applies with no GM warranty abroad, which on an electric vehicle is a real consideration since battery and high-voltage service need manufacturer tooling. Published power figures are inconsistent, so we obtain the build sheet.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "GM has strong Gulf networks and electric SUV interest is growing; a Western badge eases the sale." },
+   { "market": "Latin America", "reason": "GM's regional presence is extensive and electric adoption is beginning in major cities." },
+   { "market": "Central Asia", "reason": "Electric interest is growing and a Western badge carries more weight than an unfamiliar Chinese brand." },
+   { "market": "Southeast Asia", "reason": "Electric incentives are expanding and GM has regional service infrastructure." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented. SAIC-GM does not export the Electra E5 officially, so parallel-export applies with no dealer warranty — a meaningful concern on an electric vehicle where battery diagnostics and high-voltage service require manufacturer tooling most independent workshops lack. Charging is GB/T on China-market cars. Published power and battery capacity figures vary between sources and model years, so we obtain the manufacturer build sheet before quoting.",
+  "rivals": ["BYD Sealion 7", "Toyota bZ3X", "Aion V"],
+  "faqs": [
+   { "q": "Is the Ultium platform genuinely GM engineering?", "a": "Yes. Ultium is GM's global dedicated electric architecture, developed for its worldwide electric line-up rather than being a Chinese design with a Buick badge. SAIC-GM builds the Electra E5 on it in China. For a customer weighing a Western brand against a Chinese one, that engineering provenance is verifiable and worth stating clearly." },
+   { "q": "How does the price compare with Chinese rivals?", "a": "The 2025 revision launched from around 23,600 US dollars in China with up to 620 km CLTC, which puts it below most comparable Chinese electric SUVs rather than above them. GM priced it aggressively to compete in the domestic market. That makes it unusual — a Western-branded electric SUV that is not carrying a brand premium." },
+   { "q": "What about service and warranty?", "a": "There is no GM warranty on a parallel import, and that matters more on an electric car. Battery diagnostics, software and high-voltage repairs typically need manufacturer tooling and training. GM's global parts networks help with conventional components but not with the electric drivetrain. We would want to understand your service arrangement before recommending it." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://carnewschina.com/2025/06/19/new-buick-electra-e5-electric-suv-with-620-km-range-launched-starting-at-23600-usd-in-china/",
+   "https://en.wikipedia.org/wiki/Buick_Electra_E5"
+  ]
+ },
+ {
+  "brand_slug": "buick",
+  "slug": "regal",
+  "model": "Buick Regal",
+  "model_cn": "别克君威",
+  "years": "2017–present (current generation)",
+  "generation_note": "Built by SAIC-GM. The 2024 model was updated for China. The Regal name has covered several very different cars over the decades, so confirm the generation.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 125,
+    "power_ps": 170,
+    "torque_nm": 250,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "type": "ICE",
+    "label": "2.0T petrol",
+    "power_kw": 187,
+    "power_ps": 254,
+    "torque_nm": 350,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "9-speed automatic"
+   }
+  ],
+  "dimensions_mm": { "length": 4913, "width": 1863, "height": 1462, "wheelbase": 2829 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 125 kW, 250 Nm",
+   "2.0T — 187 kW, 350 Nm",
+   "9-speed automatic on both"
+  ],
+  "highlights": [
+   { "title": "254 hp from the 2.0-litre turbo", "desc": "187 kW and 350 Nm through a nine-speed automatic gives genuine performance in a mid-size sedan at a price well below German alternatives." },
+   { "title": "Nearly five metres long", "desc": "4,913 mm on a 2,829 mm wheelbase puts it at the larger end of the mid-size class, with rear space to match." },
+   { "title": "Nine-speed torque-converter automatic", "desc": "Not a CVT or dual-clutch. More durable under load and easier for local workshops to service." },
+   { "title": "GM's global service infrastructure", "desc": "Parts and workshop familiarity exist across most of the world, which makes independent servicing genuinely practical." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "17\" or 18\" wheels", "Fastback-influenced sedan profile"],
+   "interior": ["Central touchscreen", "Leather upholstery (trim dependent)", "Five-seat layout"],
+   "safety": ["GM driver assistance", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Regal is SAIC-GM's mid-size sedan — 4,913 mm on a 2,829 mm wheelbase, with 1.5 and 2.0-litre turbo engines producing 125 and 187 kW, both through a nine-speed torque-converter automatic.\n\nThe 2.0-litre's 254 hp and 350 Nm gives it real performance for the class at a price well below German rivals, and the conventional automatic is more durable and easier to service than the CVTs and dual-clutches many competitors use. Combined with GM's global parts networks, it is a practical proposition for executive and fleet buyers. It is a China-market car with no official export, so parallel-export applies without GM warranty. Note the Regal name has covered very different cars historically — confirm the generation.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "GM has strong Gulf networks and executive sedan demand; the 2.0T suits sustained highway driving." },
+   { "market": "Latin America", "reason": "GM's regional presence is extensive and mid-size sedans serve corporate and taxi fleets." },
+   { "market": "Central Asia", "reason": "Large sedans are the preferred body style and Chinese production undercuts alternatives substantially." },
+   { "market": "Africa", "reason": "Corporate and government fleet demand where GM's parts infrastructure supports ownership." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Regal is not documented. SAIC-GM does not export it officially, so parallel-export applies with no dealer warranty, though GM's global parts networks ease servicing. Important: the Regal nameplate has covered very different vehicles over several decades and continents — the current Chinese car is not related to older American Regals. Confirm the exact generation, model year and engine on the invoice, since export listings frequently blur them.",
+  "rivals": ["Toyota Camry", "Honda Accord", "Chery Arrizo 8"],
+  "faqs": [
+   { "q": "Which engine should I quote?", "a": "The 2.0-litre turbo at 187 kW and 350 Nm for private and executive buyers who want performance — it is genuinely quick for the class. The 1.5-litre at 125 kW for fleet and taxi work, where lower purchase price and displacement-based duty matter more. Both use the same nine-speed torque-converter automatic, so servicing requirements are identical." },
+   { "q": "Is the nine-speed automatic a good thing?", "a": "For export markets, yes. It is a conventional torque-converter automatic rather than a CVT or dual-clutch, which means better durability under heat and load, and local workshops are more familiar with servicing them. In markets where CVT or DCT reliability is a concern among buyers, that is a genuine selling point worth mentioning." },
+   { "q": "Is this related to the American Buick Regal?", "a": "Not the current car. The Regal name has been used for very different vehicles across decades and continents. The current Chinese Regal is a SAIC-GM product built for that market, unrelated to older American Regals a customer might remember. We identify the exact generation and specification on the invoice so expectations match what arrives." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.autocango.com/cs/carspecs-Buick-Regal-P87",
+   "https://www.motor1.com/news/679158/2024-buick-regal-debut-china/"
+  ]
+ }
+]

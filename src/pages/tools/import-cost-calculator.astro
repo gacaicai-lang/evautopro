@@ -1,0 +1,484 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Section from '../../components/ui/Section.astro';
+import PageHero from '../../components/ui/PageHero.astro';
+import FAQAccordion from '../../components/ui/FAQAccordion.astro';
+import { importCosts, powertrainLabels } from '../../data/importCosts';
+
+const title = 'China Car Import Cost Calculator — Duty, VAT and Landed Cost by Country';
+const description =
+  'Estimate the landed cost of a Chinese car or EV in 11 import markets. Duty, VAT and levy rates with the source for each, and the official calculator where no flat rate exists.';
+const pageUrl = 'https://evautopro.com/tools/import-cost-calculator/';
+
+const documented = importCosts.filter((c) => c.confidence !== 'lookup-only');
+const lookupOnly = importCosts.filter((c) => c.confidence === 'lookup-only');
+
+const pct = (r: number | [number, number]) =>
+  Array.isArray(r)
+    ? `${(r[0] * 100).toFixed(r[0] * 100 % 1 ? 1 : 0)}–${(r[1] * 100).toFixed(r[1] * 100 % 1 ? 1 : 0)}%`
+    : `${(r * 100).toFixed(r * 100 % 1 ? 1 : 0)}%`;
+
+const confidenceLabel = {
+  documented: 'Rates cited to an authority',
+  partial: 'Verify before you quote',
+  'lookup-only': 'No flat rate — use the official tool',
+};
+
+const faqs = [
+  {
+    q: 'How accurate is this landed-cost estimate?',
+    a: 'It is a budgeting tool, not a customs declaration. Every rate is published with the source we took it from and the date we last checked it, and where a government publishes a band rather than a single rate we show the band instead of picking a number. Duty regimes in these markets change mid-year — Nigeria cut vehicle duty in 2026, Kazakhstan raised VAT and exhausted its EV quota, Russia re-based the recycling fee on engine power — so confirm the current stack with your clearing agent before you commit to a deposit.',
+  },
+  {
+    q: 'Why do some countries show no percentage at all?',
+    a: 'Because publishing one would be dishonest. Uzbekistan derives treatment from HS code, origin, sending country and trading country through its Integrated Tariff service. Georgia charges by vehicle age and technical characteristics per VIN. Ethiopia depends on the Customs Commission tariff plus any exemption the importer holds. For those markets we link the official calculator instead of inventing a rate.',
+  },
+  {
+    q: 'Why is Kenya calculated differently?',
+    a: 'Kenya Revenue Authority does not assess on your invoice. It values the vehicle from its CRSP schedule, a published retail price list depreciated for age, and every duty and tax line is computed from that figure. If the CRSP value for your model is higher than your CIF, the whole stack scales up with it. Use the estimate here for shape, then re-run it on the CRSP value for the exact model and year.',
+  },
+  {
+    q: 'Does the calculator include the recycling fee for Russia and Kazakhstan?',
+    a: 'No, and that is deliberate. Russia ties the recycling fee to engine power with the preferential rate kept only up to 160 hp, and nearly every popular Chinese export SUV sits above that line. Kazakhstan calculates it as 50 MRP multiplied by a coefficient for engine volume and age. Both are indexed and have changed repeatedly, so they must be modelled per unit and per date rather than estimated from a percentage.',
+  },
+  {
+    q: 'Is an electric vehicle always cheaper to land than a petrol one?',
+    a: 'No, but it often is, and the gap is usually bigger than the FOB difference suggests. Ghana applies a reduced EV duty band against 35–45% for combustion vehicles. Kenya charges 10% excise on electric and hybrid units against a petrol band reaching 35%. Kazakhstan keeps a 0% WTO tariff on electric vehicles, though they now carry 16% VAT and a Kazakhstan-only clause that blocks re-export into the EAEU. Every one of those advantages depends on an incentive that a government can withdraw.',
+  },
+  {
+    q: 'What is not included in this estimate?',
+    a: 'Inland transport in China, export handling and documentation, destination port charges, storage and demurrage, clearing agent fees, conformity and homologation costs such as SABER in Saudi Arabia, ESMA in the UAE or 3CV in Chile, local registration, and any recycling or utilisation fee. Ask us for a full quote and we itemise all of it.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'China Car Import Cost Calculator',
+    url: pageUrl,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Any',
+    description,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    provider: { '@id': 'https://evautopro.com/#organization' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://evautopro.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://evautopro.com/tools/' },
+      { '@type': 'ListItem', position: 3, name: 'Import Cost Calculator', item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <PageHero
+    eyebrow="Free tool"
+    title="China Car Import Cost"
+    titleAccent="Calculator"
+    subtitle="Put an FOB price and a destination in, get the duty, VAT and levy stack out — with the source for every rate, and an honest blank where no flat rate exists."
+    breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Import Cost Calculator' }]}
+    badges={[`${importCosts.length} markets`, 'Sources cited per rate', 'No sign-up']}
+  />
+
+  <Section bg="white" padding="lg" maxWidth="wide">
+    <div class="grid lg:grid-cols-[380px_1fr] gap-8">
+      <!-- Inputs -->
+      <div class="bg-ink-50 rounded-xl p-6 border border-ink-200 h-fit lg:sticky lg:top-24">
+        <h2 class="text-lg font-bold text-ink-900 mb-4">Your shipment</h2>
+
+        <label class="block mb-4">
+          <span class="block text-sm font-medium text-ink-700 mb-1">Destination market</span>
+          <select id="c-country" class="w-full rounded-md border border-ink-300 px-3 py-2 text-sm bg-white">
+            {importCosts.map((c) => <option value={c.slug}>{c.name}</option>)}
+          </select>
+        </label>
+
+        <label class="block mb-4">
+          <span class="block text-sm font-medium text-ink-700 mb-1">Powertrain</span>
+          <select id="c-powertrain" class="w-full rounded-md border border-ink-300 px-3 py-2 text-sm bg-white">
+            {Object.entries(powertrainLabels).map(([k, v]) => <option value={k}>{v}</option>)}
+          </select>
+        </label>
+
+        <label class="block mb-4">
+          <span class="block text-sm font-medium text-ink-700 mb-1">Condition</span>
+          <select id="c-condition" class="w-full rounded-md border border-ink-300 px-3 py-2 text-sm bg-white">
+            <option value="new">New, 0 km</option>
+            <option value="used">Used</option>
+          </select>
+        </label>
+
+        <label class="block mb-4">
+          <span class="block text-sm font-medium text-ink-700 mb-1">FOB price per unit (USD)</span>
+          <input id="c-fob" type="number" min="0" step="100" value="20000"
+            class="w-full rounded-md border border-ink-300 px-3 py-2 text-sm" />
+        </label>
+
+        <div class="grid grid-cols-2 gap-3 mb-4">
+          <label class="block">
+            <span class="block text-sm font-medium text-ink-700 mb-1">Freight (USD)</span>
+            <input id="c-freight" type="number" min="0" step="50" value="1500"
+              class="w-full rounded-md border border-ink-300 px-3 py-2 text-sm" />
+          </label>
+          <label class="block">
+            <span class="block text-sm font-medium text-ink-700 mb-1">Insurance (USD)</span>
+            <input id="c-insurance" type="number" min="0" step="10" value="200"
+              class="w-full rounded-md border border-ink-300 px-3 py-2 text-sm" />
+          </label>
+        </div>
+
+        <label class="block mb-4">
+          <span class="block text-sm font-medium text-ink-700 mb-1">Units</span>
+          <input id="c-qty" type="number" min="1" step="1" value="1"
+            class="w-full rounded-md border border-ink-300 px-3 py-2 text-sm" />
+        </label>
+
+        <p class="text-xs text-ink-500 leading-relaxed">
+          Freight and insurance are your numbers, not ours — we do not publish a shipping rate we cannot hold.
+          Ask us for a current RoRo or container rate to your port and we will quote it separately.
+        </p>
+      </div>
+
+      <!-- Results -->
+      <div>
+        <div id="c-result" class="bg-white rounded-xl border border-ink-200 overflow-hidden">
+          <!-- filled by script; static fallback below -->
+        </div>
+
+        <noscript>
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-5 text-sm text-ink-800">
+            The interactive calculator needs JavaScript. The full rate table for every market is
+            published below, so you can do the same arithmetic by hand.
+          </div>
+        </noscript>
+
+        <div class="mt-6 bg-ink-900 rounded-xl p-6 text-white">
+          <h3 class="font-bold text-lg mb-2">Want the real number instead of an estimate?</h3>
+          <p class="text-ink-300 text-sm mb-4">
+            Send us the model, quantity and destination port. We return an itemised quote — vehicle,
+            inland transport, export handling, documentation and freight stated separately as EXW, FOB or CIF —
+            so you can see exactly what is and is not included before any deposit.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="/contact/quote/"
+              class="inline-flex items-center px-5 py-2.5 bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold rounded-md transition-colors">
+              Get a landed-cost quote
+            </a>
+            <a href="https://wa.me/8615964467914?text=Hi%2C%20I%20need%20a%20landed-cost%20quote"
+              rel="noopener" target="_blank"
+              class="inline-flex items-center px-5 py-2.5 bg-white/10 hover:bg-white/20 text-white text-sm font-semibold rounded-md transition-colors">
+              WhatsApp us
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Static, indexable rate reference -->
+  <Section
+    bg="gray"
+    padding="lg"
+    maxWidth="wide"
+    eyebrow="Reference"
+    title="Duty and tax rates by market"
+    subtitle="Every rate below carries the source we took it from and the date we last checked it. Where a government publishes a band, we show the band."
+  >
+    <div class="space-y-6">
+      {documented.map((c) => (
+        <div class="bg-white rounded-xl border border-ink-200 p-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+            <h3 class="text-xl font-bold text-ink-900">
+              Importing a Chinese car to {c.name}
+            </h3>
+            <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-ink-100 text-ink-700">
+              {confidenceLabel[c.confidence]} · checked {c.verified}
+            </span>
+          </div>
+
+          <p class="text-sm text-ink-600 mb-4"><strong class="text-ink-800">Assessed on:</strong> {c.valuationBasis}</p>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm">
+              <thead>
+                <tr class="text-left text-ink-500 border-b border-ink-200">
+                  <th class="py-2 pr-4 font-medium">Charge</th>
+                  <th class="py-2 pr-4 font-medium">Rate</th>
+                  <th class="py-2 font-medium">Calculated on</th>
+                </tr>
+              </thead>
+              <tbody>
+                {c.lines.map((l) => (
+                  <tr class="border-b border-ink-100 align-top">
+                    <td class="py-2 pr-4 text-ink-800">
+                      {l.label}
+                      {l.only && (
+                        <span class="block text-xs text-ink-500">
+                          {l.only.map((p) => powertrainLabels[p]).join(', ')}
+                        </span>
+                      )}
+                      {l.note && <span class="block text-xs text-ink-500">{l.note}</span>}
+                    </td>
+                    <td class="py-2 pr-4 font-semibold text-ink-900 whitespace-nowrap">{pct(l.rate)}</td>
+                    <td class="py-2 text-ink-600">
+                      {l.base === 'cif' && 'CIF value'}
+                      {l.base === 'duty' && 'the duty amount'}
+                      {l.base === 'cif+duty' && 'CIF + duty'}
+                      {l.base === 'cif+duty+levies' && 'CIF + duty + levies'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          {c.evNote && (
+            <p class="mt-4 text-sm text-ink-700 bg-emerald-50 border border-emerald-200 rounded-lg p-3">
+              <strong>Electric vehicles:</strong> {c.evNote}
+            </p>
+          )}
+          {c.warning && (
+            <p class="mt-3 text-sm text-ink-800 bg-amber-50 border border-amber-200 rounded-lg p-3">
+              <strong>Before you quote:</strong> {c.warning}
+            </p>
+          )}
+
+          <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs">
+            {c.sources.map((s) => (
+              <a href={s.url} rel="nofollow noopener" target="_blank" class="text-brand-600 hover:underline">
+                {s.label} ↗
+              </a>
+            ))}
+            {c.guide && (
+              <a href={c.guide.href} class="text-ink-700 font-medium hover:underline">
+                Full {c.name} import guide<span class="cta-arrow" aria-hidden="true"></span>
+              </a>
+            )}
+          </div>
+        </div>
+      ))}
+
+      <div class="bg-white rounded-xl border border-ink-200 p-6">
+        <h3 class="text-xl font-bold text-ink-900 mb-2">Markets with no publishable flat rate</h3>
+        <p class="text-sm text-ink-600 mb-4">
+          In these countries the charge is derived per HS code, per VIN or per importer, so a single
+          percentage would be wrong more often than right. We link the government service instead.
+        </p>
+        <div class="space-y-4">
+          {lookupOnly.map((c) => (
+            <div class="border-l-2 border-ink-200 pl-4">
+              <h4 class="font-semibold text-ink-900">{c.name}</h4>
+              <p class="text-sm text-ink-600 mt-1">{c.warning}</p>
+              <div class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-xs">
+                {c.officialTool && (
+                  <a href={c.officialTool.url} rel="nofollow noopener" target="_blank" class="text-brand-600 hover:underline">
+                    {c.officialTool.label} ↗
+                  </a>
+                )}
+                {c.guide && (
+                  <a href={c.guide.href} class="text-ink-700 font-medium hover:underline">
+                    Full {c.name} import guide<span class="cta-arrow" aria-hidden="true"></span>
+                  </a>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <Section bg="white" padding="lg" maxWidth="normal" eyebrow="FAQ" title="Questions buyers actually ask">
+    <FAQAccordion faqs={faqs} />
+  </Section>
+
+  <script type="application/json" id="c-data" set:html={JSON.stringify(importCosts)} is:inline />
+
+  <script is:inline>
+    (function () {
+      var el = document.getElementById('c-data');
+      if (!el) return;
+      var DATA = JSON.parse(el.textContent || '[]');
+      var bySlug = {};
+      DATA.forEach(function (c) { bySlug[c.slug] = c; });
+
+      var $ = function (id) { return document.getElementById(id); };
+      var out = $('c-result');
+
+      var money = function (n) {
+        return '$' + Math.round(n).toLocaleString('en-US');
+      };
+      var range = function (lo, hi) {
+        return Math.round(lo) === Math.round(hi) ? money(lo) : money(lo) + ' – ' + money(hi);
+      };
+      var esc = function (s) {
+        return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      };
+
+      function lo(r) { return Array.isArray(r) ? r[0] : r; }
+      function hi(r) { return Array.isArray(r) ? r[1] : r; }
+
+      function compute(c, input) {
+        var cif = input.fob + input.freight + input.insurance;
+        var lines = (c.lines || []).filter(function (l) {
+          if (l.only && l.only.indexOf(input.powertrain) === -1) return false;
+          if (l.condition && l.condition !== input.condition) return false;
+          return true;
+        });
+
+        var amounts = new Map();
+        var dutyLo = 0, dutyHi = 0;
+
+        lines.forEach(function (l) {
+          if (l.isDuty) {
+            var a = [lo(l.rate) * cif, hi(l.rate) * cif];
+            amounts.set(l, a); dutyLo += a[0]; dutyHi += a[1];
+          }
+        });
+
+        var levyLo = 0, levyHi = 0;
+        lines.forEach(function (l) {
+          if (l.isDuty || l.base === 'cif+duty+levies') return;
+          var baseLo, baseHi;
+          if (l.base === 'cif') { baseLo = cif; baseHi = cif; }
+          else if (l.base === 'duty') { baseLo = dutyLo; baseHi = dutyHi; }
+          else { baseLo = cif + dutyLo; baseHi = cif + dutyHi; }
+          var a = [lo(l.rate) * baseLo, hi(l.rate) * baseHi];
+          amounts.set(l, a); levyLo += a[0]; levyHi += a[1];
+        });
+
+        var vatBaseLo = cif + dutyLo + levyLo;
+        var vatBaseHi = cif + dutyHi + levyHi;
+        // Lines flagged beforeVat sit inside the VAT base themselves: compute them first, then add.
+        lines.forEach(function (l) {
+          if (l.base !== 'cif+duty+levies' || !l.beforeVat) return;
+          var a = [lo(l.rate) * vatBaseLo, hi(l.rate) * vatBaseHi];
+          amounts.set(l, a); levyLo += a[0]; levyHi += a[1];
+        });
+        vatBaseLo = cif + dutyLo + levyLo;
+        vatBaseHi = cif + dutyHi + levyHi;
+        var vatLo = 0, vatHi = 0;
+        lines.forEach(function (l) {
+          if (l.base !== 'cif+duty+levies' || l.beforeVat) return;
+          var a = [lo(l.rate) * vatBaseLo, hi(l.rate) * vatBaseHi];
+          amounts.set(l, a); vatLo += a[0]; vatHi += a[1];
+        });
+
+        return {
+          cif: cif,
+          lines: lines,
+          amounts: amounts,
+          taxLo: dutyLo + levyLo + vatLo,
+          taxHi: dutyHi + levyHi + vatHi,
+          totalLo: cif + dutyLo + levyLo + vatLo,
+          totalHi: cif + dutyHi + levyHi + vatHi,
+        };
+      }
+
+      function render() {
+        var c = bySlug[$('c-country').value];
+        if (!c) return;
+        var input = {
+          fob: Math.max(0, Number($('c-fob').value) || 0),
+          freight: Math.max(0, Number($('c-freight').value) || 0),
+          insurance: Math.max(0, Number($('c-insurance').value) || 0),
+          qty: Math.max(1, Math.floor(Number($('c-qty').value) || 1)),
+          powertrain: $('c-powertrain').value,
+          condition: $('c-condition').value,
+        };
+
+        var r = compute(c, input);
+        var q = input.qty;
+        var h = '';
+
+        h += '<div class="px-6 py-5 border-b border-ink-200">';
+        h += '<div class="flex flex-wrap items-baseline justify-between gap-2">';
+        h += '<h2 class="text-lg font-bold text-ink-900">Estimated landed cost · ' + esc(c.name) + '</h2>';
+        h += '<span class="text-xs text-ink-500">Rates checked ' + esc(c.verified) + '</span>';
+        h += '</div></div>';
+
+        if (!c.lines || c.lines.length === 0) {
+          h += '<div class="px-6 py-5">';
+          h += '<table class="w-full text-sm"><tbody>';
+          h += '<tr class="border-b border-ink-100"><td class="py-2 text-ink-700">Vehicle (FOB) × ' + q + '</td><td class="py-2 text-right font-medium">' + money(input.fob * q) + '</td></tr>';
+          h += '<tr class="border-b border-ink-100"><td class="py-2 text-ink-700">Freight + insurance × ' + q + '</td><td class="py-2 text-right font-medium">' + money((input.freight + input.insurance) * q) + '</td></tr>';
+          h += '<tr><td class="py-3 font-bold text-ink-900">CIF subtotal</td><td class="py-3 text-right font-bold text-ink-900">' + money(r.cif * q) + '</td></tr>';
+          h += '</tbody></table>';
+          h += '<div class="mt-4 bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-ink-800">';
+          h += '<strong>We will not guess the duty for ' + esc(c.name) + '.</strong> ' + esc(c.warning || '');
+          h += '</div>';
+          if (c.officialTool) {
+            h += '<a href="' + esc(c.officialTool.url) + '" rel="nofollow noopener" target="_blank" class="inline-flex mt-4 items-center px-4 py-2 bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold rounded-md">Open ' + esc(c.officialTool.label) + ' ↗</a>';
+          }
+          h += '</div>';
+          out.innerHTML = h;
+          return;
+        }
+
+        h += '<div class="px-6 py-5"><div class="overflow-x-auto"><table class="w-full text-sm"><tbody>';
+        h += '<tr class="border-b border-ink-100"><td class="py-2 text-ink-700">Vehicle (FOB)</td><td class="py-2 text-right font-medium whitespace-nowrap">' + money(input.fob * q) + '</td></tr>';
+        h += '<tr class="border-b border-ink-100"><td class="py-2 text-ink-700">Freight + insurance</td><td class="py-2 text-right font-medium whitespace-nowrap">' + money((input.freight + input.insurance) * q) + '</td></tr>';
+        h += '<tr class="border-b border-ink-200 bg-ink-50"><td class="py-2 font-semibold text-ink-900">CIF value</td><td class="py-2 text-right font-semibold text-ink-900 whitespace-nowrap">' + money(r.cif * q) + '</td></tr>';
+
+        r.lines.forEach(function (l) {
+          var a = r.amounts.get(l) || [0, 0];
+          h += '<tr class="border-b border-ink-100"><td class="py-2 text-ink-700">' + esc(l.label) + '</td>';
+          h += '<td class="py-2 text-right font-medium whitespace-nowrap">' + range(a[0] * q, a[1] * q) + '</td></tr>';
+        });
+
+        h += '<tr class="border-b border-ink-200"><td class="py-2 font-semibold text-ink-900">Taxes and levies</td><td class="py-2 text-right font-semibold text-ink-900 whitespace-nowrap">' + range(r.taxLo * q, r.taxHi * q) + '</td></tr>';
+        h += '<tr><td class="py-3 text-base font-bold text-ink-900">Estimated landed cost' + (q > 1 ? ' · ' + q + ' units' : '') + '</td><td class="py-3 text-right text-base font-bold text-brand-600 whitespace-nowrap">' + range(r.totalLo * q, r.totalHi * q) + '</td></tr>';
+        if (q > 1) {
+          h += '<tr><td class="py-1 text-sm text-ink-600">Per unit</td><td class="py-1 text-right text-sm font-semibold text-ink-800 whitespace-nowrap">' + range(r.totalLo, r.totalHi) + '</td></tr>';
+        }
+        h += '</tbody></table></div>';
+
+        h += '<p class="mt-4 text-xs text-ink-500 leading-relaxed"><strong class="text-ink-700">Assessed on:</strong> ' + esc(c.valuationBasis) + '</p>';
+        h += '<p class="mt-2 text-xs text-ink-500 leading-relaxed">Excludes inland transport in China, export handling and documentation, destination port charges, storage, clearing agent fees, conformity and homologation, registration, and any recycling or utilisation fee.</p>';
+
+        if (c.warning) {
+          h += '<div class="mt-4 bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-ink-800"><strong>Before you quote:</strong> ' + esc(c.warning) + '</div>';
+        }
+        h += '</div>';
+
+        out.innerHTML = h;
+      }
+
+      ['c-country', 'c-powertrain', 'c-condition', 'c-fob', 'c-freight', 'c-insurance', 'c-qty'].forEach(function (id) {
+        var node = $(id);
+        if (node) node.addEventListener('input', render);
+      });
+
+      // Preselect from the query string so country guides, market pages and model pages can
+      // deep-link straight into the reader's own market: /tools/import-cost-calculator/?country=kenya
+      // Unknown values are ignored rather than clearing the form.
+      var params = new URLSearchParams(window.location.search);
+      [['country', 'c-country'], ['powertrain', 'c-powertrain'], ['condition', 'c-condition']].forEach(function (pair) {
+        var want = params.get(pair[0]);
+        if (!want) return;
+        var node = $(pair[1]);
+        if (node && Array.prototype.some.call(node.options, function (o) { return o.value === want; })) {
+          node.value = want;
+        }
+      });
+
+      render();
+    })();
+  </script>
+</BaseLayout>

@@ -1,0 +1,502 @@
+[
+ {
+  "brand_slug": "honda",
+  "slug": "accord",
+  "model": "Honda Accord",
+  "model_cn": "本田雅阁",
+  "years": "2023–present (eleventh generation, China)",
+  "generation_note": "Built by Dongfeng Honda. The 2026 facelift brought the Chinese car's styling closer to the American version. A related model is sold as the Inspire by GAC Honda.",
+  "body": "Mid-size sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 141,
+    "power_ps": 192,
+    "torque_nm": 260,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": 186,
+    "drive": "FWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.0L e:HEV hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 192 hp, 260 Nm, CVT",
+   "2.0L e:HEV hybrid",
+   "Inspire — GAC Honda's related version"
+  ],
+  "highlights": [
+   { "title": "One of the most recognised sedan nameplates", "desc": "The Accord has been sold worldwide for decades. Buyers, mechanics and parts suppliers all know it, which removes the uncertainty that surrounds an unfamiliar model." },
+   { "title": "e:HEV hybrid needs no charging", "desc": "Honda's two-motor hybrid system self-charges and delivers substantial fuel savings. In markets with no electric infrastructure that is the practical way to cut running costs." },
+   { "title": "Chinese production costs less", "desc": "Dongfeng Honda's Chinese-built Accord lands well below Japanese or Thai production of the equivalent car, which is the entire commercial case for sourcing it here." },
+   { "title": "Corporate and taxi fleet staple", "desc": "The Accord's durability record makes it a default choice for executive and taxi fleets in markets from the Gulf to Southeast Asia." }
+  ],
+  "equipment": {
+   "exterior": ["LED headlights", "17\" or 18\" wheels", "Mid-size sedan body"],
+   "interior": ["Central touchscreen", "Digital instrument cluster", "Leather upholstery (trim dependent)"],
+   "safety": ["Honda Sensing", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Accord is Honda's mid-size sedan, built in China by Dongfeng Honda with a 141 kW 1.5-litre turbo producing 260 Nm through a CVT, and a 2.0-litre e:HEV hybrid. GAC Honda sells a closely related car as the Inspire.\n\nIt is a China-market vehicle that Honda does not export officially, so units move through the parallel channel. The commercial logic is price: Chinese production costs meaningfully less than Japanese or Thai equivalents, and the Accord badge needs no explanation anywhere in the world. The limitation is equally clear — Honda's local dealers will not honour warranty on a parallel-imported Chinese car, which matters because Accord buyers typically choose the badge for exactly that assurance.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Executive and taxi fleet demand across the Gulf where Honda has strong brand standing and the price gap is meaningful." },
+   { "market": "Central Asia", "reason": "Mid-size sedan preference with Japanese brands trusted above all others; Chinese production undercuts the alternatives." },
+   { "market": "Africa", "reason": "Corporate and government fleet demand where Honda's durability record decides purchases." },
+   { "market": "Southeast Asia", "reason": "Strong Honda loyalty across the region, though note Honda builds locally in Thailand which may compete on duty." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Accord is not documented. This is a China-market model Honda does not export, so parallel-export applies and Honda's dealer networks will generally not honour warranty on imported units. Chinese specification differs from global cars in equipment and engine tune, so a customer expecting the local-market car may be surprised. Honda also builds the Accord in Thailand and elsewhere, so compare landed cost across origins — a Thai-built car may attract lower duty in ASEAN markets despite a higher factory price.",
+  "rivals": ["Toyota Camry", "Nissan Teana", "Chery Arrizo 8"],
+  "faqs": [
+   { "q": "Will Honda honour the warranty in my market?", "a": "Generally not. The Chinese-built Accord is a domestic-market model Honda does not export, so its local dealer networks will usually decline warranty on a parallel-imported unit. This matters more than for a Chinese brand, because Accord buyers specifically choose Honda for its service backing. We state this plainly before an order rather than allowing the badge to imply protection that will not be there." },
+   { "q": "Should I source the Chinese or Thai-built Accord?", "a": "Compare landed cost carefully. Chinese production is usually cheaper ex-works, but Thai-built cars often attract lower duty in ASEAN markets under regional trade agreements, and Honda supports them officially in more countries. For a destination in Southeast Asia the Thai car frequently wins overall; elsewhere the Chinese one usually does. We run both numbers when it is a genuine choice." },
+   { "q": "Is the e:HEV hybrid worth quoting?", "a": "For high-mileage fleet use, yes. Honda's two-motor system self-charges and delivers real fuel savings without any infrastructure investment. For taxi and executive fleets where fuel is the largest controllable cost, the payback is usually quick. Where fuel is cheap and capital cost decides, the 1.5-litre turbo at 192 hp is the pragmatic choice." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.autocango.com/carspecs-detail/Honda-Accord-NYWWQ4",
+   "https://www.carscoops.com/2025/02/chinas-honda-accord-now-looks-much-more-like-the-american-one/"
+  ]
+ },
+ {
+  "brand_slug": "honda",
+  "slug": "cr-v",
+  "model": "Honda CR-V",
+  "model_cn": "本田CR-V",
+  "years": "2023–present (sixth generation, China)",
+  "generation_note": "Built by Dongfeng Honda in Wuhan. GAC Honda sells a closely related version as the Breeze. China uniquely offers a seven-seat configuration.",
+  "body": "Compact SUV",
+  "seats": 7,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 142,
+    "power_ps": 193,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.0L e:HEV hybrid",
+    "power_kw": 135,
+    "power_ps": 184,
+    "torque_nm": 335,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T petrol — FWD or AWD",
+   "2.0L e:HEV — 181 hp combined, 335 Nm",
+   "Seven-seat configuration (China only)"
+  ],
+  "highlights": [
+   { "title": "Seven seats — a China exclusive", "desc": "The Chinese CR-V is offered with a third row that most markets never see. In regions where large families are standard, that single difference makes the Chinese car more saleable than the global one." },
+   { "title": "e:HEV hybrid with 335 Nm", "desc": "Honda's two-motor hybrid produces 181 hp combined with strong torque, self-charging with no infrastructure needed and delivering genuine fuel savings." },
+   { "title": "One of the most trusted SUV nameplates", "desc": "The CR-V has been a global bestseller for decades. Resale value, parts availability and buyer confidence are all established everywhere." },
+   { "title": "Chinese pricing", "desc": "In China the petrol version starts around ¥145,900. That is far below what the equivalent car costs from Japanese or North American production." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights", "18\" or 19\" wheels"],
+   "interior": ["Central touchscreen", "Five or seven seats", "Leather upholstery (trim dependent)"],
+   "safety": ["Honda Sensing", "Multiple airbags", "All-wheel drive available"]
+  },
+  "positioning": "The CR-V is one of the world's best-selling SUVs, and the Chinese sixth generation built by Dongfeng Honda in Wuhan has something no other market gets: a seven-seat configuration. Powertrains are a 1.5-litre turbo and a 2.0-litre e:HEV hybrid producing 181 hp combined with 335 Nm, both available with front or all-wheel drive. GAC Honda builds a closely related version called the Breeze.\n\nThe seven-seat option is the commercial hook. In the Gulf, Central Asia, Africa and Southeast Asia, where large families are the norm, a seven-seat CR-V at Chinese pricing is a distinctly better proposition than the five-seat global car. Honda does not export the Chinese version officially, so parallel-export applies and local dealer warranty will not follow the vehicle.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Large-family demand plus Honda's strong Gulf standing; the seven-seat option is unavailable in the officially imported car." },
+   { "market": "Central Asia", "reason": "Multi-generational families and trusted Japanese badges, with Chinese production undercutting the alternatives." },
+   { "market": "Africa", "reason": "Honda's durability reputation plus seven seats at a price that Japanese-built cars cannot approach." },
+   { "market": "Southeast Asia", "reason": "Large-family transport is the core segment, though Honda's Thai production may compete on duty." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built CR-V is not documented. Honda does not export the Chinese version officially — parallel-export applies with no local dealer warranty. The seven-seat configuration is a China-market exclusive and is the strongest reason to source from China rather than elsewhere. Honda also builds the CR-V in Thailand, North America and elsewhere, so compare landed cost and duty treatment across origins. Note the Breeze is the GAC Honda twin — confirm which badge is on the invoice.",
+  "rivals": ["Toyota RAV4", "Nissan X-Trail", "Chery Tiggo 8"],
+  "faqs": [
+   { "q": "Can I really get a seven-seat CR-V?", "a": "Only from China. The Chinese-market sixth-generation CR-V offers a third row that Honda does not sell in most other countries. For markets where large families are standard, that makes the Chinese car substantially more saleable than the five-seat version customers can buy locally — and it is the clearest reason to source this model from China specifically rather than from Thailand or Japan." },
+   { "q": "What is the Breeze?", "a": "GAC Honda's version of the same vehicle, sold in China as the Breeze (皓影) alongside Dongfeng Honda's CR-V. Different front-end styling, essentially the same car underneath. Both are China-market models. Which one is available depends on the supplier, and we state clearly which badge and specification the units carry before production." },
+   { "q": "Petrol or hybrid for my market?", "a": "The e:HEV hybrid where fuel prices are high — 181 hp combined with 335 Nm, self-charging, no infrastructure needed, and Honda's system is well proven. The 1.5-litre turbo where capital cost decides or where duty is calculated in a way that penalises hybrids. Both are offered with all-wheel drive, which matters in markets with poor roads or winter conditions." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Honda_CR-V_(sixth_generation)",
+   "https://www.carscoops.com/2025/09/the-best-value-honda-cr-v-isnt-sold-in-america/"
+  ]
+ },
+ {
+  "brand_slug": "honda",
+  "slug": "e-ns1",
+  "model": "Honda e:NS1 / e:NP1",
+  "model_cn": "本田e:NS1 / e:NP1",
+  "years": "2022–present",
+  "generation_note": "Twins: the e:NS1 from Dongfeng Honda and the e:NP1 from GAC Honda. Both are electric versions of the HR-V/Vezel platform. Later e:NS2 and e:NP2 models followed.",
+  "body": "Compact electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "53.6 kWh — standard",
+    "power_kw": 134,
+    "power_ps": 182,
+    "torque_nm": 310,
+    "battery_kwh": 53.6,
+    "range_km": 420,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "68.8 kWh — long range",
+    "power_kw": 150,
+    "power_ps": 204,
+    "torque_nm": 310,
+    "battery_kwh": 68.8,
+    "range_km": 510,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": null, "width": null, "height": null, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "53.6 kWh — 134 kW, 420 km CLTC",
+   "68.8 kWh — 150 kW, 510 km CLTC",
+   "e:NS1 (Dongfeng Honda) / e:NP1 (GAC Honda)"
+  ],
+  "highlights": [
+   { "title": "Honda's first mainstream electric SUV", "desc": "Built on the HR-V and Vezel platform that has sold worldwide, so the underlying chassis is thoroughly proven even though the electric drivetrain is newer." },
+   { "title": "510 km CLTC on the larger pack", "desc": "The 68.8 kWh version delivers competitive range for a compact electric SUV, with 150 kW and 310 Nm." },
+   { "title": "Honda badge on an affordable electric car", "desc": "In markets where Japanese brands carry decisive weight and Honda offers no affordable electric alternative, this fills a genuine gap." },
+   { "title": "Large central display", "desc": "The cabin technology is well ahead of Honda's conventional models of the same era, reflecting Chinese buyer expectations." }
+  ],
+  "equipment": {
+   "exterior": ["Compact SUV body", "LED headlights", "17\" or 18\" wheels"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Five-seat layout"],
+   "safety": ["Honda Sensing", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The e:NS1 and e:NP1 are Honda's first mainstream electric SUVs for China — twins from Dongfeng Honda and GAC Honda respectively, built on the HR-V and Vezel platform. Batteries of 53.6 and 68.8 kWh deliver 420 and 510 km CLTC from front motors of 134 and 150 kW, both producing 310 Nm.\n\nThey are China-market models, developed for Chinese conditions and sold nowhere else. The proposition for an importer is narrow but real: in markets where Japanese badges carry decisive weight and Honda sells no affordable electric car, this is the only way to offer one. The underlying platform is thoroughly proven from HR-V production worldwide. As with every Honda China model, no official export means no dealer warranty on imported units.",
+  "best_markets": [
+   { "market": "Southeast Asia", "reason": "Very strong Honda loyalty combined with expanding electric vehicle incentives in Thailand, Indonesia and Vietnam." },
+   { "market": "Middle East", "reason": "Honda's Gulf standing is strong and there is no affordable official electric Honda alternative in those markets." },
+   { "market": "Central Asia", "reason": "Japanese brand preference with growing electric interest and no official Honda electric option." },
+   { "market": "Africa", "reason": "Honda's reputation among urban buyers, where an electric option at this price point does not otherwise exist." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for these China-market models. Honda does not export them, so parallel-export applies with no dealer warranty. Charging is GB/T on China-market cars, which requires an adapter in CCS2 markets. Two badges exist for essentially the same car — e:NS1 from Dongfeng Honda and e:NP1 from GAC Honda — and later e:NS2 and e:NP2 models followed, so confirm exactly which model and model year is being quoted. Published dimensional data is limited, so we obtain the build sheet.",
+  "rivals": ["BYD Atto 3", "Toyota bZ3X", "Aion V"],
+  "faqs": [
+   { "q": "What is the difference between the e:NS1 and e:NP1?", "a": "They are twins from Honda's two Chinese joint ventures — Dongfeng Honda sells the e:NS1, GAC Honda sells the e:NP1 — with different styling details and the same mechanical package. The e:NP1 is described as the slightly sportier looking of the two. Which is available depends on the supplier, and we confirm the exact badge, battery size and model year on the invoice." },
+   { "q": "Is the platform proven?", "a": "The underlying chassis is the HR-V and Vezel platform, which Honda has built in large volumes worldwide for years, so the fundamentals are well tested. The electric drivetrain is newer and specific to China. That combination is reassuring compared with an entirely new vehicle, but it does not change the fact that Honda will not support the car outside China." },
+   { "q": "Which battery should I order?", "a": "The 68.8 kWh at 510 km CLTC with the 150 kW motor. The step up from 420 km meaningfully changes how usable the car is beyond city driving, and the price gap is usually modest. The 53.6 kWh version suits pure urban use with reliable home charging where landed cost is the deciding factor." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://www.autocango.com/carspecs-detail/Honda-e:NP1-RG8A8",
+   "https://paultan.org/2021/10/27/honda-ens1-enp1-to-go-on-sale-in-china-by-q1-2022/"
+  ]
+ },
+ {
+  "brand_slug": "honda",
+  "slug": "lingpai",
+  "model": "Honda Lingpai / Integra",
+  "model_cn": "本田型格 / 凌派",
+  "years": "2021–present",
+  "generation_note": "The Integra (型格) is GAC Honda's sportier-styled Civic sedan. The Lingpai (凌派) is a separate, smaller Crider-based sedan. Export listings often confuse the two — specify which you want.",
+  "body": "Compact sedan",
+  "seats": 5,
+  "doors": 4,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T 180 Turbo",
+    "power_kw": 93,
+    "power_ps": 127,
+    "torque_nm": 180,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT / 6-speed manual"
+   },
+   {
+    "type": "ICE",
+    "label": "1.5T 240 Turbo",
+    "power_kw": 134,
+    "power_ps": 182,
+    "torque_nm": 240,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "CVT / 6-speed manual"
+   }
+  ],
+  "dimensions_mm": { "length": 4689, "width": 1802, "height": 1415, "wheelbase": null },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "180 Turbo — 127 hp, 180 Nm",
+   "240 Turbo — 182 hp, 240 Nm",
+   "CVT or 6-speed manual"
+  ],
+  "highlights": [
+   { "title": "A Civic underneath", "desc": "The Integra is built on the eleventh-generation Civic platform with sportier styling. That means Civic reliability and parts commonality with one of the world's most widely serviced cars." },
+   { "title": "Manual gearbox available", "desc": "Honda offers a six-speed manual alongside the CVT — increasingly rare, and genuinely valuable in markets where manual transmissions are preferred or where CVT servicing is a concern." },
+   { "title": "182 hp from the 240 Turbo", "desc": "134 kW and 240 Nm gives real performance in a compact sedan, which is the point of the sportier positioning." },
+   { "title": "Low, wide proportions", "desc": "At 4,689 mm long and just 1,415 mm tall, the Integra looks considerably more aggressive than a standard Civic sedan — the reason it exists as a separate model." }
+  ],
+  "equipment": {
+   "exterior": ["Fastback-influenced sedan body", "LED headlights", "17\" or 18\" wheels"],
+   "interior": ["Central touchscreen", "Digital instrument cluster", "Sports seats (trim dependent)"],
+   "safety": ["Honda Sensing", "Multiple airbags", "Reversing camera"]
+  },
+  "positioning": "The Integra (型格) is GAC Honda's sportier-styled Civic sedan for China — 4,689 mm long, 1,802 mm wide and only 1,415 mm tall, with 1.5-litre turbo engines in 127 hp and 182 hp tunes, and both CVT and six-speed manual gearboxes.\n\nA naming caution matters here: the Lingpai (凌派) is a separate, smaller Crider-based Honda sedan, and export listings frequently confuse the two. What we quote is confirmed on the invoice. The Integra's appeal is Civic mechanicals — among the most widely serviced in the world — under more distinctive styling, with the manual gearbox option that has disappeared from most modern sedans. It is a China-market car, so parallel-export applies without dealer warranty.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Compact sports sedan demand among younger buyers, with Honda's strong Gulf brand standing." },
+   { "market": "Southeast Asia", "reason": "Very strong Honda following and demand for sporty compact sedans, especially with a manual option." },
+   { "market": "Central Asia", "reason": "Japanese brand preference and compact sedan demand where Chinese production undercuts the alternatives." },
+   { "market": "Latin America", "reason": "Compact sedan is the volume segment and Honda's reputation is well established across the region." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built cars are not documented. Honda does not export these China-market models, so parallel-export applies with no dealer warranty. Critically, the Integra (型格) and Lingpai (凌派) are different vehicles — the Integra is Civic-based, the Lingpai is Crider-based and smaller — and export listings frequently use the names interchangeably. We confirm the exact model, engine tune and transmission on the invoice. The manual gearbox is worth specifying explicitly where customers want it, as CVT is the default.",
+  "rivals": ["Toyota Corolla", "Nissan Sylphy", "Chery Arrizo 8"],
+  "faqs": [
+   { "q": "Is the Integra the same as the Lingpai?", "a": "No, and this is worth settling before you order. The Integra (型格) is GAC Honda's sportier Civic-based sedan at 4,689 mm. The Lingpai (凌派) is a separate, smaller Crider-based car. Export listings frequently confuse them because both are GAC Honda sedans. We identify the exact model, dimensions, engine and transmission on the invoice so there is no dispute when the units arrive." },
+   { "q": "Can I get it with a manual gearbox?", "a": "Yes — Honda offers a six-speed manual alongside the CVT, which is increasingly rare in this class. It is worth specifying explicitly, because CVT is the default and a supplier will otherwise assume it. In markets where manual transmissions are preferred, or where CVT servicing expertise is thin, the manual is a genuine advantage worth paying attention to at order time." },
+   { "q": "Which engine tune should I order?", "a": "The 240 Turbo at 182 hp and 240 Nm if performance is part of the appeal, which it usually is for this model given the sporty positioning. The 180 Turbo at 127 hp costs less and may fall into a lower duty bracket in markets that tax on power or displacement — worth checking, since that can outweigh the performance difference commercially." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.carscoops.com/2021/09/chinese-market-2022-honda-integra-debuts-as-a-more-stylish-civic-sedan/",
+   "https://en.wikipedia.org/wiki/Honda_Civic_(eleventh_generation)"
+  ]
+ },
+ {
+  "brand_slug": "honda",
+  "slug": "ye-p7",
+  "model": "Honda Ye P7 / S7",
+  "model_cn": "本田烨P7 / S7",
+  "years": "2024–present",
+  "generation_note": "Twins: the S7 from Dongfeng Honda launched end-2024, the P7 from GAC Honda in March 2025. The P7 is priced considerably below the S7 despite near-identical mechanicals. Honda dropped the 'Ye' branding from the S7 at launch.",
+  "body": "Mid-size electric SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "BEV",
+    "label": "89.6 kWh NMC — dual motor",
+    "power_kw": 350,
+    "power_ps": 476,
+    "torque_nm": null,
+    "battery_kwh": 89.6,
+    "range_km": 620,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   },
+   {
+    "type": "BEV",
+    "label": "P7 — 89.8 kWh NMC",
+    "power_kw": 350,
+    "power_ps": 476,
+    "torque_nm": null,
+    "battery_kwh": 89.8,
+    "range_km": 650,
+    "range_standard": "CLTC",
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "AWD",
+    "transmission": "single-speed"
+   }
+  ],
+  "dimensions_mm": { "length": 4750, "width": 1930, "height": 1625, "wheelbase": 2930 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "S7 (Dongfeng Honda) — 89.6 kWh, 620 km CLTC",
+   "P7 (GAC Honda) — 89.8 kWh, 650 km CLTC, lower price"
+  ],
+  "highlights": [
+   { "title": "469 hp from a Honda electric SUV", "desc": "350 kW dual-motor output is far beyond anything Honda offers in a conventional SUV, and it repositions the brand entirely for buyers who think of Honda as sensible rather than fast." },
+   { "title": "The P7 undercuts the S7 substantially", "desc": "GAC Honda's P7 launched around 60,000 yuan below Dongfeng Honda's S7 with essentially the same mechanicals and slightly more range. For an importer that price gap is the whole decision." },
+   { "title": "650 km CLTC on the P7", "desc": "An 89.8 kWh pack delivering long range in a mid-size SUV, which removes the charging objection in markets with thin infrastructure." },
+   { "title": "2,930 mm wheelbase", "desc": "Long for a 4,750 mm body, giving rear-seat space above the class norm — relevant for family and chauffeur buyers." }
+  ],
+  "equipment": {
+   "exterior": ["Flush door handles", "LED light bar", "19\" or 20\" wheels", "Panoramic glass roof"],
+   "interior": ["Large central touchscreen", "Digital instrument cluster", "Premium audio (trim dependent)"],
+   "safety": ["Honda Sensing", "Dual-motor all-wheel drive", "Multi-camera parking"]
+  },
+  "positioning": "The P7 and S7 are Honda's new-generation electric SUVs for China, built by GAC Honda and Dongfeng Honda respectively — 4,750 mm on a 2,930 mm wheelbase, with roughly 89.6 to 89.8 kWh NMC batteries, dual motors producing 350 kW, and CLTC ranges of 620 and 650 km.\n\nThe commercially decisive fact is price. GAC Honda's P7 launched around 60,000 yuan below Dongfeng Honda's S7 despite near-identical mechanicals and slightly better range, which forced Dongfeng Honda to cut S7 prices. For an importer the P7 is almost always the right choice. Both are China-market models with no official export, so parallel-export applies and Honda's dealers will not cover them abroad.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Premium electric SUV demand with Honda's brand standing intact, and no official Honda electric alternative in most Gulf states." },
+   { "market": "Southeast Asia", "reason": "Strong Honda loyalty with expanding electric incentives across Thailand, Indonesia and Vietnam." },
+   { "market": "Central Asia", "reason": "Japanese brand preference with 650 km CLTC covering the region's long distances." },
+   { "market": "Latin America", "reason": "Growing premium electric interest where Honda's reputation carries weight and Chinese pricing is decisive." }
+  ],
+  "export_notes": "LHD; right-hand-drive availability is not documented for these China-market models. No official export, so parallel-export applies without dealer warranty. Charging is GB/T on China cars. The key commercial point: the GAC Honda P7 and Dongfeng Honda S7 are near-identical mechanically but the P7 launched around 60,000 yuan cheaper with slightly more range, so quote the P7 unless there is a specific reason not to. Confirm which badge is on the invoice, since the two are easily conflated in export listings.",
+  "rivals": ["Toyota bZ3X", "BYD Sealion 7", "Aion V"],
+  "faqs": [
+   { "q": "P7 or S7 — which should I import?", "a": "The P7 in almost every case. GAC Honda launched it around 60,000 yuan below Dongfeng Honda's S7 with an essentially identical drivetrain and slightly more range at 650 km CLTC against 620. The price gap was large enough that Dongfeng Honda cut S7 prices in response. Unless a customer specifically wants the S7's styling, the P7 is the better commercial proposition." },
+   { "q": "Is 469 hp realistic for a Honda?", "a": "It is the dual-motor output — 350 kW — and yes, it is real. Electric motors make this straightforward in a way a combustion engine does not. It does reposition the brand: customers who think of Honda as sensible transport will find the performance surprising. That is worth using in a sales conversation, since it differentiates the car from the Honda expectations buyers arrive with." },
+   { "q": "Does Honda support these cars outside China?", "a": "No. Both are China-market models with no official export programme, so a parallel-imported unit gets no Honda dealer warranty or service support in your market. Given that these are premium-priced electric vehicles with complex drivetrains, that gap is significant and needs to be covered by your own service arrangement. We are explicit about this before the order." }
+  ],
+  "confidence": "medium",
+  "sources": [
+   "https://carnewschina.com/2025/04/16/gac-honda-p7-launched-in-china-for-27200-usd-forcing-dongfeng-honda-to-cut-prices/",
+   "https://carnewschina.com/2024/08/06/honda-ye-s7-is-a-dual-motor-suv-with-620km-range/"
+  ]
+ },
+ {
+  "brand_slug": "honda",
+  "slug": "breeze",
+  "model": "Honda Breeze / Haoying",
+  "model_cn": "本田皓影",
+  "years": "2019–present",
+  "generation_note": "GAC Honda's twin of the CR-V, sold in China as the Breeze (皓影). The 2025 model measures 4,716 mm on a 2,700 mm wheelbase. A plug-in hybrid version is also offered.",
+  "body": "Compact SUV",
+  "seats": 5,
+  "doors": 5,
+  "powertrains": [
+   {
+    "type": "ICE",
+    "label": "1.5T petrol",
+    "power_kw": 142,
+    "power_ps": 193,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "CVT"
+   },
+   {
+    "type": "HEV",
+    "label": "2.0L e:HEV hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD or AWD",
+    "transmission": "e-CVT"
+   },
+   {
+    "type": "PHEV",
+    "label": "e:PHEV plug-in hybrid",
+    "power_kw": null,
+    "power_ps": null,
+    "torque_nm": null,
+    "battery_kwh": null,
+    "range_km": null,
+    "range_standard": null,
+    "electric_range_km": null,
+    "accel_0_100_s": null,
+    "top_speed_kmh": null,
+    "drive": "FWD",
+    "transmission": "e-CVT"
+   }
+  ],
+  "dimensions_mm": { "length": 4716, "width": 1866, "height": 1690, "wheelbase": 2700 },
+  "curb_weight_kg": null,
+  "cargo_l": null,
+  "trims": [
+   "1.5T — 193 hp, CVT",
+   "2.0L e:HEV hybrid",
+   "e:PHEV plug-in hybrid"
+  ],
+  "highlights": [
+   { "title": "CR-V mechanicals, different styling", "desc": "The Breeze is GAC Honda's twin of the CR-V with more upmarket exterior design. Same proven engineering, a different look — useful if a market already has CR-V saturation." },
+   { "title": "Plug-in hybrid available", "desc": "The e:PHEV version adds meaningful electric-only running to the compact SUV formula, which the standard CR-V hybrid does not offer." },
+   { "title": "Three powertrains from one model", "desc": "Petrol, self-charging hybrid and plug-in hybrid, so a dealer can serve customers across the electrification spectrum from a single supply relationship." },
+   { "title": "Chinese pricing on Honda engineering", "desc": "Built at GAC Honda's Guangzhou plant to Honda's standards at Chinese cost levels, well below what the CR-V costs from Japanese or North American production." }
+  ],
+  "equipment": {
+   "exterior": ["Roof rails", "LED headlights", "18\" or 19\" wheels", "Chrome detailing"],
+   "interior": ["Central touchscreen", "Digital instrument cluster", "Leather upholstery (trim dependent)"],
+   "safety": ["Honda Sensing", "Multiple airbags", "All-wheel drive available"]
+  },
+  "positioning": "The Breeze (皓影) is GAC Honda's twin of the CR-V, assembled in Guangzhou — 4,716 mm on a 2,700 mm wheelbase with a 1.5-litre turbo producing 193 hp, a 2.0-litre e:HEV self-charging hybrid, and an e:PHEV plug-in hybrid version.\n\nMechanically it shares the CR-V's proven engineering with more upmarket exterior styling. The plug-in hybrid is the differentiator, offering electric-only running the standard CR-V hybrid does not. It is a China-market model with no official export, so parallel-export applies. For a dealer whose market is saturated with CR-Vs, the Breeze offers the same underlying quality with distinct styling — and the three-powertrain range covers buyers from conventional petrol to electrified.",
+  "best_markets": [
+   { "market": "Middle East", "reason": "Compact SUV demand with Honda's strong Gulf standing, and distinct styling in markets where the CR-V is ubiquitous." },
+   { "market": "Southeast Asia", "reason": "Very strong Honda loyalty, and the plug-in hybrid suits markets with electric-vehicle incentives." },
+   { "market": "Central Asia", "reason": "Japanese brand preference and compact SUV demand at prices below Japanese-built alternatives." },
+   { "market": "Africa", "reason": "Honda's durability reputation with the petrol version suiting markets without any charging infrastructure." }
+  ],
+  "export_notes": "LHD; right-hand-drive China-built Breeze is not documented. Honda does not export this China-market model, so parallel-export applies with no dealer warranty. Note the Breeze and CR-V are twins — if your market already has strong CR-V presence the Breeze offers differentiation, but customers may also perceive it as an unfamiliar model. The e:PHEV plug-in version's electric range is not consistently published, so we obtain the manufacturer build sheet before quoting that variant specifically.",
+  "rivals": ["Toyota RAV4", "Nissan X-Trail", "Honda CR-V"],
+  "faqs": [
+   { "q": "Why import the Breeze instead of the CR-V?", "a": "Two reasons. If your market is saturated with CR-Vs, the Breeze offers the same proven Honda engineering with distinct upmarket styling, which gives a dealer something to differentiate on. And the Breeze offers an e:PHEV plug-in hybrid that the Chinese CR-V line does not. Against that, the CR-V name is universally recognised while the Breeze is not — which matters in markets where badge familiarity drives sales." },
+   { "q": "How does the plug-in hybrid compare with the standard hybrid?", "a": "The e:HEV self-charges and needs no infrastructure, delivering fuel savings automatically. The e:PHEV adds a larger battery and external charging for genuine electric-only running, which cuts fuel use much further if the customer charges regularly. Where charging exists, the plug-in is materially better; where it does not, the customer pays for a battery they cannot use. Honda does not publish the electric range consistently, so we confirm it per build." },
+   { "q": "Is the Breeze the same size as the CR-V?", "a": "Very close. The 2025 Breeze is 4,716 mm long, 1,866 mm wide and 1,690 mm tall on a 2,700 mm wheelbase, which puts it within a few millimetres of the CR-V in every dimension. The differences are in styling, trim and the powertrain line-up rather than packaging. Interior space is effectively identical, though the Breeze is not offered in the seven-seat configuration the Chinese CR-V has." }
+  ],
+  "confidence": "low",
+  "sources": [
+   "https://www.autocango.com/carspecs-detail/Honda-Breeze-8Q9AEW",
+   "https://en.wikipedia.org/wiki/Honda_CR-V_(sixth_generation)"
+  ]
+ }
+]

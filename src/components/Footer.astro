@@ -11,9 +11,12 @@ const cols = [
     links: [
       { label: 'All Cars', href: `${prefix}/cars/` },
       { label: 'All Brands', href: `${prefix}/brands/` },
-      { label: 'Electric SUVs', href: `${prefix}/cars/?type=suv` },
+      { label: 'Electric SUVs', href: `${prefix}/cars/?body=suv` },
       { label: 'PHEV / Hybrid', href: `${prefix}/cars/?fuel=phev` },
-      { label: 'Pickup Trucks', href: `${prefix}/cars/?type=pickup` },
+      { label: 'Pickup Trucks', href: `${prefix}/cars/?body=pickup` },
+      { label: 'Cars under $15,000', href: `${prefix}/collections/chinese-cars-under-15000-usd/` },
+      { label: 'Right-hand drive', href: `${prefix}/collections/right-hand-drive-chinese-cars/` },
+      { label: 'Ambulances', href: `${prefix}/ambulances/` },
     ],
   },
   {
@@ -24,6 +27,7 @@ const cols = [
       { label: 'Kazakhstan', href: `${prefix}/markets/kazakhstan/` },
       { label: 'Brazil', href: `${prefix}/markets/brazil/` },
       { label: 'All Markets', href: `${prefix}/markets/` },
+      { label: 'Duty by model and market', href: `${prefix}/export/` },
     ],
   },
   {
@@ -97,7 +101,7 @@ const cols = [
 
     <div class="border-t border-ink-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
       <p class="text-xs text-ink-500">
-        © {year} EV Auto Pro. 山东稳彩进出口有限公司. All rights reserved.
+        © {year} EV Auto Pro. All rights reserved.
       </p>
       <div class="flex gap-4 text-xs text-ink-500">
         <a href={`${prefix}/legal/privacy/`} class="hover:text-white">Privacy Policy</a>
