@@ -18,3 +18,7 @@
 /collections/chinese-sedan-export        /cars/?body=sedan   301
 /collections/chinese-commercial-vehicle/ /cars/              301
 /collections/chinese-commercial-vehicle  /cars/              301
+
+# 2026-12-13 May policy article retired (claims not found in official sources) -> verified 2026-2027 rules article
+/news/2026-china-nev-export-rules-guide/ /news/china-car-export-rules-2026-2027-importers-guide/ 301
+/news/2026-china-nev-export-rules-guide  /news/china-car-export-rules-2026-2027-importers-guide/ 301

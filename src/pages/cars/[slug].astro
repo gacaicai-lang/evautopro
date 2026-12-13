@@ -4,6 +4,7 @@ import { cars, type Car } from '../../data/cars';
 import { aliasesFor, aliasNames } from '../../data/modelAliases';
 import { news } from '../../data/news';
 import WhatsAppField from '../../components/WhatsAppField.astro';
+import { pairsForVehicle, exportPairPath } from '../../data/exportPairs';
 
 export function getStaticPaths() {
   return Object.values(cars).map(car => ({
@@ -14,6 +15,7 @@ export function getStaticPaths() {
 
 interface Props { car: Car; }
 const { car } = Astro.props;
+const exportLinks = pairsForVehicle(car.slug);
 
 // =====================================================================
 // Vehicle product page — B2B export buyer decision flow
@@ -836,6 +838,21 @@ const waLink = (text: string) => `https://wa.me/8615964467914?text=${encodeURICo
       </div>
     </div>
   </section>
+
+  {exportLinks.length > 0 && (
+    <section class="pb-6">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-xl border border-ink-200 p-5 lg:p-6">
+          <h2 class="text-base lg:text-lg font-bold text-ink-900 mb-3">Import duty for the {car.brand} {car.model} by country</h2>
+          <div class="flex flex-wrap gap-2">
+            {exportLinks.map((o) => (
+              <a href={exportPairPath(o)} class="px-3 py-1.5 bg-ink-100 hover:bg-brand-50 text-ink-700 hover:text-brand-700 text-sm rounded-lg transition-colors">{car.model} to {o.country.name}</a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
 
   {/* ====================================================================
        SECTION 11 — FAQ + inquiry form

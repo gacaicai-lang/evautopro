@@ -6,6 +6,7 @@ import { aliasesFor, aliasNames } from '../../../data/modelAliases';
 import { priceFor, priceLabel, usdApprox } from '../../../data/modelPrices';
 import { markets as marketData } from '../../../data/markets';
 import { services } from '../../../data/services';
+import { pairsForVehicle, exportPairPath, vehicleSlugFor } from '../../../data/exportPairs';
 
 // =====================================================================
 // Sourced-model detail page — /brands/{brand}/{model}/
@@ -28,6 +29,7 @@ export function getStaticPaths() {
 
 interface Props { m: SourcedModel; }
 const { m } = Astro.props;
+const exportLinks = pairsForVehicle(vehicleSlugFor(m.brand_slug, m.slug));
 
 const name = fullModelName(m);
 const pageUrl = `https://evautopro.com/brands/${m.brand_slug}/${m.slug}/`;
@@ -599,6 +601,21 @@ const metaDesc = metaFull.length > 300 ? metaFull.slice(0, 297).replace(/\s+\S*$
       </div>
     </div>
   </section>
+
+  <!-- EXPORT DESTINATIONS: one link per model x country page -->
+  {exportLinks.length > 0 && (
+    <section class="py-12 border-t border-ink-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl lg:text-3xl font-bold text-ink-900 mb-2">Import duty for the {name} by country</h2>
+        <p class="text-sm text-ink-600 mb-5">Steering side, duty lines and price basis for each market, with the source for every rate.</p>
+        <div class="flex flex-wrap gap-2">
+          {exportLinks.map((o) => (
+            <a href={exportPairPath(o)} class="px-3 py-1.5 bg-ink-100 hover:bg-brand-50 text-ink-700 hover:text-brand-700 text-sm rounded-lg transition-colors">{name} to {o.country.name}</a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- SIBLING MODELS -->
   {siblings.length > 0 && (

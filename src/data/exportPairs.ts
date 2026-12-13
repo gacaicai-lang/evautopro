@@ -17,6 +17,7 @@
 import { sourcedModels, fullModelName, modelPath, type SourcedModel } from './sourcedModels';
 import { cars, type Car } from './cars';
 import { importCosts, type CountryCost, type Powertrain } from './importCosts';
+import { priceFor, priceLabel, usdApprox } from './modelPrices';
 
 /** Powertrain types (BEV/ICE/PHEV/EREV/HEV) → the four classes the duty tables discriminate on. */
 const DUTY_CLASS: Record<string, Powertrain> = {
@@ -41,6 +42,35 @@ export type ExportVehicle = {
   /** First paragraph of context, if the source carries one. */
   blurb: string | null;
   dutyClasses: Powertrain[];
+  /** Right-hand-drive status read from the researched export notes (same rule as the brand pages):
+   *  yes = factory RHD build documented, open = not documented (confirm per batch),
+   *  none = no RHD build produced, null = no research note (stocked units). */
+  rhd: 'yes' | 'open' | 'none' | null;
+  /** The sentence from the export notes the RHD status was read from. */
+  rhdNote: string;
+  /** One-line price statement with its basis (our FOB, or China guide price), or null. */
+  priceText: string | null;
+};
+
+// Same classifier as scripts/render_brand_pages.py, so brand pages and export pages never disagree.
+const rhdSentence = (notes: string) => notes.split(/(?<=[.;])\s+/).find((x) => /right-hand|RHD/i.test(x)) ?? '';
+const rhdUnconfirmed = /not (explicitly )?(documented|confirmed|stated)|should be (verified|confirmed)|varies/i;
+const rhdNotMade = /not (produced|available)|no right-hand|no RHD|LHD only|cannot serve RHD/i;
+const rhdStatus = (notes: string): { rhd: 'yes' | 'open' | 'none' | null; rhdNote: string } => {
+  const x = rhdSentence(notes ?? '');
+  if (!x) return { rhd: notes ? 'open' : null, rhdNote: '' };
+  if (rhdNotMade.test(x)) return { rhd: 'none', rhdNote: x };
+  if (rhdUnconfirmed.test(x)) return { rhd: 'open', rhdNote: x };
+  return { rhd: 'yes', rhdNote: x };
+};
+
+const sourcedPrice = (m: SourcedModel): string | null => {
+  const p = priceFor(m.slug, m.brand_slug);
+  if (!p) return null;
+  const about = p.currency === 'CNY'
+    ? ` (about ${usdApprox(p.low)}${p.high && p.high !== p.low ? `-${usdApprox(p.high)}` : ''})`
+    : '';
+  return `${priceLabel(p)}${about}${p.kind === 'china-guide' ? '; the export price is quoted per order' : ''}`;
 };
 
 // sourced-models.json stores the model slug alone ("001", "free", "bao-8"), which is fine under
@@ -60,6 +90,8 @@ const fromSourced = (m: SourcedModel): ExportVehicle => ({
   detailLabel: `Full ${fullModelName(m)} specifications`,
   blurb: m.positioning ? m.positioning.split('\n\n')[0] : null,
   dutyClasses: [...new Set((m.powertrains ?? []).map((p) => DUTY_CLASS[p.type ?? '']).filter(Boolean))],
+  ...rhdStatus(m.export_notes ?? ''),
+  priceText: sourcedPrice(m),
 });
 
 const fromCar = (c: Car): ExportVehicle => ({
@@ -75,6 +107,11 @@ const fromCar = (c: Car): ExportVehicle => ({
   detailLabel: `${c.brand} ${c.model} — stock, FOB price and lead time`,
   blurb: null,
   dutyClasses: [DUTY_CLASS[c.fuel_type]].filter(Boolean),
+  rhd: null,
+  rhdNote: '',
+  priceText: c.pricing?.fob_min
+    ? `US$${c.pricing.fob_min.toLocaleString()}${c.pricing.fob_max && c.pricing.fob_max !== c.pricing.fob_min ? `-US$${c.pricing.fob_max.toLocaleString()}` : ''} FOB (our export price)`
+    : null,
 });
 
 export type ExportPair = { vehicle: ExportVehicle; country: CountryCost };
@@ -116,3 +153,13 @@ export const exportPairs: ExportPair[] = exportVehicles.flatMap((vehicle) =>
 
 export const exportPairPath = (p: ExportPair): string =>
   `/export/${p.vehicle.slug}-to-${p.country.slug}/`;
+
+/** Rated markets that drive on the left, so buyers there need a right-hand-drive build.
+ *  Of the countries with rate tables only Kenya; the rest drive on the right (left-hand drive). */
+export const DRIVES_LEFT = new Set(['kenya']);
+
+export const pairsForVehicle = (vehicleSlug: string): ExportPair[] =>
+  exportPairs.filter((p) => p.vehicle.slug === vehicleSlug);
+export const pairsForCountry = (countrySlug: string): ExportPair[] =>
+  exportPairs.filter((p) => p.country.slug === countrySlug);
+export const vehicleSlugFor = exportSlug;

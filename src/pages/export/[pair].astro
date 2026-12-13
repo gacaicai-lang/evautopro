@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { exportPairs, exportPairPath, type ExportPair } from '../../data/exportPairs';
+import { exportPairs, exportPairPath, DRIVES_LEFT, type ExportPair } from '../../data/exportPairs';
 import { powertrainLabels, shortCountryName } from '../../data/importCosts';
 
 export function getStaticPaths() {
@@ -52,7 +52,35 @@ const dutyLines = newUnit.filter((l) => l.isDuty).map((l) => `${l.label} at ${pc
 const powertrainProse = classes.map((k) => powertrainLabels[k].replace(/\s*\([^)]*\)/, '').toLowerCase()).join(' and ');
 const otherLines = newUnit.filter((l) => !l.isDuty).map((l) => `${l.label} at ${pct(l.rate)}`);
 
+// Direct answers for the top of the page: the four things a buyer (and an AI answer engine) asks
+// first. Every sentence is derived from data already on this page or from the cited policy article.
+const driveLeft = DRIVES_LEFT.has(c.slug);
+const steeringAnswer = driveLeft
+  ? (v.rhd === 'yes'
+      ? `${c.name} drives on the left, and a factory right-hand-drive ${name} is built for export.`
+      : v.rhd === 'none'
+        ? `${c.name} drives on the left, and no right-hand-drive ${name} is produced, so this model does not suit ${c.name}.`
+        : `${c.name} drives on the left. A factory right-hand-drive ${name} is not documented, so we confirm the RHD build for your batch before you pay a deposit.`)
+  : `${c.name} drives on the right, so the standard left-hand-drive ${name} is the build to order. No conversion is needed.`;
+const dutyAnswer = dutyLines.length
+  ? `${dutyLines.join(', ')}${otherLines.length ? `, plus ${otherLines.join(', ')}` : ''}.`
+  : `No flat duty rate is published${otherLines.length ? `; ${otherLines.join(', ')} apply` : ''}.`;
+const priceAnswer = v.priceText
+  ? `${v.priceText}. Freight to ${shortCountryName(c)} and the duties above come on top.`
+  : `Quoted per order: tell us the trim and quantity and we send an itemised FOB and CIF quote, usually within 24 hours.`;
+const licenceAnswer = `China issues car export licences only to qualified exporters, and battery-electric passenger cars have been covered since 1 January 2026. We ship under that licence, so the export paperwork is ours.`;
+const quickAnswers = [
+  { k: 'Steering', a: steeringAnswer },
+  { k: `${shortCountryName(c)} duty`, a: dutyAnswer },
+  { k: 'Price', a: priceAnswer },
+  { k: 'Export licence', a: licenceAnswer },
+];
+
 const pageFaqs = [
+  {
+    q: `Can I import a ${driveLeft ? 'right-hand-drive' : 'left-hand-drive'} ${name} into ${c.name}?`,
+    a: steeringAnswer,
+  },
   {
     q: `What duty does ${c.name} charge on a ${powertrainProse} ${name}?`,
     a: `${dutyLines.length ? dutyLines.join(', ') : 'No flat duty rate is published'}. ${otherLines.length ? `On top of that: ${otherLines.join(', ')}.` : ''} Assessed on: ${c.valuationBasis} Rates last checked ${c.verified}.`,
@@ -63,7 +91,11 @@ const pageFaqs = [
   }] : []),
   {
     q: `What is the landed cost of a ${name} in ${c.name}?`,
-    a: `It depends on your FOB price, freight and insurance. ${c.name} assesses on: ${c.valuationBasis} Put your own numbers into our landed-cost calculator with ${c.name} preselected and it returns the full duty, levy and VAT stack with the source for every rate. We do not publish a single landed figure because freight is your number, not ours.`,
+    a: `${v.priceText ? `Vehicle price: ${v.priceText}. ` : ''}The rest depends on freight and insurance. ${c.name} assesses on: ${c.valuationBasis} Put your own numbers into our landed-cost calculator with ${c.name} preselected and it returns the full duty, levy and VAT stack with the source for every rate. We do not publish a single landed figure because freight is your number, not ours.`,
+  },
+  {
+    q: `Does China still allow exports of the ${name} in 2026 and 2027?`,
+    a: `Yes. There is no ban on exporting new cars. China issues export licences only to qualified exporters, battery-electric passenger cars have needed one since 1 January 2026, and the 2027 licence review adds service-network requirements for exporters. Cars registered in China 180 days or less need the manufacturer's after-sales confirmation before they can be exported as used.`,
   },
 ];
 
@@ -119,6 +151,25 @@ const jsonLd = [
         <a href={calcHref} class="btn-secondary">Calculate landed cost</a>
       </div>
       <p class="text-sm text-ink-500 mt-3">Itemised quote — vehicle, inland transport, export handling and freight shown separately — usually within 24 hours.</p>
+    </div>
+  </section>
+
+  <section id="quick-answer" class="pt-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-xl border border-ink-200 bg-white p-6">
+        <h2 class="text-xl font-bold text-ink-900 mb-4">{name} to {shortCountryName(c)}: quick answer</h2>
+        <dl class="grid md:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+          {quickAnswers.map((x) => (
+            <div>
+              <dt class="font-semibold text-ink-900">{x.k}</dt>
+              <dd class="text-ink-700 leading-relaxed mt-1">{x.a}</dd>
+            </div>
+          ))}
+        </dl>
+        <p class="text-xs text-ink-500 mt-4">
+          Policy detail: <a href="/news/china-car-export-rules-2026-2027-importers-guide/" class="text-brand-500 hover:underline">China's car export rules for 2026-2027</a>. Rates last checked {c.verified}.
+        </p>
+      </div>
     </div>
   </section>
 

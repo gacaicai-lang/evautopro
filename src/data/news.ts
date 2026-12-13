@@ -247,7 +247,7 @@ Send us the model, VIN-level specification and the import channel your buyer wil
       { q: 'Do electric cars get tax relief in Algeria?', a: 'On the individual used-car route, electric vehicles clear with an 80% reduction of duties and taxes, compared with 50% for petrol or hybrid cars up to 1,800 cm³ and 20% above that. The 2026 Finance Law also exempts electric and hybrid vehicles from the annual vignette. We found no primary text giving dealer-imported EVs a lower duty rate.' },
       { q: 'What taxes apply to a car imported into Algeria?', a: 'Customs duty by tariff line, the internal consumption tax (TIC) on listed 8703 lines, VAT at the standard 19% rate, the new-vehicle tax under the Code du timbre (from 2026 paid at the tax office after clearance and before registration when a user imports), and the conformity inspection fee. Get the exact duty and TIC rates for your HS code from a licensed Algerian customs broker.' },
     ],
-    related: ['how-to-verify-a-chinese-car-exporter-before-you-pay', '2026-china-nev-export-rules-guide', 'how-to-pay-chinese-car-exporter-tt-lc-guide', 'roro-vs-container-shipping-cars-from-china'],
+    related: ['how-to-verify-a-chinese-car-exporter-before-you-pay', 'china-car-export-rules-2026-2027-importers-guide', 'how-to-pay-chinese-car-exporter-tt-lc-guide', 'roro-vs-container-shipping-cars-from-china'],
   },
 
   'import-cars-from-china-to-oman-2026': {
@@ -770,77 +770,6 @@ Send the target model, quantity, destination city and preferred port. We will re
     related: ['jetour-x90-plus-import-guide-2026', 'chinese-car-dealers-uae-vs-direct-import-2026', 'how-to-verify-a-chinese-car-exporter-before-you-pay'],
   },
 
-  '2026-china-nev-export-rules-guide': {
-    expertInsight: 'In our experience the authorized-exporter certificate scan is the easy part to produce; the number that actually matters is the MOFCOM registration you can independently confirm through a Chinese embassy or consulate, since a grey-market reseller can still print a convincing-looking document. Watch the ten-unit line as well, because the mandatory third-party inspection and battery health certification only trigger at orders of ten units or more, so a dealer placing a small trial batch can quietly forfeit the exact quality control these 2026 rules were built to guarantee. We tell buyers to demand the 360-degree photo and video report and the pre-approved factory batch for their destination certification, whether EAC, GCC or INMETRO, regardless of order size, and to treat that destination pre-approval as the real driver of faster customs clearance rather than the brand name on the car.',
-    slug: '2026-china-nev-export-rules-guide',
-    category: 'industry',
-    categoryLabel: 'Industry & Policy',
-    title: "China's New NEV Export Policy 2026: A Complete Guide by EV Auto Pro",
-    excerpt: "Starting 2026, China's auto export sector pivots to quality with stricter standards for sustainable growth.",
-    hero: '/images/faq-logistics.webp',
-    date: '2026-05-15',
-    readMin: 8,
-    body: `## Why Did China Update Its NEV Export Policy?
-
-In 2026, China's Ministry of Commerce (MOFCOM) jointly with NDRC and Ministry of Industry, introduced the "Quality Export Initiative" — a structural shift from quantity-first to quality-first auto export policy. The goal: ensure China's growing global auto market share is built on reliable products and trusted dealer relationships.
-
-## Key Policy Changes for 2026
-
-**1. Authorized Exporter Registration (Mandatory)**
-- All entities exporting passenger vehicles must hold MOFCOM-issued authorized exporter status
-- Grey-market resellers no longer permitted
-- Trace each unit back to OEM-authorized dealer channel
-
-**2. Enhanced Pre-Shipment Quality Standards**
-- Mandatory third-party inspection for orders ≥10 units
-- Standardized 360° photo + video QC report
-- Battery health certification for BEV/PHEV/EREV
-
-**3. Destination Country Compliance Pre-Approval**
-- Exporters must verify destination certification (EAC / GCC / INMETRO / etc) before shipment
-- MOFCOM maintains list of pre-approved factory batches for each market
-
-**4. After-Sales Network Requirement**
-- Exporters must demonstrate after-sales / parts supply capability in target market
-- Or designate authorized partner network
-
-## What This Means for International Dealers
-
-For dealers importing Chinese vehicles, 2026 brings stronger guarantees:
-
-- **No more grey market surprises** — every vehicle traceable to factory
-- **Higher quality consistency** — mandatory 360° inspection
-- **Faster customs clearance** — pre-approved destination compliance
-- **Better after-sales** — required parts/warranty network
-
-## How EV Auto Pro Complies
-
-We supply vehicles across our active export catalog — [Jetour, Changan NEVO, Volkswagen and more](/cars/) — with pre-shipment photo/video inspection on every order and full export documentation. Before ordering, ask us to walk you through the export licensing and destination-market certifications (EAC / GCC / INMETRO) that apply to your specific model and route — don't take any general claim on any supplier's page, including this one, as a substitute for seeing the actual documents.
-
-## What's Next: 2027 Outlook
-
-China's auto industry is expected to export 6+ million vehicles in 2026, up from 4.9M in 2025. The Quality Export Initiative aims to maintain growth while building global brand reputation. For dealers, this means:
-
-- Larger model availability (60+ Chinese brands actively exporting)
-- More EV / PHEV / EREV options
-- Stronger warranty + parts support globally
-- Better financing terms (more banks accepting L/C for Chinese exports)
-
-## What China's 2026 NEV Export Policy Means for Dealers
-
-The 2026 policy update strengthens China auto export's foundation. International dealers benefit from clearer rules, better quality control, and longer-term partnerships with authorized exporters.
-
-If you're entering Chinese vehicle import — now is the time. Contact EV Auto Pro for compliant authorized supply.
-
-Want specs, FOB pricing and a direct quote? See the [Jetour T2 i-DM](/cars/jetour-t2/) product page in our export catalogue.`,
-    faqs: [
-      { q: 'Does the new policy apply to used cars too?', a: 'The 2026 Quality Export Initiative primarily targets new vehicles. Used car export rules are evolving separately. EV Auto Pro focuses on new vehicles, with certified used coming Q3 2026.' },
-      { q: 'How do I verify an exporter is MOFCOM-authorized?', a: 'Ask for the MOFCOM authorized exporter certificate scan. Real authorization includes registration number you can verify via Chinese embassy/consulate in your country.' },
-      { q: 'Does this affect prices?', a: 'Slightly higher in short-term due to compliance costs. But long-term lower total cost — fewer customs delays, fewer warranty disputes, fewer grey-market quality issues.' },
-    ],
-    related: ['changan-uni-t-vs-jetour-t2-comparison', 'top-7-chinese-suv-for-russia-2026'],
-  },
-
   'changan-uni-t-vs-jetour-t2-comparison': {
     expertInsight: 'In our experience the per-unit margin gap everyone fixates on — $14,000-21,000 on the T2 versus $7,500-12,500 on the UNI-T — is the wrong number to optimize first. What actually decides a first Russia order is working capital and turnover: a T2 ties up roughly $33,800 landed per unit and moves slower, while a UNI-T locks up about $22,500 and clears faster off a deeper 45-unit stock, so a cash-constrained dealer recovers and reorders sooner even at the thinner margin. We usually tell newer importers to prove the channel on UNI-T volume, then layer in T2 units once the cash cycle is established — which is exactly why we load both in one mixed container.',
     slug: 'changan-uni-t-vs-jetour-t2-comparison',
@@ -1002,7 +931,7 @@ We handle EAC certification and can quote all six models above from our active e
       { q: 'Cheapest reliable Chinese SUV for Russia?', a: 'Changan CS55 Plus ($14,500 FOB). Best-seller globally + Russia, strongest parts availability.' },
       { q: 'Premium Chinese SUV for Moscow?', a: 'Deepal S09 EREV ($36,500). Competes with German premium. Triple Snapdragon 8295 screens + Meridian audio + air suspension.' },
     ],
-    related: ['jetour-x90-plus-import-guide-2026', 'changan-uni-t-vs-jetour-t2-comparison', '2026-china-nev-export-rules-guide'],
+    related: ['jetour-x90-plus-import-guide-2026', 'changan-uni-t-vs-jetour-t2-comparison', 'china-car-export-rules-2026-2027-importers-guide'],
   },
 
 
@@ -1591,7 +1520,7 @@ Want specs, FOB pricing and a direct quote? See the [Volkswagen Magotan](/cars/v
     faqs: [
       { q: 'Should I buy China-built Toyota vs Japan-built?', a: 'For domestic Chinese market models (Camry, Corolla) — yes, lower FOB. For premium (Lexus) — Japan-built only.' },
       { q: 'Why VW China is interesting?', a: 'MEB EV platform identical to European market. 30-40% lower FOB. Same engineering standards.' },
-    ], related: ['2026-china-nev-export-rules-guide'],
+    ], related: ['china-car-export-rules-2026-2027-importers-guide'],
   },
 
   'import-cars-from-china-to-angola-2026': {
@@ -2243,7 +2172,7 @@ Want specs, FOB pricing and a direct quote? See the [Geely Coolray](/cars/geely-
       { q: 'Should I pay for a third-party inspection?', a: 'A serious exporter already includes a pre-shipment photo & video inspection of your actual units at no charge. For extra assurance, especially on a first order or a large one, an independent third-party inspection (SGS or similar) at your cost is a reasonable safeguard.' },
       { q: 'What documents should a Chinese car exporter provide?', a: 'Commercial Invoice, Packing List, Bill of Lading (or rail waybill/CMR), Certificate of Origin, Certificate of Conformity, and the relevant market certifications (EAC, GCC, etc.). Ask for a sample set up front — a legitimate exporter has these ready.' },
     ],
-    related: ['2026-china-nev-export-rules-guide', 'import-cars-from-china-to-kazakhstan-2026', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import'],
+    related: ['china-car-export-rules-2026-2027-importers-guide', 'import-cars-from-china-to-kazakhstan-2026', 'bev-vs-phev-vs-erev-vs-hybrid-which-to-import'],
   },
 
   'chinese-car-dealers-uae-vs-direct-import-2026': {
@@ -4003,7 +3932,7 @@ Have your clearing agent confirm the full stack against your HS code and shipmen
       { q: 'Are electric vehicles cheaper to import into Nigeria?', a: 'Usually, and by more than the FOB difference suggests, because the Green Tax does not reach them and Nigeria has periodically run reliefs aimed at electric vehicles. Do not rely on a relief you cannot evidence: confirm in writing with your clearing agent that it applies to your HS code and shipment date before you quote a customer.' },
       { q: 'Which documents does Nigeria Customs require for a vehicle import?', a: 'Form M opened before shipment, the Pre-Arrival Assessment Report, commercial invoice, bill of lading, packing list, the Combined Certificate of Value and Origin, and duty payment through NICIS II. New vehicles need a SONCAP certificate under the Standards Organisation of Nigeria programme; used units may need a SON waiver.' },
     ],
-    related: ['import-chinese-cars-to-ghana', '2026-china-nev-export-rules-guide', 'roro-vs-container-shipping-cars-from-china'],
+    related: ['import-chinese-cars-to-ghana', 'china-car-export-rules-2026-2027-importers-guide', 'roro-vs-container-shipping-cars-from-china'],
   },
 
   'import-cars-from-china-to-kenya-2026': {

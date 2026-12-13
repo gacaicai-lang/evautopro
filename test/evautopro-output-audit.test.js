@@ -13,9 +13,9 @@ test("EV Auto Pro output passes the full local SEO, form, sitemap, and link gate
 
   const report = JSON.parse(result.stdout);
   assert.equal(report.ok, true);
-  assert.equal(report.contentPages, 2437);
-  assert.equal(report.uniqueTitles, 2437);
-  assert.equal(report.uniqueCanonicals, 2437);
+  assert.equal(report.contentPages, 2436);
+  assert.equal(report.uniqueTitles, 2436);
+  assert.equal(report.uniqueCanonicals, 2436);
   assert.equal(report.formCount, 248);
   assert.equal(report.issueCount, 0);
   assert.equal(report.productionChanges, 0);
